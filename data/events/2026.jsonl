@@ -23,3 +23,7 @@
 {"chave": "9393", "data": "2026-11-28", "dataset": "acoes", "de": "Banco Bradesco", "fonte": "B3", "para": "Itaú Corretora", "tipo": "troca_escriturador"}
 {"chave": "9393", "data": "2026-11-28", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "B3/CVM", "para": "Banco Bradesco", "tipo": "divergencia_b3_cvm"}
 {"chave": "JEMA39", "data": "2026-11-28", "dataset": "bdrs", "de": null, "fonte": "B3", "para": "JPMorgan ActiveBuilders Emerging Markets Equity ETF", "tipo": "novo_bdr"}
+{"chave": "19836", "data": "2026-11-29", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "B3", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "19836", "data": "2026-11-29", "dataset": "acoes", "de": "BTG Pactual", "fonte": "B3/CVM", "para": "Itaú Corretora", "tipo": "divergencia_b3_cvm"}
+{"chave": "25887", "data": "2026-11-29", "dataset": "acoes", "de": "ARND3", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
+{"chave": "9393", "data": "2026-11-29", "dataset": "acoes", "de": "Banco Bradesco", "fonte": "CVM", "para": "Itaú Corretora", "tipo": "troca_escriturador"}

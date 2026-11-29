@@ -1,6 +1,42 @@
 {
 "eventos": [
 {
+"chave": "9393",
+"data": "2026-11-29",
+"dataset": "acoes",
+"de": "Banco Bradesco",
+"fonte": "CVM",
+"para": "Itaú Corretora",
+"tipo": "troca_escriturador"
+},
+{
+"chave": "19836",
+"data": "2026-11-29",
+"dataset": "acoes",
+"de": "Itaú Corretora",
+"fonte": "B3",
+"para": "BTG Pactual",
+"tipo": "troca_escriturador"
+},
+{
+"chave": "25887",
+"data": "2026-11-29",
+"dataset": "acoes",
+"de": "ARND3",
+"fonte": "B3",
+"para": null,
+"tipo": "ticker_removido"
+},
+{
+"chave": "19836",
+"data": "2026-11-29",
+"dataset": "acoes",
+"de": "BTG Pactual",
+"fonte": "B3/CVM",
+"para": "Itaú Corretora",
+"tipo": "divergencia_b3_cvm"
+},
+{
 "chave": "JEMA39",
 "data": "2026-11-28",
 "dataset": "bdrs",

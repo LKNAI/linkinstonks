@@ -8,7 +8,7 @@
     "00000208000100": {
       "codigo_cvm": "14206",
       "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "situacao": "SUSPENSO(A) - DECISÃO ADM"
     },
     "00001180000126": {
       "codigo_cvm": "2437",
@@ -4013,7 +4013,7 @@
     "09414761000164": {
       "codigo_cvm": "22446",
       "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "situacao": "SUSPENSO(A) - DECISÃO ADM"
     },
     "09439783000189": {
       "codigo_cvm": "21512",
@@ -4048,7 +4048,7 @@
     "09527023000123": {
       "codigo_cvm": "26271",
       "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "situacao": "SUSPENSO(A) - DECISÃO ADM"
     },
     "09538973000153": {
       "codigo_cvm": "21644",
@@ -4818,7 +4818,7 @@
     "12648266000124": {
       "codigo_cvm": "24961",
       "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "situacao": "SUSPENSO(A) - DECISÃO ADM"
     },
     "12648327000153": {
       "codigo_cvm": "22675",
@@ -7528,7 +7528,7 @@
     "33412081000196": {
       "codigo_cvm": "9989",
       "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "situacao": "SUSPENSO(A) - DECISÃO ADM"
     },
     "33429226000161": {
       "codigo_cvm": "11029",
@@ -9344,6 +9344,11 @@
       "codigo_cvm": "1406",
       "data_cancelamento": "1990-12-27",
       "situacao": "CANCELADA"
+    },
+    "58239603000120": {
+      "codigo_cvm": "28134",
+      "data_cancelamento": "",
+      "situacao": "ATIVO"
     },
     "58371261000106": {
       "codigo_cvm": "13803",
@@ -12666,5 +12671,5 @@
       "situacao": "CANCELADA"
     }
   },
-  "etag": "\"6b011a67-16d137\""
+  "etag": "\"6b0a5574-16d404\""
 }

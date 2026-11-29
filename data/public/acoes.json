@@ -1557,7 +1557,7 @@
 "razao_social": "AMBIPAR PARTICIPACOES E EMPREENDIMENTOS S/A",
 "segmento": "NM",
 "setor": "Água e Saneamento",
-"situacao_cvm": "ATIVO",
+"situacao_cvm": "SUSPENSO(A) - DECISÃO ADM",
 "tickers": [
 {
 "classe": "ON",
@@ -1805,8 +1805,8 @@
 },
 "indicador_mercado": "1",
 "liquidez": {
-"categoria": "presenca_alta",
-"criterio_texto": "Negociou em 123 de 127 pregões nos últimos 6 meses."
+"categoria": "sem_ticker",
+"criterio_texto": "A B3 não informa código de negociação."
 },
 "listagem": {
 "desde": "2021-05-17",
@@ -1821,13 +1821,7 @@
 "segmento": "B",
 "setor": "Holdings Diversificadas",
 "situacao_cvm": "ATIVO",
-"tickers": [
-{
-"classe": "ON",
-"negociacao_desde": "2021-05-17",
-"ticker": "ARND3"
-}
-]
+"tickers": []
 },
 {
 "cnpj": "24.624.551/0001-94",
@@ -4689,7 +4683,7 @@
 "razao_social": "BRB BCO DE BRASILIA S.A.",
 "segmento": "B",
 "setor": "Bancos",
-"situacao_cvm": "ATIVO",
+"situacao_cvm": "SUSPENSO(A) - DECISÃO ADM",
 "tickers": [
 {
 "classe": "ON",
@@ -7354,12 +7348,12 @@
 "cnpj": "50.746.577/0001-15",
 "codigo_cvm": "19836",
 "detalhe_b3": true,
-"divergente_b3_cvm": false,
+"divergente_b3_cvm": true,
 "emissor": "CSAN",
 "escriturador_b3": {
-"bruto_on": "ITAU CORRETORA ACOES",
+"bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
 "bruto_pn": "",
-"on": "Itaú Corretora",
+"on": "BTG Pactual",
 "pn": null
 },
 "escriturador_cvm": {
@@ -9912,7 +9906,7 @@
 "razao_social": "ENVIRONMENTAL ESG PARTICIPAÇÕES S.A.",
 "segmento": "BN",
 "setor": "Não Classificados",
-"situacao_cvm": "ATIVO",
+"situacao_cvm": "SUSPENSO(A) - DECISÃO ADM",
 "tickers": []
 },
 {
@@ -18416,7 +18410,7 @@
 "cnpj": "60.398.369/0004-79",
 "codigo_cvm": "9393",
 "detalhe_b3": true,
-"divergente_b3_cvm": true,
+"divergente_b3_cvm": false,
 "emissor": "PMAM",
 "escriturador_b3": {
 "bruto_on": "ITAU CORRETORA ACOES",
@@ -18425,12 +18419,12 @@
 "pn": null
 },
 "escriturador_cvm": {
-"anterior": "Itaú Corretora",
-"anterior_fim": "2014-09-30",
-"anterior_inicio": "1992-02-14",
-"anterior_ultimo_ano": 2014,
-"atual": "Banco Bradesco",
-"inicio": "2014-10-01",
+"anterior": "Banco Bradesco",
+"anterior_fim": null,
+"anterior_inicio": "2014-10-01",
+"anterior_ultimo_ano": 2025,
+"atual": "Itaú Corretora",
+"inicio": "2026-10-15",
 "inicio_aproximado": false,
 "n_escrituradores": 2
 },

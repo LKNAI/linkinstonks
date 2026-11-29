@@ -6311,11 +6311,11 @@
 {
 "fim": "2014-09-30",
 "fonte": "CVM FCA",
-"inicio": "1992-02-14",
+"inicio": "2026-10-15",
 "inicio_aproximado": false,
 "instituicao": "Itaú Corretora",
 "primeiro_ano": 2011,
-"ultimo_ano": 2014
+"ultimo_ano": 2026
 },
 {
 "fim": null,
@@ -6324,7 +6324,7 @@
 "inicio_aproximado": false,
 "instituicao": "Banco Bradesco",
 "primeiro_ano": 2014,
-"ultimo_ano": 2026
+"ultimo_ano": 2025
 }
 ],
 "94": [
