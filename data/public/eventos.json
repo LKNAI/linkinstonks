@@ -1,6 +1,42 @@
 {
 "eventos": [
 {
+"chave": "SCCO34",
+"data": "2026-12-01",
+"dataset": "bdrs",
+"de": null,
+"fonte": "B3",
+"para": "Southern Copper Corp",
+"tipo": "novo_bdr"
+},
+{
+"chave": "16306",
+"data": "2026-12-01",
+"dataset": "acoes",
+"de": "sem_negocios",
+"fonte": "B3",
+"para": "presenca_baixa",
+"tipo": "saiu_sem_negocios"
+},
+{
+"chave": "13854",
+"data": "2026-12-01",
+"dataset": "acoes",
+"de": "presenca_baixa",
+"fonte": "B3",
+"para": "presenca_media",
+"tipo": "saiu_presenca_baixa"
+},
+{
+"chave": "16306",
+"data": "2026-12-01",
+"dataset": "acoes",
+"de": "sem_negocios",
+"fonte": "B3",
+"para": "presenca_baixa",
+"tipo": "entrou_presenca_baixa"
+},
+{
 "chave": "9393",
 "data": "2026-11-29",
 "dataset": "acoes",
