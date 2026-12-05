@@ -6547,7 +6547,7 @@
 822,
 348
 ],
-"nome": "Brookfield Corporation",
+"nome": "Brookfield Corporation Ltd.",
 "perfil": {
 "faixa": "intermediario",
 "negocios_janela": 6778,
@@ -68321,8 +68321,8 @@
 },
 {
 "categoria": "",
-"depositaria": "Banco B3",
-"fonte_depositaria": "Banco B3 (finservices)",
+"depositaria": "Não identificado",
+"fonte_depositaria": "",
 "isin": "BRR1KUBDR001",
 "meses_negocios_suspeitos": [],
 "negocios_24m": 2690,

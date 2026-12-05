@@ -33,3 +33,12 @@
 {"chave": "SCCO34", "data": "2026-12-01", "dataset": "bdrs", "de": null, "fonte": "B3", "para": "Southern Copper Corp", "tipo": "novo_bdr"}
 {"chave": "19305", "data": "2026-12-05", "dataset": "acoes", "de": null, "fonte": "B3", "para": "BIOM16", "tipo": "ticker_novo"}
 {"chave": "7811", "data": "2026-12-05", "dataset": "acoes", "de": null, "fonte": "B3", "para": "JFEN1", "tipo": "ticker_novo"}
+{"chave": "16861", "data": "2026-12-05", "dataset": "acoes", "de": "Itaú Unibanco", "fonte": "B3", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "16861", "data": "2026-12-05", "dataset": "acoes", "de": "BTG Pactual", "fonte": "B3/CVM", "para": "Itaú Unibanco", "tipo": "divergencia_b3_cvm"}
+{"chave": "24260", "data": "2026-12-05", "dataset": "acoes", "de": null, "fonte": "B3", "para": "SMFT1", "tipo": "ticker_novo"}
+{"chave": "2437", "data": "2026-12-05", "dataset": "acoes", "de": null, "fonte": "B3", "para": "AXIA23", "tipo": "ticker_novo"}
+{"chave": "25917", "data": "2026-12-05", "dataset": "acoes", "de": "RAIZ1", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
+{"chave": "25917", "data": "2026-12-05", "dataset": "acoes", "de": "RAIZ14", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
+{"chave": "25917", "data": "2026-12-05", "dataset": "acoes", "de": "RAIZ16", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
+{"chave": "27626", "data": "2026-12-05", "dataset": "acoes", "de": "AZTE1", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
+{"chave": "R1KU34", "data": "2026-12-05", "dataset": "bdrs", "de": "Banco B3", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}

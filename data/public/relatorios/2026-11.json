@@ -1,0 +1,186 @@
+{
+  "mes": "2026-11",
+  "resumo": {
+    "bdrs": 1154,
+    "companhias": 567,
+    "volume_acoes": 517035576480,
+    "volume_acoes_anterior": 885638069026,
+    "volume_bdrs": 49782535401,
+    "volume_bdrs_anterior": 47349728650
+  },
+  "schema_version": "1.0",
+  "secoes": [
+    {
+      "id": "resumo",
+      "itens": [
+        {
+          "href": null,
+          "texto": "567 companhias e 1.154 BDRs no cadastro."
+        },
+        {
+          "href": null,
+          "texto": "Volume de ações no mês: R$ 517,0 bi (−41,6% contra o mês anterior)."
+        },
+        {
+          "href": null,
+          "texto": "Volume de BDRs no mês: R$ 49,8 bi (+5,1% contra o mês anterior)."
+        }
+      ],
+      "titulo": "Resumo em números",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "escrituradores",
+      "itens": [
+        {
+          "href": "/acoes/20745/",
+          "texto": "SLC AGRICOLA: escriturador passou de BTG Pactual para Itaú Corretora, registrado em 05/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/acoes/20745/",
+          "texto": "SLC AGRICOLA: escriturador passou de BTG Pactual para Itaú Corretora, registrado em 08/11/2026 (fonte: CVM)."
+        },
+        {
+          "href": "/acoes/23264/",
+          "texto": "AMBEV S/A: escriturador passou de Banco Bradesco para Itaú Unibanco, registrado em 25/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/acoes/9393/",
+          "texto": "PARANAPANEMA: escriturador passou de Banco Bradesco para Itaú Corretora, registrado em 28/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/acoes/19836/",
+          "texto": "COSAN: escriturador passou de Itaú Corretora para BTG Pactual, registrado em 29/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/acoes/9393/",
+          "texto": "PARANAPANEMA: escriturador passou de Banco Bradesco para Itaú Corretora, registrado em 29/11/2026 (fonte: CVM)."
+        }
+      ],
+      "titulo": "Trocas de escriturador",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "listagens",
+      "itens": [
+        {
+          "href": null,
+          "texto": "RNI: saiu da lista de companhias em 14/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/acoes/28045/",
+          "texto": "VLI: nova listagem, registrada em 28/11/2026 (fonte: B3)."
+        }
+      ],
+      "titulo": "Novas listagens e deslistagens",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "segmentos",
+      "itens": [],
+      "titulo": "Mudanças de segmento",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "bdrs",
+      "itens": [
+        {
+          "href": "/bdrs/ANTH34/",
+          "texto": "ANTH34: novo BDR, registrado em 20/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/bdrs/JPHY39/",
+          "texto": "JPHY39: novo BDR, registrado em 25/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/bdrs/JPIE39/",
+          "texto": "JPIE39: novo BDR, registrado em 25/11/2026 (fonte: B3)."
+        },
+        {
+          "href": "/bdrs/JEMA39/",
+          "texto": "JEMA39: novo BDR, registrado em 28/11/2026 (fonte: B3)."
+        }
+      ],
+      "titulo": "BDRs novos e cancelados",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "depositarias",
+      "itens": [],
+      "titulo": "Trocas de depositária",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "altas",
+      "itens": [
+        {
+          "href": "/bdrs/T1TW34/",
+          "texto": "T1TW34: R$ 79,5 mi no mês, contra R$ 13,5 mi no mês anterior (+489,4%)."
+        },
+        {
+          "href": "/bdrs/NVDC34/",
+          "texto": "NVDC34: R$ 9,4 bi no mês, contra R$ 2,4 bi no mês anterior (+297,6%)."
+        },
+        {
+          "href": "/bdrs/EXXO34/",
+          "texto": "EXXO34: R$ 132,4 mi no mês, contra R$ 40,9 mi no mês anterior (+223,4%)."
+        },
+        {
+          "href": "/bdrs/SKHY34/",
+          "texto": "SKHY34: R$ 216,9 mi no mês, contra R$ 78,1 mi no mês anterior (+177,8%)."
+        },
+        {
+          "href": "/bdrs/P2LT34/",
+          "texto": "P2LT34: R$ 415,6 mi no mês, contra R$ 164,8 mi no mês anterior (+152,2%)."
+        }
+      ],
+      "titulo": "Maiores altas de volume de BDRs (mínimo de R$ 10,0 mi nos dois meses)",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "quedas",
+      "itens": [
+        {
+          "href": "/bdrs/STOC34/",
+          "texto": "STOC34: R$ 203,2 mi no mês, contra R$ 603,5 mi no mês anterior (−66,3%)."
+        },
+        {
+          "href": "/bdrs/PAGS34/",
+          "texto": "PAGS34: R$ 48,1 mi no mês, contra R$ 134,3 mi no mês anterior (−64,2%)."
+        },
+        {
+          "href": "/bdrs/C2RW34/",
+          "texto": "C2RW34: R$ 101,1 mi no mês, contra R$ 269,1 mi no mês anterior (−62,4%)."
+        },
+        {
+          "href": "/bdrs/P2AN34/",
+          "texto": "P2AN34: R$ 73,9 mi no mês, contra R$ 193,9 mi no mês anterior (−61,9%)."
+        },
+        {
+          "href": "/bdrs/BOAC34/",
+          "texto": "BOAC34: R$ 47,0 mi no mês, contra R$ 119,2 mi no mês anterior (−60,6%)."
+        }
+      ],
+      "titulo": "Maiores quedas de volume de BDRs (mínimo de R$ 10,0 mi nos dois meses)",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "negociacao",
+      "itens": [],
+      "titulo": "Ações que entraram ou saíram das categorias de pouca negociação",
+      "vazio": "Nenhuma ocorrência no mês."
+    },
+    {
+      "id": "qualidade",
+      "itens": [
+        {
+          "href": null,
+          "texto": "Bradesco Custódia: falha ou atraso de coleta em 3 dia(s), o último em 29/11/2026."
+        }
+      ],
+      "titulo": "Qualidade dos dados no mês",
+      "vazio": "Nenhuma ocorrência no mês."
+    }
+  ],
+  "titulo": "Relatório de novembro de 2026"
+}

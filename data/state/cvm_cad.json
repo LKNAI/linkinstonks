@@ -215,6 +215,11 @@
       "data_cancelamento": "",
       "situacao": "ATIVO"
     },
+    "00350763000162": {
+      "codigo_cvm": "28142",
+      "data_cancelamento": "",
+      "situacao": "ATIVO"
+    },
     "00354053000100": {
       "codigo_cvm": "15083",
       "data_cancelamento": "2022-07-12",
@@ -5077,8 +5082,8 @@
     },
     "14127813000151": {
       "codigo_cvm": "25887",
-      "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "data_cancelamento": "2026-12-03",
+      "situacao": "CANCELADA"
     },
     "14164438000110": {
       "codigo_cvm": "7854",
@@ -12671,5 +12676,5 @@
       "situacao": "CANCELADA"
     }
   },
-  "etag": "\"6b0a5574-16d404\""
+  "etag": "\"6b13b02b-16d668\""
 }

@@ -1820,7 +1820,7 @@
 "razao_social": "ARANDU INVESTIMENTOS S.A.",
 "segmento": "B",
 "setor": "Holdings Diversificadas",
-"situacao_cvm": "ATIVO",
+"situacao_cvm": "CANCELADA",
 "tickers": []
 },
 {
@@ -2684,6 +2684,11 @@
 {
 "classe": "Outros",
 "negociacao_desde": null,
+"ticker": "AXIA23"
+},
+{
+"classe": "Outros",
+"negociacao_desde": null,
 "ticker": "AXIA98"
 },
 {
@@ -2886,11 +2891,6 @@
 "setor": "Exploração. Refino e Distribuição",
 "situacao_cvm": "ATIVO",
 "tickers": [
-{
-"classe": "Outros",
-"negociacao_desde": null,
-"ticker": "AZTE1"
-},
 {
 "classe": "ON",
 "negociacao_desde": "2025-02-17",
@@ -5230,13 +5230,13 @@
 "cnpj": "82.508.433/0001-17",
 "codigo_cvm": "16861",
 "detalhe_b3": true,
-"divergente_b3_cvm": false,
+"divergente_b3_cvm": true,
 "emissor": "CASN",
 "escriturador_b3": {
-"bruto_on": "ITAUBANCO - ACOES",
-"bruto_pn": "ITAUBANCO - ACOES",
-"on": "Itaú Unibanco",
-"pn": "Itaú Unibanco"
+"bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
+"bruto_pn": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
+"on": "BTG Pactual",
+"pn": "BTG Pactual"
 },
 "escriturador_cvm": {
 "anterior": null,
@@ -19847,21 +19847,6 @@
 {
 "classe": "Outros",
 "negociacao_desde": null,
-"ticker": "RAIZ1"
-},
-{
-"classe": "Outros",
-"negociacao_desde": null,
-"ticker": "RAIZ14"
-},
-{
-"classe": "Outros",
-"negociacao_desde": null,
-"ticker": "RAIZ16"
-},
-{
-"classe": "Outros",
-"negociacao_desde": null,
 "ticker": "RAIZ55"
 }
 ]
@@ -21947,6 +21932,11 @@
 "setor": "Atividades Esportivas",
 "situacao_cvm": "ATIVO",
 "tickers": [
+{
+"classe": "Outros",
+"negociacao_desde": null,
+"ticker": "SMFT1"
+},
 {
 "classe": "ON",
 "negociacao_desde": "2021-07-14",
