@@ -31,3 +31,5 @@
 {"chave": "16306", "data": "2026-12-01", "dataset": "acoes", "de": "sem_negocios", "fonte": "B3", "para": "presenca_baixa", "tipo": "saiu_sem_negocios"}
 {"chave": "16306", "data": "2026-12-01", "dataset": "acoes", "de": "sem_negocios", "fonte": "B3", "para": "presenca_baixa", "tipo": "entrou_presenca_baixa"}
 {"chave": "SCCO34", "data": "2026-12-01", "dataset": "bdrs", "de": null, "fonte": "B3", "para": "Southern Copper Corp", "tipo": "novo_bdr"}
+{"chave": "19305", "data": "2026-12-05", "dataset": "acoes", "de": null, "fonte": "B3", "para": "BIOM16", "tipo": "ticker_novo"}
+{"chave": "7811", "data": "2026-12-05", "dataset": "acoes", "de": null, "fonte": "B3", "para": "JFEN1", "tipo": "ticker_novo"}

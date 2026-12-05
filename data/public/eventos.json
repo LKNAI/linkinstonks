@@ -1,6 +1,24 @@
 {
 "eventos": [
 {
+"chave": "7811",
+"data": "2026-12-05",
+"dataset": "acoes",
+"de": null,
+"fonte": "B3",
+"para": "JFEN1",
+"tipo": "ticker_novo"
+},
+{
+"chave": "19305",
+"data": "2026-12-05",
+"dataset": "acoes",
+"de": null,
+"fonte": "B3",
+"para": "BIOM16",
+"tipo": "ticker_novo"
+},
+{
 "chave": "SCCO34",
 "data": "2026-12-01",
 "dataset": "bdrs",
