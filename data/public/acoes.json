@@ -1474,7 +1474,7 @@
 "cnpj": "07.526.557/0001-00",
 "codigo_cvm": "23264",
 "detalhe_b3": true,
-"divergente_b3_cvm": true,
+"divergente_b3_cvm": false,
 "emissor": "ABEV",
 "escriturador_b3": {
 "bruto_on": "ITAUBANCO - ACOES",
@@ -1483,14 +1483,14 @@
 "pn": null
 },
 "escriturador_cvm": {
-"anterior": null,
+"anterior": "Banco Bradesco",
 "anterior_fim": null,
-"anterior_inicio": null,
-"anterior_ultimo_ano": null,
-"atual": "Banco Bradesco",
-"inicio": "2013-03-01",
+"anterior_inicio": "2013-03-01",
+"anterior_ultimo_ano": 2025,
+"atual": "Itaú Unibanco",
+"inicio": "2026-11-23",
 "inicio_aproximado": false,
-"n_escrituradores": 1
+"n_escrituradores": 2
 },
 "indicador_mercado": "1",
 "liquidez": {
@@ -5230,7 +5230,7 @@
 "cnpj": "82.508.433/0001-17",
 "codigo_cvm": "16861",
 "detalhe_b3": true,
-"divergente_b3_cvm": true,
+"divergente_b3_cvm": false,
 "emissor": "CASN",
 "escriturador_b3": {
 "bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
@@ -5239,14 +5239,14 @@
 "pn": "BTG Pactual"
 },
 "escriturador_cvm": {
-"anterior": null,
-"anterior_fim": null,
-"anterior_inicio": null,
-"anterior_ultimo_ano": null,
-"atual": "Itaú Unibanco",
-"inicio": "2007-06-11",
+"anterior": "Itaú Unibanco",
+"anterior_fim": "2012-12-31",
+"anterior_inicio": "2007-06-11",
+"anterior_ultimo_ano": 2025,
+"atual": "BTG Pactual",
+"inicio": "2026-12-01",
 "inicio_aproximado": false,
-"n_escrituradores": 1
+"n_escrituradores": 2
 },
 "indicador_mercado": "1",
 "liquidez": {
@@ -7353,7 +7353,7 @@
 "cnpj": "50.746.577/0001-15",
 "codigo_cvm": "19836",
 "detalhe_b3": true,
-"divergente_b3_cvm": true,
+"divergente_b3_cvm": false,
 "emissor": "CSAN",
 "escriturador_b3": {
 "bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
@@ -7362,14 +7362,14 @@
 "pn": null
 },
 "escriturador_cvm": {
-"anterior": null,
-"anterior_fim": null,
-"anterior_inicio": null,
-"anterior_ultimo_ano": null,
-"atual": "Itaú Corretora",
-"inicio": "2007-06-28",
+"anterior": "Itaú Corretora",
+"anterior_fim": "2026-11-26",
+"anterior_inicio": "2007-06-28",
+"anterior_ultimo_ano": 2026,
+"atual": "BTG Pactual",
+"inicio": "2026-11-27",
 "inicio_aproximado": false,
-"n_escrituradores": 1
+"n_escrituradores": 2
 },
 "indicador_mercado": "18",
 "liquidez": {

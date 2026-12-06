@@ -1133,6 +1133,15 @@
 "inicio_aproximado": false,
 "instituicao": "Itaú Unibanco",
 "primeiro_ano": 2010,
+"ultimo_ano": 2025
+},
+{
+"fim": null,
+"fonte": "CVM FCA",
+"inicio": "2026-12-01",
+"inicio_aproximado": false,
+"instituicao": "BTG Pactual",
+"primeiro_ano": 2026,
 "ultimo_ano": 2026
 }
 ],
@@ -1778,12 +1787,21 @@
 ],
 "19836": [
 {
-"fim": null,
+"fim": "2026-11-26",
 "fonte": "CVM FCA",
 "inicio": "2007-06-28",
 "inicio_aproximado": false,
 "instituicao": "Itaú Corretora",
 "primeiro_ano": 2010,
+"ultimo_ano": 2026
+},
+{
+"fim": null,
+"fonte": "CVM FCA",
+"inicio": "2026-11-27",
+"inicio_aproximado": false,
+"instituicao": "BTG Pactual",
+"primeiro_ano": 2026,
 "ultimo_ano": 2026
 }
 ],
@@ -3325,6 +3343,15 @@
 "inicio_aproximado": false,
 "instituicao": "Banco Bradesco",
 "primeiro_ano": 2013,
+"ultimo_ano": 2025
+},
+{
+"fim": null,
+"fonte": "CVM FCA",
+"inicio": "2026-11-23",
+"inicio_aproximado": false,
+"instituicao": "Itaú Unibanco",
+"primeiro_ano": 2026,
 "ultimo_ano": 2026
 }
 ],

@@ -1,6 +1,33 @@
 {
 "eventos": [
 {
+"chave": "23264",
+"data": "2026-12-06",
+"dataset": "acoes",
+"de": "Banco Bradesco",
+"fonte": "CVM",
+"para": "Itaú Unibanco",
+"tipo": "troca_escriturador"
+},
+{
+"chave": "19836",
+"data": "2026-12-06",
+"dataset": "acoes",
+"de": "Itaú Corretora",
+"fonte": "CVM",
+"para": "BTG Pactual",
+"tipo": "troca_escriturador"
+},
+{
+"chave": "16861",
+"data": "2026-12-06",
+"dataset": "acoes",
+"de": "Itaú Unibanco",
+"fonte": "CVM",
+"para": "BTG Pactual",
+"tipo": "troca_escriturador"
+},
+{
 "chave": "R1KU34",
 "data": "2026-12-05",
 "dataset": "bdrs",
