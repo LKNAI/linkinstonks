@@ -64,17 +64,25 @@ export function LinhaDoTempo({ passagens, anoFinal }: { passagens: Passagem[]; a
   const ini = Math.min(...passagens.map((p) => p.primeiro_ano));
   const total = Math.max(1, anoFinal - ini + 1);
   const ultima = passagens.reduce((a, p) => (p.ultimo_ano >= a.ultimo_ano ? p : a), passagens[0]);
+  // O FCA segue listando a linha de um escriturador antigo (com a data de fim) por anos depois da saída: a
+  // barra usa as datas informadas e só recorre aos anos do FCA na falta delas, senão as passagens se sobrepõem.
+  const ano = (iso: string | null) => (iso ? Number(iso.slice(0, 4)) : null);
+  const deAte = (p: Passagem): [number, number] => [
+    Math.max(ini, ano(p.inicio) ?? p.primeiro_ano),
+    p === ultima ? anoFinal : (ano(p.fim) ?? p.ultimo_ano),
+  ];
+  const chave = (p: Passagem, i: number) => `${p.instituicao}-${p.inicio ?? p.primeiro_ano}-${i}`;
   return (
     <>
       <div className="tlbar" role="img" aria-label="Anos de atuação de cada escriturador">
-        {passagens.map((p) => {
-          const fim = p === ultima ? anoFinal : p.ultimo_ano;
+        {passagens.map((p, i) => {
+          const [de, ate] = deAte(p);
           return (
             <i
-              key={p.instituicao}
-              title={`${p.instituicao}: ${p.primeiro_ano}–${fim}`}
+              key={chave(p, i)}
+              title={`${p.instituicao}: ${de}–${ate}`}
               style={{
-                width: `${((fim - p.primeiro_ano + 1) / total) * 100}%`,
+                width: `${(Math.max(0, ate - de + 1) / total) * 100}%`,
                 background: cor(p.instituicao),
               }}
             />
@@ -86,8 +94,8 @@ export function LinhaDoTempo({ passagens, anoFinal }: { passagens: Passagem[]; a
         <span>{anoFinal}</span>
       </div>
       <ol className="tl">
-        {passagens.map((p) => (
-          <li key={p.instituicao + p.primeiro_ano}>
+        {passagens.map((p, i) => (
+          <li key={chave(p, i)}>
             <span className="pt" style={{ background: cor(p.instituicao) }} />
             <div>
               <div className="nm">

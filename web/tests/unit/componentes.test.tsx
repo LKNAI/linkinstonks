@@ -5,6 +5,8 @@ import { Donut, tamanhoCentro } from "@/components/charts/Donut";
 import { Divergentes } from "@/components/charts/Divergentes";
 import { Busca } from "@/components/filters/Controles";
 import { DataTable, type ColunaSpec } from "@/components/table/DataTable";
+import { LinhaDoTempo } from "@/components/paineis/Detalhe";
+import type { Passagem } from "@/lib/schemas";
 
 const itens = [
   { k: "a", label: "Itaú Corretora", n: 60, color: "#EC7000" },
@@ -163,5 +165,43 @@ describe("DataTable", () => {
       />,
     );
     expect(screen.getByText("Nada aqui.")).toBeInTheDocument();
+  });
+});
+
+describe("LinhaDoTempo", () => {
+  const p = (
+    instituicao: string,
+    inicio: string,
+    fim: string | null,
+    primeiro: number,
+    ultimo: number,
+  ): Passagem => ({
+    instituicao,
+    inicio,
+    inicio_aproximado: false,
+    fim,
+    primeiro_ano: primeiro,
+    ultimo_ano: ultimo,
+    fonte: "CVM FCA",
+  });
+
+  it("volta ao mesmo escriturador: passagens separadas, barras pelas datas e sem passar de 100%", () => {
+    // SLC Agrícola: o FCA de 2026 ainda lista a linha antiga do Itaú (2007-2025), por isso ultimo_ano = 2026.
+    const passagens = [
+      p("Itaú Corretora", "2007-05-23", "2025-06-16", 2010, 2026),
+      p("BTG Pactual", "2025-06-17", "2026-11-02", 2025, 2026),
+      p("Itaú Corretora", "2026-11-03", null, 2026, 2026),
+    ];
+    const { container } = render(<LinhaDoTempo passagens={passagens} anoFinal={2026} />);
+    const larguras = [...container.querySelectorAll<HTMLElement>(".tlbar i")].map((i) =>
+      parseFloat(i.style.width),
+    );
+    expect(larguras).toHaveLength(3);
+    expect(larguras[0]).toBeCloseTo((16 / 17) * 100); // 2010-2025, não 2010-2026
+    expect(larguras.reduce((a, b) => a + b, 0)).toBeLessThanOrEqual(100 + 2 * (100 / 17)); // só o ano da troca conta duas vezes
+    const itens = [...container.querySelectorAll("ol.tl li")];
+    expect(itens).toHaveLength(3);
+    expect(itens[2].textContent).toContain("atual");
+    expect(itens[0].textContent).not.toContain("atual");
   });
 });
