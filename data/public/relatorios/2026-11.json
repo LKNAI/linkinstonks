@@ -172,12 +172,7 @@
     },
     {
       "id": "qualidade",
-      "itens": [
-        {
-          "href": null,
-          "texto": "Bradesco Custódia: falha ou atraso de coleta em 3 dia(s), o último em 29/11/2026."
-        }
-      ],
+      "itens": [],
       "titulo": "Qualidade dos dados no mês",
       "vazio": "Nenhuma ocorrência no mês."
     }

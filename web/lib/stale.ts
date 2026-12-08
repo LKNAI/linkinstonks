@@ -8,7 +8,7 @@ export const FONTES_DIARIAS = [
   "b3_bdr_api",
   "cvm_fca",
 ] as const;
-export const FONTES_SEMANAIS = ["b3_finservices", "bradesco", "cvm_cad"] as const;
+export const FONTES_SEMANAIS = ["b3_finservices", "cvm_cad"] as const;
 export const LIMITE_DIARIA_DIAS_UTEIS = 3;
 export const LIMITE_SEMANAL_DIAS = 10;
 
@@ -19,7 +19,6 @@ const ROTULO: Record<string, string> = {
   b3_bdr_api: "B3 (BDRs)",
   cvm_fca: "CVM (formulário cadastral)",
   b3_finservices: "Banco B3 (depositárias)",
-  bradesco: "Bradesco (depositárias)",
   cvm_cad: "CVM (cadastro)",
 };
 

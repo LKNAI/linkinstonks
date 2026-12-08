@@ -11,6 +11,8 @@ import re
 from collections.abc import Mapping, Sequence
 from typing import Any
 
+from painel_etl.sources import FONTES_DEPOSITARIA_RENOMEADAS
+
 RX_TICKER = re.compile(r"[A-Z0-9]+")
 
 
@@ -138,7 +140,9 @@ def bdrs_do_mes(
             {
                 "categoria": cad.get("categoria", ""),
                 "depositaria": cad.get("depositaria", "Não identificado"),
-                "fonte_depositaria": cad.get("fonte_depositaria", ""),
+                "fonte_depositaria": FONTES_DEPOSITARIA_RENOMEADAS.get(
+                    cad.get("fonte_depositaria", ""), cad.get("fonte_depositaria", "")
+                ),
                 "isin": ultimo.get("isin", ""),
                 "negocios_24m": sum(s["negocios"] for s in presentes),
                 "nome": cad.get("nome") or ultimo.get("nome", tk),

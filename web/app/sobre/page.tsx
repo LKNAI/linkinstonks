@@ -24,11 +24,6 @@ const FONTES: [string, string, string][] = [
     "listas de programas de BDR não patrocinado e de ETF (depositária Banco B3).",
   ],
   [
-    "Bradesco Custódia · BDR",
-    "https://custodia.bradesco/",
-    "lista de programas não patrocinados do Bradesco (usada para detectar mudanças).",
-  ],
-  [
     "CVM · Formulário Cadastral (FCA)",
     "https://dados.cvm.gov.br/dataset/cia_aberta-doc-fca",
     "histórico de escrituradores de cada companhia, de 2010 em diante.",

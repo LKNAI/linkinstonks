@@ -110,8 +110,12 @@ describe("aviso de dados desatualizados", () => {
   });
 
   it("fonte semanal: limite de 10 dias corridos", () => {
-    expect(fontesDesatualizadas(meta({ bradesco: "2026-10-19" }), "2026-10-29")).toHaveLength(0);
-    expect(fontesDesatualizadas(meta({ bradesco: "2026-10-18" }), "2026-10-29")).toHaveLength(1);
+    expect(fontesDesatualizadas(meta({ cvm_cad: "2026-10-19" }), "2026-10-29")).toHaveLength(0);
+    expect(fontesDesatualizadas(meta({ cvm_cad: "2026-10-18" }), "2026-10-29")).toHaveLength(1);
+  });
+
+  it("fonte retirada (Bradesco, ADR 0012) não gera aviso, mesmo parada", () => {
+    expect(fontesDesatualizadas(meta({ bradesco: "2026-11-08" }, "erro"), "2026-12-08")).toHaveLength(0);
   });
 
   it("fonte com erro avisa mesmo recente; fonte desconhecida é ignorada", () => {

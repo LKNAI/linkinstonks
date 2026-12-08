@@ -13,7 +13,7 @@ Resumo: ✅ funciona como o prompt descreve · ⚠️ funciona com diferença ·
 | CVM cadastro (CAD) | ✅ |
 | B3 COTAHIST (M, A, D) | ✅ padrão diário confirmado |
 | Banco B3 (finservices) | ⚠️ URLs diferentes das sugeridas; ✅ dados idênticos ao seed |
-| Bradesco Custódia | ⚠️ URL do prompt dá 404; existe API pública, mas só com nome da empresa |
+| Bradesco Custódia | ⛔ coleta retirada em 2026-12-08 ([ADR 0012](decisoes/0012-retirada-da-coleta-do-bradesco.md)); só curadoria manual |
 | Itaú Securities Services | ❌ 403 (Akamai) para cliente não-navegador |
 
 ---
@@ -95,6 +95,8 @@ Resumo: ✅ funciona como o prompt descreve · ⚠️ funciona com diferença ·
 
 ## 6. Bradesco Custódia
 
+> **Coleta retirada em 2026-12-08** ([ADR 0012](decisoes/0012-retirada-da-coleta-do-bradesco.md)). Desde 2026-11-15 as URLs abaixo respondem HTTP 200 com uma página HTML, não JSON: o site saiu do AEM. O texto a seguir é o registro da Fase 0.
+
 - ⚠️ A URL do prompt (`custodia.bradesco/bradescocustodia/`) dá **404**. O site foi refeito em AEM + React (SPA, sem HTML útil).
 - Dados públicos, sem autenticação:
   - Modelo de página: `https://custodia.bradesco/content/custodia/pt.model.json` (menu; lista as páginas), `…/pt/bdr-de-etf.model.json`.
@@ -121,7 +123,7 @@ Resumo: ✅ funciona como o prompt descreve · ⚠️ funciona com diferença ·
 | FCA | colunas, encoding, múltiplas linhas por documento | schema das colunas + testes dos casos acima |
 | COTAHIST | layout posicional; atraso da publicação | trailer `99`, largura 245, retry em 404 de dia útil |
 | finservices | HTML Liferay | queda > 20% de itens bloqueia a publicação |
-| Bradesco | API AEM não documentada | idem + fallback para overrides |
+| Bradesco | coleta retirada (ADR 0012) | só overrides manuais |
 | Itaú | bloqueio anti-bot | só overrides manuais |
 
 ---
@@ -137,7 +139,7 @@ Resumo: ✅ funciona como o prompt descreve · ⚠️ funciona com diferença ·
 | COTAHIST | Backfill pelos arquivos mensais `M` (os anuais `A` não foram usados: 89 MB cada, sem ganho em relação aos 12 mensais). Diário acumula na partição do mês; o mensal oficial a substitui e mede a diferença (alerta se > 0,5%). Um 404 em dia útil espera 3 dias antes de virar "sem pregão". |
 | Volume | Em R$ inteiros (soma em centavos, arredondada por ticker e mês). `downloads/bdrs.csv` segue em R$ mil, como o seed. |
 | Mês corrente | `volume_mes_parcial` por BDR e `mes_parcial` no cabeçalho; os 24 meses de `volume_mensal` são sempre meses fechados. |
-| Depositária | API B3 (patrocinados **e ETFs**) > Banco B3 (finservices) > `config/overrides/depositarias.csv` > "Não identificado". O Bradesco só serve de detector de mudança (avisos no `run --weekly`). |
+| Depositária | API B3 (patrocinados **e ETFs**) > Banco B3 (finservices) > `config/overrides/depositarias.csv` > "Não identificado". O Bradesco servia só de detector de mudança no `run --weekly`; a coleta foi retirada (ADR 0012). |
 | finservices | `selectolax` (backend `lexbor`). Queda de mais de 20% nos itens mantém a lista anterior e avisa. |
 | `meta.json` | Só guarda dados estáveis por fonte (status, contagem, último sucesso). Contadores por execução ficam de fora para que um dia sem mudança não gere commit; sem mudança, é regravado a cada 3 dias (batimento) para o site distinguir "sem novidade" de "fonte parada". |
 

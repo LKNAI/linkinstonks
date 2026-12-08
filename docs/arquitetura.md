@@ -30,7 +30,7 @@
 `etl-daily`, `etl-weekly` e `etl-monthly` chamam o workflow reutilizável `etl.yml`: roda o ETL, valida os JSON Schemas, commita só se `data/` mudou, escreve o resumo e abre/atualiza/fecha as Issues `data-quality` (uma por fonte). `web/vercel.json` define cabeçalhos de segurança, cache e o `ignoreCommand`. Guia completo em [operacao.md](operacao.md).
 
 ## Estado atual (Fase 3)
-- `etl/`: CLI `painel-etl` completa (`run`, `backfill`, `probe`, `validate`, `report`, `seed-import`). `core/` (http com retry e disjuntor, io atômico, qualidade, diff, schema, estado), `sources/` (B3 Listadas, FCA, CAD, COTAHIST, finservices, Bradesco), `datasets/` (`acoes`, `bdrs`, histórico de escrituradores) e `normalize/` (CNPJ, tickers, instituições). Testes unitários, de integração com `respx` e golden contra o seed.
+- `etl/`: CLI `painel-etl` completa (`run`, `backfill`, `probe`, `validate`, `report`, `seed-import`). `core/` (http com retry e disjuntor, io atômico, qualidade, diff, schema, estado), `sources/` (B3 Listadas, FCA, CAD, COTAHIST, finservices; a do Bradesco saiu no ADR 0012), `datasets/` (`acoes`, `bdrs`, histórico de escrituradores) e `normalize/` (CNPJ, tickers, instituições). Testes unitários, de integração com `respx` e golden contra o seed.
 - `data/`: `public/` (contrato), `history/fca` e `history/bdr_volume` (partições), `state/`, `events/`.
 - Pendente nas fases seguintes: workflows agendados e `vercel.json` (Fase 6), rodízio de `GetDetail` em produção, feed Atom (Fase 5).
 - `web/`: casca com capa, rodapé obrigatório, formatação pt-BR e tokens de cor; sem dados ainda.

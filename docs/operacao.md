@@ -49,7 +49,7 @@ O ensaio local desse ciclo (dados adulterados → eventos → mensagem de commit
 | workflow | quando (UTC) | faz |
 |---|---|---|
 | `etl-daily` | `23 1 * * 2-6` (≈ 22h23 BRT, seg a sex) | lista B3 + rodízio de `GetDetail`; COTAHIST do dia; FCA do ano se mudou; publica `acoes` e `bdrs` |
-| `etl-weekly` | `41 9 * * 0` (dom ≈ 06h41 BRT) | tudo do diário + revisita completa dos detalhes, listas Banco B3 e Bradesco, cadastro CVM |
+| `etl-weekly` | `41 9 * * 0` (dom ≈ 06h41 BRT) | tudo do diário + revisita completa dos detalhes, listas do Banco B3, cadastro CVM |
 | `etl-monthly` | `7 11 5 * *` (dia 5) | reconcilia o COTAHIST mensal do mês fechado, snapshot em `data/history/snapshots/`, refaz a publicação completa e gera o relatório do mês e a posição compacta em `data/snapshots_site/` |
 | `keepalive` | `17 6 15 * *` | commit vazio se o repositório ficou parado há mais de 45 dias; reativa os agendamentos |
 | `ci` | PR e push | lint, tipos, testes, build, e2e e `painel-etl validate` |
@@ -69,7 +69,7 @@ Abre a Issue `[data-quality] dataset:acoes` (ou `bdrs`) com os erros (queda de r
 Abre a Issue `[data-quality] nomes-nao-mapeados` com os textos. Inclua a instituição (id, nome, CNPJ tirado do `CNPJ_Escriturador` do FCA, nunca de memória, aliases/padrões e cor) em `config/instituicoes.yaml` e rode `etl-daily`. O site mostra o nome original até lá, nunca falha em silêncio.
 
 ### BDR sem depositária
-Aparece em `/status`. Se você souber a depositária **e a fonte**, acrescente uma linha em `config/overrides/depositarias.csv` (`ticker;nome;depositaria;fonte;data;observacao`, com o id da instituição). O Itaú bloqueia coleta automática: seus programas são mantidos aqui à mão. Quando o `run --weekly` avisar que a lista do Bradesco mudou, revise o CSV.
+Aparece em `/status`. Se você souber a depositária **e a fonte**, acrescente uma linha em `config/overrides/depositarias.csv` (`ticker;nome;depositaria;fonte;data;observacao`, com o id da instituição). O Itaú bloqueia coleta automática e a coleta do Bradesco foi retirada (ADR 0012): os programas dos dois são mantidos aqui à mão, sem aviso automático de mudança.
 
 ### Relatório mensal e mês passado
 A rotina mensal grava o relatório em `data/public/relatorios/AAAA-MM.json` e a posição em `data/snapshots_site/AAAA-MM/`, depois da reconciliação. Para refazer um mês, sem rede:

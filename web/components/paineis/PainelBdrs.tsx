@@ -879,8 +879,8 @@ function Conteudo({
           <p>
             <b>Instituição depositária:</b> API Empresas Listadas da B3 (<code>GetDetail</code>) para BDRs
             patrocinados e de ETF; Banco B3 — listas de programas em finservices.b3.com.br; demais casos por
-            correção manual com fonte e data (Bradesco Custódia, Itaú Investment Services). “Não identificado”
-            reúne programas encerrados ou ausentes dessas fontes (
+            correção manual registrada com data (Itaú Investment Services, comunicados das empresas e listas
+            mantidas à mão). “Não identificado” reúne programas encerrados ou ausentes dessas fontes (
             {formatPct(
               todos.filter((d) => d.depositaria === "Não identificado").reduce((a, d) => a + d.tot, 0),
               todos.reduce((a, d) => a + d.tot, 0),

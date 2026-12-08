@@ -72,6 +72,17 @@ def test_bdrs_alinham_volume_aos_meses_e_marcam_sem_cadastro() -> None:
     assert not schema.erros("snapshot_bdrs", doc)
 
 
+def test_fonte_de_depositaria_retirada_aparece_com_o_rotulo_novo() -> None:
+    """ADR 0012: snapshots guardados com "Bradesco Custódia" passam a mostrar "Curadoria manual"."""
+    t = {"isin": "X", "negocios": 3, "nome": "NOME", "primeiro_pregao": "2026-08-03", "tipo": "DRN", "ultimo_preco": 1.5, "ultimo_pregao": "2026-08-31", "volume": 100}  # fmt: skip
+    cad = [{"ticker": "AAA34", "nome": "Aaa", "tipo": "DRN", "depositaria": "Banco Bradesco", "fonte_depositaria": "Bradesco Custódia", "categoria": "", "qualificado": ""}]  # fmt: skip
+    doc = s.bdrs_do_mes({"2026-08": {"tickers": {"AAA34": t}}}, ["2026-08"], cad, "2026-08", True, None, "1.0")
+    assert (doc["bdrs"][0]["depositaria"], doc["bdrs"][0]["fonte_depositaria"]) == (
+        "Banco Bradesco",
+        "Curadoria manual",
+    )
+
+
 def test_fim_do_mes_em_ano_bissexto() -> None:
     assert s.fim_do_mes("2024-02") == "2024-02-29"
 

@@ -69,13 +69,8 @@ sources:
     frequencia: semanal
     esperado_2026_10_29: {drn: 761, etf: 309}
 
-  bradesco:
-    status: atencao
-    modelo_pagina: "https://custodia.bradesco/content/custodia/pt.model.json"
-    etf: "https://custodia.bradesco/content/custodia/pt/bdr-de-etf.model.json"
-    acoes_nao_patrocinadas: "https://custodia.bradesco/graphql/execute.json/banco-bradesco/custodia-get-bdr-by-path;path=/content/dam/banco-bradesco/custodia/conteudos/pt/arquivo/brazilian-depositary-receipt"
-    limitacao: "so nome da empresa, sem ticker; usar como detector de mudanca + overrides"
-    frequencia: semanal
+  # bradesco: coleta desativada em 2026-12-08 (ADR 0012). A API do site parou de responder JSON em 2026-11-15;
+  # as depositárias do Bradesco seguem pela API da B3 e por config/overrides/depositarias.csv.
 
   itau:
     status: bloqueado
@@ -87,7 +82,7 @@ datasets:
   acoes:
     fontes: [b3_listed, cvm_fca, cvm_cad]
   bdrs:
-    fontes: [b3_cotahist, b3_listed, b3_finservices, bradesco]
+    fontes: [b3_cotahist, b3_listed, b3_finservices]
   acoes_liquidez:                       # Fase 8: substitui acoes_volume; parâmetros em indicadores.yaml
     fontes: [b3_cotahist, cvm_fca]      # mesmos arquivos dos BDRs, categoria ACAO (ADR 0004)
     cadastro: acoes.json

@@ -67,6 +67,16 @@ def test_meta_deixa_de_listar_dataset_que_saiu(tmp_path: Path) -> None:
     assert "acoes_volume" not in pio.read_json(tmp_path / "public" / "meta.json")["datasets"]
 
 
+def test_meta_deixa_de_listar_fonte_retirada_mesmo_sem_mudanca(tmp_path: Path) -> None:
+    """Fonte desativada (ADR 0012) sai do meta na primeira execução, senão o site seguiria avisando dela."""
+    pipeline.atualizar_meta(ctx(tmp_path, dt.date(2026, 12, 6)), [resultado(mudou=True)])
+    meta = pio.read_json(tmp_path / "public" / "meta.json")
+    meta["fontes"]["bradesco"] = {"status": "desatualizado", "mensagem": "x", "ultimo_sucesso": "2026-11-08"}
+    pio.write_json(tmp_path / "public" / "meta.json", meta, 2)
+    assert pipeline.atualizar_meta(ctx(tmp_path, dt.date(2026, 12, 7)), [resultado()]) is True
+    assert set(pio.read_json(tmp_path / "public" / "meta.json")["fontes"]) == {"b3_listed"}
+
+
 class TestValidacao:
     def test_arquivos_ausentes_sao_apontados(self, tmp_path: Path) -> None:
         erros = pipeline.validar_publicados(tmp_path)
