@@ -210,10 +210,14 @@ test.describe("novidades, feed e status", () => {
     expect(xml).toContain("</feed>");
   });
 
-  test("status lista as 8 fontes e os BDRs sem depositária", async ({ page }) => {
+  test("status lista as fontes do meta.json e os BDRs sem depositária", async ({ page, request }) => {
+    // O número de fontes muda quando uma sai (Bradesco, ADR 0012): vem do próprio meta.json.
+    const fontes = Object.keys(
+      ((await (await request.get("/data/meta.json")).json()) as { fontes: object }).fontes,
+    );
     await page.goto("/status/");
     await expect(page.getByRole("heading", { name: "Fontes" })).toBeVisible();
-    await expect(page.getByRole("table").first().locator("tbody tr")).toHaveCount(8);
+    await expect(page.getByRole("table").first().locator("tbody tr")).toHaveCount(fontes.length);
     await expect(page.getByRole("link", { name: "INBR34" })).toBeVisible();
   });
 });

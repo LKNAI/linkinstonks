@@ -29,7 +29,7 @@ from painel_etl.datasets import snapshots_site as ds_snapshots
 from painel_etl.datasets import valores_mobiliarios as ds_valores
 from painel_etl.indicadores import carregar as carregar_indicadores
 from painel_etl.normalize.instituicoes import Registro
-from painel_etl.sources import b3_cotahist, b3_finservices, bradesco_bdr, cvm_cad, cvm_fca
+from painel_etl.sources import RETIRADAS, b3_cotahist, b3_finservices, cvm_cad, cvm_fca
 from painel_etl.sources.b3_listed import B3Listed, CompanyDetail, EtfRow, ListedCompany
 
 SCHEMA_VERSION = "1.1"
@@ -277,28 +277,6 @@ def _finservices(ctx: Contexto, res: Resultado) -> dict[str, list[b3_finservices
         return guardado
 
 
-def _bradesco(ctx: Contexto, res: Resultado) -> None:
-    """Detector de mudança: avisa quando entra/sai programa na lista do Bradesco (a atribuição é manual)."""
-    if not ctx.semanal or ctx.dry_run:
-        return
-    state = State("bradesco", ctx.raiz / "state")
-    try:
-        atual = bradesco_bdr.buscar(ctx.http("bradesco"))
-    except Exception as e:
-        res.fontes["bradesco"] = {"status": "desatualizado", "mensagem": str(e)[:200]}
-        return
-    for rotulo, novo, antigo in (("ações", atual.acoes, state.get("acoes")), ("ETFs", atual.etfs, state.get("etfs"))):
-        if antigo is not None and set(novo) != set(antigo):
-            res.avisos.append(
-                f"Bradesco ({rotulo}): entraram {sorted(set(novo) - set(antigo))}, saíram {sorted(set(antigo) - set(novo))};"
-                " revisar config/overrides/depositarias.csv"
-            )
-    state.set("acoes", atual.acoes)
-    state.set("etfs", atual.etfs)
-    state.save()
-    res.fontes["bradesco"] = {"status": "ok", "contagem": len(atual.acoes) + len(atual.etfs)}
-
-
 def _atualizar_cotahist(ctx: Contexto) -> dict[str, dict[str, Any]]:
     """Atualiza as partições de todas as categorias numa só passada pelos arquivos da B3, uma vez por execução."""
     if ctx.cotahist is not None:
@@ -381,7 +359,6 @@ def run_bdrs(ctx: Contexto) -> Resultado:
             res.erro = "API B3 de BDRs indisponível; mantida a publicação anterior"
             return res
     fin = _finservices(ctx, res)
-    _bradesco(ctx, res)
     pasta_suspeitos = ctx.raiz / "history" / b3_cotahist.PASTA_NEGOCIOS_SUSPEITOS
     suspeitos = {m: b3_cotahist.ler_suspeitos(m, pasta_suspeitos) for m in meses}
     cfg_perfil = carregar_indicadores().perfil_bdr
@@ -534,6 +511,7 @@ def atualizar_meta(ctx: Contexto, resultados: list[Resultado]) -> bool:
                 "contagem": r.contagem,
             }
     atual["datasets"] = {k: v for k, v in atual["datasets"].items() if k in DATASETS_PUBLICADOS}
+    atual["fontes"] = {k: v for k, v in atual["fontes"].items() if k not in RETIRADAS}
     schema.validar("meta", atual)
     return _escrever(ctx, caminho, atual, 2)
 

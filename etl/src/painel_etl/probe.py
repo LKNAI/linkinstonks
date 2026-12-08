@@ -35,7 +35,6 @@ B3_API = "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyC
 CVM = "https://dados.cvm.gov.br/dados/CIA_ABERTA"
 COTAHIST = "https://bvmf.bmfbovespa.com.br/InstDados/SerHist"
 FIN = "https://finservices.b3.com.br"
-BRAD = "https://custodia.bradesco"
 ITAU = "https://www.itau.com.br/investmentservices/escrituracao/bdr"
 BDR_RX = re.compile(r"^[A-Z0-9]{4}3[1-59]F?$")
 
@@ -253,32 +252,6 @@ def probe_b3_finservices(out: Path) -> None:
         record(s, f"programas {label} (delta=1000)", url, st, len(body), ok, f"{n} <tr> na tabela")
 
 
-def probe_bradesco(out: Path) -> None:
-    s = "bradesco"
-    gql = (
-        "/graphql/execute.json/banco-bradesco/custodia-get-bdr-by-path;"
-        "path=/content/dam/banco-bradesco/custodia/conteudos/pt/arquivo/brazilian-depositary-receipt"
-    )
-    for name, path in [
-        ("home.model.json", "/content/custodia/pt.model.json"),
-        ("bdr-de-etf.model.json", "/content/custodia/pt/bdr-de-etf.model.json"),
-        ("bdr_graphql.json", gql),
-    ]:
-        url = BRAD + path
-        st, _, body = get(url)
-        ok, note = st == 200, ""
-        if ok:
-            try:
-                j = json.loads(body)
-                if name == "bdr_graphql.json":
-                    items = j["data"]["bradescoCustodiaArquivoList"]["items"]
-                    ok, note = bool(items), f"{len(items)} itens (só nome da empresa, sem ticker)"
-            except Exception as e:
-                ok, note = False, f"parse: {e}"
-            save(out, s, name, body)
-        record(s, name, url, st, len(body), ok, note)
-
-
 def probe_itau(out: Path) -> None:
     s = "itau"
     st, _, body = get(ITAU)
@@ -300,7 +273,6 @@ SOURCES = dict(
     cvm_cad=probe_cvm_cad,
     b3_cotahist=probe_b3_cotahist,
     b3_finservices=probe_b3_finservices,
-    bradesco=probe_bradesco,
     itau=probe_itau,
 )
 

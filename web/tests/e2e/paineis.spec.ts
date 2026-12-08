@@ -246,8 +246,12 @@ test.describe("/bdrs", () => {
   });
 
   test("clicar numa barra do ranking filtra a tabela por aquele BDR", async ({ page }) => {
-    await page.locator(".bars.rank .brow").first().click();
-    await expect(page.getByRole("searchbox")).toHaveValue("tsla34");
+    // O líder do ranking muda com os dados (TSLA34 até nov/2026, NVDC34 depois): usar o ticker da própria barra.
+    const barra = page.locator(".bars.rank .brow").first();
+    const ticker = ((await barra.locator(".nm b").textContent()) ?? "").trim();
+    expect(ticker).toMatch(/^[A-Z0-9]{4,6}$/);
+    await barra.click();
+    await expect(page.getByRole("searchbox")).toHaveValue(ticker.toLowerCase());
     expect(await totalDaTabela(page)).toBe(1);
   });
 });

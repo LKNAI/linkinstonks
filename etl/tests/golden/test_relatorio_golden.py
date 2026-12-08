@@ -100,6 +100,17 @@ def test_mes_anterior_ao_registro_nao_afirma_que_nao_houve_falha() -> None:
     ]
 
 
+def test_falha_de_fonte_retirada_nao_entra_no_relatorio() -> None:
+    """ADR 0012: o Bradesco Custódia saiu do site; as falhas antigas dele ficam só no registro."""
+    falhas = [
+        {"data": "2026-11-15", "fonte": "bradesco", "status": "desatualizado"},
+        {"data": "2026-11-20", "fonte": "b3_listed", "status": "erro"},
+    ]
+    doc = r.construir("2026-11", [], {}, 0, 0, (None, None), (None, None), falhas, [], 10, 5, "2026-11", "1.0")
+    textos = [i["texto"] for s in doc["secoes"] if s["id"] == "qualidade" for i in s["itens"]]
+    assert textos == ["B3 · Empresas listadas: falha ou atraso de coleta em 1 dia(s), o último em 20/11/2026."]
+
+
 def test_companhia_fora_do_cadastro_nao_recebe_o_nome_do_banco() -> None:
     ev = {"chave": "123", "data": "2026-10-15", "dataset": "acoes", "de": "Banco Safra", "fonte": "B3", "para": "X"}
     doc = r.construir(

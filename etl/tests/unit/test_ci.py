@@ -79,8 +79,8 @@ class TestIssues:
 
     def test_fonte_ausente_do_relatorio_nao_e_tocada(self) -> None:
         """Execução diária não roda as fontes semanais: a Issue delas não pode ser fechada por silêncio."""
-        plano = issues.planejar(relatorio(resultado()), {"bradesco": 9})
-        assert all(a.chave != "bradesco" for a in plano)
+        plano = issues.planejar(relatorio(resultado()), {"b3_finservices": 9})
+        assert all(a.chave != "b3_finservices" for a in plano)
 
     def test_dataset_nao_publicado_abre_issue_com_os_erros_do_portao(self) -> None:
         r = resultado(

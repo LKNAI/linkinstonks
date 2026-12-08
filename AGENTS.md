@@ -62,8 +62,8 @@ Sem `make` (Windows): rode os comandos da tabela. Se o Controle de Aplicativo do
 - FCA e CAD da CVM e o COTAHIST são **ISO-8859-1**; COTAHIST usa `\r\n` e 245 colunas.
 - No FCA, um documento pode ter **mais de uma linha** de escriturador; o "atual" é o sem `Data_Fim_Atuacao`. CNPJ e nome nem sempre concordam: comparar pela raiz do CNPJ e, em conflito, vale o nome (`docs/decisoes/0000-decisoes-fase-0.md`).
 - O fuso `America/Sao_Paulo` exige o pacote `tzdata` no Windows (já é dependência). `selectolax` 1.0 só tem o backend `lexbor`.
-- No JSON bruto do Bradesco `<` e `>` vêm escapados (`>`): decodificar antes de aplicar regex.
 - Itaú bloqueia clientes não-navegador (403): sem scraper; curadoria manual em `config/overrides/depositarias.csv`. **Não** tentar contornar o bloqueio.
+- A coleta do Bradesco Custódia foi retirada (ADR 0012): os endpoints passaram a devolver HTML. Os programas dele também são só curadoria manual no mesmo CSV.
 - A chave confiável de BDR na API da B3 é `typeBDR`, não `type`.
 - Em YAML, `ON` sem aspas vira booleano: as espécies em `config/indicadores.yaml` ficam entre aspas.
 - `TOTNEG` tem 5 dígitos e parece estourar em 99.999 (`docs/metodologia.md`). `CODBDI` não filtra ações.

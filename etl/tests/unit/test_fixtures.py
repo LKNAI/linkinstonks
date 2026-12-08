@@ -91,12 +91,5 @@ def test_finservices_asteriscos_de_investidor_qualificado(fixtures: Path) -> Non
     assert sum(1 for n in nomes if n.endswith("*")) == 10
 
 
-def test_bradesco_graphql_so_tem_nome(fixtures: Path) -> None:
-    j = json.loads((fixtures / "bradesco" / "bdr_graphql.json").read_bytes())
-    items = j["data"]["bradescoCustodiaArquivoList"]["items"]
-    assert len(items) == 44
-    assert all(not re.search(r"[A-Z0-9]{4}3[1-59]", i["link_title"] or "") for i in items)
-
-
 def test_itau_fixture_documenta_o_bloqueio(fixtures: Path) -> None:
     assert b"Access Denied" in (fixtures / "itau" / "bdr_resposta.html").read_bytes()

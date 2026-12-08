@@ -8,6 +8,8 @@ from __future__ import annotations
 from collections.abc import Mapping, Sequence
 from typing import Any
 
+from painel_etl.sources import RETIRADAS
+
 SEM_OCORRENCIA = "Nenhuma ocorrência no mês."
 
 SEGMENTOS = {
@@ -23,7 +25,7 @@ CATEGORIAS = {
 FONTES = {
     "b3_listed": "B3 · Empresas listadas", "b3_bdr_api": "B3 · BDRs (API)",
     "b3_cotahist": "B3 · Cotações de BDRs (COTAHIST)", "b3_cotahist_acoes": "B3 · Cotações de ações (COTAHIST)",
-    "b3_finservices": "Banco B3 · programas de BDR", "bradesco": "Bradesco Custódia",
+    "b3_finservices": "Banco B3 · programas de BDR",
     "cvm_fca": "CVM · Formulário Cadastral", "cvm_cad": "CVM · Cadastro de companhias",
 }  # fmt: skip
 MESES = (
@@ -163,7 +165,8 @@ def _secao_qualidade(
         )
     por_fonte: dict[str, set[str]] = {}
     for f in falhas:
-        por_fonte.setdefault(f["fonte"], set()).add(f["data"])
+        if f["fonte"] not in RETIRADAS:  # fonte retirada não aparece mais no site (ADR 0012)
+            por_fonte.setdefault(f["fonte"], set()).add(f["data"])
     for fonte, dias in sorted(por_fonte.items()):
         itens.append(
             _item(

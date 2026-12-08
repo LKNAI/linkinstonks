@@ -16,7 +16,6 @@ Respostas **reais** gravadas por `python etl/probe/probe.py` em 29/10/2026. Não
 | `cvm_fca/` | `fca_cia_aberta_valor_mobiliario_2026_extrato.csv` | **extrato** (Etapa 8.0): 20 linhas de 7 companhias; duas linhas por ticker, debênture, unit e segmento vazio |
 | `cvm_fca/` | `fca_cia_aberta_valor_mobiliario_serie_extrato.csv` | **extrato** (Etapa 8.0): ações e units de Banco do Brasil e Energisa, 2010 a 2026. Sem ticker antes de 2018 e com a quebra de segmento de 2017 para 2018 |
 | `b3_finservices/` | `programas_drn_tabela.html`, `programas_etf_tabela.html` | **extrato**: só o elemento `<table>` (761 e 309 programas) |
-| `bradesco/` | `*.json` | modelos de página AEM e consulta GraphQL persistida (44 itens) |
 | `itau/` | `bdr_resposta.html` | resposta **403 Access Denied** (documenta o bloqueio) |
 
 Observação: o repositório ainda não é Git; antes do primeiro commit, avaliar o tamanho (≈ 2,8 MB, dos quais 2,3 MB são as tabelas do finservices).

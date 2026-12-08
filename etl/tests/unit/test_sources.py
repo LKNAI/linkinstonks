@@ -13,7 +13,7 @@ import respx
 
 from painel_etl.core.http import Http
 from painel_etl.core.state import State
-from painel_etl.sources import b3_cotahist, b3_finservices, bradesco_bdr, cvm_cad, cvm_fca
+from painel_etl.sources import b3_cotahist, b3_finservices, cvm_cad, cvm_fca
 from painel_etl.sources.b3_listed import BASE, B3Listed, encode_params, unwrap
 
 
@@ -406,9 +406,3 @@ class TestDepositarias:
         assert sum(p.qualificado for p in etf) == 10 and not any(p.qualificado for p in drn)
         bchina = next(p for p in etf if p.ticker == "BCHA39")
         assert bchina.qualificado and not bchina.nome.endswith("*")
-
-    def test_bradesco(self, fixtures: Path) -> None:
-        acoes = bradesco_bdr.parse_acoes((fixtures / "bradesco" / "bdr_graphql.json").read_text(encoding="utf-8"))
-        assert len(acoes) == 40 and "ACCENTURE PLC" in acoes and not any("Contrato" in a for a in acoes)
-        etfs = bradesco_bdr.parse_etfs((fixtures / "bradesco" / "bdr-de-etf.model.json").read_text(encoding="utf-8"))
-        assert etfs == ["ANGV39", "BUZZ39", "EMLC39", "GDXB39", "HYEM39", "MOTB39", "PFXF39", "SLXB39"]
