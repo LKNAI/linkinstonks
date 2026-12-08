@@ -109,5 +109,48 @@ def test_instituicao_desconhecida_e_marcada_para_o_relatorio(reg: Registro) -> N
     assert h and h.atual.nao_mapeado and h.atual.nome == "Banco Totalmente Novo"
 
 
+def test_volta_ao_escriturador_anterior_abre_passagem_nova(reg: Registro) -> None:
+    """Caso da SLC Agrícola (FCA de 2026): Itaú → BTG → Itaú. Antes as duas passagens do Itaú se fundiam."""
+    linhas = [
+        linha(2024, ITAU, "2007-05-23"),
+        linha(2025, ITAU, "2007-05-23", "2025-06-16"),
+        linha(2025, BTG, "2025-06-17"),
+        linha(2026, ITAU, "2007-05-23", "2025-06-16"),
+        linha(2026, BTG, "2025-06-17", "2026-11-02"),
+        linha(2026, ITAU, "2026-11-03"),
+    ]
+    h = derivar(linhas, reg)
+    assert h
+    assert [(p.nome, p.inicio_primeiro, p.fim) for p in h.passagens] == [
+        ("Itaú Corretora", "2007-05-23", "2025-06-16"),
+        ("BTG Pactual", "2025-06-17", "2026-11-02"),
+        ("Itaú Corretora", "2026-11-03", ""),
+    ]
+    assert (h.atual.nome, h.inicio, h.atual.fim) == ("Itaú Corretora", "2026-11-03", "")
+    assert h.anterior and (h.anterior.nome, h.anterior.fim) == ("BTG Pactual", "2026-11-02")
+    assert h.n == 2  # instituições distintas
+
+
+def test_volta_sem_data_de_fim_do_intermediario(reg: Registro) -> None:
+    """Caso da Paranapanema: Itaú (1992-2014) → Bradesco (sem fim informado) → Itaú em 2026."""
+    linhas = [
+        linha(2013, ITAU, "1992-02-14"),
+        linha(2014, ITAU, "1992-02-14", "2014-09-30"),
+        linha(2014, BRADESCO, "2014-10-01"),
+        linha(2025, BRADESCO, "2014-10-01"),
+        linha(2026, ITAU, "1992-02-14", "2014-09-30"),
+        linha(2026, ITAU, "2026-10-15"),
+    ]
+    h = derivar(linhas, reg)
+    assert h
+    assert [(p.nome, p.inicio_primeiro, p.fim) for p in h.passagens] == [
+        ("Itaú Corretora", "1992-02-14", "2014-09-30"),
+        ("Banco Bradesco", "2014-10-01", ""),
+        ("Itaú Corretora", "2026-10-15", ""),
+    ]
+    assert (h.atual.nome, h.inicio) == ("Itaú Corretora", "2026-10-15")
+    assert h.anterior and h.anterior.nome == "Banco Bradesco"
+
+
 def test_sem_linhas(reg: Registro) -> None:
     assert derivar([], reg) is None

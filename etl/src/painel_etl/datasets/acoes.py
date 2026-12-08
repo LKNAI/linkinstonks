@@ -170,8 +170,8 @@ def construir(
             historico[c.codigo_cvm] = [
                 {
                     "instituicao": p.nome,
-                    "inicio": (h.inicio if p.chave == h.atual.chave else p.inicio_primeiro) or None,
-                    "inicio_aproximado": h.inicio_aproximado if p.chave == h.atual.chave else not p.inicio_primeiro,
+                    "inicio": (h.inicio if p is h.atual else p.inicio_primeiro) or None,
+                    "inicio_aproximado": h.inicio_aproximado if p is h.atual else not p.inicio_primeiro,
                     "fim": p.fim or None,
                     "primeiro_ano": p.primeiro_ano,
                     "ultimo_ano": p.ultimo_ano,
