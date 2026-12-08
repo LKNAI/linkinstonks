@@ -88,7 +88,9 @@ describe("painel de BDRs (dados reais)", () => {
   it("ranking e concentração: o mês escolhido muda o ranking", () => {
     const geral = ranking(rows, f());
     expect(geral.itens).toHaveLength(15);
-    expect(geral.itens[0].d.ticker).toBe("TSLA34");
+    // O líder muda com os dados (TSLA34 até nov/2026, NVDC34 depois): conferir pelo valor, não pelo ticker.
+    expect(geral.itens[0].volume).toBe(Math.max(...rows.map((d) => d.tot)));
+    expect(geral.itens.every((x, i, a) => i === 0 || a[i - 1].volume >= x.volume)).toBe(true);
     const mes = ranking(rows, f({ month: 23 }));
     expect(mes.total).toBe(rows.reduce((a, d) => a + d.volume_mensal[23], 0));
     expect(mes.total).not.toBe(geral.total);
@@ -100,7 +102,7 @@ describe("painel de BDRs (dados reais)", () => {
   });
 
   it("ordenação: números decrescentes, texto crescente, colunas de mês", () => {
-    expect(ordenarBdrs(rows, { k: "tot", dir: -1 })[0].ticker).toBe("TSLA34");
+    expect(ordenarBdrs(rows, { k: "tot", dir: -1 })[0].tot).toBe(Math.max(...rows.map((d) => d.tot)));
     const t = ordenarBdrs(rows, { k: "t", dir: 1 }).map((d) => d.ticker);
     expect(t).toEqual([...t].sort((a, b) => a.localeCompare(b, "pt", { numeric: true })));
     expect(ordenarBdrs(rows, { k: "m23", dir: -1 })[0].volume_mensal[23]).toBe(
