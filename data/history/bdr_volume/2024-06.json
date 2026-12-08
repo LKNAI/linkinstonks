@@ -1,0 +1,8149 @@
+{
+"fonte": "mensal",
+"mes": "2024-06",
+"pregoes": [
+"2024-06-03",
+"2024-06-04",
+"2024-06-05",
+"2024-06-06",
+"2024-06-07",
+"2024-06-10",
+"2024-06-11",
+"2024-06-12",
+"2024-06-13",
+"2024-06-14",
+"2024-06-17",
+"2024-06-18",
+"2024-06-19",
+"2024-06-20",
+"2024-06-21",
+"2024-06-24",
+"2024-06-25",
+"2024-06-26",
+"2024-06-27",
+"2024-06-28"
+],
+"schema_version": 1,
+"tickers": {
+"A1AP34": {
+"isin": "BRA1APBDR001",
+"negocios": 64,
+"nome": "ADVANCE AUTO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 21.67,
+"ultimo_pregao": "2024-06-28",
+"volume": 11090
+},
+"A1CR34": {
+"isin": "BRA1CRBDR003",
+"negocios": 28,
+"nome": "AMCOR PLC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 54.4,
+"ultimo_pregao": "2024-06-27",
+"volume": 101683
+},
+"A1DI34": {
+"isin": "BRA1DIBDR000",
+"negocios": 15,
+"nome": "ANALOG DEVIC",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 628.81,
+"ultimo_pregao": "2024-06-25",
+"volume": 149518
+},
+"A1DM34": {
+"isin": "BRA1DMBDR002",
+"negocios": 117,
+"nome": "ARCHER DANIE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 337.92,
+"ultimo_pregao": "2024-06-28",
+"volume": 506376
+},
+"A1EE34": {
+"isin": "BRA1EEBDR007",
+"negocios": 1,
+"nome": "AMEREN CORP",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 189.54,
+"ultimo_pregao": "2024-06-19",
+"volume": 190
+},
+"A1EG34": {
+"isin": "BRA1EGBDR002",
+"negocios": 49,
+"nome": "AEGON LTD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 33.88,
+"ultimo_pregao": "2024-06-28",
+"volume": 28102
+},
+"A1EP34": {
+"isin": "BRA1EPBDR003",
+"negocios": 11,
+"nome": "AMERICAN ELE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 236.64,
+"ultimo_pregao": "2024-06-24",
+"volume": 12975
+},
+"A1ES34": {
+"isin": "BRA1ESBDR007",
+"negocios": 26,
+"nome": "AES CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 99.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 622800
+},
+"A1FL34": {
+"isin": "BRA1FLBDR009",
+"negocios": 9,
+"nome": "AFLAC INC",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 499.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 6816
+},
+"A1GI34": {
+"isin": "BRA1GIBDR003",
+"negocios": 1,
+"nome": "AGILENT TECH",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 346.08,
+"ultimo_pregao": "2024-06-04",
+"volume": 3461
+},
+"A1IV34": {
+"isin": "BRA1IVBDR002",
+"negocios": 29,
+"nome": "APARTMENT IN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 46.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 14878
+},
+"A1JG34": {
+"isin": "BRA1JGBDR001",
+"negocios": 4,
+"nome": "ARTHUR J GAL",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 698.5,
+"ultimo_pregao": "2024-06-26",
+"volume": 6894
+},
+"A1KA34": {
+"isin": "BRA1KABDR002",
+"negocios": 5,
+"nome": "AKAMAI TECHN",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 39.45,
+"ultimo_pregao": "2024-06-14",
+"volume": 830
+},
+"A1LB34": {
+"isin": "BRA1LBBDR008",
+"negocios": 538,
+"nome": "ALBEMARLE CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 21.98,
+"ultimo_pregao": "2024-06-28",
+"volume": 2277658
+},
+"A1LG34": {
+"isin": "BRA1LGBDR007",
+"negocios": 7,
+"nome": "ALIGN TECHNO",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 338.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 28591
+},
+"A1LK34": {
+"isin": "BRA1LKBDR009",
+"negocios": 5,
+"nome": "ALASKA AIR G",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 223.96,
+"ultimo_pregao": "2024-06-26",
+"volume": 16092
+},
+"A1LL34": {
+"isin": "BRA1LLBDR007",
+"negocios": 140,
+"nome": "BREAD FINAN",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 62.58,
+"ultimo_pregao": "2024-06-28",
+"volume": 1158839
+},
+"A1LN34": {
+"isin": "BRA1LNBDR003",
+"negocios": 20,
+"nome": "ALNYLAM PHAR",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 67.55,
+"ultimo_pregao": "2024-06-28",
+"volume": 43161
+},
+"A1MD34": {
+"isin": "BRA1MDBDR002",
+"negocios": 29495,
+"nome": "ADVANCED MIC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 113.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 111685463
+},
+"A1ME34": {
+"isin": "BRA1MEBDR000",
+"negocios": 14,
+"nome": "AMETEK INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 38.56,
+"ultimo_pregao": "2024-06-27",
+"volume": 2960
+},
+"A1MP34": {
+"isin": "BRA1MPBDR006",
+"negocios": 55,
+"nome": "AMERIPRISE F",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 596.56,
+"ultimo_pregao": "2024-06-28",
+"volume": 186908
+},
+"A1MT34": {
+"isin": "BRA1MTBDR008",
+"negocios": 748,
+"nome": "APPLIED MATE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 132.53,
+"ultimo_pregao": "2024-06-28",
+"volume": 6406723
+},
+"A1NE34": {
+"isin": "BRA1NEBDR008",
+"negocios": 644,
+"nome": "ARISTA NETWO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 489.12,
+"ultimo_pregao": "2024-06-28",
+"volume": 9138286
+},
+"A1NS34": {
+"isin": "BRA1NSBDR008",
+"negocios": 2,
+"nome": "ANSYS INC",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 449.26,
+"ultimo_pregao": "2024-06-19",
+"volume": 13133
+},
+"A1ON34": {
+"isin": "BRA1ONBDR007",
+"negocios": 2,
+"nome": "AON PLC",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 403.18,
+"ultimo_pregao": "2024-06-19",
+"volume": 201590
+},
+"A1PA34": {
+"isin": "BRA1PABDR001",
+"negocios": 5,
+"nome": "APA CORP",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 156.48,
+"ultimo_pregao": "2024-06-25",
+"volume": 30235
+},
+"A1PD34": {
+"isin": "BRA1PDBDR005",
+"negocios": 11,
+"nome": "AIR PRODUCTS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 362.61,
+"ultimo_pregao": "2024-06-25",
+"volume": 51613
+},
+"A1PH34": {
+"isin": "BRA1PHBDR006",
+"negocios": 1216,
+"nome": "AMPHENOL COR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 185.25,
+"ultimo_pregao": "2024-06-27",
+"volume": 923334
+},
+"A1RE34": {
+"isin": "BRA1REBDR009",
+"negocios": 121,
+"nome": "ALEXANDRIA R",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 160.81,
+"ultimo_pregao": "2024-06-28",
+"volume": 129336
+},
+"A1RG34": {
+"isin": "BRA1RGBDR004",
+"negocios": 4,
+"nome": "ARGENX SE",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 86.11,
+"ultimo_pregao": "2024-06-21",
+"volume": 828
+},
+"A1SN34": {
+"isin": "BRA1SNBDR008",
+"negocios": 2,
+"nome": "ASCENDIS PHA",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 45.1,
+"ultimo_pregao": "2024-06-17",
+"volume": 414
+},
+"A1TH34": {
+"isin": "BRA1THBDR008",
+"negocios": 85,
+"nome": "AUTOHOME INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 15.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 464859
+},
+"A1TM34": {
+"isin": "BRA1TMBDR008",
+"negocios": 3,
+"nome": "ATMOS ENERGY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 305.0,
+"ultimo_pregao": "2024-06-04",
+"volume": 911
+},
+"A1TT34": {
+"isin": "BRA1TTBDR003",
+"negocios": 39,
+"nome": "ALLSTATE COR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 36.44,
+"ultimo_pregao": "2024-06-26",
+"volume": 17726
+},
+"A1UT34": {
+"isin": "BRA1UTBDR001",
+"negocios": 64,
+"nome": "AUTODESK INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 345.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 579602
+},
+"A1VB34": {
+"isin": "BRA1VBBDR007",
+"negocios": 44,
+"nome": "AVALONBAY CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 284.48,
+"ultimo_pregao": "2024-06-28",
+"volume": 64798
+},
+"A1WK34": {
+"isin": "BRA1WKBDR006",
+"negocios": 7,
+"nome": "AMERICAN WAT",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 177.0,
+"ultimo_pregao": "2024-06-27",
+"volume": 8476
+},
+"A1ZN34": {
+"isin": "BRA1ZNBDR003",
+"negocios": 1651,
+"nome": "ASTRAZENECA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 72.86,
+"ultimo_pregao": "2024-06-28",
+"volume": 2727053
+},
+"A2FY34": {
+"isin": "BRA2FYBDR000",
+"negocios": 63,
+"nome": "AFYA LTD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 49.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 59984
+},
+"A2LC34": {
+"isin": "BRA2LCBDR004",
+"negocios": 8,
+"nome": "ALCON INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 47.84,
+"ultimo_pregao": "2024-06-17",
+"volume": 367371
+},
+"A2MB34": {
+"isin": "BRA2MBBDR004",
+"negocios": 22,
+"nome": "AMBARELLA IN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 11.91,
+"ultimo_pregao": "2024-06-28",
+"volume": 265375
+},
+"A2RE34": {
+"isin": "BRA2REBDR007",
+"negocios": 71,
+"nome": "ARES MANAGEM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 74.78,
+"ultimo_pregao": "2024-06-28",
+"volume": 2681624
+},
+"A2RR34": {
+"isin": "BRA2RRBDR009",
+"negocios": 13,
+"nome": "ARROWHEAD PH",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 18.18,
+"ultimo_pregao": "2024-06-26",
+"volume": 60208
+},
+"A2RW34": {
+"isin": "BRA2RWBDR009",
+"negocios": 5,
+"nome": "ARROW ELECTR",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 44.62,
+"ultimo_pregao": "2024-06-26",
+"volume": 1377
+},
+"A2SO34": {
+"isin": "BRA2SOBDR004",
+"negocios": 13,
+"nome": "ACADEMY SPOR",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 68.9,
+"ultimo_pregao": "2024-06-11",
+"volume": 6418
+},
+"A2XO34": {
+"isin": "BRA2XOBDR004",
+"negocios": 10,
+"nome": "AXON ENTERPR",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 91.98,
+"ultimo_pregao": "2024-06-28",
+"volume": 15501
+},
+"AALL34": {
+"isin": "BRAALLBDR003",
+"negocios": 262,
+"nome": "AMERICAN AIR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 63.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 387002
+},
+"AAPL34": {
+"isin": "BRAAPLBDR004",
+"negocios": 96027,
+"nome": "APPLE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 59.2,
+"ultimo_pregao": "2024-06-28",
+"volume": 394483428
+},
+"ABBV34": {
+"isin": "BRABBVBDR001",
+"negocios": 358,
+"nome": "ABBVIE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 59.79,
+"ultimo_pregao": "2024-06-28",
+"volume": 952473
+},
+"ABGD39": {
+"isin": "BRABGDBDR008",
+"negocios": 15,
+"nome": "ABDEN GOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 61.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 11949
+},
+"ABTT34": {
+"isin": "BRABTTBDR007",
+"negocios": 41,
+"nome": "ABBOTT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 48.28,
+"ultimo_pregao": "2024-06-28",
+"volume": 182630
+},
+"ABUD34": {
+"isin": "BRABUDBDR009",
+"negocios": 198,
+"nome": "AB INBEV",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 53.7,
+"ultimo_pregao": "2024-06-25",
+"volume": 5735413
+},
+"ACNB34": {
+"isin": "BRACNBBDR006",
+"negocios": 47,
+"nome": "ACCENTURE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1685.57,
+"ultimo_pregao": "2024-06-28",
+"volume": 18345573
+},
+"ADBE34": {
+"isin": "BRADBEBDR003",
+"negocios": 2091,
+"nome": "ADOBE INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 62.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 15357011
+},
+"ADPR34": {
+"isin": "BRADPRBDR005",
+"negocios": 17,
+"nome": "AUTOMATIC DT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 55.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 4803
+},
+"AIGB34": {
+"isin": "BRAIGBBDR007",
+"negocios": 94,
+"nome": "AIG GROUP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 414.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 4065990
+},
+"AIRB34": {
+"isin": "BRAIRBBDR004",
+"negocios": 2109,
+"nome": "AIRBNB",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 42.18,
+"ultimo_pregao": "2024-06-28",
+"volume": 8555070
+},
+"AMGN34": {
+"isin": "BRAMGNBDR004",
+"negocios": 41,
+"nome": "AMGEN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 62.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 215804
+},
+"AMZO34": {
+"isin": "BRAMZOBDR002",
+"negocios": 187049,
+"nome": "AMAZON",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 54.13,
+"ultimo_pregao": "2024-06-28",
+"volume": 254180451
+},
+"APTV34": {
+"isin": "BRAPTVBDR003",
+"negocios": 13,
+"nome": "APTIV PLC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 189.78,
+"ultimo_pregao": "2024-06-27",
+"volume": 6027
+},
+"ARMT34": {
+"isin": "BRARMTBDR008",
+"negocios": 1502,
+"nome": "ARCELOR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 64.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 1899716
+},
+"ARNC34": {
+"isin": "BRARNCBDR002",
+"negocios": 23,
+"nome": "HOWMET AERO",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 440.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 191107
+},
+"ASML34": {
+"isin": "BRASMLBDR003",
+"negocios": 7387,
+"nome": "ASML HOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 105.04,
+"ultimo_pregao": "2024-06-28",
+"volume": 26834153
+},
+"ATTB34": {
+"isin": "BRATTBBDR007",
+"negocios": 2444,
+"nome": "ATT INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 35.61,
+"ultimo_pregao": "2024-06-28",
+"volume": 2223773
+},
+"AURA33": {
+"isin": "BRAURABDR001",
+"negocios": 100633,
+"nome": "AURA 360",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR3",
+"ultimo_preco": 47.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 150607099
+},
+"AVGO34": {
+"isin": "BRAVGOBDR003",
+"negocios": 12229,
+"nome": "BROADCOM INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 130.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 77876181
+},
+"AWII34": {
+"isin": "BRAWIIBDR009",
+"negocios": 2,
+"nome": "ARMSTRONG",
+"primeiro_pregao": "2024-06-26",
+"tipo": "DRN",
+"ultimo_preco": 613.97,
+"ultimo_pregao": "2024-06-26",
+"volume": 3649
+},
+"AXPB34": {
+"isin": "BRAXPBBDR007",
+"negocios": 1003,
+"nome": "AMERICAN EXP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 128.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 4351970
+},
+"AZOI34": {
+"isin": "BRAZOIBDR000",
+"negocios": 1547,
+"nome": "AUTOZONE INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 75.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 267670
+},
+"B1AM34": {
+"isin": "BRB1AMBDR007",
+"negocios": 312,
+"nome": "BROOKFIELD C",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 57.85,
+"ultimo_pregao": "2024-06-28",
+"volume": 530173
+},
+"B1AX34": {
+"isin": "BRB1AXBDR004",
+"negocios": 3,
+"nome": "BAXTER INTER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 88.08,
+"ultimo_pregao": "2024-06-07",
+"volume": 5461
+},
+"B1BT34": {
+"isin": "BRB1BTBDR000",
+"negocios": 10,
+"nome": "TRUIST FINAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 191.2,
+"ultimo_pregao": "2024-06-13",
+"volume": 2125
+},
+"B1BW34": {
+"isin": "BRB1BWBDR012",
+"negocios": 12,
+"nome": "BATHBODY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 57.36,
+"ultimo_pregao": "2024-06-17",
+"volume": 8587
+},
+"B1CS34": {
+"isin": "BRB1CSBDR000",
+"negocios": 118,
+"nome": "BARCLAYS PLC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 59.59,
+"ultimo_pregao": "2024-06-28",
+"volume": 421913
+},
+"B1DX34": {
+"isin": "BRB1DXBDR008",
+"negocios": 3,
+"nome": "BECTON DICKI",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 255.35,
+"ultimo_pregao": "2024-06-26",
+"volume": 203163
+},
+"B1GN34": {
+"isin": "BRB1GNBDR002",
+"negocios": 12,
+"nome": "BEIGENE LTD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 31.93,
+"ultimo_pregao": "2024-06-28",
+"volume": 21239
+},
+"B1IL34": {
+"isin": "BRB1ILBDR002",
+"negocios": 524,
+"nome": "BILIBILI INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 17.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 1614360
+},
+"B1KR34": {
+"isin": "BRB1KRBDR005",
+"negocios": 2,
+"nome": "BAKER HUGHES",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRN",
+"ultimo_preco": 188.1,
+"ultimo_pregao": "2024-06-25",
+"volume": 1307
+},
+"B1LL34": {
+"isin": "BRB1LLBDR006",
+"negocios": 8,
+"nome": "BALL CORP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 167.5,
+"ultimo_pregao": "2024-06-26",
+"volume": 65605
+},
+"B1MR34": {
+"isin": "BRB1MRBDR001",
+"negocios": 29,
+"nome": "BIOMARIN PHA",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 233.67,
+"ultimo_pregao": "2024-06-26",
+"volume": 389097
+},
+"B1NT34": {
+"isin": "BRB1NTBDR005",
+"negocios": 364,
+"nome": "BIONTECH SE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 28.14,
+"ultimo_pregao": "2024-06-28",
+"volume": 434379
+},
+"B1PP34": {
+"isin": "BRB1PPBDR008",
+"negocios": 3293,
+"nome": "BP PLC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 50.58,
+"ultimo_pregao": "2024-06-28",
+"volume": 1042468
+},
+"B1RF34": {
+"isin": "BRB1RFBDR005",
+"negocios": 6,
+"nome": "BROADRIDGE F",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 271.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 1601
+},
+"B1SA34": {
+"isin": "BRB1SABDR004",
+"negocios": 84,
+"nome": "BANCO SANTAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 52.61,
+"ultimo_pregao": "2024-06-28",
+"volume": 44883
+},
+"B1SX34": {
+"isin": "BRB1SXBDR006",
+"negocios": 44,
+"nome": "BOSTON SCIEN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 428.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 132194
+},
+"B1TI34": {
+"isin": "BRB1TIBDR005",
+"negocios": 862,
+"nome": "BRITISH AMER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 34.42,
+"ultimo_pregao": "2024-06-28",
+"volume": 3817909
+},
+"B1WA34": {
+"isin": "BRB1WABDR006",
+"negocios": 6,
+"nome": "BORGWARNER I",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 186.92,
+"ultimo_pregao": "2024-06-03",
+"volume": 1120
+},
+"B2AP34": {
+"isin": "BRB2APBDR008",
+"negocios": 7,
+"nome": "CREDICORP LT",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 73.29,
+"ultimo_pregao": "2024-06-25",
+"volume": 8214
+},
+"B2HI34": {
+"isin": "BRB2HIBDR008",
+"negocios": 337,
+"nome": "BILL HOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1.64,
+"ultimo_pregao": "2024-06-28",
+"volume": 115820
+},
+"B2MB34": {
+"isin": "BRB2MBBDR003",
+"negocios": 3,
+"nome": "BUMBLE INC",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 11.07,
+"ultimo_pregao": "2024-06-24",
+"volume": 2237
+},
+"B2RK34": {
+"isin": "BRB2RKBDR003",
+"negocios": 4,
+"nome": "BRUKER CORP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 34.0,
+"ultimo_pregao": "2024-06-06",
+"volume": 450
+},
+"B2UR34": {
+"isin": "BRB2URBDR002",
+"negocios": 2,
+"nome": "BURLINGTONST",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 40.64,
+"ultimo_pregao": "2024-06-14",
+"volume": 1667
+},
+"B2YN34": {
+"isin": "BRB2YNBDR003",
+"negocios": 329,
+"nome": "BEYOND MEAT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1.95,
+"ultimo_pregao": "2024-06-28",
+"volume": 107240
+},
+"BAAX39": {
+"isin": "BRBAAXBDR009",
+"negocios": 269,
+"nome": "MSCI ASIA JP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 40.15,
+"ultimo_pregao": "2024-06-28",
+"volume": 15220087
+},
+"BABA34": {
+"isin": "BRBABABDR005",
+"negocios": 65307,
+"nome": "ALIBABAGR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 14.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 71185486
+},
+"BACW39": {
+"isin": "BRBACWBDR007",
+"negocios": 711,
+"nome": "MSCI ACWI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 62.78,
+"ultimo_pregao": "2024-06-28",
+"volume": 28912849
+},
+"BAER39": {
+"isin": "BRBAERBDR003",
+"negocios": 179,
+"nome": "US AEROSPACE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 36.76,
+"ultimo_pregao": "2024-06-28",
+"volume": 977644
+},
+"BAIQ39": {
+"isin": "BRBAIQBDR006",
+"negocios": 102,
+"nome": "GX AI TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 66.59,
+"ultimo_pregao": "2024-06-28",
+"volume": 8878398
+},
+"BAOR39": {
+"isin": "BRBAORBDR002",
+"negocios": 1,
+"nome": "BKR GRO ALOC",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRE",
+"ultimo_preco": 55.72,
+"ultimo_pregao": "2024-06-10",
+"volume": 557
+},
+"BBCN39": {
+"isin": "BRBBCNBDR004",
+"negocios": 17,
+"nome": "JP BTB CANAD",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRE",
+"ultimo_preco": 58.65,
+"ultimo_pregao": "2024-06-21",
+"volume": 139107
+},
+"BBGR39": {
+"isin": "BRBBGRBDR006",
+"negocios": 2,
+"nome": "BKR US GREEN",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 49.2,
+"ultimo_pregao": "2024-06-06",
+"volume": 986
+},
+"BBJP39": {
+"isin": "BRBBJPBDR004",
+"negocios": 10,
+"nome": "JP BTB JAPAO",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRE",
+"ultimo_preco": 61.5,
+"ultimo_pregao": "2024-06-26",
+"volume": 1204
+},
+"BBUG39": {
+"isin": "BRBBUGBDR000",
+"negocios": 1832,
+"nome": "GX CYBERSECT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 55.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 203940
+},
+"BBYY34": {
+"isin": "BRBBYYBDR005",
+"negocios": 65,
+"nome": "BEST BUY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 470.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 164223
+},
+"BCHI39": {
+"isin": "BRBCHIBDR001",
+"negocios": 374,
+"nome": "MSCI CHINA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 29.39,
+"ultimo_pregao": "2024-06-28",
+"volume": 3473342
+},
+"BCHQ39": {
+"isin": "BRBCHQBDR004",
+"negocios": 1534,
+"nome": "GX MSCICHINA",
+"primeiro_pregao": "2024-06-26",
+"tipo": "DRE",
+"ultimo_preco": 23.46,
+"ultimo_pregao": "2024-06-28",
+"volume": 508154
+},
+"BCIR39": {
+"isin": "BRBCIRBDR000",
+"negocios": 2,
+"nome": "FT NASDCYBER",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRE",
+"ultimo_preco": 59.58,
+"ultimo_pregao": "2024-06-24",
+"volume": 3158
+},
+"BCLO39": {
+"isin": "BRBCLOBDR001",
+"negocios": 3,
+"nome": "GX CLOUD CPT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 34.5,
+"ultimo_pregao": "2024-06-07",
+"volume": 685
+},
+"BCNY39": {
+"isin": "BRBCNYBDR006",
+"negocios": 11,
+"nome": "BKR CHINA A",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 46.2,
+"ultimo_pregao": "2024-06-27",
+"volume": 32572
+},
+"BCOM39": {
+"isin": "BRBCOMBDR009",
+"negocios": 8417,
+"nome": "BKR COMT ROL",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 50.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 478480
+},
+"BCPX39": {
+"isin": "BRBCPXBDR003",
+"negocios": 312,
+"nome": "GX COPPER MN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 50.65,
+"ultimo_pregao": "2024-06-28",
+"volume": 1583881
+},
+"BCSA34": {
+"isin": "BRBCSABDR005",
+"negocios": 2684,
+"nome": "SANTANDER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 25.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 1524384
+},
+"BCWV39": {
+"isin": "BRBCWVBDR003",
+"negocios": 16,
+"nome": "MSCIGLMIVOLF",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRE",
+"ultimo_preco": 56.94,
+"ultimo_pregao": "2024-06-24",
+"volume": 66174
+},
+"BDRI39": {
+"isin": "BRBDRIBDR008",
+"negocios": 5,
+"nome": "GX AEVEHICLE",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRE",
+"ultimo_preco": 44.03,
+"ultimo_pregao": "2024-06-26",
+"volume": 262
+},
+"BDVD39": {
+"isin": "BRBDVDBDR001",
+"negocios": 13,
+"nome": "GX SUPDIV US",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 47.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 58258
+},
+"BDVY39": {
+"isin": "BRBDVYBDR007",
+"negocios": 184,
+"nome": "SELECT DIVID",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 67.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 2741562
+},
+"BEEM39": {
+"isin": "BRBEEMBDR006",
+"negocios": 916,
+"nome": "MSCI EMGMARK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 39.56,
+"ultimo_pregao": "2024-06-28",
+"volume": 3761705
+},
+"BEFA39": {
+"isin": "BRBEFABDR008",
+"negocios": 139,
+"nome": "MSCI EAFE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 54.22,
+"ultimo_pregao": "2024-06-28",
+"volume": 3294519
+},
+"BEFG39": {
+"isin": "BRBEFGBDR005",
+"negocios": 352,
+"nome": "MSCIEAFEGROW",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 57.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 29205209
+},
+"BEFV39": {
+"isin": "BRBEFVBDR004",
+"negocios": 40,
+"nome": "MSCIEAFEVALU",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 49.2,
+"ultimo_pregao": "2024-06-28",
+"volume": 8901841
+},
+"BEGD39": {
+"isin": "BRBEGDBDR000",
+"negocios": 57,
+"nome": "TRTMSCI EAFE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 54.65,
+"ultimo_pregao": "2024-06-28",
+"volume": 2216506
+},
+"BEGE39": {
+"isin": "BRBEGEBDR008",
+"negocios": 20,
+"nome": "INC ESG AWAR",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 46.71,
+"ultimo_pregao": "2024-06-28",
+"volume": 19670
+},
+"BEGU39": {
+"isin": "BRBEGUBDR004",
+"negocios": 434,
+"nome": "TRUSTMSCI US",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 66.61,
+"ultimo_pregao": "2024-06-28",
+"volume": 84481446
+},
+"BEMV39": {
+"isin": "BRBEMVBDR000",
+"negocios": 6,
+"nome": "MSCIEMMRKMI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 51.7,
+"ultimo_pregao": "2024-06-21",
+"volume": 10647
+},
+"BEPP39": {
+"isin": "BRBEPPBDR005",
+"negocios": 1,
+"nome": "BKR MSCI JPN",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRE",
+"ultimo_preco": 58.43,
+"ultimo_pregao": "2024-06-24",
+"volume": 216191
+},
+"BERK34": {
+"isin": "BRBERKBDR002",
+"negocios": 15420,
+"nome": "BERKSHIRE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 113.63,
+"ultimo_pregao": "2024-06-28",
+"volume": 116995109
+},
+"BEWA39": {
+"isin": "BRBEWABDR003",
+"negocios": 25,
+"nome": "MSCIAUSTRALI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 44.88,
+"ultimo_pregao": "2024-06-27",
+"volume": 292185
+},
+"BEWC39": {
+"isin": "BRBEWCBDR009",
+"negocios": 21,
+"nome": "MSCI CANADA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 51.01,
+"ultimo_pregao": "2024-06-27",
+"volume": 1249467
+},
+"BEWG39": {
+"isin": "BRBEWGBDR000",
+"negocios": 62,
+"nome": "MSCI GERMANY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 57.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 651597
+},
+"BEWH39": {
+"isin": "BRBEWHBDR008",
+"negocios": 23,
+"nome": "MSCIHONGKONG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 28.08,
+"ultimo_pregao": "2024-06-27",
+"volume": 608728
+},
+"BEWJ39": {
+"isin": "BRBEWJBDR004",
+"negocios": 316,
+"nome": "MSCI JAPAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 47.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 1309986
+},
+"BEWL39": {
+"isin": "BRBEWLBDR000",
+"negocios": 41,
+"nome": "MSCI SWITZER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 53.95,
+"ultimo_pregao": "2024-06-28",
+"volume": 145879
+},
+"BEWP39": {
+"isin": "BRBEWPBDR001",
+"negocios": 8,
+"nome": "MSCI SPAIN",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 57.47,
+"ultimo_pregao": "2024-06-27",
+"volume": 64495
+},
+"BEWQ39": {
+"isin": "BRBEWQBDR009",
+"negocios": 37,
+"nome": "MSCI FRANCE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 52.6,
+"ultimo_pregao": "2024-06-27",
+"volume": 135350
+},
+"BEWT39": {
+"isin": "BRBEWTBDR003",
+"negocios": 72,
+"nome": "MSCI TAIWAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 48.53,
+"ultimo_pregao": "2024-06-24",
+"volume": 1146223
+},
+"BEWU39": {
+"isin": "BRBEWUBDR001",
+"negocios": 139,
+"nome": "MSCI UK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 64.45,
+"ultimo_pregao": "2024-06-28",
+"volume": 321019
+},
+"BEWW39": {
+"isin": "BRBEWWBDR007",
+"negocios": 44,
+"nome": "MSCI MEXICO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 77.35,
+"ultimo_pregao": "2024-06-27",
+"volume": 76139
+},
+"BEWY39": {
+"isin": "BRBEWYBDR003",
+"negocios": 196,
+"nome": "MSCISOUTHKOR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 45.94,
+"ultimo_pregao": "2024-06-28",
+"volume": 4325719
+},
+"BEWZ39": {
+"isin": "BRBEWZBDR000",
+"negocios": 70,
+"nome": "MSCI BRAZIL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 51.05,
+"ultimo_pregao": "2024-06-28",
+"volume": 479441
+},
+"BEZU39": {
+"isin": "BRBEZUBDR004",
+"negocios": 434,
+"nome": "MSCIEUROZONE",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 67.92,
+"ultimo_pregao": "2024-06-28",
+"volume": 10112428
+},
+"BFAV39": {
+"isin": "BRBFAVBDR002",
+"negocios": 6,
+"nome": "MSCIMINVOL F",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRE",
+"ultimo_preco": 48.15,
+"ultimo_pregao": "2024-06-28",
+"volume": 283
+},
+"BFBI39": {
+"isin": "BRBFBIBDR007",
+"negocios": 1,
+"nome": "FT NYSE BIOT",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRE",
+"ultimo_preco": 36.72,
+"ultimo_pregao": "2024-06-28",
+"volume": 220
+},
+"BFCG39": {
+"isin": "BRBFCGBDR009",
+"negocios": 7,
+"nome": "FT NAT GAS",
+"primeiro_pregao": "2024-06-27",
+"tipo": "DRE",
+"ultimo_preco": 72.15,
+"ultimo_pregao": "2024-06-27",
+"volume": 53177
+},
+"BFDN39": {
+"isin": "BRBFDNBDR003",
+"negocios": 2,
+"nome": "FT DJ INTERN",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRE",
+"ultimo_preco": 35.63,
+"ultimo_pregao": "2024-06-18",
+"volume": 72
+},
+"BFLO39": {
+"isin": "BRBFLOBDR004",
+"negocios": 2,
+"nome": "BKR FLOAT RT",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRE",
+"ultimo_preco": 55.2,
+"ultimo_pregao": "2024-06-12",
+"volume": 3645
+},
+"BFNX39": {
+"isin": "BRBFNXBDR001",
+"negocios": 3,
+"nome": "GX FINTECH",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRE",
+"ultimo_preco": 27.12,
+"ultimo_pregao": "2024-06-24",
+"volume": 1758
+},
+"BFVD39": {
+"isin": "BRBFVDBDR006",
+"negocios": 1,
+"nome": "FT VLINE DIV",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRE",
+"ultimo_preco": 54.01,
+"ultimo_pregao": "2024-06-28",
+"volume": 54
+},
+"BFXI39": {
+"isin": "BRBFXIBDR001",
+"negocios": 19,
+"nome": "CHINALARGECA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 29.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 178618
+},
+"BGLC39": {
+"isin": "BRBGLCBDR007",
+"negocios": 4,
+"nome": "BKR GLOB100",
+"primeiro_pregao": "2024-06-27",
+"tipo": "DRE",
+"ultimo_preco": 67.86,
+"ultimo_pregao": "2024-06-28",
+"volume": 4714
+},
+"BGOV39": {
+"isin": "BRBGOVBDR001",
+"negocios": 166,
+"nome": "BKR US TREAS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 44.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 913021
+},
+"BGRT39": {
+"isin": "BRBGRTBDR008",
+"negocios": 58,
+"nome": "GLOBAL REIT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 42.86,
+"ultimo_pregao": "2024-06-28",
+"volume": 276732
+},
+"BGWH39": {
+"isin": "BRBGWHBDR003",
+"negocios": 41,
+"nome": "COREDIVGROWT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 64.26,
+"ultimo_pregao": "2024-06-28",
+"volume": 167365
+},
+"BHDV39": {
+"isin": "BRBHDVBDR002",
+"negocios": 5,
+"nome": "BKR CORE HDV",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 57.06,
+"ultimo_pregao": "2024-06-03",
+"volume": 34341
+},
+"BHEF39": {
+"isin": "BRBHEFBDR003",
+"negocios": 5,
+"nome": "CURHEDGEMSCI",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 48.0,
+"ultimo_pregao": "2024-06-19",
+"volume": 3117535
+},
+"BHER39": {
+"isin": "BRBHERBDR008",
+"negocios": 69,
+"nome": "GX GAMES SPT",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 29.41,
+"ultimo_pregao": "2024-06-26",
+"volume": 1469893
+},
+"BHEW39": {
+"isin": "BRBHEWBDR008",
+"negocios": 12,
+"nome": "BKR CH JAPAN",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRE",
+"ultimo_preco": 56.76,
+"ultimo_pregao": "2024-06-17",
+"volume": 92066
+},
+"BHYC39": {
+"isin": "BRBHYCBDR008",
+"negocios": 2,
+"nome": "BKR 0 5 YRHY",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRE",
+"ultimo_preco": 57.24,
+"ultimo_pregao": "2024-06-12",
+"volume": 3550
+},
+"BHYG39": {
+"isin": "BRBHYGBDR009",
+"negocios": 156,
+"nome": "BKR IBOXX HY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 53.81,
+"ultimo_pregao": "2024-06-28",
+"volume": 408517
+},
+"BHYS39": {
+"isin": "BRBHYSBDR004",
+"negocios": 5,
+"nome": "PCOM 0T5 HY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 50.02,
+"ultimo_pregao": "2024-06-20",
+"volume": 1038
+},
+"BIAU39": {
+"isin": "BRBIAUBDR008",
+"negocios": 785,
+"nome": "GOLD TRUST",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 61.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 30594802
+},
+"BIBB39": {
+"isin": "BRBIBBBDR006",
+"negocios": 95,
+"nome": "ICE BIOTECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 51.17,
+"ultimo_pregao": "2024-06-28",
+"volume": 2252399
+},
+"BICL39": {
+"isin": "BRBICLBDR003",
+"negocios": 3,
+"nome": "BKR GL CLEAN",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 38.92,
+"ultimo_pregao": "2024-06-19",
+"volume": 2729
+},
+"BIDR39": {
+"isin": "BRBIDRBDR008",
+"negocios": 3,
+"nome": "BKR SELFDRIV",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRE",
+"ultimo_preco": 52.1,
+"ultimo_pregao": "2024-06-18",
+"volume": 2612
+},
+"BIDU34": {
+"isin": "BRBIDUBDR002",
+"negocios": 585,
+"nome": "BAIDU INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 34.67,
+"ultimo_pregao": "2024-06-28",
+"volume": 2843517
+},
+"BIDV39": {
+"isin": "BRBIDVBDR000",
+"negocios": 8,
+"nome": "BKR INTL SLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 51.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 44817
+},
+"BIEF39": {
+"isin": "BRBIEFBDR001",
+"negocios": 82,
+"nome": "COREMSCIEAFE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 50.61,
+"ultimo_pregao": "2024-06-28",
+"volume": 631421
+},
+"BIEI39": {
+"isin": "BRBIEIBDR005",
+"negocios": 5,
+"nome": "BKR 3 7 YRTR",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRE",
+"ultimo_preco": 52.5,
+"ultimo_pregao": "2024-06-25",
+"volume": 527215
+},
+"BIEM39": {
+"isin": "BRBIEMBDR007",
+"negocios": 104,
+"nome": "COREMSCI EMK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 49.74,
+"ultimo_pregao": "2024-06-28",
+"volume": 1284574
+},
+"BIEO39": {
+"isin": "BRBIEOBDR003",
+"negocios": 14,
+"nome": "BKR OIL GAS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 54.3,
+"ultimo_pregao": "2024-06-26",
+"volume": 85743
+},
+"BIEU39": {
+"isin": "BRBIEUBDR000",
+"negocios": 680,
+"nome": "COREMSCI EUR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 52.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 28903514
+},
+"BIEV39": {
+"isin": "BRBIEVBDR008",
+"negocios": 14,
+"nome": "EUROPE ETF",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRE",
+"ultimo_preco": 60.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 22198
+},
+"BIFR39": {
+"isin": "BRBIFRBDR003",
+"negocios": 5,
+"nome": "BKR US INFRA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 76.24,
+"ultimo_pregao": "2024-06-03",
+"volume": 15280
+},
+"BIGF39": {
+"isin": "BRBIGFBDR006",
+"negocios": 171,
+"nome": "GLOBAL INFRA",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 66.92,
+"ultimo_pregao": "2024-06-28",
+"volume": 289803
+},
+"BIGS39": {
+"isin": "BRBIGSBDR009",
+"negocios": 5,
+"nome": "BKR 1 5YGRCO",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRE",
+"ultimo_preco": 54.8,
+"ultimo_pregao": "2024-06-11",
+"volume": 4474
+},
+"BIHA39": {
+"isin": "BRBIHABDR005",
+"negocios": 3,
+"nome": "BKR CYBTECH",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRE",
+"ultimo_preco": 79.89,
+"ultimo_pregao": "2024-06-24",
+"volume": 636
+},
+"BIHF39": {
+"isin": "BRBIHFBDR004",
+"negocios": 1,
+"nome": "BKR HEALTHPR",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRE",
+"ultimo_preco": 9.85,
+"ultimo_pregao": "2024-06-06",
+"volume": 10
+},
+"BIHI39": {
+"isin": "BRBIHIBDR008",
+"negocios": 11,
+"nome": "USMEDICDEVIC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 8.87,
+"ultimo_pregao": "2024-06-28",
+"volume": 18988
+},
+"BIIB34": {
+"isin": "BRBIIBBDR001",
+"negocios": 3,
+"nome": "BIOGEN",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 204.24,
+"ultimo_pregao": "2024-06-25",
+"volume": 3030
+},
+"BIJH39": {
+"isin": "BRBIJHBDR006",
+"negocios": 21,
+"nome": "CORE MIDCAP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 16.01,
+"ultimo_pregao": "2024-06-26",
+"volume": 355794
+},
+"BIJR39": {
+"isin": "BRBIJRBDR005",
+"negocios": 197,
+"nome": "CORESMALLCAP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 74.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 2879281
+},
+"BIJS39": {
+"isin": "BRBIJSBDR003",
+"negocios": 8,
+"nome": "BKR SPSM600V",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 66.24,
+"ultimo_pregao": "2024-06-27",
+"volume": 73866
+},
+"BILB34": {
+"isin": "BRBILBBDR005",
+"negocios": 22,
+"nome": "BILBAOVIZ",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 54.48,
+"ultimo_pregao": "2024-06-27",
+"volume": 5513
+},
+"BILF39": {
+"isin": "BRBILFBDR006",
+"negocios": 25,
+"nome": "LATIN AMER40",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 46.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 294126
+},
+"BIPZ39": {
+"isin": "BRBIPZBDR005",
+"negocios": 1,
+"nome": "PMCO BROAD",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRE",
+"ultimo_preco": 47.25,
+"ultimo_pregao": "2024-06-13",
+"volume": 472
+},
+"BIRB39": {
+"isin": "BRBIRBBDR002",
+"negocios": 6524,
+"nome": "BKR ROBT AIM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 92.2,
+"ultimo_pregao": "2024-06-28",
+"volume": 28291802
+},
+"BITO39": {
+"isin": "BRBITOBDR001",
+"negocios": 1666,
+"nome": "CORE SP TOTA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 66.46,
+"ultimo_pregao": "2024-06-28",
+"volume": 2457398
+},
+"BIVB39": {
+"isin": "BRBIVBBDR004",
+"negocios": 3421,
+"nome": "CORE SP 500",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 76.74,
+"ultimo_pregao": "2024-06-28",
+"volume": 67535737
+},
+"BIVE39": {
+"isin": "BRBIVEBDR008",
+"negocios": 3578,
+"nome": "SP500 VALUE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 69.77,
+"ultimo_pregao": "2024-06-28",
+"volume": 24265041
+},
+"BIVW39": {
+"isin": "BRBIVWBDR000",
+"negocios": 1028,
+"nome": "SP500GROWTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 64.92,
+"ultimo_pregao": "2024-06-28",
+"volume": 25153682
+},
+"BIWF39": {
+"isin": "BRBIWFBDR003",
+"negocios": 175,
+"nome": "RUSSEL1000GR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 80.95,
+"ultimo_pregao": "2024-06-27",
+"volume": 201189
+},
+"BIWM39": {
+"isin": "BRBIWMBDR009",
+"negocios": 298,
+"nome": "RUSSELL 2000",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 56.28,
+"ultimo_pregao": "2024-06-28",
+"volume": 20835206
+},
+"BIXC39": {
+"isin": "BRBIXCBDR008",
+"negocios": 2220,
+"nome": "BKR GLB ENER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 58.02,
+"ultimo_pregao": "2024-06-28",
+"volume": 21031890
+},
+"BIXG39": {
+"isin": "BRBIXGBDR009",
+"negocios": 1,
+"nome": "BKR GL FIN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 56.92,
+"ultimo_pregao": "2024-06-03",
+"volume": 114
+},
+"BIXJ39": {
+"isin": "BRBIXJBDR003",
+"negocios": 33,
+"nome": "GLOBALHEALTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 64.09,
+"ultimo_pregao": "2024-06-26",
+"volume": 1971459
+},
+"BIXN39": {
+"isin": "BRBIXNBDR005",
+"negocios": 5340,
+"nome": "GLOBAL TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 15.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 18184799
+},
+"BIXU39": {
+"isin": "BRBIXUBDR000",
+"negocios": 3,
+"nome": "BKR TI STOCK",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRE",
+"ultimo_preco": 61.95,
+"ultimo_pregao": "2024-06-27",
+"volume": 18535
+},
+"BIYC39": {
+"isin": "BRBIYCBDR006",
+"negocios": 4,
+"nome": "BKR CODISCRT",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRE",
+"ultimo_preco": 87.65,
+"ultimo_pregao": "2024-06-24",
+"volume": 2196
+},
+"BIYE39": {
+"isin": "BRBIYEBDR002",
+"negocios": 1237,
+"nome": "BKR US ENER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 89.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 6641116
+},
+"BIYF39": {
+"isin": "BRBIYFBDR009",
+"negocios": 116,
+"nome": "US FINANCIAL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 35.07,
+"ultimo_pregao": "2024-06-28",
+"volume": 3894227
+},
+"BIYG39": {
+"isin": "BRBIYGBDR007",
+"negocios": 11,
+"nome": "USFINANCSERV",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 17.3,
+"ultimo_pregao": "2024-06-17",
+"volume": 8914
+},
+"BIYJ39": {
+"isin": "BRBIYJBDR001",
+"negocios": 5,
+"nome": "BKR US INDLS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 65.23,
+"ultimo_pregao": "2024-06-12",
+"volume": 153378
+},
+"BIYK39": {
+"isin": "BRBIYKBDR009",
+"negocios": 5,
+"nome": "BKR COSTAPLE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 19.39,
+"ultimo_pregao": "2024-06-03",
+"volume": 7771
+},
+"BIYM39": {
+"isin": "BRBIYMBDR005",
+"negocios": 1,
+"nome": "BKR BASICMAT",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 62.9,
+"ultimo_pregao": "2024-06-05",
+"volume": 6290
+},
+"BIYT39": {
+"isin": "BRBIYTBDR000",
+"negocios": 229,
+"nome": "BKR 7 10 YRT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 51.9,
+"ultimo_pregao": "2024-06-27",
+"volume": 3445236
+},
+"BIYW39": {
+"isin": "BRBIYWBDR004",
+"negocios": 294,
+"nome": "US TECHNOLOG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 24.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 16081361
+},
+"BJQU39": {
+"isin": "BRBJQUBDR002",
+"negocios": 8,
+"nome": "JP QLT FACT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 73.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 100935
+},
+"BKNG34": {
+"isin": "BRBKNGBDR006",
+"negocios": 1113,
+"nome": "BOOKING",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 126.83,
+"ultimo_pregao": "2024-06-28",
+"volume": 8872502
+},
+"BKSA39": {
+"isin": "BRBKSABDR008",
+"negocios": 20,
+"nome": "BKR SAUDARAB",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 55.76,
+"ultimo_pregao": "2024-06-20",
+"volume": 331830
+},
+"BKYY39": {
+"isin": "BRBKYYBDR006",
+"negocios": 2,
+"nome": "FT CLOUD CPT",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRE",
+"ultimo_preco": 49.38,
+"ultimo_pregao": "2024-06-14",
+"volume": 98
+},
+"BLAK34": {
+"isin": "BRBLAKBDR003",
+"negocios": 11374,
+"nome": "BLACKROCK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 66.76,
+"ultimo_pregao": "2024-06-28",
+"volume": 3522222
+},
+"BLBT39": {
+"isin": "BRBLBTBDR002",
+"negocios": 73,
+"nome": "GX LITHIUM B",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 27.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 47764
+},
+"BLPA39": {
+"isin": "BRBLPABDR002",
+"negocios": 8,
+"nome": "GX MLP ETF",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRE",
+"ultimo_preco": 67.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 9250
+},
+"BLPX39": {
+"isin": "BRBLPXBDR004",
+"negocios": 37,
+"nome": "GX MLP EN IN",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRE",
+"ultimo_preco": 68.3,
+"ultimo_pregao": "2024-06-24",
+"volume": 1301160
+},
+"BLQD39": {
+"isin": "BRBLQDBDR004",
+"negocios": 456,
+"nome": "BKR IBOX IGC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 59.98,
+"ultimo_pregao": "2024-06-28",
+"volume": 1224754
+},
+"BLTP39": {
+"isin": "BRBLTPBDR002",
+"negocios": 5,
+"nome": "PMCO 15 YRTP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 37.73,
+"ultimo_pregao": "2024-06-26",
+"volume": 7403
+},
+"BMBB39": {
+"isin": "BRBMBBBDR008",
+"negocios": 1,
+"nome": "BKR MBS",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRE",
+"ultimo_preco": 50.27,
+"ultimo_pregao": "2024-06-25",
+"volume": 254014
+},
+"BMOM39": {
+"isin": "BRBMOMBDR008",
+"negocios": 7,
+"nome": "JP US MO FAC",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRE",
+"ultimo_preco": 76.84,
+"ultimo_pregao": "2024-06-24",
+"volume": 268414
+},
+"BMRE39": {
+"isin": "BRBMREBDR008",
+"negocios": 5,
+"nome": "BKR MORTGAGE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 61.0,
+"ultimo_pregao": "2024-06-26",
+"volume": 13213
+},
+"BMTU39": {
+"isin": "BRBMTUBDR000",
+"negocios": 6336,
+"nome": "MSCIUSAMOM F",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 54.73,
+"ultimo_pregao": "2024-06-28",
+"volume": 33035984
+},
+"BMYB34": {
+"isin": "BRBMYBBDR000",
+"negocios": 429,
+"nome": "BRISTOLMYERS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 232.99,
+"ultimo_pregao": "2024-06-28",
+"volume": 6830538
+},
+"BNDA39": {
+"isin": "BRBNDABDR004",
+"negocios": 972,
+"nome": "MSCI INDIA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 77.77,
+"ultimo_pregao": "2024-06-28",
+"volume": 4288865
+},
+"BOAC34": {
+"isin": "BRBOACBDR004",
+"negocios": 2770,
+"nome": "BANK AMERICA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 55.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 5324630
+},
+"BOEF39": {
+"isin": "BRBOEFBDR009",
+"negocios": 22,
+"nome": "BKR SP100",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 73.15,
+"ultimo_pregao": "2024-06-27",
+"volume": 20259874
+},
+"BOEI34": {
+"isin": "BRBOEIBDR003",
+"negocios": 110,
+"nome": "BOEING",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1012.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 3664204
+},
+"BONY34": {
+"isin": "BRBONYBDR001",
+"negocios": 40,
+"nome": "BNY MELLON",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 327.59,
+"ultimo_pregao": "2024-06-27",
+"volume": 489774
+},
+"BOTZ39": {
+"isin": "BRBOTZBDR005",
+"negocios": 82,
+"nome": "GX ROBOTC AI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 42.84,
+"ultimo_pregao": "2024-06-28",
+"volume": 350221
+},
+"BOXP34": {
+"isin": "BRBOXPBDR008",
+"negocios": 45,
+"nome": "BOSTON PROP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 33.93,
+"ultimo_pregao": "2024-06-28",
+"volume": 34985
+},
+"BPEM39": {
+"isin": "BRBPEMBDR002",
+"negocios": 7,
+"nome": "JP DV US EME",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRE",
+"ultimo_preco": 60.32,
+"ultimo_pregao": "2024-06-28",
+"volume": 956
+},
+"BPIC39": {
+"isin": "BRBPICBDR004",
+"negocios": 37,
+"nome": "BKR GBMM PRD",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 55.32,
+"ultimo_pregao": "2024-06-24",
+"volume": 29168
+},
+"BPVE39": {
+"isin": "BRBPVEBDR003",
+"negocios": 5,
+"nome": "GX INFRA DEV",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 66.01,
+"ultimo_pregao": "2024-06-03",
+"volume": 264440
+},
+"BQCL39": {
+"isin": "BRBQCLBDR006",
+"negocios": 19,
+"nome": "FT NSQ GREEN",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRE",
+"ultimo_preco": 23.47,
+"ultimo_pregao": "2024-06-25",
+"volume": 8295
+},
+"BQTC39": {
+"isin": "BRBQTCBDR009",
+"negocios": 1,
+"nome": "FT NASD100TC",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRE",
+"ultimo_preco": 70.4,
+"ultimo_pregao": "2024-06-24",
+"volume": 1408
+},
+"BQUA39": {
+"isin": "BRBQUABDR001",
+"negocios": 201,
+"nome": "MSCIUSQUAL F",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 63.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 12334370
+},
+"BQYL39": {
+"isin": "BRBQYLBDR000",
+"negocios": 47,
+"nome": "GX NASDAQ100",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 32.97,
+"ultimo_pregao": "2024-06-28",
+"volume": 130588
+},
+"BSCZ39": {
+"isin": "BRBSCZBDR002",
+"negocios": 3,
+"nome": "BKR MS EAFE",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRE",
+"ultimo_preco": 42.6,
+"ultimo_pregao": "2024-06-12",
+"volume": 1840
+},
+"BSDV39": {
+"isin": "BRBSDVBDR009",
+"negocios": 9,
+"nome": "GX SUPERDIVD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 61.14,
+"ultimo_pregao": "2024-06-28",
+"volume": 51584
+},
+"BSHV39": {
+"isin": "BRBSHVBDR000",
+"negocios": 230,
+"nome": "BKR SHORT TR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 61.86,
+"ultimo_pregao": "2024-06-28",
+"volume": 4584915
+},
+"BSHY39": {
+"isin": "BRBSHYBDR004",
+"negocios": 34,
+"nome": "BKR 1 3 YRTR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 56.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 1193307
+},
+"BSIL39": {
+"isin": "BRBSILBDR009",
+"negocios": 11469,
+"nome": "GX SILVER MN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 34.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 1067511
+},
+"BSIZ39": {
+"isin": "BRBSIZBDR009",
+"negocios": 3,
+"nome": "MSCIUSASIZF",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 48.03,
+"ultimo_pregao": "2024-06-04",
+"volume": 29557
+},
+"BSLV39": {
+"isin": "BRBSLVBDR002",
+"negocios": 1538,
+"nome": "SILVER TRUST",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 49.59,
+"ultimo_pregao": "2024-06-28",
+"volume": 6519854
+},
+"BSOC39": {
+"isin": "BRBSOCBDR006",
+"negocios": 2,
+"nome": "GX SOCIAL MD",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRE",
+"ultimo_preco": 28.69,
+"ultimo_pregao": "2024-06-18",
+"volume": 58
+},
+"BSOX39": {
+"isin": "BRBSOXBDR002",
+"negocios": 593,
+"nome": "BKR SEMICOND",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 34.34,
+"ultimo_pregao": "2024-06-28",
+"volume": 1895069
+},
+"BSRE39": {
+"isin": "BRBSREBDR005",
+"negocios": 3,
+"nome": "GX SUDIVREIT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 107.17,
+"ultimo_pregao": "2024-06-04",
+"volume": 3703
+},
+"BSTI39": {
+"isin": "BRBSTIBDR002",
+"negocios": 7,
+"nome": "BKR STIP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 53.65,
+"ultimo_pregao": "2024-06-24",
+"volume": 9014
+},
+"BTFL39": {
+"isin": "BRBTFLBDR003",
+"negocios": 5,
+"nome": "BKR FLOT RTE",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRE",
+"ultimo_preco": 55.62,
+"ultimo_pregao": "2024-06-26",
+"volume": 12859
+},
+"BTIP39": {
+"isin": "BRBTIPBDR008",
+"negocios": 95,
+"nome": "BKR TIP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 57.6,
+"ultimo_pregao": "2024-06-24",
+"volume": 1117164
+},
+"BTLT39": {
+"isin": "BRBTLTBDR004",
+"negocios": 50135,
+"nome": "BKR 20YR TRS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 34.95,
+"ultimo_pregao": "2024-06-28",
+"volume": 23188661
+},
+"BURA39": {
+"isin": "BRBURABDR009",
+"negocios": 2934,
+"nome": "GX URANIUM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 53.75,
+"ultimo_pregao": "2024-06-28",
+"volume": 2354259
+},
+"BURT39": {
+"isin": "BRBURTBDR009",
+"negocios": 36,
+"nome": "BKR MS WLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 54.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 19824744
+},
+"BUSM39": {
+"isin": "BRBUSMBDR002",
+"negocios": 14,
+"nome": "MSCI US MVOL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 57.28,
+"ultimo_pregao": "2024-06-21",
+"volume": 823018
+},
+"BUSR39": {
+"isin": "BRBUSRBDR001",
+"negocios": 56,
+"nome": "CORE US REIT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 49.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 135937
+},
+"BUTL39": {
+"isin": "BRBUTLBDR002",
+"negocios": 4,
+"nome": "BKR US UTILT",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRE",
+"ultimo_preco": 60.8,
+"ultimo_pregao": "2024-06-26",
+"volume": 11396
+},
+"BVLU39": {
+"isin": "BRBVLUBDR008",
+"negocios": 94,
+"nome": "MSCIUSVALUEF",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 57.66,
+"ultimo_pregao": "2024-06-28",
+"volume": 161414
+},
+"BXTC39": {
+"isin": "BRBXTCBDR005",
+"negocios": 9,
+"nome": "EXPON TECHNL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 53.09,
+"ultimo_pregao": "2024-06-25",
+"volume": 25178
+},
+"BZRO39": {
+"isin": "BRBZROBDR009",
+"negocios": 44,
+"nome": "PCOM 25 YRZC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 35.0,
+"ultimo_pregao": "2024-06-20",
+"volume": 6828
+},
+"C1AB34": {
+"isin": "BRC1ABBDR009",
+"negocios": 12,
+"nome": "CABLE ONE IN",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 9.84,
+"ultimo_pregao": "2024-06-28",
+"volume": 13890
+},
+"C1AG34": {
+"isin": "BRC1AGBDR008",
+"negocios": 3,
+"nome": "CONAGRA BRAN",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 159.25,
+"ultimo_pregao": "2024-06-25",
+"volume": 6771
+},
+"C1AH34": {
+"isin": "BRC1AHBDR006",
+"negocios": 3,
+"nome": "CARDINAL HEA",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 568.86,
+"ultimo_pregao": "2024-06-21",
+"volume": 5260
+},
+"C1BL34": {
+"isin": "BRC1BLBDR006",
+"negocios": 74,
+"nome": "CHUBB LTD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 356.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 1435288
+},
+"C1BO34": {
+"isin": "BRC1BOBDR000",
+"negocios": 5,
+"nome": "CBOE GLOBAL",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 464.36,
+"ultimo_pregao": "2024-06-25",
+"volume": 69929
+},
+"C1BS34": {
+"isin": "BRC1BSBDR001",
+"negocios": 148,
+"nome": "PARAMOUNT GL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 57.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 557861
+},
+"C1CI34": {
+"isin": "BRC1CIBDR000",
+"negocios": 13,
+"nome": "CROWN CASTLE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 129.74,
+"ultimo_pregao": "2024-06-18",
+"volume": 13447
+},
+"C1CL34": {
+"isin": "BRC1CLBDR004",
+"negocios": 168,
+"nome": "CARNIVAL COR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 104.27,
+"ultimo_pregao": "2024-06-28",
+"volume": 1189144
+},
+"C1CO34": {
+"isin": "BRC1COBDR008",
+"negocios": 7,
+"nome": "CENCORA INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 625.0,
+"ultimo_pregao": "2024-06-27",
+"volume": 22831
+},
+"C1DN34": {
+"isin": "BRC1DNBDR008",
+"negocios": 49,
+"nome": "CADENCE DESI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 866.99,
+"ultimo_pregao": "2024-06-28",
+"volume": 3403255
+},
+"C1DW34": {
+"isin": "BRC1DWBDR009",
+"negocios": 7,
+"nome": "CDW CORP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 61.62,
+"ultimo_pregao": "2024-06-27",
+"volume": 16574
+},
+"C1FG34": {
+"isin": "BRC1FGBDR007",
+"negocios": 1,
+"nome": "CITIZENS FIN",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRN",
+"ultimo_preco": 198.57,
+"ultimo_pregao": "2024-06-28",
+"volume": 397
+},
+"C1GP34": {
+"isin": "BRC1GPBDR006",
+"negocios": 20,
+"nome": "COSTAR GROUP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 4.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 12279
+},
+"C1HK34": {
+"isin": "BRC1HKBDR005",
+"negocios": 5,
+"nome": "CHECK POINT",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 451.35,
+"ultimo_pregao": "2024-06-28",
+"volume": 4210
+},
+"C1HR34": {
+"isin": "BRC1HRBDR000",
+"negocios": 13,
+"nome": "CH ROBINSON",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 24.46,
+"ultimo_pregao": "2024-06-28",
+"volume": 110176
+},
+"C1IC34": {
+"isin": "BRC1ICBDR000",
+"negocios": 10,
+"nome": "CIGNA GROUP",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 461.54,
+"ultimo_pregao": "2024-06-27",
+"volume": 24869
+},
+"C1MG34": {
+"isin": "BRC1MGBDR003",
+"negocios": 1704,
+"nome": "CHIPOTLE MEX",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 17.48,
+"ultimo_pregao": "2024-06-28",
+"volume": 1750966
+},
+"C1MI34": {
+"isin": "BRC1MIBDR009",
+"negocios": 3,
+"nome": "CUMMINS INC",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 371.0,
+"ultimo_pregao": "2024-06-19",
+"volume": 1095
+},
+"C1MS34": {
+"isin": "BRC1MSBDR008",
+"negocios": 3,
+"nome": "CMS ENERGY C",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 159.52,
+"ultimo_pregao": "2024-06-14",
+"volume": 8120
+},
+"C1NC34": {
+"isin": "BRC1NCBDR000",
+"negocios": 14,
+"nome": "CENTENE CORP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 368.52,
+"ultimo_pregao": "2024-06-28",
+"volume": 14770
+},
+"C1NS34": {
+"isin": "BRC1NSBDR006",
+"negocios": 21,
+"nome": "CELANESE COR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 375.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 60543
+},
+"C1OO34": {
+"isin": "BRC1OOBDR003",
+"negocios": 1,
+"nome": "COOPER COMPA",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRN",
+"ultimo_preco": 48.95,
+"ultimo_pregao": "2024-06-28",
+"volume": 979
+},
+"C1PR34": {
+"isin": "BRC1PRBDR003",
+"negocios": 9,
+"nome": "COPART INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 152.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 63072
+},
+"C1RR34": {
+"isin": "BRC1RRBDR009",
+"negocios": 10,
+"nome": "CARRIER GLOB",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 88.02,
+"ultimo_pregao": "2024-06-28",
+"volume": 2003
+},
+"C1TA34": {
+"isin": "BRC1TABDR001",
+"negocios": 6,
+"nome": "CINTAS CORP",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 771.56,
+"ultimo_pregao": "2024-06-25",
+"volume": 22018
+},
+"C1TV34": {
+"isin": "BRC1TVBDR007",
+"negocios": 161,
+"nome": "CORTEVA INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 74.72,
+"ultimo_pregao": "2024-06-28",
+"volume": 1032402
+},
+"C2AC34": {
+"isin": "BRC2ACBDR005",
+"negocios": 55,
+"nome": "CACI INTERNL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 2.98,
+"ultimo_pregao": "2024-06-28",
+"volume": 19490
+},
+"C2CA34": {
+"isin": "BRC2CABDR005",
+"negocios": 4,
+"nome": "FEMSA SAB CV",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 90.36,
+"ultimo_pregao": "2024-06-25",
+"volume": 8200
+},
+"C2EM34": {
+"isin": "BRC2EMBDR006",
+"negocios": 30,
+"nome": "CEMEX SAB",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 33.82,
+"ultimo_pregao": "2024-06-21",
+"volume": 62804
+},
+"C2GN34": {
+"isin": "BRC2GNBDR009",
+"negocios": 2,
+"nome": "COGNEX CORP",
+"primeiro_pregao": "2024-06-27",
+"tipo": "DRN",
+"ultimo_preco": 31.92,
+"ultimo_pregao": "2024-06-27",
+"volume": 319
+},
+"C2HD34": {
+"isin": "BRC2HDBDR008",
+"negocios": 3,
+"nome": "CHURCHILL DW",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 38.1,
+"ultimo_pregao": "2024-06-24",
+"volume": 1173
+},
+"C2HP34": {
+"isin": "BRC2HPBDR002",
+"negocios": 43,
+"nome": "CHARGEPOINTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 2.15,
+"ultimo_pregao": "2024-06-28",
+"volume": 9985
+},
+"C2OI34": {
+"isin": "BRC2OIBDR003",
+"negocios": 21840,
+"nome": "COINBASEGLOB",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 50.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 71713571
+},
+"C2OL34": {
+"isin": "BRC2OLBDR007",
+"negocios": 223,
+"nome": "BANCOLOMBIA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 45.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 534675
+},
+"C2OU34": {
+"isin": "BRC2OUBDR008",
+"negocios": 14,
+"nome": "COURSERA INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 19.83,
+"ultimo_pregao": "2024-06-28",
+"volume": 2619
+},
+"C2PR34": {
+"isin": "BRC2PRBDR001",
+"negocios": 17,
+"nome": "COUSINS PROP",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 31.77,
+"ultimo_pregao": "2024-06-28",
+"volume": 18556
+},
+"C2PT34": {
+"isin": "BRC2PTBDR007",
+"negocios": 4,
+"nome": "CAMDEN PROP",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRN",
+"ultimo_preco": 40.01,
+"ultimo_pregao": "2024-06-25",
+"volume": 11848
+},
+"C2RS34": {
+"isin": "BRC2RSBDR005",
+"negocios": 12,
+"nome": "CRISPR THERA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 38.2,
+"ultimo_pregao": "2024-06-26",
+"volume": 6968
+},
+"C2RW34": {
+"isin": "BRC2RWBDR007",
+"negocios": 1265,
+"nome": "CROWDSTRIKE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 97.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 7063526
+},
+"C2ZR34": {
+"isin": "BRC2ZRBDR000",
+"negocios": 4,
+"nome": "CAESARS ENTT",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 20.69,
+"ultimo_pregao": "2024-06-25",
+"volume": 1108
+},
+"CAPH34": {
+"isin": "BRCAPHBDR008",
+"negocios": 3,
+"nome": "CAPRI HOLDI",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 170.34,
+"ultimo_pregao": "2024-06-24",
+"volume": 527
+},
+"CATP34": {
+"isin": "BRCATPBDR003",
+"negocios": 1413,
+"nome": "CATERPILLAR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 116.52,
+"ultimo_pregao": "2024-06-28",
+"volume": 5141057
+},
+"CHCM34": {
+"isin": "BRCHCMBDR001",
+"negocios": 347,
+"nome": "CHARTER COMM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 28.05,
+"ultimo_pregao": "2024-06-28",
+"volume": 1473754
+},
+"CHME34": {
+"isin": "BRCHMEBDR007",
+"negocios": 21,
+"nome": "CME GROUP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 270.27,
+"ultimo_pregao": "2024-06-27",
+"volume": 192814
+},
+"CHVX34": {
+"isin": "BRCHVXBDR008",
+"negocios": 2053,
+"nome": "CHEVRON",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 87.64,
+"ultimo_pregao": "2024-06-28",
+"volume": 9776402
+},
+"CLOV34": {
+"isin": "BRCLOVBDR009",
+"negocios": 26,
+"nome": "CLOVERHEALTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 5.92,
+"ultimo_pregao": "2024-06-19",
+"volume": 2547
+},
+"CLXC34": {
+"isin": "BRCLXCBDR000",
+"negocios": 1,
+"nome": "CLOROX CO",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 176.22,
+"ultimo_pregao": "2024-06-13",
+"volume": 176
+},
+"CMCS34": {
+"isin": "BRCMCSBDR008",
+"negocios": 410,
+"nome": "COMCAST",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 43.62,
+"ultimo_pregao": "2024-06-28",
+"volume": 4136428
+},
+"CNIC34": {
+"isin": "BRCNICBDR007",
+"negocios": 17,
+"nome": "CANAD NATION",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 27.54,
+"ultimo_pregao": "2024-06-28",
+"volume": 2310
+},
+"COCA34": {
+"isin": "BRCOCABDR002",
+"negocios": 12290,
+"nome": "COCA COLA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 59.32,
+"ultimo_pregao": "2024-06-28",
+"volume": 17671909
+},
+"COLG34": {
+"isin": "BRCOLGBDR000",
+"negocios": 537,
+"nome": "COLGATE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 77.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 1977247
+},
+"COPH34": {
+"isin": "BRCOPHBDR009",
+"negocios": 921,
+"nome": "COPHILLIPS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 52.91,
+"ultimo_pregao": "2024-06-28",
+"volume": 13177285
+},
+"COTY34": {
+"isin": "BRCOTYBDR006",
+"negocios": 4,
+"nome": "COTY INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 27.27,
+"ultimo_pregao": "2024-06-26",
+"volume": 4935
+},
+"COWC34": {
+"isin": "BRCOWCBDR006",
+"negocios": 4194,
+"nome": "COSTCO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 118.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 14340357
+},
+"CPRL34": {
+"isin": "BRCPRLBDR004",
+"negocios": 259,
+"nome": "CANAD KANSAS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 110.29,
+"ultimo_pregao": "2024-06-28",
+"volume": 476630
+},
+"CRIN34": {
+"isin": "BRCRINBDR005",
+"negocios": 8,
+"nome": "CARTERS INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 174.4,
+"ultimo_pregao": "2024-06-26",
+"volume": 124788
+},
+"CRIP34": {
+"isin": "BRCRIPBDR000",
+"negocios": 9,
+"nome": "CTRIPCOM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 261.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 16396
+},
+"CSCO34": {
+"isin": "BRCSCOBDR004",
+"negocios": 573,
+"nome": "CISCO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 53.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 7493405
+},
+"CSXC34": {
+"isin": "BRCSXCBDR005",
+"negocios": 109,
+"nome": "CSX CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 92.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 335083
+},
+"CTGP34": {
+"isin": "BRCTGPBDR000",
+"negocios": 14374,
+"nome": "CITIGROUP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 58.93,
+"ultimo_pregao": "2024-06-28",
+"volume": 3611035
+},
+"CTSH34": {
+"isin": "BRCTSHBDR002",
+"negocios": 24,
+"nome": "COGNIZANT",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 377.34,
+"ultimo_pregao": "2024-06-27",
+"volume": 17766
+},
+"CVSH34": {
+"isin": "BRCVSHBDR008",
+"negocios": 52,
+"nome": "CVS HEALTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 32.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 249505
+},
+"D1DG34": {
+"isin": "BRD1DGBDR001",
+"negocios": 60,
+"nome": "DATADOG INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 72.03,
+"ultimo_pregao": "2024-06-28",
+"volume": 276728
+},
+"D1EL34": {
+"isin": "BRD1ELBDR009",
+"negocios": 4955,
+"nome": "DELL TECHNOL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 768.46,
+"ultimo_pregao": "2024-06-28",
+"volume": 45791006
+},
+"D1EX34": {
+"isin": "BRD1EXBDR004",
+"negocios": 23,
+"nome": "DEXCOM INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 12.07,
+"ultimo_pregao": "2024-06-25",
+"volume": 8959
+},
+"D1HI34": {
+"isin": "BRD1HIBDR008",
+"negocios": 3,
+"nome": "DR HORTON IN",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 786.0,
+"ultimo_pregao": "2024-06-12",
+"volume": 84112
+},
+"D1LR34": {
+"isin": "BRD1LRBDR001",
+"negocios": 17,
+"nome": "DIGITAL REAL",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 212.52,
+"ultimo_pregao": "2024-06-28",
+"volume": 47084
+},
+"D1OC34": {
+"isin": "BRD1OCBDR007",
+"negocios": 107,
+"nome": "DOCUSIGN INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 14.84,
+"ultimo_pregao": "2024-06-28",
+"volume": 466729
+},
+"D1OM34": {
+"isin": "BRD1OMBDR006",
+"negocios": 17,
+"nome": "DOMINION ENE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 136.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 76318
+},
+"D1OW34": {
+"isin": "BRD1OWBDR005",
+"negocios": 11,
+"nome": "DOW INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 72.8,
+"ultimo_pregao": "2024-06-26",
+"volume": 15945
+},
+"D1TE34": {
+"isin": "BRD1TEBDR002",
+"negocios": 7,
+"nome": "DTE ENERGY C",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 153.55,
+"ultimo_pregao": "2024-06-12",
+"volume": 2096
+},
+"D1VN34": {
+"isin": "BRD1VNBDR009",
+"negocios": 22,
+"nome": "DEVON ENERGY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 258.43,
+"ultimo_pregao": "2024-06-27",
+"volume": 31575
+},
+"D1XC34": {
+"isin": "BRD1XCBDR008",
+"negocios": 6,
+"nome": "DXC TECHNOLO",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRN",
+"ultimo_preco": 103.33,
+"ultimo_pregao": "2024-06-27",
+"volume": 3476
+},
+"D2AS34": {
+"isin": "BRD2ASBDR000",
+"negocios": 181,
+"nome": "DOORDASH INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 41.0,
+"ultimo_pregao": "2024-06-21",
+"volume": 1029737
+},
+"D2KN34": {
+"isin": "BRD2KNBDR000",
+"negocios": 1949,
+"nome": "DRAFTKINGS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 35.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 403822
+},
+"D2KS34": {
+"isin": "BRD2KSBDR009",
+"negocios": 26,
+"nome": "DICKS SPORT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 120.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 500992
+},
+"D2OX34": {
+"isin": "BRD2OXBDR001",
+"negocios": 2,
+"nome": "AMDOCS LTD",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 52.71,
+"ultimo_pregao": "2024-06-20",
+"volume": 104
+},
+"D2PZ34": {
+"isin": "BRD2PZBDR003",
+"negocios": 28,
+"nome": "DOMINOSPIZZA",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 56.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 436553
+},
+"D2TC34": {
+"isin": "BRD2TCBDR004",
+"negocios": 1,
+"nome": "DYNATRACE IN",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRN",
+"ultimo_preco": 29.84,
+"ultimo_pregao": "2024-06-28",
+"volume": 119
+},
+"DBAG34": {
+"isin": "BRDBAGBDR008",
+"negocios": 35,
+"nome": "DEUTSCHE AK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 88.65,
+"ultimo_pregao": "2024-06-28",
+"volume": 52905
+},
+"DDNB34": {
+"isin": "BRDDNBBDR008",
+"negocios": 1,
+"nome": "DUPONT N INC",
+"primeiro_pregao": "2024-06-27",
+"tipo": "DRN",
+"ultimo_preco": 440.0,
+"ultimo_pregao": "2024-06-27",
+"volume": 2200
+},
+"DEAI34": {
+"isin": "BRDEAIBDR008",
+"negocios": 44,
+"nome": "DELTA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 263.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 558226
+},
+"DEEC34": {
+"isin": "BRDEECBDR003",
+"negocios": 390,
+"nome": "DEERE CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 69.68,
+"ultimo_pregao": "2024-06-28",
+"volume": 889118
+},
+"DEOP34": {
+"isin": "BRDEOPBDR004",
+"negocios": 1346,
+"nome": "DIAGEO PL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 39.2,
+"ultimo_pregao": "2024-06-28",
+"volume": 1188355
+},
+"DGCO34": {
+"isin": "BRDGCOBDR007",
+"negocios": 562,
+"nome": "DOLLAR GENER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 30.75,
+"ultimo_pregao": "2024-06-28",
+"volume": 366897
+},
+"DHER34": {
+"isin": "BRDHERBDR004",
+"negocios": 532,
+"nome": "DANAHER CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 49.75,
+"ultimo_pregao": "2024-06-28",
+"volume": 10595736
+},
+"DISB34": {
+"isin": "BRDISBBDR006",
+"negocios": 10364,
+"nome": "WALT DISNEY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 36.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 38906919
+},
+"DLTR34": {
+"isin": "BRDLTRBDR004",
+"negocios": 4,
+"nome": "DOLLAR TREE",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 298.29,
+"ultimo_pregao": "2024-06-10",
+"volume": 1500
+},
+"DUKB34": {
+"isin": "BRDUKBBDR008",
+"negocios": 172,
+"nome": "DUKE ENERGY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 554.96,
+"ultimo_pregao": "2024-06-28",
+"volume": 553258
+},
+"DVAI34": {
+"isin": "BRDVAIBDR002",
+"negocios": 4,
+"nome": "DAVITA INC",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 760.0,
+"ultimo_pregao": "2024-06-18",
+"volume": 30515
+},
+"E1CL34": {
+"isin": "BRE1CLBDR002",
+"negocios": 49,
+"nome": "ECOLAB INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 333.63,
+"ultimo_pregao": "2024-06-28",
+"volume": 2262972
+},
+"E1CO34": {
+"isin": "BRE1COBDR006",
+"negocios": 1179,
+"nome": "ECOPETROL SA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 31.41,
+"ultimo_pregao": "2024-06-28",
+"volume": 4000936
+},
+"E1DU34": {
+"isin": "BRE1DUBDR001",
+"negocios": 126,
+"nome": "NEW ORIENTAL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 29.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 1301668
+},
+"E1LV34": {
+"isin": "BRE1LVBDR002",
+"negocios": 118,
+"nome": "ELEV HEALTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 602.98,
+"ultimo_pregao": "2024-06-28",
+"volume": 127270
+},
+"E1MR34": {
+"isin": "BRE1MRBDR008",
+"negocios": 936,
+"nome": "EMERSON ELEC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 617.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 2806602
+},
+"E1OG34": {
+"isin": "BRE1OGBDR007",
+"negocios": 814,
+"nome": "EOG RESOURCE",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 341.36,
+"ultimo_pregao": "2024-06-27",
+"volume": 501831
+},
+"E1QN34": {
+"isin": "BRE1QNBDR008",
+"negocios": 270,
+"nome": "EQUINOR ASA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 79.76,
+"ultimo_pregao": "2024-06-28",
+"volume": 495447
+},
+"E1QR34": {
+"isin": "BRE1QRBDR009",
+"negocios": 4,
+"nome": "EQUITY RESID",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 180.72,
+"ultimo_pregao": "2024-06-18",
+"volume": 10093
+},
+"E1RI34": {
+"isin": "BRE1RIBDR006",
+"negocios": 35,
+"nome": "ERICSSON LM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 16.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 10554
+},
+"E1SE34": {
+"isin": "BRE1SEBDR003",
+"negocios": 6,
+"nome": "EVERSOURCE E",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 156.95,
+"ultimo_pregao": "2024-06-21",
+"volume": 3815
+},
+"E1SS34": {
+"isin": "BRE1SSBDR003",
+"negocios": 16,
+"nome": "ESSEX PROPER",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 150.9,
+"ultimo_pregao": "2024-06-24",
+"volume": 33649
+},
+"E1TN34": {
+"isin": "BRE1TNBDR002",
+"negocios": 123,
+"nome": "EATON CORP P",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 125.28,
+"ultimo_pregao": "2024-06-28",
+"volume": 3586569
+},
+"E1TR34": {
+"isin": "BRE1TRBDR003",
+"negocios": 1,
+"nome": "ENTERGY CORP",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 288.84,
+"ultimo_pregao": "2024-06-14",
+"volume": 14442
+},
+"E1VE34": {
+"isin": "BRE1VEBDR007",
+"negocios": 47,
+"nome": "EVEREST GRP",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 515.0,
+"ultimo_pregao": "2024-06-26",
+"volume": 25183
+},
+"E1WL34": {
+"isin": "BRE1WLBDR000",
+"negocios": 24,
+"nome": "EDWARDS LIFE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 128.86,
+"ultimo_pregao": "2024-06-28",
+"volume": 23481
+},
+"E1XC34": {
+"isin": "BRE1XCBDR007",
+"negocios": 12,
+"nome": "EXELON CORP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 190.46,
+"ultimo_pregao": "2024-06-27",
+"volume": 6665
+},
+"E1XP34": {
+"isin": "BRE1XPBDR009",
+"negocios": 12,
+"nome": "EXPEDITORS I",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 339.0,
+"ultimo_pregao": "2024-06-20",
+"volume": 12923
+},
+"E1XR34": {
+"isin": "BRE1XRBDR005",
+"negocios": 10,
+"nome": "EXTRA SPACE",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 216.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 16302
+},
+"E2EF34": {
+"isin": "BRE2EFBDR008",
+"negocios": 25,
+"nome": "EURONETWORLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 3.87,
+"ultimo_pregao": "2024-06-25",
+"volume": 553
+},
+"E2LS34": {
+"isin": "BRE2LSBDR006",
+"negocios": 2,
+"nome": "EQUITY LIFES",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 36.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 70
+},
+"E2NP34": {
+"isin": "BRE2NPBDR008",
+"negocios": 139,
+"nome": "ENPHASE ENER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 22.22,
+"ultimo_pregao": "2024-06-28",
+"volume": 369468
+},
+"E2NT34": {
+"isin": "BRE2NTBDR000",
+"negocios": 21,
+"nome": "ENTEGRIS INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 41.63,
+"ultimo_pregao": "2024-06-28",
+"volume": 13216
+},
+"E2PA34": {
+"isin": "BRE2PABDR005",
+"negocios": 9,
+"nome": "EPAM SYSTEMS",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 16.97,
+"ultimo_pregao": "2024-06-27",
+"volume": 12794
+},
+"E2ST34": {
+"isin": "BRE2STBDR009",
+"negocios": 31,
+"nome": "ELASTIC NV",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 52.4,
+"ultimo_pregao": "2024-06-27",
+"volume": 1143558
+},
+"E2TS34": {
+"isin": "BRE2TSBDR009",
+"negocios": 2,
+"nome": "ETSY INC",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 22.04,
+"ultimo_pregao": "2024-06-28",
+"volume": 242
+},
+"E2XA34": {
+"isin": "BRE2XABDR009",
+"negocios": 7,
+"nome": "EXACT SCIENC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 23.74,
+"ultimo_pregao": "2024-06-28",
+"volume": 8255
+},
+"E2XE34": {
+"isin": "BRE2XEBDR001",
+"negocios": 2,
+"nome": "EXELIXIS INC",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 58.73,
+"ultimo_pregao": "2024-06-10",
+"volume": 584
+},
+"EAIN34": {
+"isin": "BREAINBDR007",
+"negocios": 248,
+"nome": "ELECTR ARTS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 388.78,
+"ultimo_pregao": "2024-06-28",
+"volume": 13389196
+},
+"EBAY34": {
+"isin": "BREBAYBDR009",
+"negocios": 63,
+"nome": "EBAY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 150.03,
+"ultimo_pregao": "2024-06-28",
+"volume": 355037
+},
+"ELCI34": {
+"isin": "BRELCIBDR007",
+"negocios": 106,
+"nome": "ESTEE LAUDER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 24.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 11714938
+},
+"EQIX34": {
+"isin": "BREQIXBDR002",
+"negocios": 289,
+"nome": "EQUINIX INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 52.68,
+"ultimo_pregao": "2024-06-28",
+"volume": 561785
+},
+"EVTC31": {
+"isin": "BREVTCBDR003",
+"negocios": 564,
+"nome": "EVERTEC INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR1",
+"ultimo_preco": 185.22,
+"ultimo_pregao": "2024-06-28",
+"volume": 2229172
+},
+"EXCO32": {
+"isin": "BREXCOBDR000",
+"negocios": 43021,
+"nome": "EXITO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR2",
+"ultimo_preco": 11.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 16237350
+},
+"EXGR34": {
+"isin": "BREXGRBDR004",
+"negocios": 15,
+"nome": "EXPEDIA GROU",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 351.42,
+"ultimo_pregao": "2024-06-28",
+"volume": 62881
+},
+"EXXO34": {
+"isin": "BREXXOBDR006",
+"negocios": 36337,
+"nome": "EXXON MOBIL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 80.48,
+"ultimo_pregao": "2024-06-28",
+"volume": 22611865
+},
+"F1AN34": {
+"isin": "BRF1ANBDR001",
+"negocios": 3,
+"nome": "DIAMONDBACK",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 522.88,
+"ultimo_pregao": "2024-06-21",
+"volume": 2046
+},
+"F1IS34": {
+"isin": "BRF1ISBDR003",
+"negocios": 9,
+"nome": "FISERV INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 414.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 59602
+},
+"F1MC34": {
+"isin": "BRF1MCBDR009",
+"negocios": 25,
+"nome": "FMC CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 159.52,
+"ultimo_pregao": "2024-06-28",
+"volume": 87720
+},
+"F1NI34": {
+"isin": "BRF1NIBDR004",
+"negocios": 22,
+"nome": "FIDELITY NAT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 25.87,
+"ultimo_pregao": "2024-06-26",
+"volume": 2104
+},
+"F1RA34": {
+"isin": "BRF1RABDR002",
+"negocios": 10,
+"nome": "FRANKLIN RES",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 120.12,
+"ultimo_pregao": "2024-06-18",
+"volume": 13518
+},
+"F1SL34": {
+"isin": "BRF1SLBDR007",
+"negocios": 25,
+"nome": "FASTLY INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 4.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 13697
+},
+"F1TN34": {
+"isin": "BRF1TNBDR001",
+"negocios": 1637,
+"nome": "FORTINET INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 169.15,
+"ultimo_pregao": "2024-06-28",
+"volume": 1489966
+},
+"F1TV34": {
+"isin": "BRF1TVBDR004",
+"negocios": 34,
+"nome": "FORTIVE CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 205.43,
+"ultimo_pregao": "2024-06-28",
+"volume": 29466
+},
+"F2IC34": {
+"isin": "BRF2ICBDR005",
+"negocios": 7,
+"nome": "FAIR ISAAC C",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 185.47,
+"ultimo_pregao": "2024-06-28",
+"volume": 52822
+},
+"F2IV34": {
+"isin": "BRF2IVBDR005",
+"negocios": 4,
+"nome": "FIVE9 INC",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 14.58,
+"ultimo_pregao": "2024-06-26",
+"volume": 60
+},
+"F2NV34": {
+"isin": "BRF2NVBDR005",
+"negocios": 245,
+"nome": "FRANCONEVADA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 3.72,
+"ultimo_pregao": "2024-06-28",
+"volume": 105152
+},
+"F2RT34": {
+"isin": "BRF2RTBDR000",
+"negocios": 1,
+"nome": "FIRST IND RT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 30.99,
+"ultimo_pregao": "2024-06-03",
+"volume": 31
+},
+"F2VR34": {
+"isin": "BRF2VRBDR006",
+"negocios": 38,
+"nome": "FIVERR INTL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 6.47,
+"ultimo_pregao": "2024-06-28",
+"volume": 71430
+},
+"FASL34": {
+"isin": "BRFASLBDR007",
+"negocios": 2,
+"nome": "FASTENAL",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 351.05,
+"ultimo_pregao": "2024-06-25",
+"volume": 1035
+},
+"FCXO34": {
+"isin": "BRFCXOBDR007",
+"negocios": 3380,
+"nome": "FREEPORT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 90.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 30066926
+},
+"FDMO34": {
+"isin": "BRFDMOBDR008",
+"negocios": 2023,
+"nome": "FORD MOTORS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 70.28,
+"ultimo_pregao": "2024-06-28",
+"volume": 1149388
+},
+"FDXB34": {
+"isin": "BRFDXBBDR002",
+"negocios": 74,
+"nome": "FEDEX CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1666.61,
+"ultimo_pregao": "2024-06-28",
+"volume": 13441938
+},
+"FMXB34": {
+"isin": "BRFMXBBDR003",
+"negocios": 8,
+"nome": "FEMSA",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 587.05,
+"ultimo_pregao": "2024-06-25",
+"volume": 9995
+},
+"FSLR34": {
+"isin": "BRFSLRBDR001",
+"negocios": 242,
+"nome": "FIRST SOLAR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 632.73,
+"ultimo_pregao": "2024-06-28",
+"volume": 2258210
+},
+"G1AR34": {
+"isin": "BRG1ARBDR001",
+"negocios": 21,
+"nome": "GARTNER INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 624.75,
+"ultimo_pregao": "2024-06-28",
+"volume": 161146
+},
+"G1DS34": {
+"isin": "BRG1DSBDR003",
+"negocios": 157,
+"nome": "GDS HOLDINGS",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 5.32,
+"ultimo_pregao": "2024-06-28",
+"volume": 109312
+},
+"G1FI34": {
+"isin": "BRG1FIBDR009",
+"negocios": 255,
+"nome": "GOLD FIELDS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 41.57,
+"ultimo_pregao": "2024-06-28",
+"volume": 451034
+},
+"G1LL34": {
+"isin": "BRG1LLBDR001",
+"negocios": 21,
+"nome": "GLOBE LIFE I",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 22.78,
+"ultimo_pregao": "2024-06-24",
+"volume": 16138
+},
+"G1LP34": {
+"isin": "BRG1LPBDR002",
+"negocios": 65,
+"nome": "GALAPAGOS NV",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 6.99,
+"ultimo_pregao": "2024-06-28",
+"volume": 9498
+},
+"G1MI34": {
+"isin": "BRG1MIBDR005",
+"negocios": 9,
+"nome": "GENERAL MILL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 354.2,
+"ultimo_pregao": "2024-06-27",
+"volume": 3567
+},
+"G1PC34": {
+"isin": "BRG1PCBDR001",
+"negocios": 4,
+"nome": "GENUINE PART",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 384.37,
+"ultimo_pregao": "2024-06-12",
+"volume": 1545
+},
+"G1PI34": {
+"isin": "BRG1PIBDR008",
+"negocios": 8,
+"nome": "GLOBAL PAYME",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRN",
+"ultimo_preco": 132.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 3346
+},
+"G1SK34": {
+"isin": "BRG1SKBDR008",
+"negocios": 60,
+"nome": "GSK PLC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 43.35,
+"ultimo_pregao": "2024-06-28",
+"volume": 75889
+},
+"G1WW34": {
+"isin": "BRG1WWBDR005",
+"negocios": 12,
+"nome": "WW GRAINGER",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 123.52,
+"ultimo_pregao": "2024-06-24",
+"volume": 376662
+},
+"G2DD34": {
+"isin": "BRG2DDBDR003",
+"negocios": 12,
+"nome": "GODADDY INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 76.8,
+"ultimo_pregao": "2024-06-27",
+"volume": 1098488
+},
+"G2DI33": {
+"isin": "BRG2DIBDR002",
+"negocios": 21982,
+"nome": "G2D INVEST",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR3",
+"ultimo_preco": 2.25,
+"ultimo_pregao": "2024-06-28",
+"volume": 29725276
+},
+"G2NT34": {
+"isin": "BRG2NTBDR008",
+"negocios": 1,
+"nome": "GENTEX CORP",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 46.04,
+"ultimo_pregao": "2024-06-13",
+"volume": 230
+},
+"GDBR34": {
+"isin": "BRGDBRBDR002",
+"negocios": 33,
+"nome": "GEN DYNAMICS",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 1618.64,
+"ultimo_pregao": "2024-06-28",
+"volume": 163368
+},
+"GDXB39": {
+"isin": "BRGDXBBDR000",
+"negocios": 2117,
+"nome": "VE GOLD ETF",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 63.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 14698611
+},
+"GEOO34": {
+"isin": "BRGEOOBDR000",
+"negocios": 918,
+"nome": "GEAEROSPACE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 889.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 5904167
+},
+"GILD34": {
+"isin": "BRGILDBDR000",
+"negocios": 37,
+"nome": "GILEAD",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 191.42,
+"ultimo_pregao": "2024-06-28",
+"volume": 330610
+},
+"GMCO34": {
+"isin": "BRGMCOBDR008",
+"negocios": 4031,
+"nome": "GENERAL MOT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 64.88,
+"ultimo_pregao": "2024-06-28",
+"volume": 16820294
+},
+"GOGL34": {
+"isin": "BRGOGLBDR001",
+"negocios": 100611,
+"nome": "ALPHABET",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 85.29,
+"ultimo_pregao": "2024-06-28",
+"volume": 340375154
+},
+"GOGL35": {
+"isin": "BRGOGLBDR019",
+"negocios": 1156,
+"nome": "ALPHABET",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 86.21,
+"ultimo_pregao": "2024-06-28",
+"volume": 24069383
+},
+"GPIV33": {
+"isin": "BRGPIVBDR003",
+"negocios": 3887,
+"nome": "GP INVEST",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR3",
+"ultimo_preco": 3.89,
+"ultimo_pregao": "2024-06-28",
+"volume": 48492040
+},
+"GPRK34": {
+"isin": "BRGPRKBDR007",
+"negocios": 55,
+"nome": "GEOPARK LTD",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 60.7,
+"ultimo_pregao": "2024-06-27",
+"volume": 193818
+},
+"GPRO34": {
+"isin": "BRGPROBDR009",
+"negocios": 61,
+"nome": "GOPRO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 7.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 63035
+},
+"GPSI34": {
+"isin": "BRGPSIBDR009",
+"negocios": 57,
+"nome": "GAP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 131.48,
+"ultimo_pregao": "2024-06-28",
+"volume": 1490114
+},
+"GSGI34": {
+"isin": "BRGSGIBDR008",
+"negocios": 4817,
+"nome": "GOLDMANSACHS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 84.22,
+"ultimo_pregao": "2024-06-28",
+"volume": 6096514
+},
+"H1AS34": {
+"isin": "BRH1ASBDR008",
+"negocios": 33,
+"nome": "HASBRO INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 167.96,
+"ultimo_pregao": "2024-06-17",
+"volume": 372488
+},
+"H1BA34": {
+"isin": "BRH1BABDR004",
+"negocios": 4,
+"nome": "HUNTINGTON B",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 68.0,
+"ultimo_pregao": "2024-06-24",
+"volume": 776
+},
+"H1BI34": {
+"isin": "BRH1BIBDR007",
+"negocios": 3,
+"nome": "HANESBRANDS",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 26.66,
+"ultimo_pregao": "2024-06-27",
+"volume": 319
+},
+"H1CA34": {
+"isin": "BRH1CABDR002",
+"negocios": 131,
+"nome": "HCA HEALTHCA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 90.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 3599301
+},
+"H1DB34": {
+"isin": "BRH1DBBDR008",
+"negocios": 261,
+"nome": "HDFC BANK LT",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 67.8,
+"ultimo_pregao": "2024-06-27",
+"volume": 76615
+},
+"H1II34": {
+"isin": "BRH1IIBDR002",
+"negocios": 13,
+"nome": "HUNTINGTON I",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 18.18,
+"ultimo_pregao": "2024-06-28",
+"volume": 13611
+},
+"H1LT34": {
+"isin": "BRH1LTBDR003",
+"negocios": 17,
+"nome": "HILTON WORLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 50.65,
+"ultimo_pregao": "2024-06-28",
+"volume": 40829
+},
+"H1OG34": {
+"isin": "BRH1OGBDR004",
+"negocios": 12,
+"nome": "HARLEY-DAVID",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 183.24,
+"ultimo_pregao": "2024-06-26",
+"volume": 70746
+},
+"H1PE34": {
+"isin": "BRH1PEBDR006",
+"negocios": 2185,
+"nome": "HEWLETT PACK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 117.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 3857722
+},
+"H1RL34": {
+"isin": "BRH1RLBDR007",
+"negocios": 5,
+"nome": "HORMEL FOODS",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 166.26,
+"ultimo_pregao": "2024-06-21",
+"volume": 11940
+},
+"H1SB34": {
+"isin": "BRH1SBBDR006",
+"negocios": 352,
+"nome": "HSBC HOLDING",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 60.96,
+"ultimo_pregao": "2024-06-28",
+"volume": 843180
+},
+"H1ST34": {
+"isin": "BRH1STBDR008",
+"negocios": 1,
+"nome": "HOST HOTELS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 94.07,
+"ultimo_pregao": "2024-06-03",
+"volume": 94
+},
+"H1UM34": {
+"isin": "BRH1UMBDR009",
+"negocios": 59,
+"nome": "HUMANA INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 46.09,
+"ultimo_pregao": "2024-06-28",
+"volume": 150836
+},
+"H2TA34": {
+"isin": "BRH2TABDR004",
+"negocios": 16,
+"nome": "HEALTH REALT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 23.08,
+"ultimo_pregao": "2024-06-28",
+"volume": 2836
+},
+"H2UB34": {
+"isin": "BRH2UBBDR000",
+"negocios": 6,
+"nome": "HUBSPOT INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 63.17,
+"ultimo_pregao": "2024-06-25",
+"volume": 13684
+},
+"HALI34": {
+"isin": "BRHALIBDR004",
+"negocios": 21,
+"nome": "HALLIBURTON",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 187.6,
+"ultimo_pregao": "2024-06-26",
+"volume": 499434
+},
+"HOME34": {
+"isin": "BRHOMEBDR002",
+"negocios": 288,
+"nome": "HOME DEPOT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 68.77,
+"ultimo_pregao": "2024-06-28",
+"volume": 1911873
+},
+"HONB34": {
+"isin": "BRHONBBDR006",
+"negocios": 20,
+"nome": "HONEYWELL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1183.94,
+"ultimo_pregao": "2024-06-28",
+"volume": 590453
+},
+"HOND34": {
+"isin": "BRHONDBDR002",
+"negocios": 63,
+"nome": "HONDA MO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 178.48,
+"ultimo_pregao": "2024-06-28",
+"volume": 23809
+},
+"HPQB34": {
+"isin": "BRHPQBBDR006",
+"negocios": 2937,
+"nome": "HP COMPANY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 194.78,
+"ultimo_pregao": "2024-06-28",
+"volume": 5633366
+},
+"HSHY34": {
+"isin": "BRHSHYBDR001",
+"negocios": 14,
+"nome": "HERSHEY CO",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 202.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 11632
+},
+"I1BN34": {
+"isin": "BRI1BNBDR006",
+"negocios": 2,
+"nome": "ICICI BANK L",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 157.2,
+"ultimo_pregao": "2024-06-25",
+"volume": 297
+},
+"I1CE34": {
+"isin": "BRI1CEBDR003",
+"negocios": 5,
+"nome": "INTERCONTINE",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 382.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 1836
+},
+"I1DX34": {
+"isin": "BRI1DXBDR001",
+"negocios": 9,
+"nome": "IDEXX LABORA",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 546.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 9092
+},
+"I1EX34": {
+"isin": "BRI1EXBDR009",
+"negocios": 2,
+"nome": "IDEX CORP",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 55.05,
+"ultimo_pregao": "2024-06-26",
+"volume": 111
+},
+"I1FF34": {
+"isin": "BRI1FFBDR003",
+"negocios": 8,
+"nome": "FLAVOR FLAGR",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 266.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 85796
+},
+"I1FO34": {
+"isin": "BRI1FOBDR005",
+"negocios": 14,
+"nome": "INFOSYS LTD",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 51.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 4880
+},
+"I1LM34": {
+"isin": "BRI1LMBDR007",
+"negocios": 6,
+"nome": "ILLUMINA INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 118.17,
+"ultimo_pregao": "2024-06-17",
+"volume": 71600
+},
+"I1NC34": {
+"isin": "BRI1NCBDR004",
+"negocios": 1,
+"nome": "INCYTE CORP",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 167.5,
+"ultimo_pregao": "2024-06-14",
+"volume": 100500
+},
+"I1PC34": {
+"isin": "BRI1PCBDR009",
+"negocios": 137,
+"nome": "INTERNATIONA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 238.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 13634447
+},
+"I1QY34": {
+"isin": "BRI1QYBDR001",
+"negocios": 31,
+"nome": "IQIYI INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 10.12,
+"ultimo_pregao": "2024-06-28",
+"volume": 36736
+},
+"I1RM34": {
+"isin": "BRI1RMBDR004",
+"negocios": 10,
+"nome": "IRON MOUNTAI",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 486.72,
+"ultimo_pregao": "2024-06-26",
+"volume": 20697
+},
+"I1RP34": {
+"isin": "BRI1RPBDR007",
+"negocios": 547,
+"nome": "TRANE TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 913.06,
+"ultimo_pregao": "2024-06-27",
+"volume": 4045102
+},
+"I1SR34": {
+"isin": "BRI1SRBDR001",
+"negocios": 240,
+"nome": "INTUITIVE SU",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 121.99,
+"ultimo_pregao": "2024-06-27",
+"volume": 2597427
+},
+"I1TW34": {
+"isin": "BRI1TWBDR009",
+"negocios": 14,
+"nome": "ILLINOIS TOO",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 327.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 200806
+},
+"I1VZ34": {
+"isin": "BRI1VZBDR008",
+"negocios": 7,
+"nome": "INVESCO LTD",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 81.68,
+"ultimo_pregao": "2024-06-25",
+"volume": 2531
+},
+"I1XC34": {
+"isin": "BRI1XCBDR003",
+"negocios": 1,
+"nome": "ORIX CORP",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 73.22,
+"ultimo_pregao": "2024-06-20",
+"volume": 73
+},
+"I2NV34": {
+"isin": "BRI2NVBDR002",
+"negocios": 4,
+"nome": "INVITATIONHO",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 37.94,
+"ultimo_pregao": "2024-06-25",
+"volume": 151
+},
+"I2TC34": {
+"isin": "BRI2TCBDR009",
+"negocios": 1,
+"nome": "INTRA CELL",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 60.83,
+"ultimo_pregao": "2024-06-14",
+"volume": 42581
+},
+"IBIT39": {
+"isin": "BRIBITBDR003",
+"negocios": 3434,
+"nome": "BKR BITCOIN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRE",
+"ultimo_preco": 63.83,
+"ultimo_pregao": "2024-06-28",
+"volume": 21801870
+},
+"IBMB34": {
+"isin": "BRIBMBBDR003",
+"negocios": 190,
+"nome": "IBM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 966.32,
+"ultimo_pregao": "2024-06-28",
+"volume": 5585596
+},
+"INBR32": {
+"isin": "BRINBRBDR007",
+"negocios": 814672,
+"nome": "INTER CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR2",
+"ultimo_preco": 34.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 1798450435
+},
+"INGG34": {
+"isin": "BRINGGBDR009",
+"negocios": 66,
+"nome": "ING GROEP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 94.95,
+"ultimo_pregao": "2024-06-28",
+"volume": 191006
+},
+"INTU34": {
+"isin": "BRINTUBDR003",
+"negocios": 1980,
+"nome": "INTUIT INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 83.38,
+"ultimo_pregao": "2024-06-28",
+"volume": 7763295
+},
+"ITLC34": {
+"isin": "BRITLCBDR005",
+"negocios": 16785,
+"nome": "INTEL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 28.92,
+"ultimo_pregao": "2024-06-28",
+"volume": 21247364
+},
+"J1BH34": {
+"isin": "BRJ1BHBDR007",
+"negocios": 5,
+"nome": "JB HUNT TRAN",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 25.18,
+"ultimo_pregao": "2024-06-17",
+"volume": 672
+},
+"J1CI34": {
+"isin": "BRJ1CIBDR003",
+"negocios": 2,
+"nome": "JOHNSON CONT",
+"primeiro_pregao": "2024-06-27",
+"tipo": "DRN",
+"ultimo_preco": 366.27,
+"ultimo_pregao": "2024-06-27",
+"volume": 735
+},
+"J1EF34": {
+"isin": "BRJ1EFBDR005",
+"negocios": 6,
+"nome": "JEFFERIES FI",
+"primeiro_pregao": "2024-06-24",
+"tipo": "DRN",
+"ultimo_preco": 268.24,
+"ultimo_pregao": "2024-06-27",
+"volume": 31112
+},
+"J1EG34": {
+"isin": "BRJ1EGBDR003",
+"negocios": 25,
+"nome": "JACOBS SOLUT",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 392.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 62830
+},
+"J1NP34": {
+"isin": "BRJ1NPBDR005",
+"negocios": 53,
+"nome": "JUNIPER NETW",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 204.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 2939553
+},
+"J1WN34": {
+"isin": "BRJ1WNBDR001",
+"negocios": 76,
+"nome": "NORDSTROM IN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 115.44,
+"ultimo_pregao": "2024-06-21",
+"volume": 2485895
+},
+"J2BL34": {
+"isin": "BRJ2BLBDR007",
+"negocios": 20,
+"nome": "JABIL INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 75.52,
+"ultimo_pregao": "2024-06-28",
+"volume": 8716
+},
+"JDCO34": {
+"isin": "BRJDCOBDR001",
+"negocios": 351,
+"nome": "JD COM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 24.01,
+"ultimo_pregao": "2024-06-28",
+"volume": 1509703
+},
+"JNJB34": {
+"isin": "BRJNJBBDR002",
+"negocios": 3381,
+"nome": "JOHNSON",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 54.45,
+"ultimo_pregao": "2024-06-28",
+"volume": 15221357
+},
+"JPMC34": {
+"isin": "BRJPMCBDR009",
+"negocios": 5412,
+"nome": "JPMORGAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 113.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 33807594
+},
+"K1BF34": {
+"isin": "BRK1BFBDR008",
+"negocios": 14,
+"nome": "KB FINANCIAL",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 78.88,
+"ultimo_pregao": "2024-06-28",
+"volume": 419838
+},
+"K1EL34": {
+"isin": "BRK1ELBDR000",
+"negocios": 50,
+"nome": "KELLANOVA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 160.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 537610
+},
+"K1EY34": {
+"isin": "BRK1EYBDR003",
+"negocios": 1,
+"nome": "KEYCORP",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRN",
+"ultimo_preco": 78.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 313
+},
+"K1IM34": {
+"isin": "BRK1IMBDR009",
+"negocios": 3,
+"nome": "KIMCO REALTY",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 101.7,
+"ultimo_pregao": "2024-06-25",
+"volume": 306
+},
+"K1LA34": {
+"isin": "BRK1LABDR008",
+"negocios": 105,
+"nome": "KLA CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1149.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 11259459
+},
+"K1RC34": {
+"isin": "BRK1RCBDR001",
+"negocios": 9,
+"nome": "KROGER CO",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 275.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 3285
+},
+"K1SS34": {
+"isin": "BRK1SSBDR005",
+"negocios": 6,
+"nome": "KOHLS CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 127.92,
+"ultimo_pregao": "2024-06-28",
+"volume": 43994
+},
+"K1TC34": {
+"isin": "BRK1TCBDR007",
+"negocios": 9,
+"nome": "KT CORP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 72.89,
+"ultimo_pregao": "2024-06-24",
+"volume": 59666
+},
+"K2CG34": {
+"isin": "BRK2CGBDR002",
+"negocios": 203,
+"nome": "KINGSOFT CHL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 2.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 184094
+},
+"K2RC34": {
+"isin": "BRK2RCBDR009",
+"negocios": 8,
+"nome": "KILROY REALT",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 21.56,
+"ultimo_pregao": "2024-06-28",
+"volume": 628
+},
+"KHCB34": {
+"isin": "BRKHCBBDR007",
+"negocios": 592,
+"nome": "KRAFT HEINZ",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 44.83,
+"ultimo_pregao": "2024-06-28",
+"volume": 3147750
+},
+"KMBB34": {
+"isin": "BRKMBBBDR009",
+"negocios": 19,
+"nome": "KIMBERLY CL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 764.48,
+"ultimo_pregao": "2024-06-21",
+"volume": 239224
+},
+"KMIC34": {
+"isin": "BRKMICBDR002",
+"negocios": 19,
+"nome": "KINDER MORGA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 108.04,
+"ultimo_pregao": "2024-06-27",
+"volume": 12179
+},
+"L1CA34": {
+"isin": "BRL1CABDR006",
+"negocios": 20,
+"nome": "LABCORPHLDG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 281.41,
+"ultimo_pregao": "2024-06-28",
+"volume": 23260
+},
+"L1DO34": {
+"isin": "BRL1DOBDR005",
+"negocios": 24,
+"nome": "LEIDOS HOLDI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 80.96,
+"ultimo_pregao": "2024-06-28",
+"volume": 18363
+},
+"L1EG34": {
+"isin": "BRL1EGBDR009",
+"negocios": 30,
+"nome": "LEGGETT PL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 63.54,
+"ultimo_pregao": "2024-06-28",
+"volume": 48066
+},
+"L1EN34": {
+"isin": "BRL1ENBDR005",
+"negocios": 4,
+"nome": "LENNAR CORP",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 819.62,
+"ultimo_pregao": "2024-06-26",
+"volume": 53012
+},
+"L1MN34": {
+"isin": "BRL1MNBDR008",
+"negocios": 259,
+"nome": "LUMEN TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 6.02,
+"ultimo_pregao": "2024-06-28",
+"volume": 147086
+},
+"L1NC34": {
+"isin": "BRL1NCBDR009",
+"negocios": 104,
+"nome": "LINCOLN NATI",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 176.12,
+"ultimo_pregao": "2024-06-28",
+"volume": 2553978
+},
+"L1RC34": {
+"isin": "BRL1RCBDR000",
+"negocios": 247,
+"nome": "LAM RESEARCH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 135.72,
+"ultimo_pregao": "2024-06-28",
+"volume": 2715901
+},
+"L1UL34": {
+"isin": "BRL1ULBDR005",
+"negocios": 63,
+"nome": "LULULEMON AT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 420.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 221722
+},
+"L1VS34": {
+"isin": "BRL1VSBDR008",
+"negocios": 6,
+"nome": "LAS VEGAS SA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 48.3,
+"ultimo_pregao": "2024-06-25",
+"volume": 2262
+},
+"L1YB34": {
+"isin": "BRL1YBBDR008",
+"negocios": 7,
+"nome": "LYONDELLBASE",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 252.71,
+"ultimo_pregao": "2024-06-14",
+"volume": 63935
+},
+"L1YG34": {
+"isin": "BRL1YGBDR007",
+"negocios": 288,
+"nome": "LLOYDS BANKI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 15.34,
+"ultimo_pregao": "2024-06-28",
+"volume": 373382
+},
+"L1YV34": {
+"isin": "BRL1YVBDR006",
+"negocios": 53,
+"nome": "LIVE NATION",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 105.12,
+"ultimo_pregao": "2024-06-28",
+"volume": 86360
+},
+"L2AZ34": {
+"isin": "BRL2AZBDR005",
+"negocios": 27,
+"nome": "LUMINAR TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 4.23,
+"ultimo_pregao": "2024-06-28",
+"volume": 40032
+},
+"L2IV34": {
+"isin": "BRL2IVBDR007",
+"negocios": 7,
+"nome": "LIVANOVA PLC",
+"primeiro_pregao": "2024-06-27",
+"tipo": "DRN",
+"ultimo_preco": 37.43,
+"ultimo_pregao": "2024-06-27",
+"volume": 1238
+},
+"L2PL34": {
+"isin": "BRL2PLBDR003",
+"negocios": 169,
+"nome": "LPL FINCL HD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 86.02,
+"ultimo_pregao": "2024-06-28",
+"volume": 172036
+},
+"LBRD34": {
+"isin": "BRLBRDBDR002",
+"negocios": 196,
+"nome": "LIBERTY BROA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 25.15,
+"ultimo_pregao": "2024-06-28",
+"volume": 1007485
+},
+"LILY34": {
+"isin": "BRLILYBDR006",
+"negocios": 10746,
+"nome": "LILLY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 169.02,
+"ultimo_pregao": "2024-06-28",
+"volume": 41713004
+},
+"LMTB34": {
+"isin": "BRLMTBBDR009",
+"negocios": 39,
+"nome": "LOCKHEED",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 2600.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 694310
+},
+"LOWC34": {
+"isin": "BRLOWCBDR007",
+"negocios": 8,
+"nome": "LOWES COMPA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 60.96,
+"ultimo_pregao": "2024-06-28",
+"volume": 13256
+},
+"M1AA34": {
+"isin": "BRM1AABDR009",
+"negocios": 17,
+"nome": "MID-AMERICA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 199.31,
+"ultimo_pregao": "2024-06-28",
+"volume": 8842
+},
+"M1AS34": {
+"isin": "BRM1ASBDR001",
+"negocios": 6,
+"nome": "MASCO CORP",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 371.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 2216
+},
+"M1CH34": {
+"isin": "BRM1CHBDR000",
+"negocios": 10,
+"nome": "MICROCHIP TE",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 243.0,
+"ultimo_pregao": "2024-06-25",
+"volume": 24602
+},
+"M1CK34": {
+"isin": "BRM1CKBDR004",
+"negocios": 20,
+"nome": "MCKESSON COR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 825.0,
+"ultimo_pregao": "2024-06-26",
+"volume": 29921
+},
+"M1DB34": {
+"isin": "BRM1DBBDR001",
+"negocios": 128,
+"nome": "MONGODB INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 69.06,
+"ultimo_pregao": "2024-06-28",
+"volume": 712199
+},
+"M1GM34": {
+"isin": "BRM1GMBDR019",
+"negocios": 26,
+"nome": "MGM RESORTS",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 213.15,
+"ultimo_pregao": "2024-06-17",
+"volume": 48973
+},
+"M1HK34": {
+"isin": "BRM1HKBDR003",
+"negocios": 19,
+"nome": "MOHAWK INDUS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 23.16,
+"ultimo_pregao": "2024-06-14",
+"volume": 2636
+},
+"M1KC34": {
+"isin": "BRM1KCBDR004",
+"negocios": 1,
+"nome": "MCCORMICK",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 90.9,
+"ultimo_pregao": "2024-06-04",
+"volume": 91
+},
+"M1LM34": {
+"isin": "BRM1LMBDR001",
+"negocios": 4,
+"nome": "MARTIN MARIE",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 583.61,
+"ultimo_pregao": "2024-06-25",
+"volume": 51402
+},
+"M1MC34": {
+"isin": "BRM1MCBDR000",
+"negocios": 1,
+"nome": "MARSH E MCLE",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 562.78,
+"ultimo_pregao": "2024-06-11",
+"volume": 4502
+},
+"M1NS34": {
+"isin": "BRM1NSBDR004",
+"negocios": 202,
+"nome": "MONSTER BEVE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 35.12,
+"ultimo_pregao": "2024-06-28",
+"volume": 3444967
+},
+"M1PC34": {
+"isin": "BRM1PCBDR003",
+"negocios": 25,
+"nome": "MARATHON PET",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 940.88,
+"ultimo_pregao": "2024-06-21",
+"volume": 2183296
+},
+"M1RN34": {
+"isin": "BRM1RNBDR006",
+"negocios": 5299,
+"nome": "MODERNA INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 33.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 16490763
+},
+"M1RO34": {
+"isin": "BRM1ROBDR004",
+"negocios": 6,
+"nome": "MARATHON OIL",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 157.7,
+"ultimo_pregao": "2024-06-27",
+"volume": 6082
+},
+"M1SC34": {
+"isin": "BRM1SCBDR007",
+"negocios": 28,
+"nome": "MSCI INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 61.17,
+"ultimo_pregao": "2024-06-28",
+"volume": 2517421
+},
+"M1SI34": {
+"isin": "BRM1SIBDR004",
+"negocios": 17,
+"nome": "MOTOROLA SOL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 520.32,
+"ultimo_pregao": "2024-06-19",
+"volume": 366411
+},
+"M1TA34": {
+"isin": "BRM1TABDR009",
+"negocios": 66881,
+"nome": "META PLAT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 100.67,
+"ultimo_pregao": "2024-06-28",
+"volume": 205343930
+},
+"M1TB34": {
+"isin": "BRM1TBBDR007",
+"negocios": 2,
+"nome": "MT BANK COR",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 194.3,
+"ultimo_pregao": "2024-06-04",
+"volume": 1165
+},
+"M1TC34": {
+"isin": "BRM1TCBDR005",
+"negocios": 10,
+"nome": "MATCH GROUP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 8.44,
+"ultimo_pregao": "2024-06-27",
+"volume": 1407
+},
+"M1TD34": {
+"isin": "BRM1TDBDR003",
+"negocios": 7,
+"nome": "METTLER-TOLE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 781.22,
+"ultimo_pregao": "2024-06-28",
+"volume": 7114
+},
+"M1TT34": {
+"isin": "BRM1TTBDR009",
+"negocios": 20,
+"nome": "MARRIOTT INT",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 338.32,
+"ultimo_pregao": "2024-06-28",
+"volume": 34705
+},
+"M1UF34": {
+"isin": "BRM1UFBDR006",
+"negocios": 46,
+"nome": "MITSUBISHI U",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 57.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 994589
+},
+"M2AS34": {
+"isin": "BRM2ASBDR009",
+"negocios": 2,
+"nome": "MASIMO CORP",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 24.48,
+"ultimo_pregao": "2024-06-18",
+"volume": 218
+},
+"M2KS34": {
+"isin": "BRM2KSBDR008",
+"negocios": 5,
+"nome": "MKS INSTRUME",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 39.28,
+"ultimo_pregao": "2024-06-25",
+"volume": 1268
+},
+"M2PM34": {
+"isin": "BRM2PMBDR000",
+"negocios": 9,
+"nome": "MP MATERIALS",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 14.01,
+"ultimo_pregao": "2024-06-27",
+"volume": 4822
+},
+"M2PR34": {
+"isin": "BRM2PRBDR009",
+"negocios": 63,
+"nome": "MONOLI POWER",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 76.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 75174
+},
+"M2PW34": {
+"isin": "BRM2PWBDR009",
+"negocios": 381,
+"nome": "MEDICAL P TR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 12.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 498697
+},
+"M2RV34": {
+"isin": "BRM2RVBDR007",
+"negocios": 605,
+"nome": "MARVELL TEC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 39.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 193974
+},
+"M2ST34": {
+"isin": "BRM2STBDR009",
+"negocios": 5782,
+"nome": "MICROSTRATEG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 109.71,
+"ultimo_pregao": "2024-06-28",
+"volume": 92642072
+},
+"MACY34": {
+"isin": "BRMACYBDR000",
+"negocios": 46,
+"nome": "MACY S",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 106.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 272708
+},
+"MCDC34": {
+"isin": "BRMCDCBDR000",
+"negocios": 4038,
+"nome": "MCDONALDS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 71.16,
+"ultimo_pregao": "2024-06-28",
+"volume": 8008650
+},
+"MCOR34": {
+"isin": "BRMCORBDR005",
+"negocios": 7,
+"nome": "MOODYS CORP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 588.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 17609
+},
+"MDLZ34": {
+"isin": "BRMDLZBDR002",
+"negocios": 581,
+"nome": "MONDELEZ INT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 181.61,
+"ultimo_pregao": "2024-06-28",
+"volume": 1811569
+},
+"MDTC34": {
+"isin": "BRMDTCBDR004",
+"negocios": 18,
+"nome": "MEDTRONIC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 219.34,
+"ultimo_pregao": "2024-06-28",
+"volume": 25506
+},
+"MELI34": {
+"isin": "BRMELIBDR006",
+"negocios": 156896,
+"nome": "MERCADOLIBRE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 76.74,
+"ultimo_pregao": "2024-06-28",
+"volume": 582475977
+},
+"METB34": {
+"isin": "BRMETBBDR004",
+"negocios": 4,
+"nome": "METLIFE INC",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 374.98,
+"ultimo_pregao": "2024-06-17",
+"volume": 154120
+},
+"MKLC34": {
+"isin": "BRMKLCBDR006",
+"negocios": 8,
+"nome": "MARKELGROUP",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRN",
+"ultimo_preco": 429.5,
+"ultimo_pregao": "2024-06-25",
+"volume": 3335
+},
+"MMMC34": {
+"isin": "BRMMMCBDR000",
+"negocios": 1733,
+"nome": "3M",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 142.85,
+"ultimo_pregao": "2024-06-28",
+"volume": 2703917
+},
+"MOOO34": {
+"isin": "BRMOOOBDR007",
+"negocios": 97,
+"nome": "ALTRIA GROUP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 254.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 804277
+},
+"MOSC34": {
+"isin": "BRMOSCBDR003",
+"negocios": 90,
+"nome": "MOSAIC CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 26.88,
+"ultimo_pregao": "2024-06-28",
+"volume": 252935
+},
+"MOTB39": {
+"isin": "BRMOTBBDR003",
+"negocios": 2,
+"nome": "VE MOAT ETF",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 58.7,
+"ultimo_pregao": "2024-06-19",
+"volume": 18718
+},
+"MRCK34": {
+"isin": "BRMRCKBDR003",
+"negocios": 1080,
+"nome": "MERCK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 88.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 8376322
+},
+"MSBR34": {
+"isin": "BRMSBRBDR008",
+"negocios": 766,
+"nome": "MORGAN STAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 107.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 1261305
+},
+"MSCD34": {
+"isin": "BRMSCDBDR006",
+"negocios": 18433,
+"nome": "MASTERCARD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 79.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 13414614
+},
+"MSFT34": {
+"isin": "BRMSFTBDR005",
+"negocios": 140546,
+"nome": "MICROSOFT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 104.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 345915168
+},
+"MUTC34": {
+"isin": "BRMUTCBDR008",
+"negocios": 6119,
+"nome": "MICRON TECHN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 124.49,
+"ultimo_pregao": "2024-06-28",
+"volume": 36288310
+},
+"N1BI34": {
+"isin": "BRN1BIBDR009",
+"negocios": 1179,
+"nome": "NEUROCRINE B",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 38.68,
+"ultimo_pregao": "2024-06-28",
+"volume": 214316
+},
+"N1CL34": {
+"isin": "BRN1CLBDR001",
+"negocios": 40,
+"nome": "NORWEGIAN CR",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 102.0,
+"ultimo_pregao": "2024-06-26",
+"volume": 113749
+},
+"N1DA34": {
+"isin": "BRN1DABDR002",
+"negocios": 194,
+"nome": "NASDAQ INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 167.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 806363
+},
+"N1EM34": {
+"isin": "BRN1EMBDR005",
+"negocios": 336,
+"nome": "NEWMONT GOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 234.17,
+"ultimo_pregao": "2024-06-28",
+"volume": 1329816
+},
+"N1GG34": {
+"isin": "BRN1GGBDR002",
+"negocios": 108,
+"nome": "NATIONAL GRI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 52.59,
+"ultimo_pregao": "2024-06-28",
+"volume": 472455
+},
+"N1IC34": {
+"isin": "BRN1ICBDR007",
+"negocios": 25,
+"nome": "NICE LTD",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 36.27,
+"ultimo_pregao": "2024-06-18",
+"volume": 16299
+},
+"N1OW34": {
+"isin": "BRN1OWBDR003",
+"negocios": 2850,
+"nome": "SERVICENOW",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 88.01,
+"ultimo_pregao": "2024-06-28",
+"volume": 1800021
+},
+"N1RG34": {
+"isin": "BRN1RGBDR009",
+"negocios": 53,
+"nome": "NRG ENERGY I",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 433.5,
+"ultimo_pregao": "2024-06-27",
+"volume": 2224165
+},
+"N1SC34": {
+"isin": "BRN1SCBDR006",
+"negocios": 1,
+"nome": "NORFOLK SOUT",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRN",
+"ultimo_preco": 287.1,
+"ultimo_pregao": "2024-06-25",
+"volume": 287
+},
+"N1TA34": {
+"isin": "BRN1TABDR008",
+"negocios": 47,
+"nome": "NETAPP INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 720.64,
+"ultimo_pregao": "2024-06-28",
+"volume": 2811965
+},
+"N1UE34": {
+"isin": "BRN1UEBDR008",
+"negocios": 51,
+"nome": "NUCOR CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 71.5,
+"ultimo_pregao": "2024-06-20",
+"volume": 101064
+},
+"N1VO34": {
+"isin": "BRN1VOBDR005",
+"negocios": 4715,
+"nome": "NOVO NORDISK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 100.38,
+"ultimo_pregao": "2024-06-28",
+"volume": 14739200
+},
+"N1VS34": {
+"isin": "BRN1VSBDR006",
+"negocios": 90,
+"nome": "NOVARTIS AG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 59.55,
+"ultimo_pregao": "2024-06-28",
+"volume": 1808829
+},
+"N1WG34": {
+"isin": "BRN1WGBDR009",
+"negocios": 126,
+"nome": "NATWEST GROU",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 44.88,
+"ultimo_pregao": "2024-06-28",
+"volume": 272954
+},
+"N1WL34": {
+"isin": "BRN1WLBDR009",
+"negocios": 14,
+"nome": "NEWELL BRAND",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 34.68,
+"ultimo_pregao": "2024-06-27",
+"volume": 1495
+},
+"N1WS34": {
+"isin": "BRN1WSBDR004",
+"negocios": 4,
+"nome": "NEWS CORP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 146.85,
+"ultimo_pregao": "2024-06-18",
+"volume": 575
+},
+"N1XP34": {
+"isin": "BRN1XPBDR008",
+"negocios": 37,
+"nome": "NXP SEMICOND",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 746.14,
+"ultimo_pregao": "2024-06-28",
+"volume": 85692
+},
+"N2ET34": {
+"isin": "BRN2ETBDR008",
+"negocios": 27,
+"nome": "CLOUDFLARE",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 25.85,
+"ultimo_pregao": "2024-06-28",
+"volume": 88084
+},
+"N2LY34": {
+"isin": "BRN2LYBDR003",
+"negocios": 28,
+"nome": "ANNALY CAPTL",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 106.14,
+"ultimo_pregao": "2024-06-28",
+"volume": 81823
+},
+"N2TN34": {
+"isin": "BRN2TNBDR009",
+"negocios": 14,
+"nome": "NUTANIX",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 71.84,
+"ultimo_pregao": "2024-06-21",
+"volume": 68536
+},
+"N2VC34": {
+"isin": "BRN2VCBDR008",
+"negocios": 13,
+"nome": "NOVOCURE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 9.93,
+"ultimo_pregao": "2024-06-28",
+"volume": 18209
+},
+"NETE34": {
+"isin": "BRNETEBDR006",
+"negocios": 521,
+"nome": "NETEASE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 53.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 1681479
+},
+"NEXT34": {
+"isin": "BRNEXTBDR006",
+"negocios": 1892,
+"nome": "NEXTERA ENER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 98.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 7497628
+},
+"NFLX34": {
+"isin": "BRNFLXBDR000",
+"negocios": 24123,
+"nome": "NETFLIX",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 75.67,
+"ultimo_pregao": "2024-06-28",
+"volume": 65244957
+},
+"NIKE34": {
+"isin": "BRNIKEBDR006",
+"negocios": 18218,
+"nome": "NIKE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 42.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 22956715
+},
+"NMRH34": {
+"isin": "BRNMRHBDR006",
+"negocios": 25,
+"nome": "NOMURA HO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 32.08,
+"ultimo_pregao": "2024-06-26",
+"volume": 97385
+},
+"NOCG34": {
+"isin": "BRNOCGBDR006",
+"negocios": 26,
+"nome": "NORTHROP GRU",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 479.67,
+"ultimo_pregao": "2024-06-27",
+"volume": 285285
+},
+"NOKI34": {
+"isin": "BRNOKIBDR005",
+"negocios": 37,
+"nome": "NOKIA CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 21.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 12163
+},
+"NVDC34": {
+"isin": "BRNVDCBDR008",
+"negocios": 511086,
+"nome": "NVIDIA CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 14.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 3049321979
+},
+"O1DF34": {
+"isin": "BRO1DFBDR000",
+"negocios": 11,
+"nome": "OLD DOMINION",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 47.15,
+"ultimo_pregao": "2024-06-25",
+"volume": 30796
+},
+"O1KE34": {
+"isin": "BRO1KEBDR008",
+"negocios": 5,
+"nome": "ONEOK INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 225.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 24194
+},
+"O1KT34": {
+"isin": "BRO1KTBDR006",
+"negocios": 829,
+"nome": "OKTA INC",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 26.34,
+"ultimo_pregao": "2024-06-28",
+"volume": 31104
+},
+"O1MC34": {
+"isin": "BRO1MCBDR008",
+"negocios": 18,
+"nome": "OMNICOM GROU",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 249.25,
+"ultimo_pregao": "2024-06-28",
+"volume": 59615
+},
+"O1TI34": {
+"isin": "BRO1TIBDR000",
+"negocios": 41,
+"nome": "OTIS WORLDWI",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 53.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 851032
+},
+"O2HI34": {
+"isin": "BRO2HIBDR003",
+"negocios": 2,
+"nome": "OMEGA HEALTH",
+"primeiro_pregao": "2024-06-26",
+"tipo": "DRN",
+"ultimo_preco": 61.18,
+"ultimo_pregao": "2024-06-26",
+"volume": 366
+},
+"O2NS34": {
+"isin": "BRO2NSBDR000",
+"negocios": 16,
+"nome": "ON SEMICONDU",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 46.35,
+"ultimo_pregao": "2024-06-25",
+"volume": 59167
+},
+"ORCL34": {
+"isin": "BRORCLBDR007",
+"negocios": 12375,
+"nome": "ORACLE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 131.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 31038049
+},
+"ORLY34": {
+"isin": "BRORLYBDR001",
+"negocios": 640,
+"nome": "OREILLY AUT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 18.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 390904
+},
+"OXYP34": {
+"isin": "BROXYPBDR000",
+"negocios": 519,
+"nome": "OCCIDENT PTR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 58.59,
+"ultimo_pregao": "2024-06-28",
+"volume": 4182397
+},
+"P1AC34": {
+"isin": "BRP1ACBDR002",
+"negocios": 10,
+"nome": "PACCAR INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 290.0,
+"ultimo_pregao": "2024-06-21",
+"volume": 98565
+},
+"P1AY34": {
+"isin": "BRP1AYBDR006",
+"negocios": 1,
+"nome": "PAYCHEX INC",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 327.36,
+"ultimo_pregao": "2024-06-07",
+"volume": 3274
+},
+"P1DD34": {
+"isin": "BRP1DDBDR004",
+"negocios": 3570,
+"nome": "PDD HOLDING",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 74.41,
+"ultimo_pregao": "2024-06-28",
+"volume": 5168472
+},
+"P1DT34": {
+"isin": "BRP1DTBDR000",
+"negocios": 2,
+"nome": "PRUDENTIAL F",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 323.92,
+"ultimo_pregao": "2024-06-27",
+"volume": 3865
+},
+"P1EA34": {
+"isin": "BRP1EABDR008",
+"negocios": 3,
+"nome": "HEALTHPEAK P",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRN",
+"ultimo_preco": 107.69,
+"ultimo_pregao": "2024-06-28",
+"volume": 2942
+},
+"P1GR34": {
+"isin": "BRP1GRBDR007",
+"negocios": 964,
+"nome": "THE PROGRESS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 580.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 7022438
+},
+"P1HC34": {
+"isin": "BRP1HCBDR007",
+"negocios": 130,
+"nome": "PARKER-HANNI",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 692.09,
+"ultimo_pregao": "2024-06-24",
+"volume": 695044
+},
+"P1HM34": {
+"isin": "BRP1HMBDR006",
+"negocios": 3,
+"nome": "PULTEGROUP I",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 599.4,
+"ultimo_pregao": "2024-06-21",
+"volume": 1178789
+},
+"P1KX34": {
+"isin": "BRP1KXBDR007",
+"negocios": 20,
+"nome": "POSCO HOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 91.55,
+"ultimo_pregao": "2024-06-28",
+"volume": 248381
+},
+"P1LD34": {
+"isin": "BRP1LDBDR007",
+"negocios": 389,
+"nome": "PROLOGIS INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 52.05,
+"ultimo_pregao": "2024-06-28",
+"volume": 1093931
+},
+"P1NW34": {
+"isin": "BRP1NWBDR003",
+"negocios": 27,
+"nome": "PINNACLE WES",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 206.1,
+"ultimo_pregao": "2024-06-26",
+"volume": 5534
+},
+"P1SA34": {
+"isin": "BRP1SABDR008",
+"negocios": 8,
+"nome": "PUBLIC STORA",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 302.05,
+"ultimo_pregao": "2024-06-12",
+"volume": 9701
+},
+"P1SX34": {
+"isin": "BRP1SXBDR000",
+"negocios": 6,
+"nome": "PHILLIPS 66",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 367.41,
+"ultimo_pregao": "2024-06-13",
+"volume": 53553
+},
+"P1UK34": {
+"isin": "BRP1UKBDR003",
+"negocios": 2,
+"nome": "PRUDENTIAL P",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 25.65,
+"ultimo_pregao": "2024-06-27",
+"volume": 1308
+},
+"P1VH34": {
+"isin": "BRP1VHBDR007",
+"negocios": 4,
+"nome": "PVH CORP",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 306.0,
+"ultimo_pregao": "2024-06-17",
+"volume": 1150
+},
+"P1YC34": {
+"isin": "BRP1YCBDR002",
+"negocios": 25,
+"nome": "PAYCOM SOFTW",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 26.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 39037
+},
+"P2AN34": {
+"isin": "BRP2ANBDR007",
+"negocios": 1076,
+"nome": "PALOALTO NET",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 31.57,
+"ultimo_pregao": "2024-06-28",
+"volume": 3021211
+},
+"P2AT34": {
+"isin": "BRP2ATBDR004",
+"negocios": 306,
+"nome": "UIPATH INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 8.81,
+"ultimo_pregao": "2024-06-28",
+"volume": 332602
+},
+"P2AX34": {
+"isin": "BRP2AXBDR006",
+"negocios": 5,
+"nome": "PATRIA INVST",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 33.33,
+"ultimo_pregao": "2024-06-24",
+"volume": 21894
+},
+"P2CF34": {
+"isin": "BRP2CFBDR009",
+"negocios": 14,
+"nome": "GP AEROPACIF",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 5.94,
+"ultimo_pregao": "2024-06-27",
+"volume": 1267
+},
+"P2CO34": {
+"isin": "BRP2COBDR001",
+"negocios": 2,
+"nome": "PROCORE TECH",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 31.89,
+"ultimo_pregao": "2024-06-13",
+"volume": 64
+},
+"P2CY34": {
+"isin": "BRP2CYBDR000",
+"negocios": 2,
+"nome": "PAYLOCITY",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 25.81,
+"ultimo_pregao": "2024-06-12",
+"volume": 2164
+},
+"P2EG34": {
+"isin": "BRP2EGBDR003",
+"negocios": 1,
+"nome": "PEGASYSTEMS",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 25.61,
+"ultimo_pregao": "2024-06-19",
+"volume": 128
+},
+"P2EN34": {
+"isin": "BRP2ENBDR009",
+"negocios": 3,
+"nome": "PENN NATIONL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 10.03,
+"ultimo_pregao": "2024-06-25",
+"volume": 119
+},
+"P2IN34": {
+"isin": "BRP2INBDR000",
+"negocios": 25,
+"nome": "PINTERESTINC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 40.64,
+"ultimo_pregao": "2024-06-27",
+"volume": 353639
+},
+"P2LT34": {
+"isin": "BRP2LTBDR001",
+"negocios": 1048,
+"nome": "PALANTIRTECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 47.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 6365756
+},
+"P2OD34": {
+"isin": "BRP2ODBDR009",
+"negocios": 5,
+"nome": "INSULET CORP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 36.66,
+"ultimo_pregao": "2024-06-24",
+"volume": 725
+},
+"P2ST34": {
+"isin": "BRP2STBDR006",
+"negocios": 28,
+"nome": "PURE STORAGE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 90.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 388243
+},
+"PAGS34": {
+"isin": "BRPAGSBDR006",
+"negocios": 3399,
+"nome": "PAGSEGURO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 12.82,
+"ultimo_pregao": "2024-06-28",
+"volume": 11899891
+},
+"PEPB34": {
+"isin": "BRPEPBBDR005",
+"negocios": 480,
+"nome": "PEPSICO INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 61.67,
+"ultimo_pregao": "2024-06-28",
+"volume": 3729297
+},
+"PFIZ34": {
+"isin": "BRPFIZBDR006",
+"negocios": 40318,
+"nome": "PFIZER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 39.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 20132745
+},
+"PGCO34": {
+"isin": "BRPGCOBDR001",
+"negocios": 1831,
+"nome": "PG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 65.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 13181125
+},
+"PHGN34": {
+"isin": "BRPHGNBDR002",
+"negocios": 25,
+"nome": "KOPHILIPS",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 139.04,
+"ultimo_pregao": "2024-06-13",
+"volume": 62339
+},
+"PHMO34": {
+"isin": "BRPHMOBDR008",
+"negocios": 38,
+"nome": "PHILIP MORRI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 279.88,
+"ultimo_pregao": "2024-06-27",
+"volume": 282312
+},
+"PNCS34": {
+"isin": "BRPNCSBDR008",
+"negocios": 3,
+"nome": "PNCFNANCIAL",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 422.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 1248
+},
+"PYPL34": {
+"isin": "BRPYPLBDR002",
+"negocios": 3932,
+"nome": "PAYPAL HOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 16.26,
+"ultimo_pregao": "2024-06-28",
+"volume": 10241057
+},
+"Q1UA34": {
+"isin": "BRQ1UABDR003",
+"negocios": 51,
+"nome": "QUANTA SERVI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 123.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 2434391
+},
+"Q2SC34": {
+"isin": "BRQ2SCBDR001",
+"negocios": 19,
+"nome": "QUANTUMSCAPE",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 8.71,
+"ultimo_pregao": "2024-06-27",
+"volume": 7831
+},
+"QCOM34": {
+"isin": "BRQCOMBDR007",
+"negocios": 6716,
+"nome": "QUALCOMM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 93.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 23469040
+},
+"R1CL34": {
+"isin": "BRR1CLBDR007",
+"negocios": 164,
+"nome": "ROYAL CARIBB",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 446.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 2470811
+},
+"R1DY34": {
+"isin": "BRR1DYBDR008",
+"negocios": 1,
+"nome": "DR REDDYS LA",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 64.0,
+"ultimo_pregao": "2024-06-19",
+"volume": 64
+},
+"R1FC34": {
+"isin": "BRR1FCBDR009",
+"negocios": 4,
+"nome": "REGIONS FINA",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRN",
+"ultimo_preco": 111.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 884
+},
+"R1HI34": {
+"isin": "BRR1HIBDR002",
+"negocios": 1,
+"nome": "ROBERT HALF",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 351.1,
+"ultimo_pregao": "2024-06-14",
+"volume": 351
+},
+"R1IN34": {
+"isin": "BRR1INBDR000",
+"negocios": 297,
+"nome": "REALTY INCOM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 148.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 599571
+},
+"R1KU34": {
+"isin": "BRR1KUBDR001",
+"negocios": 66,
+"nome": "ROKU INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 16.06,
+"ultimo_pregao": "2024-06-27",
+"volume": 108662
+},
+"R1LC34": {
+"isin": "BRR1LCBDR007",
+"negocios": 2,
+"nome": "RALPH LAUREN",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 502.36,
+"ultimo_pregao": "2024-06-20",
+"volume": 2009
+},
+"R1MD34": {
+"isin": "BRR1MDBDR003",
+"negocios": 94,
+"nome": "RESMED INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 281.4,
+"ultimo_pregao": "2024-06-10",
+"volume": 30903
+},
+"R1OK34": {
+"isin": "BRR1OKBDR004",
+"negocios": 2,
+"nome": "ROCKWELL AUT",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 350.7,
+"ultimo_pregao": "2024-06-13",
+"volume": 687
+},
+"R1OP34": {
+"isin": "BRR1OPBDR003",
+"negocios": 3,
+"nome": "ROPER TECHNO",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 301.8,
+"ultimo_pregao": "2024-06-18",
+"volume": 23327
+},
+"R1SG34": {
+"isin": "BRR1SGBDR003",
+"negocios": 32,
+"nome": "REPUBLIC SER",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 530.53,
+"ultimo_pregao": "2024-06-25",
+"volume": 1080834
+},
+"R1VT34": {
+"isin": "BRR1VTBDR000",
+"negocios": 7,
+"nome": "REVVITY INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 20.62,
+"ultimo_pregao": "2024-06-20",
+"volume": 5063
+},
+"R1YA34": {
+"isin": "BRR1YABDR004",
+"negocios": 2,
+"nome": "RYANAIR HOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 80.08,
+"ultimo_pregao": "2024-06-27",
+"volume": 1852
+},
+"R2BL34": {
+"isin": "BRR2BLBDR007",
+"negocios": 314,
+"nome": "ROBLOX CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 20.78,
+"ultimo_pregao": "2024-06-28",
+"volume": 2268588
+},
+"R2DF34": {
+"isin": "BRR2DFBDR005",
+"negocios": 61,
+"nome": "REDFIN CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 5.39,
+"ultimo_pregao": "2024-06-26",
+"volume": 236900
+},
+"R2HH34": {
+"isin": "BRR2HHBDR002",
+"negocios": 534,
+"nome": "RH",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 22.54,
+"ultimo_pregao": "2024-06-28",
+"volume": 539493
+},
+"R2NG34": {
+"isin": "BRR2NGBDR002",
+"negocios": 1,
+"nome": "RINGCENTRAL",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRN",
+"ultimo_preco": 5.97,
+"ultimo_pregao": "2024-06-18",
+"volume": 3522
+},
+"R2RX34": {
+"isin": "BRR2RXBDR008",
+"negocios": 3,
+"nome": "REGALREXNORD",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 43.08,
+"ultimo_pregao": "2024-06-18",
+"volume": 127
+},
+"REGN34": {
+"isin": "BRREGNBDR005",
+"negocios": 1524,
+"nome": "REGENERON PH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 97.01,
+"ultimo_pregao": "2024-06-28",
+"volume": 1417122
+},
+"RIGG34": {
+"isin": "BRRIGGBDR000",
+"negocios": 276,
+"nome": "TRANSOCEAN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 29.72,
+"ultimo_pregao": "2024-06-28",
+"volume": 480732
+},
+"RIOT34": {
+"isin": "BRRIOTBDR007",
+"negocios": 3686,
+"nome": "RIO TINTO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 368.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 41021324
+},
+"ROST34": {
+"isin": "BRROSTBDR006",
+"negocios": 31,
+"nome": "ROSS STORES",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 405.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 834555
+},
+"ROXO34": {
+"isin": "BRROXOBDR007",
+"negocios": 224390,
+"nome": "NU HOLDINGS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 11.95,
+"ultimo_pregao": "2024-06-28",
+"volume": 750775140
+},
+"RYTT34": {
+"isin": "BRRYTTBDR003",
+"negocios": 80,
+"nome": "RAYTHEONTECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 93.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 1543607
+},
+"S1BA34": {
+"isin": "BRS1BABDR001",
+"negocios": 4,
+"nome": "SBA COMMUNIC",
+"primeiro_pregao": "2024-06-20",
+"tipo": "DRN",
+"ultimo_preco": 210.83,
+"ultimo_pregao": "2024-06-21",
+"volume": 1635
+},
+"S1BS34": {
+"isin": "BRS1BSBDR003",
+"negocios": 1786,
+"nome": "SIBANYE STIL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 12.06,
+"ultimo_pregao": "2024-06-28",
+"volume": 4375541
+},
+"S1HW34": {
+"isin": "BRS1HWBDR002",
+"negocios": 95,
+"nome": "THE SHERWIN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 163.5,
+"ultimo_pregao": "2024-06-27",
+"volume": 857633
+},
+"S1JM34": {
+"isin": "BRS1JMBDR009",
+"negocios": 2,
+"nome": "THE JM SMUCK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 290.52,
+"ultimo_pregao": "2024-06-03",
+"volume": 575
+},
+"S1KM34": {
+"isin": "BRS1KMBDR007",
+"negocios": 26,
+"nome": "SK TELECOM C",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 28.0,
+"ultimo_pregao": "2024-06-27",
+"volume": 89620
+},
+"S1LG34": {
+"isin": "BRS1LGBDR007",
+"negocios": 239,
+"nome": "SL GREEN REA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 156.97,
+"ultimo_pregao": "2024-06-28",
+"volume": 1591559
+},
+"S1MF34": {
+"isin": "BRS1MFBDR007",
+"negocios": 3,
+"nome": "SUMITOMO MIT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 68.0,
+"ultimo_pregao": "2024-06-17",
+"volume": 7490
+},
+"S1NN34": {
+"isin": "BRS1NNBDR009",
+"negocios": 7,
+"nome": "SMITH NEPH",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 27.56,
+"ultimo_pregao": "2024-06-28",
+"volume": 585
+},
+"S1NP34": {
+"isin": "BRS1NPBDR004",
+"negocios": 203,
+"nome": "SYNOPSYS INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 834.58,
+"ultimo_pregao": "2024-06-28",
+"volume": 3925215
+},
+"S1OU34": {
+"isin": "BRS1OUBDR002",
+"negocios": 6,
+"nome": "SOUTHWEST AI",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 154.65,
+"ultimo_pregao": "2024-06-17",
+"volume": 9292
+},
+"S1PO34": {
+"isin": "BRS1POBDR002",
+"negocios": 1784,
+"nome": "SPOTIFY TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 437.33,
+"ultimo_pregao": "2024-06-28",
+"volume": 11091552
+},
+"S1RE34": {
+"isin": "BRS1REBDR009",
+"negocios": 19,
+"nome": "SEMPRA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 105.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 40369
+},
+"S1RP34": {
+"isin": "BRS1RPBDR005",
+"negocios": 1329,
+"nome": "SAREPTA THER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 44.4,
+"ultimo_pregao": "2024-06-28",
+"volume": 631633
+},
+"S1SL34": {
+"isin": "BRS1SLBDR002",
+"negocios": 14,
+"nome": "SKYWORKS SOL",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 295.2,
+"ultimo_pregao": "2024-06-26",
+"volume": 99689
+},
+"S1SN34": {
+"isin": "BRS1SNBDR008",
+"negocios": 3,
+"nome": "SSC TECHNOL",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 57.72,
+"ultimo_pregao": "2024-06-28",
+"volume": 168
+},
+"S1TE34": {
+"isin": "BRS1TEBDR005",
+"negocios": 2,
+"nome": "STERIS PLC",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRN",
+"ultimo_preco": 58.8,
+"ultimo_pregao": "2024-06-25",
+"volume": 118
+},
+"S1TT34": {
+"isin": "BRS1TTBDR003",
+"negocios": 2,
+"nome": "STATE STREET",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 400.52,
+"ultimo_pregao": "2024-06-26",
+"volume": 1581
+},
+"S1TX34": {
+"isin": "BRS1TXBDR005",
+"negocios": 8,
+"nome": "SEAGATE HOLD",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 581.2,
+"ultimo_pregao": "2024-06-28",
+"volume": 28197
+},
+"S1WK34": {
+"isin": "BRS1WKBDR006",
+"negocios": 9,
+"nome": "STANLEY BLAC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 113.41,
+"ultimo_pregao": "2024-06-21",
+"volume": 7685
+},
+"S1YF34": {
+"isin": "BRS1YFBDR002",
+"negocios": 6,
+"nome": "SYNCHRONY FI",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 230.77,
+"ultimo_pregao": "2024-06-11",
+"volume": 28287
+},
+"S1YK34": {
+"isin": "BRS1YKBDR002",
+"negocios": 131,
+"nome": "STRYKER CORP",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 91.83,
+"ultimo_pregao": "2024-06-14",
+"volume": 5096552
+},
+"S1YM34": {
+"isin": "BRS1YMBDR008",
+"negocios": 18,
+"nome": "GEN DIGT INC",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 138.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 3671
+},
+"S1YY34": {
+"isin": "BRS1YYBDR003",
+"negocios": 9,
+"nome": "SYSCO CORP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 200.61,
+"ultimo_pregao": "2024-06-24",
+"volume": 44362
+},
+"S2CH34": {
+"isin": "BRS2CHBDR002",
+"negocios": 7,
+"nome": "SOCIEDQM CHI",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 38.04,
+"ultimo_pregao": "2024-06-28",
+"volume": 5987
+},
+"S2EA34": {
+"isin": "BRS2EABDR003",
+"negocios": 7261,
+"nome": "SEA LTD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 15.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 5408677
+},
+"S2ED34": {
+"isin": "BRS2EDBDR007",
+"negocios": 228,
+"nome": "SOLAR TECH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 3.97,
+"ultimo_pregao": "2024-06-28",
+"volume": 212356
+},
+"S2FM34": {
+"isin": "BRS2FMBDR005",
+"negocios": 94,
+"nome": "SPROUTS FARM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 154.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 1938552
+},
+"S2GM34": {
+"isin": "BRS2GMBDR003",
+"negocios": 4841,
+"nome": "SIGMA LITHM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 23.02,
+"ultimo_pregao": "2024-06-28",
+"volume": 11171138
+},
+"S2HO34": {
+"isin": "BRS2HOBDR007",
+"negocios": 534,
+"nome": "SHOPIFY INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 3.07,
+"ultimo_pregao": "2024-06-28",
+"volume": 1030916
+},
+"S2IX34": {
+"isin": "BRS2IXBDR006",
+"negocios": 1,
+"nome": "SIX FLAGS",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 52.0,
+"ultimo_pregao": "2024-06-14",
+"volume": 26364
+},
+"S2LA34": {
+"isin": "BRS2LABDR008",
+"negocios": 3,
+"nome": "SILICON LAB",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRN",
+"ultimo_preco": 27.63,
+"ultimo_pregao": "2024-06-24",
+"volume": 25589
+},
+"S2NA34": {
+"isin": "BRS2NABDR004",
+"negocios": 72,
+"nome": "SNAP INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 15.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 462708
+},
+"S2NW34": {
+"isin": "BRS2NWBDR008",
+"negocios": 193,
+"nome": "SNOWFLAKE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 18.84,
+"ultimo_pregao": "2024-06-28",
+"volume": 686570
+},
+"S2QS34": {
+"isin": "BRS2QSBDR009",
+"negocios": 4,
+"nome": "SQUARESPACE",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 39.48,
+"ultimo_pregao": "2024-06-17",
+"volume": 1198
+},
+"S2QU34": {
+"isin": "BRS2QUBDR005",
+"negocios": 1441,
+"nome": "BLOCK INC.",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 14.28,
+"ultimo_pregao": "2024-06-28",
+"volume": 365815
+},
+"S2RE34": {
+"isin": "BRS2REBDR007",
+"negocios": 11,
+"nome": "GP AEROSURES",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 84.0,
+"ultimo_pregao": "2024-06-19",
+"volume": 28780
+},
+"S2TA34": {
+"isin": "BRS2TABDR001",
+"negocios": 115,
+"nome": "STAG INDUSTR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 39.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 109815
+},
+"S2TW34": {
+"isin": "BRS2TWBDR005",
+"negocios": 16,
+"nome": "STARWOOD PRO",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 35.01,
+"ultimo_pregao": "2024-06-28",
+"volume": 1178
+},
+"S2UI34": {
+"isin": "BRS2UIBDR002",
+"negocios": 150,
+"nome": "SUN COMMUN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 33.46,
+"ultimo_pregao": "2024-06-28",
+"volume": 224002
+},
+"SAPP34": {
+"isin": "BRSAPPBDR007",
+"negocios": 19,
+"nome": "SAP SE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1095.0,
+"ultimo_pregao": "2024-06-26",
+"volume": 84129
+},
+"SBUB34": {
+"isin": "BRSBUBBDR005",
+"negocios": 135,
+"nome": "STARBUCKS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 436.67,
+"ultimo_pregao": "2024-06-28",
+"volume": 777062
+},
+"SCHW34": {
+"isin": "BRSCHWBDR006",
+"negocios": 250,
+"nome": "SCHWAB",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 51.37,
+"ultimo_pregao": "2024-06-28",
+"volume": 401014
+},
+"SIMN34": {
+"isin": "BRSIMNBDR002",
+"negocios": 1587,
+"nome": "SIMON PROP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 210.62,
+"ultimo_pregao": "2024-06-28",
+"volume": 968656
+},
+"SIVR39": {
+"isin": "BRSIVRBDR004",
+"negocios": 77,
+"nome": "ABDEN SILV",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRE",
+"ultimo_preco": 52.15,
+"ultimo_pregao": "2024-06-28",
+"volume": 87647
+},
+"SLBG34": {
+"isin": "BRSLBGBDR003",
+"negocios": 1356,
+"nome": "SCHLUMBERGER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 128.3,
+"ultimo_pregao": "2024-06-26",
+"volume": 1948393
+},
+"SNEC34": {
+"isin": "BRSNECBDR002",
+"negocios": 210,
+"nome": "SONY GROUP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 472.98,
+"ultimo_pregao": "2024-06-28",
+"volume": 1033488
+},
+"SPGI34": {
+"isin": "BRSPGIBDR009",
+"negocios": 54,
+"nome": "SP GLOBAL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 68.77,
+"ultimo_pregao": "2024-06-28",
+"volume": 2281268
+},
+"SRXM34": {
+"isin": "BRSRXMBDR002",
+"negocios": 158,
+"nome": "SIRIUS XM HD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 15.76,
+"ultimo_pregao": "2024-06-28",
+"volume": 559918
+},
+"SSFO34": {
+"isin": "BRSSFOBDR003",
+"negocios": 1577,
+"nome": "SALESFOR INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 64.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 42541152
+},
+"STMN34": {
+"isin": "BRSTMNBDR009",
+"negocios": 5,
+"nome": "STMICROEL",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 216.62,
+"ultimo_pregao": "2024-06-26",
+"volume": 12000
+},
+"STOC31": {
+"isin": "BRSTOCBDR008",
+"negocios": 114814,
+"nome": "STONE CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR1",
+"ultimo_preco": 67.06,
+"ultimo_pregao": "2024-06-28",
+"volume": 200274465
+},
+"STZB34": {
+"isin": "BRSTZBBDR006",
+"negocios": 46,
+"nome": "CONSTELLATIO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 358.05,
+"ultimo_pregao": "2024-06-28",
+"volume": 136829
+},
+"T1AL34": {
+"isin": "BRT1ALBDR009",
+"negocios": 4342,
+"nome": "TAL EDUCATIO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 5.96,
+"ultimo_pregao": "2024-06-28",
+"volume": 1905287
+},
+"T1AM34": {
+"isin": "BRT1AMBDR007",
+"negocios": 18,
+"nome": "ATLASSIAN CO",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 48.41,
+"ultimo_pregao": "2024-06-27",
+"volume": 33413
+},
+"T1CH34": {
+"isin": "BRT1CHBDR003",
+"negocios": 5,
+"nome": "BIO-TECHNE C",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 13.38,
+"ultimo_pregao": "2024-06-18",
+"volume": 401
+},
+"T1DG34": {
+"isin": "BRT1DGBDR003",
+"negocios": 1192,
+"nome": "TRANSDIGM GR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 141.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 3681339
+},
+"T1EC34": {
+"isin": "BRT1ECBDR000",
+"negocios": 10,
+"nome": "TECHNIPFMC P",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 140.0,
+"ultimo_pregao": "2024-06-25",
+"volume": 1136972
+},
+"T1EV34": {
+"isin": "BRT1EVBDR000",
+"negocios": 810,
+"nome": "TEVA PHARMAC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 45.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 1024994
+},
+"T1LK34": {
+"isin": "BRT1LKBDR008",
+"negocios": 23,
+"nome": "PT TELEKOMUN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 49.91,
+"ultimo_pregao": "2024-06-26",
+"volume": 40496
+},
+"T1MU34": {
+"isin": "BRT1MUBDR005",
+"negocios": 31,
+"nome": "T-MOBILE US",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 493.09,
+"ultimo_pregao": "2024-06-28",
+"volume": 36621
+},
+"T1OW34": {
+"isin": "BRT1OWBDR007",
+"negocios": 295,
+"nome": "AMERICAN TOW",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 45.32,
+"ultimo_pregao": "2024-06-28",
+"volume": 1442988
+},
+"T1RI34": {
+"isin": "BRT1RIBDR009",
+"negocios": 15,
+"nome": "TRIPADVISOR",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 95.23,
+"ultimo_pregao": "2024-06-24",
+"volume": 12988
+},
+"T1RO34": {
+"isin": "BRT1ROBDR007",
+"negocios": 1,
+"nome": "T ROWE PRICE",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 308.76,
+"ultimo_pregao": "2024-06-10",
+"volume": 4631
+},
+"T1SC34": {
+"isin": "BRT1SCBDR000",
+"negocios": 3,
+"nome": "TRACTOR SUPP",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 83.0,
+"ultimo_pregao": "2024-06-24",
+"volume": 25351
+},
+"T1SO34": {
+"isin": "BRT1SOBDR005",
+"negocios": 26,
+"nome": "THE SOUTHERN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 430.43,
+"ultimo_pregao": "2024-06-26",
+"volume": 1140571
+},
+"T1SS34": {
+"isin": "BRT1SSBDR006",
+"negocios": 22,
+"nome": "TENARIS SA",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 83.2,
+"ultimo_pregao": "2024-06-26",
+"volume": 24829
+},
+"T1TW34": {
+"isin": "BRT1TWBDR006",
+"negocios": 415,
+"nome": "TAKE-TWO INT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 216.51,
+"ultimo_pregao": "2024-06-28",
+"volume": 2328570
+},
+"T1WL34": {
+"isin": "BRT1WLBDR003",
+"negocios": 59,
+"nome": "TWILIO INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 12.57,
+"ultimo_pregao": "2024-06-28",
+"volume": 68360
+},
+"T2DH34": {
+"isin": "BRT2DHBDR009",
+"negocios": 304,
+"nome": "TELADOCHEALT",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 1.83,
+"ultimo_pregao": "2024-06-28",
+"volume": 73832
+},
+"T2ER34": {
+"isin": "BRT2ERBDR006",
+"negocios": 11,
+"nome": "TERADYNE INC",
+"primeiro_pregao": "2024-06-17",
+"tipo": "DRN",
+"ultimo_preco": 44.12,
+"ultimo_pregao": "2024-06-24",
+"volume": 117040
+},
+"T2ND34": {
+"isin": "BRT2NDBDR007",
+"negocios": 55,
+"nome": "TAND DIABETE",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 14.91,
+"ultimo_pregao": "2024-06-28",
+"volume": 669728
+},
+"T2RM34": {
+"isin": "BRT2RMBDR009",
+"negocios": 1,
+"nome": "TRIMBLE INC",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 29.86,
+"ultimo_pregao": "2024-06-13",
+"volume": 30
+},
+"T2TD34": {
+"isin": "BRT2TDBDR004",
+"negocios": 257,
+"nome": "TRADE DESK",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 5.39,
+"ultimo_pregao": "2024-06-28",
+"volume": 527625
+},
+"TAKP34": {
+"isin": "BRTAKPBDR006",
+"negocios": 10,
+"nome": "TAKEDAPH",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 72.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 4250
+},
+"TEXA34": {
+"isin": "BRTEXABDR003",
+"negocios": 253,
+"nome": "TEXAS INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 72.24,
+"ultimo_pregao": "2024-06-28",
+"volume": 1901878
+},
+"TGTB34": {
+"isin": "BRTGTBBDR004",
+"negocios": 55,
+"nome": "TARGET CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 797.4,
+"ultimo_pregao": "2024-06-27",
+"volume": 848170
+},
+"TJXC34": {
+"isin": "BRTJXCBDR008",
+"negocios": 6,
+"nome": "TJX COMPANIE",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 600.8,
+"ultimo_pregao": "2024-06-25",
+"volume": 735631
+},
+"TLNC34": {
+"isin": "BRTLNCBDR005",
+"negocios": 1959,
+"nome": "TELEFONIC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 23.49,
+"ultimo_pregao": "2024-06-28",
+"volume": 379104
+},
+"TMCO34": {
+"isin": "BRTMCOBDR001",
+"negocios": 895,
+"nome": "TOYOTAMO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 71.73,
+"ultimo_pregao": "2024-06-28",
+"volume": 2544021
+},
+"TMOS34": {
+"isin": "BRTMOSBDR007",
+"negocios": 4018,
+"nome": "THERMFISCHER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 63.84,
+"ultimo_pregao": "2024-06-28",
+"volume": 10234104
+},
+"TSLA34": {
+"isin": "BRTSLABDR008",
+"negocios": 101815,
+"nome": "TESLA INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 34.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 587468787
+},
+"TSMC34": {
+"isin": "BRTSMCBDR002",
+"negocios": 42192,
+"nome": "TAIWANSMFAC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 121.21,
+"ultimo_pregao": "2024-06-28",
+"volume": 218462612
+},
+"TSNF34": {
+"isin": "BRTSNFBDR003",
+"negocios": 41,
+"nome": "TYSON FOODS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 315.8,
+"ultimo_pregao": "2024-06-26",
+"volume": 2178666
+},
+"TXSA34": {
+"isin": "BRTXSABDR003",
+"negocios": 56,
+"nome": "TERNIUMSA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 209.79,
+"ultimo_pregao": "2024-06-28",
+"volume": 252017
+},
+"U1AI34": {
+"isin": "BRU1AIBDR002",
+"negocios": 17,
+"nome": "UNDER ARMOUR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 37.28,
+"ultimo_pregao": "2024-06-25",
+"volume": 159924
+},
+"U1AL34": {
+"isin": "BRU1ALBDR006",
+"negocios": 24,
+"nome": "UNITED AIRLI",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 132.9,
+"ultimo_pregao": "2024-06-26",
+"volume": 26466
+},
+"U1BE34": {
+"isin": "BRU1BEBDR009",
+"negocios": 10692,
+"nome": "UBER TECH IN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 102.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 31593178
+},
+"U1LT34": {
+"isin": "BRU1LTBDR006",
+"negocios": 117,
+"nome": "ULTA BEAUTY",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 107.45,
+"ultimo_pregao": "2024-06-28",
+"volume": 3717958
+},
+"U1NM34": {
+"isin": "BRU1NMBDR007",
+"negocios": 1,
+"nome": "UNUM GROUP",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 271.6,
+"ultimo_pregao": "2024-06-05",
+"volume": 5975
+},
+"U1RI34": {
+"isin": "BRU1RIBDR006",
+"negocios": 171,
+"nome": "UNITED RENTA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 128.44,
+"ultimo_pregao": "2024-06-28",
+"volume": 1483027
+},
+"U2PS34": {
+"isin": "BRU2PSBDR007",
+"negocios": 106,
+"nome": "UPSTART HOLD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 6.57,
+"ultimo_pregao": "2024-06-28",
+"volume": 22809
+},
+"U2PW34": {
+"isin": "BRU2PWBDR009",
+"negocios": 8,
+"nome": "UPWORK INC",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 11.29,
+"ultimo_pregao": "2024-06-25",
+"volume": 79234
+},
+"U2ST34": {
+"isin": "BRU2STBDR009",
+"negocios": 467,
+"nome": "UNITY SOFTWR",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 4.53,
+"ultimo_pregao": "2024-06-28",
+"volume": 1264571
+},
+"U2TH34": {
+"isin": "BRU2THBDR002",
+"negocios": 1,
+"nome": "UNITEDTHERAP",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 77.53,
+"ultimo_pregao": "2024-06-14",
+"volume": 62024
+},
+"UBSG34": {
+"isin": "BRUBSGBDR004",
+"negocios": 34,
+"nome": "UBS GROUP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 164.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 83132
+},
+"ULEV34": {
+"isin": "BRULEVBDR002",
+"negocios": 257,
+"nome": "UNILEVER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 305.97,
+"ultimo_pregao": "2024-06-28",
+"volume": 1849044
+},
+"UNHH34": {
+"isin": "BRUNHHBDR000",
+"negocios": 3813,
+"nome": "UNITEDHEALTH",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 40.3,
+"ultimo_pregao": "2024-06-28",
+"volume": 17488227
+},
+"UPAC34": {
+"isin": "BRUPACBDR001",
+"negocios": 200,
+"nome": "UNIONPACIFIC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 301.35,
+"ultimo_pregao": "2024-06-25",
+"volume": 10069452
+},
+"UPSS34": {
+"isin": "BRUPSSBDR009",
+"negocios": 293,
+"nome": "UPS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 47.45,
+"ultimo_pregao": "2024-06-28",
+"volume": 29060787
+},
+"USBC34": {
+"isin": "BRUSBCBDR003",
+"negocios": 69,
+"nome": "US BANCORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 55.28,
+"ultimo_pregao": "2024-06-28",
+"volume": 218842
+},
+"USSX34": {
+"isin": "BRUSSXBDR003",
+"negocios": 22,
+"nome": "US STEEL",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 210.19,
+"ultimo_pregao": "2024-06-28",
+"volume": 1492639
+},
+"V1IP34": {
+"isin": "BRV1IPBDR009",
+"negocios": 19,
+"nome": "VIPSHOP HOLD",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 36.64,
+"ultimo_pregao": "2024-06-28",
+"volume": 16532
+},
+"V1MC34": {
+"isin": "BRV1MCBDR009",
+"negocios": 7,
+"nome": "VULCAN MATER",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 22.18,
+"ultimo_pregao": "2024-06-24",
+"volume": 4756
+},
+"V1NO34": {
+"isin": "BRV1NOBDR002",
+"negocios": 8,
+"nome": "VORNADO REAL",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 140.28,
+"ultimo_pregao": "2024-06-21",
+"volume": 1255403
+},
+"V1OD34": {
+"isin": "BRV1ODBDR003",
+"negocios": 727,
+"nome": "VODAFONE GRO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 24.63,
+"ultimo_pregao": "2024-06-28",
+"volume": 1721858
+},
+"V1RS34": {
+"isin": "BRV1RSBDR004",
+"negocios": 3,
+"nome": "VERISK ANALY",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 17.72,
+"ultimo_pregao": "2024-06-04",
+"volume": 53
+},
+"V2EE34": {
+"isin": "BRV2EEBDR000",
+"negocios": 6,
+"nome": "VEEVASYSTEMS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 32.25,
+"ultimo_pregao": "2024-06-06",
+"volume": 1038
+},
+"V2ME34": {
+"isin": "BRV2MEBDR003",
+"negocios": 3,
+"nome": "VIMEO INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 3.94,
+"ultimo_pregao": "2024-06-24",
+"volume": 65
+},
+"V2RN34": {
+"isin": "BRV2RNBDR003",
+"negocios": 1,
+"nome": "VARONIS SYS",
+"primeiro_pregao": "2024-06-25",
+"tipo": "DRN",
+"ultimo_preco": 38.79,
+"ultimo_pregao": "2024-06-25",
+"volume": 116
+},
+"V2TX34": {
+"isin": "BRV2TXBDR008",
+"negocios": 1,
+"nome": "VTEX",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 35.56,
+"ultimo_pregao": "2024-06-10",
+"volume": 249
+},
+"VERZ34": {
+"isin": "BRVERZBDR008",
+"negocios": 3055,
+"nome": "VERIZON",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 38.49,
+"ultimo_pregao": "2024-06-28",
+"volume": 3299827
+},
+"VFCO34": {
+"isin": "BRVFCOBDR001",
+"negocios": 1,
+"nome": "VF CORP",
+"primeiro_pregao": "2024-06-28",
+"tipo": "DRN",
+"ultimo_preco": 37.5,
+"ultimo_pregao": "2024-06-28",
+"volume": 38
+},
+"VISA34": {
+"isin": "BRVISABDR000",
+"negocios": 6120,
+"nome": "VISA INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 73.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 19830588
+},
+"VLOE34": {
+"isin": "BRVLOEBDR005",
+"negocios": 25,
+"nome": "VALERO ENER",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 427.0,
+"ultimo_pregao": "2024-06-27",
+"volume": 35439
+},
+"VLYB34": {
+"isin": "BRVLYBBDR000",
+"negocios": 19,
+"nome": "VALLEY NTION",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 36.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 63559
+},
+"VRSN34": {
+"isin": "BRVRSNBDR004",
+"negocios": 2,
+"nome": "VERISIGN INC",
+"primeiro_pregao": "2024-06-18",
+"tipo": "DRN",
+"ultimo_preco": 240.51,
+"ultimo_pregao": "2024-06-18",
+"volume": 1922
+},
+"VRTX34": {
+"isin": "BRVRTXBDR001",
+"negocios": 82,
+"nome": "VERTEX PHARM",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 658.88,
+"ultimo_pregao": "2024-06-28",
+"volume": 4976251
+},
+"W1AB34": {
+"isin": "BRW1ABBDR005",
+"negocios": 28,
+"nome": "WABTEC CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 438.9,
+"ultimo_pregao": "2024-06-28",
+"volume": 1227954
+},
+"W1BD34": {
+"isin": "BRW1BDBDR009",
+"negocios": 1513,
+"nome": "WARNER DISCO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 41.48,
+"ultimo_pregao": "2024-06-28",
+"volume": 270475
+},
+"W1BO34": {
+"isin": "BRW1BOBDR006",
+"negocios": 90,
+"nome": "WEIBO CORP",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 10.77,
+"ultimo_pregao": "2024-06-28",
+"volume": 41645
+},
+"W1DA34": {
+"isin": "BRW1DABDR001",
+"negocios": 58,
+"nome": "WORKDAY INC",
+"primeiro_pregao": "2024-06-06",
+"tipo": "DRN",
+"ultimo_preco": 77.21,
+"ultimo_pregao": "2024-06-27",
+"volume": 11446
+},
+"W1DC34": {
+"isin": "BRW1DCBDR007",
+"negocios": 63,
+"nome": "WESTERN DIG",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 416.29,
+"ultimo_pregao": "2024-06-25",
+"volume": 4957242
+},
+"W1EL34": {
+"isin": "BRW1ELBDR006",
+"negocios": 60,
+"nome": "WELLTOWER IN",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 288.85,
+"ultimo_pregao": "2024-06-28",
+"volume": 112744
+},
+"W1HR34": {
+"isin": "BRW1HRBDR006",
+"negocios": 506,
+"nome": "WHIRLPOOL CO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 137.82,
+"ultimo_pregao": "2024-06-27",
+"volume": 4173524
+},
+"W1IX34": {
+"isin": "BRW1IXBDR002",
+"negocios": 72,
+"nome": "WIX.COM LTD",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 29.1,
+"ultimo_pregao": "2024-06-28",
+"volume": 439566
+},
+"W1MB34": {
+"isin": "BRW1MBBDR000",
+"negocios": 13,
+"nome": "WILLIAMS COS",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 229.98,
+"ultimo_pregao": "2024-06-24",
+"volume": 25730
+},
+"W1MC34": {
+"isin": "BRW1MCBDR008",
+"negocios": 71,
+"nome": "WASTE MANAG",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 594.13,
+"ultimo_pregao": "2024-06-28",
+"volume": 1004858
+},
+"W1MG34": {
+"isin": "BRW1MGBDR009",
+"negocios": 21,
+"nome": "WARNER MUSIC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 42.36,
+"ultimo_pregao": "2024-06-28",
+"volume": 37350
+},
+"W1PP34": {
+"isin": "BRW1PPBDR003",
+"negocios": 1,
+"nome": "WPP PLC",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 51.65,
+"ultimo_pregao": "2024-06-11",
+"volume": 52
+},
+"W1SO34": {
+"isin": "BRW1SOBDR000",
+"negocios": 13,
+"nome": "WATSCO INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 102.5,
+"ultimo_pregao": "2024-06-21",
+"volume": 319054
+},
+"W2OL34": {
+"isin": "BRW2OLBDR003",
+"negocios": 28,
+"nome": "WOLFSPEED IN",
+"primeiro_pregao": "2024-06-05",
+"tipo": "DRN",
+"ultimo_preco": 8.31,
+"ultimo_pregao": "2024-06-26",
+"volume": 37145
+},
+"W2ST34": {
+"isin": "BRW2STBDR007",
+"negocios": 5,
+"nome": "WEST PHARMA",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 50.35,
+"ultimo_pregao": "2024-06-27",
+"volume": 1594
+},
+"W2YF34": {
+"isin": "BRW2YFBDR004",
+"negocios": 16,
+"nome": "WAYFAIR INC",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 7.96,
+"ultimo_pregao": "2024-06-14",
+"volume": 2382
+},
+"WABC34": {
+"isin": "BRWABCBDR007",
+"negocios": 1,
+"nome": "WESTERN BCOR",
+"primeiro_pregao": "2024-06-13",
+"tipo": "DRN",
+"ultimo_preco": 325.05,
+"ultimo_pregao": "2024-06-13",
+"volume": 325
+},
+"WALM34": {
+"isin": "BRWALMBDR005",
+"negocios": 4304,
+"nome": "WAL MART",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 23.69,
+"ultimo_pregao": "2024-06-28",
+"volume": 8274172
+},
+"WATC34": {
+"isin": "BRWATCBDR009",
+"negocios": 6,
+"nome": "WATERS CORP",
+"primeiro_pregao": "2024-06-11",
+"tipo": "DRN",
+"ultimo_preco": 397.0,
+"ultimo_pregao": "2024-06-26",
+"volume": 2401
+},
+"WFCO34": {
+"isin": "BRWFCOBDR009",
+"negocios": 484,
+"nome": "WELLS FARGO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 83.11,
+"ultimo_pregao": "2024-06-28",
+"volume": 3740496
+},
+"WGBA34": {
+"isin": "BRWGBABDR008",
+"negocios": 378,
+"nome": "WALGREENS",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 33.7,
+"ultimo_pregao": "2024-06-28",
+"volume": 1236275
+},
+"WUNI34": {
+"isin": "BRWUNIBDR007",
+"negocios": 16,
+"nome": "WESTERNUNION",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 67.47,
+"ultimo_pregao": "2024-06-27",
+"volume": 51798
+},
+"X1EL34": {
+"isin": "BRX1ELBDR005",
+"negocios": 3,
+"nome": "XCEL ENERGY",
+"primeiro_pregao": "2024-06-14",
+"tipo": "DRN",
+"ultimo_preco": 143.37,
+"ultimo_pregao": "2024-06-20",
+"volume": 439
+},
+"X1YL34": {
+"isin": "BRX1YLBDR003",
+"negocios": 45,
+"nome": "XYLEM INC",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 379.0,
+"ultimo_pregao": "2024-06-20",
+"volume": 1680040
+},
+"XPBR31": {
+"isin": "BRXPBRBDR001",
+"negocios": 236623,
+"nome": "XP INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DR1",
+"ultimo_preco": 97.8,
+"ultimo_pregao": "2024-06-28",
+"volume": 861835293
+},
+"XRXB34": {
+"isin": "BRXRXBBDR005",
+"negocios": 31,
+"nome": "XEROX CORP",
+"primeiro_pregao": "2024-06-07",
+"tipo": "DRN",
+"ultimo_preco": 64.93,
+"ultimo_pregao": "2024-06-28",
+"volume": 29873
+},
+"Y2PF34": {
+"isin": "BRY2PFBDR000",
+"negocios": 59,
+"nome": "YPF SA",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 113.0,
+"ultimo_pregao": "2024-06-28",
+"volume": 239262
+},
+"Z1BR34": {
+"isin": "BRZ1BRBDR006",
+"negocios": 8,
+"nome": "ZEBRA TECHNO",
+"primeiro_pregao": "2024-06-04",
+"tipo": "DRN",
+"ultimo_preco": 54.3,
+"ultimo_pregao": "2024-06-21",
+"volume": 1293
+},
+"Z1IO34": {
+"isin": "BRZ1IOBDR008",
+"negocios": 3,
+"nome": "ZIONSBANCORP",
+"primeiro_pregao": "2024-06-10",
+"tipo": "DRN",
+"ultimo_preco": 226.38,
+"ultimo_pregao": "2024-06-12",
+"volume": 1559
+},
+"Z1OM34": {
+"isin": "BRZ1OMBDR000",
+"negocios": 218,
+"nome": "ZOOM VIDEO",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 13.2,
+"ultimo_pregao": "2024-06-28",
+"volume": 519098
+},
+"Z1TO34": {
+"isin": "BRZ1TOBDR005",
+"negocios": 4,
+"nome": "ZTO EXPRESS",
+"primeiro_pregao": "2024-06-19",
+"tipo": "DRN",
+"ultimo_preco": 29.01,
+"ultimo_pregao": "2024-06-28",
+"volume": 117
+},
+"Z1TS34": {
+"isin": "BRZ1TSBDR006",
+"negocios": 355,
+"nome": "ZOETIS INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 60.6,
+"ultimo_pregao": "2024-06-28",
+"volume": 1376092
+},
+"Z2DV34": {
+"isin": "BRZ2DVBDR002",
+"negocios": 1,
+"nome": "ZIFF DAVIS",
+"primeiro_pregao": "2024-06-12",
+"tipo": "DRN",
+"ultimo_preco": 20.6,
+"ultimo_pregao": "2024-06-12",
+"volume": 21
+},
+"Z2IT34": {
+"isin": "BRZ2ITBDR005",
+"negocios": 5,
+"nome": "ZOOMINFO TC",
+"primeiro_pregao": "2024-06-26",
+"tipo": "DRN",
+"ultimo_preco": 8.62,
+"ultimo_pregao": "2024-06-27",
+"volume": 341
+},
+"Z2SC34": {
+"isin": "BRZ2SCBDR000",
+"negocios": 50,
+"nome": "ZSCALER INC",
+"primeiro_pregao": "2024-06-03",
+"tipo": "DRN",
+"ultimo_preco": 35.85,
+"ultimo_pregao": "2024-06-28",
+"volume": 1075933
+}
+}
+}

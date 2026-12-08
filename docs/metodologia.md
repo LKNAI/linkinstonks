@@ -118,7 +118,7 @@ Regras e limitações no [ADR 0011](decisoes/0011-snapshots-no-site.md).
 - **Real:** o CSV guardado na rotina mensal. A tela mostra a data real da coleta, porque não é a foto do último dia do mês.
 - **Reconstituída:** montada depois, sempre marcada. Ações: escriturador vigente no último dia do mês, pelo histórico da CVM, só para companhias do cadastro atual. BDRs: volume do COTAHIST, com depositária e tipo do primeiro snapshot.
 - **Comparação:** "+N desde então" é o número de hoje menos o da posição. Em mês reconstituído, compara conjuntos diferentes e não equivale a novas listagens.
-- **O que não aparece:** negociação de ações, padrão de negociação de BDRs e faixas de ticket só existem na posição de hoje. A janela de BDRs vai até 24 meses, limitada pelos dados guardados desde out/2024; a comparação de 12 × 12 meses só aparece com a janela completa.
+- **O que não aparece:** negociação de ações, padrão de negociação de BDRs e faixas de ticket só existem na posição de hoje. A janela de BDRs tem 24 meses em todos os meses disponíveis (cotações guardadas desde dez/2021). Nos meses mais antigos, BDRs encerrados antes de set/2026 aparecem como "Não identificado", porque a depositária vem da primeira posição real; o volume deles está correto.
 
 ## Mudanças de contrato
 
