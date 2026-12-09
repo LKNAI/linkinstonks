@@ -83,6 +83,42 @@ O resumo em `bdrs.json` traz a faixa do último mês fechado e o ticket médio d
 
 **Limitações.** O ticket médio depende do preço do BDR, e o número de negócios tem a limitação descrita acima, que hoje aparece em 6 BDRs. Uma faixa descreve a posição do BDR em relação aos demais naquele mês, e não uma característica fixa.
 
+## Fatos do dia
+
+> Descrevem o preço e o volume de cada pregão. Não medem compras e vendas: todo negócio tem um comprador e um vendedor ([ADR 0013](decisoes/0013-fatos-do-dia.md)).
+
+**Quais registros entram.** Os mesmos papéis da liquidez das ações e dos BDRs, um registro por ticker e pregão, com o fracionário somado ao ticker-base. Os preços vêm só do lote padrão (`TPMERC` 010). O fracionário (020) entra no volume e nos negócios; BDRs não têm fracionário.
+
+| campo | origem no COTAHIST |
+|---|---|
+| abertura | `PREABE` |
+| máxima | `PREMAX` |
+| mínima | `PREMIN` |
+| fechamento | `PREULT`, o preço do último negócio do dia |
+| volume | soma de `VOLTOT` ÷ 100, lote padrão e fracionário, em R$ |
+| negócios | soma de `TOTNEG` (mesma limitação da liquidez) |
+
+Os preços são o campo ÷ 100 ÷ `FATCOT`. O fator quase sempre é 1; em nov/2026, só a RAIZ55 veio com 100.
+
+**Medidas.** O fechamento anterior é o do último pregão em que o papel negociou no lote padrão, que pode ter sido vários dias antes. Nesse caso, a tela mostra a data dele.
+
+| medida | fórmula |
+|---|---|
+| variação na abertura | abertura ÷ fechamento anterior − 1 |
+| variação no pregão | fechamento ÷ abertura − 1 |
+| variação no dia | fechamento ÷ fechamento anterior − 1, que é igual a (1 + na abertura) × (1 + no pregão) − 1 |
+| fechamento no intervalo | (fechamento − mínima) ÷ (máxima − mínima): 0% na mínima e 100% na máxima |
+
+**Janela.** Os pregões dos últimos 6 meses, contados a partir do último pregão publicado. Por exemplo, com último pregão em 08/12/2026, a janela vai de 09/06/2026 em diante.
+
+### Limitações
+
+- **Preços sem ajuste.** O COTAHIST não ajusta preços por desdobramento, grupamento ou proventos. Quando a variação na abertura chega a 40%, para cima ou para baixo, o pregão recebe o selo "pode refletir desdobramento, grupamento ou outro evento". O selo não diz a causa. Em set–nov/2026 ele aparece em 55 pregões de ações e 27 de BDRs; 40 dos de ações são de 26/10/2026, quando dezenas de ações abriram de 40% a 50% abaixo do fechamento anterior.
+- **Dia só no fracionário.** Não há preço do lote padrão: o pregão mostra volume e negócios, sem preços nem variações. Em set–nov/2026 foram 1.981 de 22.608 registros de ações (8,8%).
+- **Máxima igual à mínima.** Todos os negócios do dia saíram ao mesmo preço, e o fechamento no intervalo fica vazio. Em set–nov/2026: 5,6% dos registros de ações e 20,5% dos de BDRs.
+- **Sem fechamento anterior.** O primeiro pregão de um papel na base não tem variação na abertura nem no dia.
+- **BDRs.** O preço acompanha o do papel no exterior e o câmbio, que também se movem enquanto a B3 está fechada. Essas mudanças aparecem na variação na abertura.
+
 ## Mapa de calor
 
 - **Intensidade relativa:** volume do mês ÷ maior volume mensal do próprio BDR em 24 meses, em 7 tons. Mês sem negócio tem marca própria, diferente do tom mais claro.

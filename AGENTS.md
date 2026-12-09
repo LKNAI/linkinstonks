@@ -36,8 +36,8 @@ docs/  arquitetura, fontes, metodologia, paridade, decisoes/ (ADRs)
 | e2e | `cd web && pnpm test:e2e` (precisa do build; `pnpm exec playwright install chromium` na 1ª vez; inclui acessibilidade com axe) |
 | orçamento de JS | `cd web && pnpm build && pnpm budget` (≤ 200 KB gzip por rota; roda no CI) |
 | sondar fontes | `cd etl && uv run painel-etl probe [fonte]` (usa a rede; regrava fixtures) |
-| rodar o ETL | `cd etl && uv run painel-etl run [--dataset acoes\|bdrs\|acoes_liquidez\|all] [--weekly] [--dry-run] [--date AAAA-MM-DD]` (usa a rede; `--weekly` revisita todos os detalhes e atualiza as listas de depositárias) |
-| carga histórica | `painel-etl backfill cotahist --from 2024-11 [--datasets acoes,bdrs] [--force]` (reaproveita os ZIPs do cache) · `painel-etl backfill fca --from 2010` · `painel-etl backfill fca-valores --from 2018` |
+| rodar o ETL | `cd etl && uv run painel-etl run [--dataset acoes\|bdrs\|acoes_liquidez\|pregoes\|all] [--weekly] [--dry-run] [--date AAAA-MM-DD]` (usa a rede; `--weekly` revisita todos os detalhes e atualiza as listas de depositárias) |
+| carga histórica | `painel-etl backfill cotahist --from 2024-11 [--datasets acoes,bdrs] [--force]` (reaproveita os ZIPs do cache) · `painel-etl backfill fca --from 2010` · `painel-etl backfill fca-valores --from 2018` · `painel-etl backfill pregoes [--from AAAA-MM]` (fatos do dia, ADR 0013; meses oficiais pelo ZIP `M`, o mês provisório pelos `D` já processados) |
 | relatório mensal | `painel-etl report monthly --mes AAAA-MM` (sem rede; a rotina mensal já o gera) |
 | posição de meses passados | `painel-etl backfill snapshots-site --from AAAA-MM [--to AAAA-MM]` (sem rede; ADR 0011) |
 | rotina mensal e automacao | `painel-etl monthly` (reconcilia o COTAHIST do mes fechado + snapshot) · `painel-etl commit-message --report R.json` · `painel-etl issues --report R.json [--dry-run]`; os workflows em `.github/workflows` so orquestram esses comandos (ver `docs/operacao.md`) |

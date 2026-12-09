@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pregoes_mes.schema.json",
+  "title": "pregoes/{acoes,bdrs}/AAAA-MM.json: fatos do dia de um mês, por papel e pregão (ADR 0013)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "mes", "fonte", "colunas", "pregoes", "tickers"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\.[0-9]+$" },
+    "mes": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$" },
+    "fonte": { "enum": ["mensal", "diario"] },
+    "colunas": { "const": ["data", "abertura", "maxima", "minima", "fechamento", "volume", "negocios"] },
+    "pregoes": { "type": "array", "items": { "type": "string", "format": "date" } },
+    "tickers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["anterior", "dias"],
+        "properties": {
+          "anterior": {
+            "description": "data e fechamento do último pregão anterior ao mês com negócio no lote padrão",
+            "oneOf": [
+              { "type": "null" },
+              { "type": "array", "prefixItems": [{ "type": "string", "format": "date" }, { "type": "number" }], "minItems": 2, "maxItems": 2 }
+            ]
+          },
+          "dias": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "minItems": 7,
+              "maxItems": 7,
+              "prefixItems": [
+                { "type": "string", "format": "date" },
+                { "type": ["number", "null"] },
+                { "type": ["number", "null"] },
+                { "type": ["number", "null"] },
+                { "type": ["number", "null"] },
+                { "type": "integer", "minimum": 0 },
+                { "type": "integer", "minimum": 0 }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

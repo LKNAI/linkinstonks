@@ -88,3 +88,7 @@ datasets:
     cadastro: acoes.json
     janela_meses: 24
     queda_maxima_registros: 0.10
+  pregoes:                              # ADR 0013: fatos do dia; parâmetros em indicadores.yaml (pregoes)
+    fontes: [b3_cotahist]               # mesma passada pelos arquivos, partições em data/history/pregoes_*
+    cadastro: [acoes.json, bdrs.json]   # só papéis com página no site
+    queda_maxima_registros: 0.10

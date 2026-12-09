@@ -26,7 +26,7 @@ app.add_typer(backfill_app, name="backfill")
 report_app = typer.Typer(help="Resumo em Markdown e relatório mensal.", invoke_without_command=True)
 app.add_typer(report_app, name="report")
 
-DATASETS = ("acoes", "bdrs", "acoes_liquidez")
+DATASETS = ("acoes", "bdrs", "acoes_liquidez", "pregoes")  # nesta ordem: pregoes lê os cadastros dos anteriores
 CATEGORIAS_BACKFILL = {"bdrs": b3_cotahist.BDR, "acoes": b3_cotahist.ACAO}
 
 
@@ -79,7 +79,7 @@ def probe(
 
 @app.command()
 def run(
-    dataset: Annotated[str, typer.Option(help="acoes, bdrs ou all.")] = "all",
+    dataset: Annotated[str, typer.Option(help="acoes, bdrs, acoes_liquidez, pregoes ou all.")] = "all",
     dry_run: Annotated[bool, typer.Option(help="Calcula e valida sem gravar nada.")] = False,
     weekly: Annotated[bool, typer.Option(help="Rotina semanal: revisita todos os detalhes e atualiza listas.")] = False,
     report_json: Annotated[Path | None, typer.Option(help="Grava o relatório da execução em JSON.")] = None,
@@ -89,7 +89,7 @@ def run(
     """Busca, normaliza, valida e publica os datasets."""
     _utf8()
     if dataset not in (*DATASETS, "all"):
-        raise typer.BadParameter("use acoes, bdrs ou all")
+        raise typer.BadParameter(f"use {', '.join(DATASETS)} ou all")
     ctx = pipeline.Contexto(hoje=dt.date.fromisoformat(date) if date else _hoje(), dry_run=dry_run, semanal=weekly)
     resultados = pipeline.run(ctx, list(DATASETS) if dataset == "all" else [dataset])
     _gravar_relatorio(ctx, resultados, report_json, summary_md)
@@ -138,6 +138,45 @@ def backfill_cotahist(
             http, ano, mes, cache=paths.cache_dir() / "b3_cotahist", alvos=alvos, reutilizar=True
         )
         typer.echo(f"{chave}: " + ", ".join(f"{k} {v['status']} ({v.get('tickers', 0)} tickers)" for k, v in r.items()))
+
+
+@backfill_app.command("pregoes")
+def backfill_pregoes(
+    start: Annotated[
+        str | None, typer.Option("--from", help="Mês inicial AAAA-MM (padrão: pregoes.guardar_desde).")
+    ] = None,
+) -> None:
+    """Refaz as partições de pregões (ADR 0013) até o mês corrente, reaproveitando os ZIPs do cache.
+
+    Mês com partição de volume oficial: arquivo `M`. Mês ainda provisório (o corrente, ou o anterior antes de sair o `M`):
+    os arquivos `D` dos pregões já processados. Só baixa o que faltar no cache.
+    """
+    _utf8()
+    desde = carregar_indicadores().pregoes.guardar_desde
+    inicio = start or desde
+    if inicio < desde:
+        raise typer.BadParameter(f"antes de {desde} não se guardam pregões (config/indicadores.yaml)")
+    http = Http("b3_cotahist")
+    cache = paths.cache_dir() / "b3_cotahist"
+    historia = paths.data_dir() / "history"
+    alvos = [(cat, historia / cat.pasta_pregoes) for cat in b3_cotahist.CATEGORIAS]
+    processados = sorted({d for cat in b3_cotahist.CATEGORIAS for d in State(cat.estado).get("processados", [])})
+    for ano, mes in b3_cotahist.meses_entre(inicio, f"{_hoje():%Y-%m}"):
+        chave = f"{ano}-{mes:02d}"
+        volume = b3_cotahist.ler_particao(chave, historia / b3_cotahist.BDR.pasta)
+        if volume and volume["fonte"] == "mensal":
+            fonte, urls = "mensal", [b3_cotahist.url_mensal(ano, mes)]
+        else:
+            fonte = "diario"
+            urls = [b3_cotahist.url_diario(dt.date.fromisoformat(d)) for d in processados if d.startswith(chave)]
+        if not urls:
+            typer.echo(f"{chave}: nenhum pregão processado, pulando")
+            continue
+        arquivos = [b3_cotahist.zip_em_cache(http, u, cache) for u in urls]
+        r = b3_cotahist.regravar_pregoes(arquivos, chave, fonte, alvos)
+        typer.echo(
+            f"{chave} ({fonte}, {len(arquivos)} arquivo(s)): " + ", ".join(f"{k} {v} tickers" for k, v in r.items())
+        )
 
 
 @backfill_app.command("fca")

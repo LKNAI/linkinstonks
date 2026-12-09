@@ -9,6 +9,9 @@ Estratégia (seção 7.4):
 - mensal: quando sai o arquivo do mês fechado, reconcilia (substitui) a partição; diferença > 0,5% vira alerta;
 - um 404 em dia útil não é erro: tenta de novo nos 3 dias seguintes e só então considera "sem pregão".
 
+A mesma passada grava também os fatos do dia (ADR 0013): preços e volume por papel e pregão, em
+`data/history/pregoes_<categoria>/AAAA-MM.json`, só a partir do mês `pregoes.guardar_desde` de `config/indicadores.yaml`.
+
 Um único parser lê cada arquivo e alimenta todas as categorias numa passada: nenhum arquivo é baixado duas vezes.
 """
 
@@ -56,12 +59,21 @@ class Categoria:
     estado: str  # data/state/<estado>.json
     aceita: Callable[[str, str], bool]  # (CODNEG, ESPECI) -> entra?
     detalhada: bool = False  # guarda também quantidade, fracionário e dias com negócio
+    pasta_pregoes: str = ""  # data/history/<pasta_pregoes>/AAAA-MM.json: fatos do dia (ADR 0013)
 
 
-BDR = Categoria("bdr", "b3_cotahist", "bdr_volume", "cotahist", lambda c, e: is_bdr_ticker(c) and "UNT" not in e)
-ACAO = Categoria(
-    "acao", "b3_cotahist_acoes", "acoes_liquidez", "cotahist_acoes", lambda _c, e: is_acao_especie(e), detalhada=True
+BDR = Categoria(
+    "bdr",
+    "b3_cotahist",
+    "bdr_volume",
+    "cotahist",
+    lambda c, e: is_bdr_ticker(c) and "UNT" not in e,
+    pasta_pregoes="pregoes_bdrs",
 )
+ACAO = Categoria(
+    "acao", "b3_cotahist_acoes", "acoes_liquidez", "cotahist_acoes", lambda _c, e: is_acao_especie(e), detalhada=True,
+    pasta_pregoes="pregoes_acoes",
+)  # fmt: skip
 CATEGORIAS = (BDR, ACAO)
 PASTA_NEGOCIOS_SUSPEITOS = "negocios_suspeitos"
 
@@ -78,6 +90,15 @@ class Cotacao:
     volume_centavos: int
     isin: str
     quantidade: int = 0
+    # Preços em R$ por unidade: campo ÷ 100 ÷ FATCOT (ADR 0013). `preco` acima é PREULT ÷ 100, sem o fator.
+    abertura: float = 0.0
+    maxima: float = 0.0
+    minima: float = 0.0
+    fechamento: float = 0.0
+
+
+#: Colunas de cada linha das partições de pregões (ADR 0013). Volume em R$; preços nulos em dia só no fracionário.
+COLUNAS_PREGAO = ("data", "abertura", "maxima", "minima", "fechamento", "volume", "negocios")
 
 
 def url_diario(d: dt.date) -> str:
@@ -108,6 +129,11 @@ def _cotacao(linha: str) -> Cotacao | None:
     """Registro de vista ou fracionário, ou None. Posições 1-indexadas e inclusivas da seção 7.4."""
     if linha[:2] != "01" or linha[24:27] not in TIPOS_MERCADO:
         return None
+    divisor = 100 * (int(linha[210:217]) or 1)  # FATCOT: preço por lote de 1 ou de 1.000 unidades
+
+    def unitario(ini: int, fim: int) -> float:
+        return int(linha[ini:fim]) / divisor
+
     return Cotacao(
         data=_data_iso(linha[2:10]),
         codneg=linha[12:24].strip(),
@@ -119,6 +145,10 @@ def _cotacao(linha: str) -> Cotacao | None:
         volume_centavos=int(linha[170:188]),
         isin=linha[230:242].strip(),
         quantidade=int(linha[152:170]),
+        abertura=unitario(56, 69),
+        maxima=unitario(69, 82),
+        minima=unitario(82, 95),
+        fechamento=unitario(108, 121),
     )
 
 
@@ -208,6 +238,29 @@ class Agregado:
 
 
 @dataclass
+class Pregao:
+    """Um papel num pregão (ADR 0013): preços do lote padrão; volume e negócios do lote padrão e do fracionário."""
+
+    abertura: float | None = None
+    maxima: float | None = None
+    minima: float | None = None
+    fechamento: float | None = None
+    volume_centavos: int = 0
+    negocios: int = 0
+
+    def somar(self, c: Cotacao) -> None:
+        self.volume_centavos += c.volume_centavos
+        self.negocios += c.negocios
+        if c.mercado == "010":
+            self.abertura, self.maxima, self.minima, self.fechamento = c.abertura, c.maxima, c.minima, c.fechamento
+
+    def linha(self, data: str) -> list[Any]:
+        """Na ordem de `COLUNAS_PREGAO`."""
+        p = (self.abertura, self.maxima, self.minima, self.fechamento)
+        return [data, *p, round(self.volume_centavos / 100), self.negocios]
+
+
+@dataclass
 class Leitura:
     """O que uma passada por um arquivo produz, para todas as categorias de uma vez."""
 
@@ -216,6 +269,8 @@ class Leitura:
     total_centavos: Counter[str] = field(default_factory=Counter)  # mês -> vista + fracionário de todo o mercado
     filtro_ticker_centavos: Counter[str] = field(default_factory=Counter)  # mês -> ações pelo formato do ticker
     dias: dict[tuple[str, str], list[tuple[str, int, int]]] = field(default_factory=dict)  # (mês, CODNEG) -> pregões
+    # categoria -> mês -> ticker-base -> data -> fatos do dia (só categorias com `pasta_pregoes`)
+    pregoes: dict[str, dict[str, dict[str, dict[str, Pregao]]]] = field(default_factory=dict)
 
 
 def ler_arquivo(linhas: Iterable[str], cats: Sequence[Categoria] = CATEGORIAS) -> Leitura:
@@ -235,6 +290,9 @@ def ler_arquivo(linhas: Iterable[str], cats: Sequence[Categoria] = CATEGORIAS) -
         for cat in cats:
             if cat.aceita(c.codneg, c.especi):
                 le.meses[cat.nome].setdefault(mes, {}).setdefault(base_ticker(c.codneg), Agregado()).somar(c)
+                if cat.pasta_pregoes:
+                    por_ticker = le.pregoes.setdefault(cat.nome, {}).setdefault(mes, {})
+                    por_ticker.setdefault(base_ticker(c.codneg), {}).setdefault(c.data, Pregao()).somar(c)
         if any(cat.aceita(c.codneg, c.especi) for cat in CATEGORIAS):
             le.dias.setdefault((mes, c.codneg), []).append((c.data, c.negocios, c.quantidade))
     le.datas = {_data_iso(d) for d in le.datas}
@@ -342,6 +400,67 @@ def volume_total(tickers: dict[str, Any]) -> float:
     return float(sum(v["volume"] if isinstance(v, dict) else v.volume_centavos / 100 for v in tickers.values()))
 
 
+# ---------------------------------------------------------------------------- partições de pregões (ADR 0013)
+LinhasPregao = dict[str, dict[str, list[Any]]]  # ticker-base -> data -> linha na ordem de COLUNAS_PREGAO
+
+
+def guardar_pregoes_desde() -> str:
+    """Primeiro mês com partição de pregões (`config/indicadores.yaml`)."""
+    return carregar_indicadores().pregoes.guardar_desde
+
+
+def ler_pregoes(mes: str, pasta: Path) -> dict[str, Any] | None:
+    doc: dict[str, Any] | None = pio.read_json(pasta / f"{mes}.json")
+    return doc
+
+
+def linhas_da_particao(doc: Mapping[str, Any] | None) -> LinhasPregao:
+    return {t: {r[0]: list(r) for r in linhas} for t, linhas in doc["tickers"].items()} if doc else {}
+
+
+def linhas_da_leitura(leitura: Leitura, cat: Categoria, mes: str) -> LinhasPregao:
+    dias_por_ticker = leitura.pregoes.get(cat.nome, {}).get(mes, {})
+    return {t: {d: p.linha(d) for d, p in dias.items()} for t, dias in dias_por_ticker.items()}
+
+
+def gravar_pregoes(mes: str, linhas: LinhasPregao, fonte: str, pregoes: Iterable[str], pasta: Path) -> bool:
+    doc = {
+        "colunas": list(COLUNAS_PREGAO),
+        "fonte": fonte,  # "mensal" (oficial) ou "diario" (parcial/provisório), como nas partições de volume
+        "mes": mes,
+        "pregoes": sorted(pregoes),
+        "schema_version": "1.0",
+        "tickers": {t: [dias[d] for d in sorted(dias)] for t, dias in sorted(linhas.items())},
+    }
+    return pio.write_json_por_item(pasta / f"{mes}.json", doc, "tickers")
+
+
+def zip_em_cache(http: Http, url: str, cache: Path) -> Path:
+    """O ZIP da URL no cache; baixa só se faltar ou estiver corrompido."""
+    destino = cache / url.rsplit("/", 1)[-1]
+    if not (destino.exists() and zipfile.is_zipfile(destino)):
+        http.download(url, destino, read_timeout=READ_TIMEOUT_COTAHIST).raise_for_status()
+    return destino
+
+
+def regravar_pregoes(
+    arquivos: Sequence[Path], mes: str, fonte: str, alvos: Sequence[tuple[Categoria, Path]]
+) -> dict[str, int]:
+    """Refaz as partições de pregões de um mês a partir de ZIPs já baixados (backfill): o `M` de um mês fechado ou
+    os `D` dos pregões já processados. Devolve o número de tickers por categoria."""
+    leituras = [ler_arquivo(linhas_do_zip(a), [cat for cat, _ in alvos]) for a in arquivos]
+    pregoes = sorted({d for le in leituras for d in le.datas if d.startswith(mes)})
+    saida = {}
+    for cat, pasta in alvos:
+        linhas: LinhasPregao = {}
+        for le in leituras:
+            for t, dias in linhas_da_leitura(le, cat, mes).items():
+                linhas.setdefault(t, {}).update(dias)
+        gravar_pregoes(mes, linhas, fonte, pregoes, pasta)
+        saida[cat.nome] = len(linhas)
+    return saida
+
+
 # ---------------------------------------------------------------------------- mensal / backfill
 def processar_mensal_varias(
     http: Http,
@@ -381,6 +500,10 @@ def processar_mensal_varias(
             }
         mudou = gravar_particao(chave, novo, "mensal", pregoes, pasta, detalhada=cat.detalhada, conferencia=conferencia)
         _gravar_suspeitos(chave, leitura, pasta.parent / PASTA_NEGOCIOS_SUSPEITOS)
+        if cat.pasta_pregoes and chave >= guardar_pregoes_desde():
+            mudou |= gravar_pregoes(
+                chave, linhas_da_leitura(leitura, cat, chave), "mensal", pregoes, pasta.parent / cat.pasta_pregoes
+            )
         saida[cat.nome] = {
             "mes": chave,
             "status": "ok",
@@ -428,6 +551,11 @@ class _Diario:
     novos: list[str] = field(default_factory=list)
     pendentes: list[str] = field(default_factory=list)
     meses: dict[str, dict[str, Agregado]] = field(default_factory=dict)
+    pregoes: dict[str, LinhasPregao] = field(default_factory=dict)  # mês -> fatos do dia acumulados
+
+    @property
+    def pasta_pregoes(self) -> Path:
+        return self.pasta.parent / self.cat.pasta_pregoes
 
 
 def processar_diario_varias(
@@ -446,6 +574,7 @@ def processar_diario_varias(
         )
         for cat, pasta, state in alvos
     ]  # fmt: skip
+    desde_pregoes = guardar_pregoes_desde()
     for d in dias_uteis(min(e.inicio for e in estados), hoje):
         iso = d.isoformat()
         quem = [e for e in estados if d >= e.inicio and iso not in e.processados and iso not in e.sem_pregao]
@@ -471,6 +600,10 @@ def processar_diario_varias(
                 )
                 for t, a in tickers.items():
                     destino_mes.setdefault(t, Agregado()).incorporar(a)
+                if e.cat.pasta_pregoes and mes >= desde_pregoes:
+                    acumulado = e.pregoes.setdefault(mes, linhas_da_particao(ler_pregoes(mes, e.pasta_pregoes)))
+                    for t, por_dia in linhas_da_leitura(leitura, e.cat, mes).items():
+                        acumulado.setdefault(t, {}).update(por_dia)
             e.processados.add(iso)
             e.novos.append(iso)
             e.espera.pop(iso, None)
@@ -482,6 +615,14 @@ def processar_diario_varias(
                 continue  # o oficial já chegou; o diário não sobrescreve
             dias = sorted({d for d in e.processados if d.startswith(mes)})
             gravar_particao(mes, tickers, "diario", dias, e.pasta, detalhada=e.cat.detalhada)
+        for mes, linhas in e.pregoes.items():
+            atual = ler_pregoes(mes, e.pasta_pregoes)
+            if atual and atual["fonte"] == "mensal":
+                continue
+            # os pregões processados, como na partição de volume: um dia sem linha aqui (processado antes de existir a
+            # partição) reprova a publicação até o `backfill pregoes`
+            dias = sorted({d for d in e.processados if d.startswith(mes)})
+            gravar_pregoes(mes, linhas, "diario", dias, e.pasta_pregoes)
         e.state.set("processados", sorted(e.processados))
         e.state.set("espera", dict(sorted(e.espera.items())))
         e.state.set("sem_pregao", sorted(e.sem_pregao))

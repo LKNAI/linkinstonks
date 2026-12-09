@@ -24,6 +24,7 @@ from painel_etl.core.state import State
 from painel_etl.datasets import acoes as ds_acoes
 from painel_etl.datasets import acoes_liquidez as ds_liquidez
 from painel_etl.datasets import bdrs as ds_bdrs
+from painel_etl.datasets import pregoes as ds_pregoes
 from painel_etl.datasets import relatorio_mensal as ds_relatorio
 from painel_etl.datasets import snapshots_site as ds_snapshots
 from painel_etl.datasets import valores_mobiliarios as ds_valores
@@ -38,7 +39,12 @@ SCHEMA_VERSION_INSTITUICOES = "1.2"  # 1.2: campo `aliases`, usado pela busca gl
 HEARTBEAT_DIAS = 2  # meta.json só é regravado sem mudança de dados a cada (HEARTBEAT_DIAS + 1) dias
 QUEDA_SCRAPER = 0.20
 SPONSORED = {"DR1", "DR2", "DR3"}
-DATASETS_PUBLICADOS = ("acoes", "bdrs", "acoes_liquidez")  # o meta deixa de listar o que saiu (como acoes_volume)
+DATASETS_PUBLICADOS = (
+    "acoes",
+    "bdrs",
+    "acoes_liquidez",
+    "pregoes",
+)  # o meta deixa de listar o que saiu (como acoes_volume)
 
 
 def pub(raiz: Path | None = None) -> Path:
@@ -466,6 +472,48 @@ def run_acoes_liquidez(ctx: Contexto) -> Resultado:
     return res
 
 
+# ------------------------------------------------------------------------------------------ fatos do dia
+def run_pregoes(ctx: Contexto) -> Resultado:
+    """Fatos do dia (ADR 0013): preços e volume por papel e pregão, para as páginas de cada BDR e de cada companhia."""
+    res = Resultado("pregoes")
+    acoes_doc = pio.read_json(pub(ctx.raiz) / "acoes.json")
+    bdrs_doc = pio.read_json(pub(ctx.raiz) / "bdrs.json")
+    if not acoes_doc or not bdrs_doc:
+        res.erro = "acoes.json ou bdrs.json ausente: os papéis com página no site vêm desses cadastros"
+        return res
+    com_pagina = {
+        b3_cotahist.ACAO.nome: {t["ticker"] for c in acoes_doc["companhias"] for t in c.get("tickers") or []},
+        b3_cotahist.BDR.nome: {b["ticker"] for b in bdrs_doc["bdrs"]},
+    }
+    cfg = carregar_indicadores().pregoes
+    meta = pio.read_json(pub(ctx.raiz) / "meta.json", {"datasets": {}})
+    anterior = meta["datasets"].get("pregoes", {}).get("contagem")
+    rel = quality.Relatorio("pregoes")
+    publicar: list[tuple[Path, dict[str, Any], dict[str, dict[str, Any]]]] = []
+    for cat in (b3_cotahist.ACAO, b3_cotahist.BDR):
+        _cotahist(ctx, res, cat)
+        pasta = ctx.raiz / "history" / cat.pasta_pregoes
+        particoes = ds_pregoes.ler_particoes(pasta, cfg.guardar_desde, f"{ctx.hoje:%Y-%m}")
+        indice, docs = ds_pregoes.construir(
+            particoes, com_pagina[cat.nome], cfg, b3_cotahist.PAGINA_FONTE, SCHEMA_VERSION_NOVOS
+        )
+        rel.issues += ds_pregoes.validar(f"pregoes {cat.nome}", indice, particoes, docs, None).issues
+        res.contagem += ds_pregoes.contagem(docs)
+        publicar.append((pub(ctx.raiz) / "pregoes" / ds_pregoes.CATEGORIAS[cat.nome], indice, docs))
+    quality.checar_queda(rel, res.contagem, anterior, 0.10)
+    res.relatorio = rel
+    if not rel.ok:
+        return res
+    for destino, indice, docs in publicar:
+        schema.validar("pregoes_indice", indice)
+        for doc in docs.values():
+            schema.validar("pregoes_mes", doc)
+        if not ctx.dry_run:
+            res.mudou |= ds_pregoes.publicar(destino, indice, docs)
+    res.publicado = True
+    return res
+
+
 # ------------------------------------------------------------------------------------------ metadados
 def publicar_instituicoes(ctx: Contexto) -> bool:
     reg = Registro.carregar()
@@ -540,6 +588,14 @@ def validar_publicados(raiz: Path | None = None) -> list[str]:
             saida.append(f"{arquivo}: ausente")
             continue
         saida += [f"{arquivo}: {e}" for e in schema.erros(nome, pio.read_json(caminho))]
+    for pasta in ds_pregoes.CATEGORIAS.values():
+        indice = pub(raiz) / "pregoes" / pasta / "indice.json"
+        if not indice.exists():
+            saida.append(f"pregoes/{pasta}/indice.json: ausente")
+            continue
+        saida += [f"pregoes/{pasta}/indice.json: {e}" for e in schema.erros("pregoes_indice", pio.read_json(indice))]
+        for mes in sorted(indice.parent.glob("[0-9]*.json")):
+            saida += [f"pregoes/{pasta}/{mes.name}: {e}" for e in schema.erros("pregoes_mes", pio.read_json(mes))]
     limite = carregar_indicadores().orcamento.data_public_mb
     tamanho = sum(a.stat().st_size for a in pub(raiz).rglob("*") if a.is_file()) / 1_000_000
     if tamanho > limite:
@@ -572,6 +628,7 @@ def run(ctx: Contexto, datasets: list[str]) -> list[Resultado]:
                 "acoes": run_acoes,
                 "bdrs": run_bdrs,
                 "acoes_liquidez": run_acoes_liquidez,
+                "pregoes": run_pregoes,
             }[nome]
             resultados.append(executar(ctx))
         except Exception as e:

@@ -56,6 +56,12 @@ class SnapshotsSite(BaseModel):
     orcamento_kb_mes: int
 
 
+class Pregoes(BaseModel):
+    janela_meses: int
+    limite_salto_abertura: float
+    guardar_desde: str
+
+
 class Indicadores(BaseModel):
     liquidez: Liquidez
     perfil_bdr: PerfilBdr
@@ -64,6 +70,7 @@ class Indicadores(BaseModel):
     orcamento: Orcamento
     relatorio_mensal: RelatorioMensal
     snapshots_site: SnapshotsSite
+    pregoes: Pregoes
 
 
 @cache

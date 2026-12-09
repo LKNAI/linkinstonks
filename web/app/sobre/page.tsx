@@ -183,6 +183,19 @@ export default function Page() {
             ticket depende do preço do BDR.
           </p>
 
+          <h3 id="metodologia-pregoes">Fatos do dia</h3>
+          <p>
+            <strong>Descrevem o preço e o volume de cada pregão; não medem compras e vendas</strong>, porque
+            todo negócio tem um comprador e um vendedor. Por papel e por pregão, nos últimos 6 meses:
+            abertura, máxima, mínima e fechamento do lote padrão, e volume e negócios somando o fracionário.
+            Variação na abertura é a abertura ÷ o fechamento anterior; no pregão, o fechamento ÷ a abertura;
+            no dia, o fechamento ÷ o fechamento anterior. O fechamento anterior é o do último pregão em que o
+            papel negociou no lote padrão. Fechamento no intervalo vai de 0%, quando o papel fecha na mínima
+            do dia, a 100%, na máxima. Os preços do COTAHIST não são ajustados por desdobramento, grupamento
+            ou proventos: aberturas com variação de 40% ou mais recebem o selo “sem ajuste”, que não diz a
+            causa.
+          </p>
+
           <h3 id="metodologia-mapa">Mapa de calor</h3>
           <p>
             Em <strong>intensidade relativa</strong>, o tom compara o volume do mês com o maior volume mensal
