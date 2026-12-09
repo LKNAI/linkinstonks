@@ -71,3 +71,9 @@ describe("redirects das abas unificadas", () => {
     }
   });
 });
+
+describe("branches do Dependabot", () => {
+  it("não geram deploy: a Vercel (Hobby) recusa commits do dependabot[bot] e o preview sempre falharia", () => {
+    expect(config.git?.deploymentEnabled?.["dependabot/**"]).toBe(false);
+  });
+});

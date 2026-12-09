@@ -5,6 +5,9 @@
   "buildCommand": "rm -rf .next && pnpm build && pnpm check:css",
   "outputDirectory": ".next",
   "trailingSlash": true,
+  "git": {
+    "deploymentEnabled": { "dependabot/**": false }
+  },
   "ignoreCommand": "[ -n \"$VERCEL_GIT_PREVIOUS_SHA\" ] && git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- . ../data/public ../data/snapshots_site ../schemas",
   "redirects": [
     { "source": "/acoes/tabela", "destination": "/acoes/", "permanent": true },
