@@ -10,7 +10,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { BarrasComposicao } from "@/components/charts/BarrasComposicao";
 import { Donut } from "@/components/charts/Donut";
 import { Histograma } from "@/components/charts/Histograma";
-import { MapaCalor } from "@/components/charts/MapaCalor";
+import { MapaCalor } from "@/components/charts/MapaCalorLazy"; // sob demanda: o catálogo cabe nos 200 KB por rota
 import { CELULA_SEM_NEGOCIOS, CELULA_SEM_REFERENCIA } from "@/components/charts/celulas";
 import { TipConteudo } from "@/components/charts/Tooltip";
 import { Sparkline } from "@/components/charts/Sparkline";
