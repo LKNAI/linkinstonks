@@ -257,3 +257,24 @@ class TestDiff:
     def test_ultimos_ordena_do_mais_novo_e_limita(self) -> None:
         evs = [{"data": f"2026-10-{d:02d}", "dataset": "acoes", "tipo": "t", "chave": str(d)} for d in range(1, 6)]
         assert [e["chave"] for e in diff.ultimos(evs, 2)] == ["5", "4"]
+
+
+def test_dumps_por_item_e_json_valido_com_um_item_por_linha() -> None:
+    import json
+
+    from painel_etl.core import io as pio
+
+    obj = {"b": [1, None], "tickers": {"Z9": {"d": [["2026-01-02", 1.5]]}, "A1": {"d": []}}, "a": "ç"}
+    txt = pio.dumps_por_item(obj, "tickers")
+    assert json.loads(txt) == obj and txt.endswith("}\n")
+    assert txt.splitlines() == [
+        "{",
+        '"a":"ç",',
+        '"b":[1,null],',
+        '"tickers":{',
+        '"A1":{"d":[]},',
+        '"Z9":{"d":[["2026-01-02",1.5]]}',
+        "}",
+        "}",
+    ]
+    assert json.loads(pio.dumps_por_item({"tickers": {}}, "tickers")) == {"tickers": {}}

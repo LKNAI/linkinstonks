@@ -251,3 +251,34 @@ test.describe("sobre, sitemap e robots", () => {
     await expect(page.getByRole("banner").getByRole("link", { name: "linkinstonks" })).toBeVisible();
   });
 });
+
+test.describe("seção Pregões (fatos do dia, ADR 0013)", () => {
+  test("companhia com dois tickers: seletor, tabela e gráfico pelo teclado (Petrobras)", async ({ page }) => {
+    const erros = ouvirErros(page);
+    await page.goto("/acoes/9512/");
+    const secao = page.locator("#pregoes");
+    await expect(secao.getByRole("heading", { name: "Pregões" })).toBeVisible();
+    await expect(secao.locator("tbody tr")).toHaveCount(10);
+    await secao.getByRole("button", { name: /^Mostrar os \d+ pregões$/ }).click();
+    expect(await secao.locator("tbody tr").count()).toBeGreaterThan(100);
+
+    const petr3 = secao.getByRole("button", { name: "PETR3" });
+    await petr3.click();
+    await expect(petr3).toHaveAttribute("aria-pressed", "true");
+    await expect(secao.locator("caption")).toContainText("PETR3");
+
+    const grafico = secao.getByRole("group", { name: /Use as setas/ });
+    await grafico.focus();
+    await page.keyboard.press("End");
+    await expect(page.locator("#tip")).toHaveClass(/on/);
+    await expect(page.locator("#tip")).toContainText("PETR3");
+    expect(erros).toEqual([]);
+  });
+
+  test("BDR: a nota diz que as medidas não são compra e venda", async ({ page }) => {
+    await page.goto("/bdrs/TSLA34/");
+    const secao = page.locator("#pregoes");
+    await expect(secao.locator("tbody tr").first()).toBeVisible();
+    await expect(secao.getByText(/não dizem quanto foi comprado ou vendido/)).toBeVisible();
+  });
+});

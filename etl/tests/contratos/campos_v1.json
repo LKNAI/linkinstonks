@@ -288,6 +288,24 @@
     "fontes[].ultimo_sucesso",
     "schema_version"
   ],
+  "pregoes_indice": [
+    "desde",
+    "limite_salto_abertura",
+    "meses",
+    "pagina_fonte",
+    "schema_version",
+    "ultimo_pregao"
+  ],
+  "pregoes_mes": [
+    "colunas",
+    "fonte",
+    "mes",
+    "pregoes",
+    "schema_version",
+    "tickers",
+    "tickers[].anterior",
+    "tickers[].dias"
+  ],
   "relatorio": [
     "mes",
     "resumo",

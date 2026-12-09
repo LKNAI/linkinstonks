@@ -175,7 +175,13 @@ def linha_cot(
     vol: int = 100000,
     isin: str = "BRACMEBDR001",
     qtd: int = 100,
+    abe: int | None = None,
+    maxi: int | None = None,
+    mini: int | None = None,
+    fatcot: int = 1,
 ) -> str:
+    """Registro do COTAHIST nas posições do layout. Preços em centavos; abertura, máxima e mínima valem `preco`
+    quando omitidas."""
     c = [" "] * 245
 
     def poe(ini: int, txt: str) -> None:
@@ -189,7 +195,11 @@ def linha_cot(
     poe(27, nome.ljust(12))
     poe(39, especi.ljust(10))
     poe(152, f"{qtd:018d}")
+    poe(56, f"{preco if abe is None else abe:013d}")
+    poe(69, f"{preco if maxi is None else maxi:013d}")
+    poe(82, f"{preco if mini is None else mini:013d}")
     poe(108, f"{preco:013d}")
+    poe(210, f"{fatcot:07d}")
     poe(147, f"{neg:05d}")
     poe(170, f"{vol:018d}")
     poe(230, isin)

@@ -2719,3 +2719,154 @@ body:has(.em-faixa) {
     text-decoration: none;
   }
 }
+
+/* Pregões: fatos do dia (ADR 0013) */
+.serie-diaria {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.serie-diaria:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+.serie-diaria .sd-eixo-y {
+  position: relative;
+  min-width: var(--space-12);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.serie-diaria .sd-eixo-y span {
+  position: absolute;
+  right: 0;
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+.serie-diaria svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.serie-diaria .grade {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.serie-diaria .selo {
+  fill: var(--warn-soft);
+}
+.serie-diaria .faixa {
+  fill: none;
+  stroke-width: 1;
+  stroke-opacity: 0.45;
+}
+.serie-diaria .linha {
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+}
+.serie-diaria .barras {
+  transition: opacity var(--dur) var(--ease);
+}
+.serie-diaria.ativo .barras {
+  opacity: 0.35;
+}
+.serie-diaria .guia {
+  stroke: var(--text-subtle);
+  stroke-width: 1;
+}
+.serie-diaria .sd-eixo-x {
+  grid-column: 2;
+  position: relative;
+  height: var(--lh-xs);
+  margin-top: var(--space-1);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+.serie-diaria .sd-eixo-x span {
+  position: absolute;
+  white-space: nowrap;
+}
+.legenda-serie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: var(--space-3) 0;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+.legenda-serie i {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: var(--space-1);
+}
+.legenda-serie i.l {
+  width: var(--space-4);
+  height: 2px;
+}
+.legenda-serie i.f {
+  width: 1px;
+  height: var(--space-3);
+  opacity: 0.45;
+}
+.legenda-serie i.c {
+  width: var(--space-2);
+  height: var(--space-3);
+}
+.legenda-serie i.s {
+  width: var(--space-3);
+  height: var(--space-3);
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-border);
+}
+.pregoes-tab td,
+.pregoes-tab th {
+  white-space: nowrap;
+}
+.pregoes-tab th .sub {
+  display: block;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+}
+.pregoes-tab .badge {
+  margin-right: var(--space-1);
+}
+.posbar {
+  position: relative;
+  display: inline-block;
+  width: var(--space-10);
+  height: var(--space-1);
+  margin-right: var(--space-2);
+  vertical-align: middle;
+  background: var(--surface-sunken);
+  border-radius: var(--radius-sm);
+}
+.posbar i {
+  position: absolute;
+  top: -2px;
+  width: 2px;
+  height: var(--space-2);
+  margin-left: -1px;
+  background: var(--text-muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  .serie-diaria .barras {
+    transition: none;
+  }
+}
+.mais-pregoes {
+  margin-top: var(--space-2);
+}
+/* O `th` de cada linha é a data: fica fixo à esquerda, não no topo como o cabeçalho. */
+.pregoes-tab tbody th.sticky {
+  top: auto;
+  z-index: 1;
+  background: var(--surface);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}

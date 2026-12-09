@@ -6,13 +6,14 @@ import { GraficoPresenca, type MesCompanhia } from "@/components/charts/Graficos
 import { GraficoVolume } from "@/components/charts/GraficoVolume";
 import { Cartao, LinhaDoTempo, Lista, Listagem, Migalhas } from "@/components/paineis/Detalhe";
 import { FonteVolume } from "@/components/paineis/FonteVolume";
+import { Pregoes } from "@/components/paineis/Pregoes";
 import { Banco } from "@/components/paineis/celulas-acoes";
 import { normalizar } from "@/lib/acoes";
 import { formatDate } from "@/lib/format";
 import { SEGMENTO_NOME } from "@/lib/palette";
 import { comoConferirCompanhia } from "@/lib/fonte-volume";
 import { ROTULO_LIQUIDEZ } from "@/lib/rotulos-liquidez";
-import { acoesLiquidez, historicoDe, segmentosDe, todasAcoes } from "@/lib/servidor";
+import { acoesLiquidez, historicoDe, pregoesDe, segmentosDe, todasAcoes } from "@/lib/servidor";
 
 export const dynamicParams = false;
 
@@ -56,6 +57,10 @@ export default async function Page({ params }: Props) {
       }))
     : [];
   const anoFinal = Number(new Date().getFullYear());
+  const pregoes = pregoesDe(
+    "acoes",
+    c.tickers.map((t) => t.ticker),
+  );
 
   return (
     <div className="dash">
@@ -183,6 +188,9 @@ export default async function Page({ params }: Props) {
                 cor="var(--accent)"
               />
               <GraficoPresenca pontos={pontos} ticker={volCia.ticker_principal} />
+              {pregoes ? (
+                <Pregoes dados={pregoes} inicial={volCia.ticker_principal} cor="var(--accent)" />
+              ) : null}
               <FonteVolume
                 ticker={volCia.tickers[0] ?? c.pregao}
                 como={comoConferirCompanhia(volCia.tickers)}

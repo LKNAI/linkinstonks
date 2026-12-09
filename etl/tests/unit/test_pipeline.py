@@ -7,6 +7,8 @@ import pytest
 
 from painel_etl import indicadores, pipeline, seed_import
 from painel_etl.core import io as pio
+from painel_etl.datasets import pregoes as ds_pregoes
+from painel_etl.sources.b3_cotahist import COLUNAS_PREGAO
 
 
 def ctx(raiz: Path, hoje: dt.date) -> pipeline.Contexto:
@@ -80,7 +82,8 @@ def test_meta_deixa_de_listar_fonte_retirada_mesmo_sem_mudanca(tmp_path: Path) -
 class TestValidacao:
     def test_arquivos_ausentes_sao_apontados(self, tmp_path: Path) -> None:
         erros = pipeline.validar_publicados(tmp_path)
-        assert len(erros) == len(pipeline.ARQUIVOS) and all("ausente" in e for e in erros)
+        esperados = len(pipeline.ARQUIVOS) + len(ds_pregoes.CATEGORIAS)  # + pregoes/<categoria>/indice.json
+        assert len(erros) == esperados and all("ausente" in e for e in erros)
 
     def test_publicados_validos_e_violacao_de_schema(self, tmp_path: Path) -> None:
         seed_import.importar(destino=tmp_path / "public")
@@ -109,6 +112,18 @@ class TestValidacao:
         doc_liq = pio.read_json(tmp_path / "public" / "acoes_liquidez.json")
         del doc_liq["tickers"]
         pio.write_json(tmp_path / "public" / "acoes_liquidez_resumo.json", doc_liq, 0)
+        for pasta in ds_pregoes.CATEGORIAS.values():
+            indice = {
+                "schema_version": "1.0", "desde": "2026-04-30", "ultimo_pregao": "2026-10-29", "meses": ["2026-10"],
+                "limite_salto_abertura": 0.4, "pagina_fonte": "https://www.b3.com.br/",
+            }  # fmt: skip
+            pio.write_json(tmp_path / "public" / "pregoes" / pasta / "indice.json", indice, 2)
+            mes = {
+                "schema_version": "1.0", "mes": "2026-10", "fonte": "diario", "colunas": list(COLUNAS_PREGAO),
+                "pregoes": ["2026-10-29"],
+                "tickers": {"PETR4": {"anterior": None, "dias": [["2026-10-29", 1.0, 1.2, 0.9, 1.1, 100, 3]]}},
+            }  # fmt: skip
+            pio.write_json(tmp_path / "public" / "pregoes" / pasta / "2026-10.json", mes, 0)
         assert pipeline.validar_publicados(tmp_path) == []
 
         doc = pio.read_json(tmp_path / "public" / "bdrs.json")

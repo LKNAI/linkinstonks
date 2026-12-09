@@ -4,12 +4,15 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import type { ZodMiniType } from "zod/mini";
 import type { FontesVolume } from "@/lib/fonte-volume";
+import { serieDaJanela, type SeriePregoes } from "@/lib/pregoes";
 import {
   acoesDocSchema,
   acoesLiquidezDocSchema,
   bdrsDocSchema,
   historicoDocSchema,
   metaSchema,
+  pregoesIndiceSchema,
+  pregoesMesSchema,
   relatorioSchema,
   segmentosDocSchema,
   type Acao,
@@ -67,6 +70,32 @@ export function todosRelatorios(): Relatorio[] {
     .map((n) => lerPublico(`relatorios/${n}`, relatorioSchema));
 }
 export const metaPublica = () => lerPublico("meta.json", metaSchema);
+
+export interface Pregoes {
+  series: SeriePregoes[];
+  desde: string;
+  ultimoPregao: string;
+  limite: number;
+  paginaFonte: string;
+}
+
+/** Fatos do dia dos tickers pedidos (ADR 0013), só os que negociaram na janela. Nulo se nenhum negociou. */
+export function pregoesDe(categoria: "acoes" | "bdrs", tickers: string[]): Pregoes | null {
+  if (!existsSync(join(process.cwd(), "public", "data", "pregoes", categoria, "indice.json"))) return null;
+  const indice = lerPublico(`pregoes/${categoria}/indice.json`, pregoesIndiceSchema);
+  const meses = indice.meses.map((m) => lerPublico(`pregoes/${categoria}/${m}.json`, pregoesMesSchema));
+  const series = tickers
+    .map((ticker) => serieDaJanela(meses, ticker, indice.desde))
+    .filter((s): s is SeriePregoes => s !== null);
+  if (!series.length) return null;
+  return {
+    series,
+    desde: indice.desde,
+    ultimoPregao: indice.ultimo_pregao,
+    limite: indice.limite_salto_abertura,
+    paginaFonte: indice.pagina_fonte,
+  };
+}
 
 /** URL pública do site (sitemap e feed). Sobrescreva com SITE_URL ao publicar em outro domínio. */
 export const SITE_URL = (process.env.SITE_URL ?? "https://linkinstonks.vercel.app").replace(/\/$/, "");

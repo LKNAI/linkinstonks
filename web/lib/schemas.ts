@@ -348,3 +348,36 @@ export const snapshotBdrsSchema = z.object({
     }),
   ),
 });
+
+// Fatos do dia (ADR 0013): data/public/pregoes/{acoes,bdrs}/indice.json e AAAA-MM.json.
+export const pregoesIndiceSchema = z.object({
+  schema_version: versaoSchema,
+  desde: z.string(),
+  ultimo_pregao: z.string(),
+  meses: z.array(z.string()),
+  limite_salto_abertura: z.number(),
+  pagina_fonte: z.string(),
+});
+
+const precoOuNulo = z.nullable(z.number());
+
+export const pregoesMesSchema = z.object({
+  schema_version: versaoSchema,
+  mes: z.string(),
+  fonte: z.enum(["mensal", "diario"]),
+  colunas: z.array(z.string()),
+  pregoes: z.array(z.string()),
+  tickers: z.record(
+    z.string(),
+    z.object({
+      anterior: z.nullable(z.tuple([z.string(), z.number()])),
+      // data, abertura, máxima, mínima, fechamento, volume (R$), negócios; preços nulos em dia só no fracionário
+      dias: z.array(
+        z.tuple([z.string(), precoOuNulo, precoOuNulo, precoOuNulo, precoOuNulo, z.int(), z.int()]),
+      ),
+    }),
+  ),
+});
+
+export type PregoesIndice = z.infer<typeof pregoesIndiceSchema>;
+export type PregoesMes = z.infer<typeof pregoesMesSchema>;

@@ -40,6 +40,12 @@ fca_valor_mobiliario:
     "Bovespa Mais": MP
     "Básico": B
 
+# Fatos do dia (ADR 0013): preços diários do COTAHIST, sem estimativa de compra e venda. Fórmulas em docs/metodologia.md.
+pregoes:
+  janela_meses: 6                # pregões publicados: os dos últimos 6 meses, contados do último pregão
+  limite_salto_abertura: 0.40    # |abertura ÷ fechamento anterior − 1| a partir disto recebe o selo de preço sem ajuste
+  guardar_desde: "2026-05"       # 1º mês das partições diárias (um mês antes da 1ª janela); antes disto não se guarda
+
 # O build e o `painel-etl validate` falham se data/public passar disto (snapshots têm orçamento próprio, item 8.6).
 orcamento:
   data_public_mb: 20

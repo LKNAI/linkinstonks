@@ -72,3 +72,11 @@ export function variacao(a: number, b: number): Variacao {
   const r = (a / b - 1) * 100;
   return { tipo: r >= 0 ? "alta" : "queda", texto: `${r >= 0 ? "▲" : "▼"} ${decimal0.format(Math.abs(r))}%` };
 }
+
+const pct1 = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+/** Variação relativa com sinal e uma casa: "+1,2%", "−0,4%" (sinal de menos tipográfico). */
+export function formatVariacaoPct(v: number): string {
+  const t = pct1.format(Math.abs(v) * 100);
+  return `${v > 0 && t !== "0,0" ? "+" : v < 0 && t !== "0,0" ? "−" : ""}${t}%`;
+}

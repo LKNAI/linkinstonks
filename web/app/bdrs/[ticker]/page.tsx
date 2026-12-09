@@ -5,11 +5,12 @@ import { notFound } from "next/navigation";
 import { GraficoTicket } from "@/components/charts/GraficosMensais";
 import { GraficoVolume } from "@/components/charts/GraficoVolume";
 import { FonteVolume } from "@/components/paineis/FonteVolume";
+import { Pregoes } from "@/components/paineis/Pregoes";
 import { Cartao, Lista, Migalhas } from "@/components/paineis/Detalhe";
 import { corDepositaria } from "@/lib/colors";
 import { formatBRL, formatDate, formatDinheiro, formatInt, rotuloMes } from "@/lib/format";
 import { FAIXA_NOME, TIPO_GRUPO_NOME, grupoDoTipo } from "@/lib/palette";
-import { todosBdrs } from "@/lib/servidor";
+import { pregoesDe, todosBdrs } from "@/lib/servidor";
 
 export const dynamicParams = false;
 
@@ -36,6 +37,7 @@ export default async function Page({ params }: Props) {
   const { meses, mesParcial, fontes, paginaFonte, quartis, minNegocios } = todosBdrs();
   const cor = corDepositaria(b.depositaria);
   const grupo = grupoDoTipo(b.tipo);
+  const pregoes = pregoesDe("bdrs", [b.ticker]);
 
   return (
     <div className="dash">
@@ -142,6 +144,7 @@ export default async function Page({ params }: Props) {
               minNegocios={minNegocios}
             />
           ) : null}
+          {pregoes ? <Pregoes dados={pregoes} cor={cor} /> : null}
           <FonteVolume
             ticker={b.ticker}
             meses={meses}

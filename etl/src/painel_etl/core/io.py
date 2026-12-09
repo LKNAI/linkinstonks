@@ -12,7 +12,7 @@ import io
 import json
 import os
 import tempfile
-from collections.abc import Iterable, Sequence
+from collections.abc import Iterable, Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -20,6 +20,30 @@ from typing import Any
 def dumps(obj: Any, indent: int | None = 2) -> str:
     """JSON determinístico. `indent=0` para arquivos grandes (uma linha por elemento), 2 para pequenos."""
     return json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=indent) + "\n"
+
+
+def dumps_por_item(obj: Mapping[str, Any], chave: str) -> str:
+    """JSON determinístico e compacto, com cada item de `obj[chave]` (um objeto grande) numa linha.
+
+    Para séries longas por papel (fatos do dia): um pregão novo muda só a linha do papel, e o arquivo fica menor que
+    com `indent=0`, que põe cada número numa linha.
+    """
+
+    def c(v: Any) -> str:
+        return json.dumps(v, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+    partes = []
+    for k in sorted(obj):
+        if k == chave and obj[k]:
+            itens = ",\n".join(f"{c(t)}:{c(v)}" for t, v in sorted(obj[k].items()))
+            partes.append(f"{c(k)}:{{\n{itens}\n}}")
+        else:
+            partes.append(f"{c(k)}:{c(obj[k])}")
+    return "{\n" + ",\n".join(partes) + "\n}\n"
+
+
+def write_json_por_item(path: Path, obj: Mapping[str, Any], chave: str) -> bool:
+    return write_bytes(path, dumps_por_item(obj, chave).encode("utf-8"))
 
 
 def write_bytes(path: Path, data: bytes) -> bool:
