@@ -68,9 +68,9 @@ test.describe("ver mês passado (8.6)", () => {
       `${inteiro(doc.linhas.length)} companhias nesta posição`,
     );
     await expect(page.locator(".kpi").nth(1).locator(".val")).toHaveText(inteiro(comTicker));
-    await expect(page.locator("#volume")).toHaveCount(0);
-    await expect(page.getByRole("heading", { name: "Negociação" })).toHaveCount(0);
-    await expect(page.getByText("esta seção só aparece na posição de hoje")).toBeVisible();
+    await expect(page.locator("#volume")).toHaveCount(0); // volume mensal e ranking só na posição de hoje
+    await expect(page.getByRole("heading", { name: "Negociação" })).toBeVisible();
+    await expect(page.getByText(/Categorias calculadas depois/)).toBeVisible();
     await semViolacoes(page);
   });
 
@@ -137,10 +137,29 @@ test.describe("ver mês passado (8.6)", () => {
     await expect(page.locator(".kpi").first().locator(".val")).toHaveText(
       inteiro(snapshot(mes!, "bdrs").linhas.length),
     );
-    await expect(page.getByLabel("Faixa de ticket")).toHaveCount(0);
-    await expect(page.getByRole("heading", { name: "Padrão de negociação" })).toHaveCount(0);
-    await expect(page.getByText("esta seção só aparece na posição de hoje")).toBeVisible();
+    await expect(page.getByRole("combobox", { name: "Faixa de ticket" })).toHaveCount(1);
+    await expect(page.getByRole("heading", { name: "Padrão de negociação" })).toBeVisible();
     expect(erros).toEqual([]);
     await semViolacoes(page);
+  });
+});
+
+test.describe("negociação no mês passado (item 3, ADR 0011 revisado)", () => {
+  test("/acoes e /bdrs mostram a categoria e a faixa do mês e respeitam os filtros", async ({ page }) => {
+    const mes = noSite.findLast((m) => comBdrs(m));
+    test.skip(!mes, "nenhum mês passado no site");
+    const erros: string[] = [];
+    page.on("pageerror", (e) => erros.push(e.message));
+
+    await page.goto(`/acoes/?em=${mes}&liq=presenca_alta`);
+    await expect(page.getByRole("heading", { name: "Negociação" })).toBeVisible();
+    await expect(page.getByText(/Categorias calculadas depois/)).toBeVisible();
+    await expect(page).toHaveURL(/liq=presenca_alta/);
+
+    await page.goto(`/bdrs/?em=${mes}&faixa=ticket_alto`);
+    await expect(page.getByRole("heading", { name: "Padrão de negociação" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "BDRs por faixa de ticket" })).toBeVisible();
+    await expect(page.getByRole("combobox", { name: "Faixa de ticket" })).toHaveValue("ticket_alto");
+    expect(erros).toEqual([]); // sem auditoria aqui: o filtro ativo esmaece de propósito os outros itens
   });
 });

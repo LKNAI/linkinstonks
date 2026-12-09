@@ -162,8 +162,9 @@ function Conteudo({
   const meses = useMemo(() => volume?.meses ?? [], [volume]);
   const ordemInst = useMemo(() => ordemDasInstituicoes(todas, ORDEM_MARCAS), [todas]);
   const [fUrl, setF] = useEstadoUrl(FILTROS_PADRAO, codecAcoes);
-  // a liquidez não existe no snapshot: um link compartilhado com ?liq= não pode esvaziar a tela
-  const f = hoje ? { ...fUrl, liq: null, showL: false } : fUrl;
+  // mês passado sem liquidez (arquivo anterior à versão 1.1): um link compartilhado com ?liq= não pode esvaziar a tela
+  const liqNoMes = !hoje || acoes.some((a) => a.liquidez);
+  const f = hoje ? { ...fUrl, liq: liqNoMes ? fUrl.liq : null, showL: false } : fUrl;
   const colunasTabela = useMemo(() => colunasAcoes(meses.at(-1) ?? null, f.showL), [meses, f.showL]);
   const anoRef = Number(hojeEmBrasilia().slice(0, 4));
 
@@ -205,6 +206,65 @@ function Conteudo({
   const doLiq = fatiasLiquidez(semLiq);
   const nLiq = Object.fromEntries(doLiq.map((i) => [i.k, i.n]));
   const porSegmento = composicaoPorSegmento(filtrar(todas, f, "mkt"));
+  // a liquidez vem também no mês passado (item 3): calculada com as janelas terminando nele
+  const temLiq = todas.some((a) => a.liq && a.liq !== "sem_ticker");
+  const graficosLiquidez = (
+    <>
+      <ChartCard
+        coluna="c4"
+        titulo="Presença em 6 meses"
+        descricao="Companhias com ticker, pelo ticker mais negociado"
+        tabela={{
+          cabecalho: ["Categoria", "Empresas"],
+          linhas: doLiq.map((i) => [i.label, i.n]),
+        }}
+      >
+        <Donut
+          itens={doLiq}
+          selecionado={f.liq}
+          onSelecionar={(k) => alternar("liq", k)}
+          centro="empresas"
+          rotuloValor="Empresas"
+          tamanho={168}
+          rotuloAria="Companhias por categoria de negociação"
+        />
+        {semTicker(semLiq) ? (
+          <p className="note">
+            {formatInt(semTicker(semLiq))} companhias sem código de negociação não entram no gráfico.
+          </p>
+        ) : null}
+      </ChartCard>
+      <ChartCard
+        coluna="c8"
+        titulo="Presença por segmento de listagem"
+        descricao="Quantas companhias de cada segmento estão em cada categoria · clique para filtrar"
+        tabela={{
+          cabecalho: ["Segmento", "Empresas", ...ORDEM_LIQUIDEZ.map((k) => ROTULO_LIQUIDEZ[k])],
+          linhas: porSegmento.map((s) => [
+            s.rotulo,
+            s.total,
+            ...ORDEM_LIQUIDEZ.map((k) => s.partes.find((p) => p.k === k)?.n ?? 0),
+          ]),
+        }}
+      >
+        <BarrasComposicao
+          linhas={porSegmento}
+          selecionado={f.mkt}
+          onSelecionar={(k) => alternar("mkt", k)}
+          unidade="empresas"
+          vazio="Nenhuma companhia no filtro atual."
+        />
+        <div className="lgd">
+          {ORDEM_LIQUIDEZ.filter((k) => nLiq[k]).map((k) => (
+            <span key={k}>
+              <i style={{ background: LIQUIDEZ_COR[k] }} />
+              {ROTULO_LIQUIDEZ[k]}
+            </span>
+          ))}
+        </div>
+      </ChartCard>
+    </>
+  );
 
   const chips = DIMS.filter((k) => f[k] != null).map((k) => ({
     id: k,
@@ -497,17 +557,23 @@ function Conteudo({
             </p>
           </ChartCard>
 
-          <div className="sec-h" id={hoje ? undefined : "volume"} hidden={!!hoje}>
+          <div className="sec-h" id={hoje ? undefined : "volume"} hidden={!!hoje && !temLiq}>
             <h2>Negociação</h2>
             <p>
-              Mercado à vista e fracionário somados por companhia,{" "}
-              {volume ? rotuloMes(meses[0]) : "últimos 24 meses"}
-              {volume ? ` a ${rotuloMes(meses[ult])}` : ""}. Os números acompanham os filtros acima; cada
-              barra do gráfico mensal leva ao arquivo oficial da B3 de onde o valor veio.{" "}
-              <Link prefetch={false} href="/acoes/liquidez/" className="fonte-link">
-                Ver a tabela de liquidez
-              </Link>
-              .
+              {hoje ? (
+                "Presença em 6 meses no mês desta posição, pelo ticker mais negociado de cada companhia."
+              ) : (
+                <>
+                  Mercado à vista e fracionário somados por companhia,{" "}
+                  {volume ? rotuloMes(meses[0]) : "últimos 24 meses"}
+                  {volume ? ` a ${rotuloMes(meses[ult])}` : ""}. Os números acompanham os filtros acima; cada
+                  barra do gráfico mensal leva ao arquivo oficial da B3 de onde o valor veio.{" "}
+                  <Link prefetch={false} href="/acoes/liquidez/" className="fonte-link">
+                    Ver a tabela de liquidez
+                  </Link>
+                  .
+                </>
+              )}
             </p>
           </div>
 
@@ -554,59 +620,7 @@ function Conteudo({
                 />
               </div>
 
-              <ChartCard
-                coluna="c4"
-                titulo="Presença em 6 meses"
-                descricao="Companhias com ticker, pelo ticker mais negociado"
-                tabela={{
-                  cabecalho: ["Categoria", "Empresas"],
-                  linhas: doLiq.map((i) => [i.label, i.n]),
-                }}
-              >
-                <Donut
-                  itens={doLiq}
-                  selecionado={f.liq}
-                  onSelecionar={(k) => alternar("liq", k)}
-                  centro="empresas"
-                  rotuloValor="Empresas"
-                  tamanho={168}
-                  rotuloAria="Companhias por categoria de negociação"
-                />
-                {semTicker(semLiq) ? (
-                  <p className="note">
-                    {formatInt(semTicker(semLiq))} companhias sem código de negociação não entram no gráfico.
-                  </p>
-                ) : null}
-              </ChartCard>
-              <ChartCard
-                coluna="c8"
-                titulo="Presença por segmento de listagem"
-                descricao="Quantas companhias de cada segmento estão em cada categoria · clique para filtrar"
-                tabela={{
-                  cabecalho: ["Segmento", "Empresas", ...ORDEM_LIQUIDEZ.map((k) => ROTULO_LIQUIDEZ[k])],
-                  linhas: porSegmento.map((s) => [
-                    s.rotulo,
-                    s.total,
-                    ...ORDEM_LIQUIDEZ.map((k) => s.partes.find((p) => p.k === k)?.n ?? 0),
-                  ]),
-                }}
-              >
-                <BarrasComposicao
-                  linhas={porSegmento}
-                  selecionado={f.mkt}
-                  onSelecionar={(k) => alternar("mkt", k)}
-                  unidade="empresas"
-                  vazio="Nenhuma companhia no filtro atual."
-                />
-                <div className="lgd">
-                  {ORDEM_LIQUIDEZ.filter((k) => nLiq[k]).map((k) => (
-                    <span key={k}>
-                      <i style={{ background: LIQUIDEZ_COR[k] }} />
-                      {ROTULO_LIQUIDEZ[k]}
-                    </span>
-                  ))}
-                </div>
-              </ChartCard>
+              {graficosLiquidez}
 
               <GraficoVolume
                 coluna="c8"
@@ -754,11 +768,19 @@ function Conteudo({
                 </div>
               </ChartCard>
             </>
+          ) : hoje && temLiq ? (
+            <>
+              {graficosLiquidez}
+              <p className="note c12">
+                Categorias calculadas depois, com as regras de hoje e os meses fechados até o mês desta
+                posição (COTAHIST). Volume mensal, ranking e concentração só aparecem na posição de hoje.
+              </p>
+            </>
           ) : (
             <section className="card c12" role="status">
               <p className="muted" style={{ margin: 0 }}>
                 {hoje
-                  ? "A negociação não tem retrato de meses passados: esta seção só aparece na posição de hoje."
+                  ? "A negociação não tem retrato deste mês: esta seção só aparece na posição de hoje."
                   : "O volume negociado está indisponível no momento. Os demais indicadores seguem válidos."}
               </p>
             </section>

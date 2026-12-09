@@ -339,6 +339,9 @@
     "companhias[].escriturador_cvm.atual",
     "companhias[].escriturador_cvm.inicio",
     "companhias[].escriturador_cvm.inicio_aproximado",
+    "companhias[].liquidez",
+    "companhias[].liquidez.categoria",
+    "companhias[].liquidez.criterio_texto",
     "companhias[].pregao",
     "companhias[].razao_social",
     "companhias[].segmento",
@@ -358,6 +361,10 @@
     "bdrs[].isin",
     "bdrs[].negocios_24m",
     "bdrs[].nome",
+    "bdrs[].perfil",
+    "bdrs[].perfil.faixa",
+    "bdrs[].perfil.negocios_janela",
+    "bdrs[].perfil.ticket_medio_janela",
     "bdrs[].primeiro_pregao",
     "bdrs[].qualificado",
     "bdrs[].ticker",
@@ -369,7 +376,12 @@
     "coletado_em",
     "mes",
     "meses",
+    "min_negocios_mes",
     "reconstituido",
-    "schema_version"
+    "schema_version",
+    "ticket_quartis",
+    "ticket_quartis[].bdrs",
+    "ticket_quartis[].q1",
+    "ticket_quartis[].q3"
   ]
 }

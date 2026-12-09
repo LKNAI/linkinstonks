@@ -7,7 +7,7 @@ O item 8.6 pede ver as telas como estavam em um mês passado. Só existe um snap
 
 ## Decisão
 - **Pasta:** `data/snapshots_site/AAAA-MM/{acoes,bdrs}.json`, em colunas + linhas, sem repetir os nomes dos campos: foi o que coube no orçamento (831 KB no formato comum, em 2026-09). A build copia para `/data/snapshots/` e gera `index.json`.
-- **Retenção e orçamento:** últimos 36 meses e até 600 KB por mês, em `config/indicadores.yaml`. A build falha acima disso. Os mais antigos ficam no repositório, fora da build.
+- **Retenção e orçamento:** últimos 36 meses e até 700 KB por mês (600 KB até a revisão de 2026-12-09), em `config/indicadores.yaml`. A build falha acima disso. Os mais antigos ficam no repositório, fora da build.
 - **Mês real:** o que tem `data/history/snapshots/AAAA-MM/`. A tela diz "posição coletada em dd/mm/aaaa", com a data real de `datas_coleta.json`, em vez de "posição de 31/10/2026", que seria incorreta.
 - **Ações reconstituídas:** escriturador vigente no último dia do mês, pelo histórico da CVM. Cada arquivo traz `reconstituido: true`, e a tela mostra "[reconstituída]".
 - **BDRs reconstituídos:** volume das partições do COTAHIST, com depositária e tipo do primeiro snapshot. A série começa onde as partições começam.
@@ -22,3 +22,9 @@ O item 8.6 pede ver as telas como estavam em um mês passado. Só existe um snap
 
 ## Consequências
 O repositório cresce até 600 KB por mês, mais a carga inicial dos 35 meses gerados agora. Os snapshots carregam só o que as telas mostram e não são anunciados como arquivos para baixar. Os Termos da B3 estão no [ADR 0009](0009-termos-de-uso-da-b3.md).
+
+## Revisão de 2026-12-09: liquidez e faixa de ticket nos meses passados (item 3)
+Decisão do dono, por quiz:
+- **Escopo:** cada companhia do mês ganha `liquidez` (categoria e critério) e cada BDR ganha `perfil` (faixa de ticket, negócios e ticket médio da janela); o arquivo de BDRs traz `ticket_quartis` e `min_negocios_mes`. Voltam, no mês passado, os filtros `?liq=` e `?faixa=`, os gráficos de presença de `/acoes` e o de faixa de `/bdrs`. Volume mensal, ranking e concentração das ações, mapa de calor e distribuição do ticket dos BDRs continuam só na posição de hoje: com as séries, o mês passaria de 1 MB.
+- **Metodologia:** as regras de hoje (`docs/metodologia.md`), com as janelas terminando no mês, só com as partições do COTAHIST (desde dez/2021, o que basta para os 24 meses do mês mais antigo da retenção). Vale também para os meses reais, porque o CSV guardado não tem liquidez; a tela diz que as categorias foram calculadas depois. Sem todas as partições da janela, `liquidez` fica nula.
+- **Formato e orçamento:** `schema_version` 1.1 nos dois arquivos, com os campos novos opcionais. Os arquivos passaram a ser gravados sem espaços (`pio.write_json_compacto`), e o orçamento subiu para 700 KB por mês. Em 2026-12-09 o maior mês tem 633 KB e os 37 meses somam 21 MB.
