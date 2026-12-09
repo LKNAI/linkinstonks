@@ -27,6 +27,9 @@ export interface SnapBdrs {
   coletado_em: string | null;
   meses: string[];
   bdrs: Bdr[];
+  /** Quartis do ticket médio por mês e o mínimo de negócios (vazio em arquivo anterior à versão 1.1). */
+  quartis: Record<string, { bdrs: number; q1: number; q3: number }>;
+  minNegocios: number | null;
 }
 
 const cache = new Map<string, Promise<unknown>>();
@@ -65,6 +68,7 @@ export function expandirAcoes(doc: {
     setor: string;
     segmento: Acao["segmento"];
     tickers: { ticker: string; classe: Acao["tickers"][number]["classe"] }[];
+    liquidez?: Acao["liquidez"];
     escriturador: string | null;
     escriturador_cvm: {
       atual: string;
@@ -80,7 +84,7 @@ export function expandirAcoes(doc: {
     mes: doc.mes,
     reconstituido: doc.reconstituido,
     coletado_em: doc.coletado_em,
-    acoes: doc.companhias.map(({ escriturador, escriturador_cvm: cvm, tickers, ...c }) => ({
+    acoes: doc.companhias.map(({ escriturador, escriturador_cvm: cvm, tickers, liquidez, ...c }) => ({
       ...c,
       indicador_mercado: "",
       tickers: tickers.map((t) => ({ ...t, negociacao_desde: null })),
@@ -92,7 +96,7 @@ export function expandirAcoes(doc: {
       divergente_b3_cvm: !!cvm && !!escriturador && cvm.atual !== escriturador,
       situacao_cvm: null,
       listagem: null,
-      liquidez: null,
+      liquidez: liquidez ?? null,
     })),
   };
 }
@@ -127,11 +131,13 @@ export const carregarBdrs = (mes: string): Promise<SnapBdrs> =>
       reconstituido: d.reconstituido,
       coletado_em: d.coletado_em,
       meses: d.meses,
+      quartis: d.ticket_quartis ?? {},
+      minNegocios: d.min_negocios_mes ?? null,
       bdrs: d.bdrs.map((b) => ({
         ...b,
         negocios_mensal: null,
         meses_negocios_suspeitos: [],
-        perfil: null,
+        perfil: b.perfil ?? null,
         volume_mes_parcial: null,
       })),
     };

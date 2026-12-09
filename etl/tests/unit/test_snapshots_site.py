@@ -140,3 +140,47 @@ def test_falha_de_fonte_vai_para_o_registro_e_dia_sem_falha_nao_gera_arquivo(tmp
     pipeline.registrar_falhas(ctx, [ruim])
     linhas = (tmp_path / "history" / "qualidade" / "2026-11.jsonl").read_text("utf-8").splitlines()
     assert [json.loads(x) for x in linhas] == [{"data": "2026-11-05", "fonte": "b3_listed", "status": "erro"}]
+
+
+def test_bdrs_do_mes_traz_faixa_e_quartis_do_mes() -> None:
+    from painel_etl.indicadores import PerfilBdr
+
+    cfg = PerfilBdr(min_negocios_mes=1, janela_resumo_meses=12)
+    tickers = {f"A{i}A34": {"volume": 100 * i, "negocios": 1, "ultimo_pregao": "2026-09-30"} for i in range(1, 9)}
+    doc = s.bdrs_do_mes({"2026-09": {"tickers": tickers}}, ["2026-09"], [], "2026-09", True, None, "1.1", cfg)
+    assert doc["min_negocios_mes"] == 1 and set(doc["ticket_quartis"]) == {"2026-09"}
+    faixas = {b["ticker"]: b["perfil"]["faixa"] for b in doc["bdrs"]}
+    assert faixas["A1A34"] == "ticket_baixo" and faixas["A8A34"] == "ticket_alto"
+
+
+def test_liquidez_nula_sem_a_janela_inteira_e_calculada_no_fim_do_mes() -> None:
+    from painel_etl.indicadores import carregar
+
+    cfg = carregar().liquidez
+    doc = {"mes": "2026-09", "companhias": [{"codigo_cvm": "1", "tickers": [{"ticker": "AAAA3"}]}]}
+    s.com_liquidez(doc, [], {}, {}, ["2026-08", "2026-09"], cfg)
+    assert doc["companhias"][0]["liquidez"] is None
+    meses = [f"2026-{m:02d}" for m in range(4, 10)]
+    part = {
+        m: {
+            "pregoes": ["d"] * 20,
+            "tickers": {
+                "AAAA3": {
+                    "dias_com_negocio": 20,
+                    "ultimo_pregao": f"{m}-28",
+                    "volume": 1000,
+                    "negocios": 10,
+                    "quantidade": 100,
+                    "volume_fracionario": 0,
+                    "negocios_fracionario": 0,
+                }
+            },
+        }
+        for m in meses
+    }
+    atuais = [{"codigo_cvm": "1", "tickers": [{"ticker": "AAAA3"}], "listagem": {"desde": "2026-06-15"}}]
+    s.com_liquidez(doc, atuais, {}, part, meses, cfg)
+    assert doc["companhias"][0]["liquidez"]["categoria"] == "presenca_alta"  # listada há mais de 3 meses em 30/09
+    doc["mes"] = "2026-08"
+    s.com_liquidez(doc, atuais, {}, part, meses, cfg)
+    assert doc["companhias"][0]["liquidez"]["categoria"] == "listagem_recente"  # em 31/08, há menos de 3 meses

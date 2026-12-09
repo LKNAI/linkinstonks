@@ -59,4 +59,4 @@ relatorio_mensal:
 # Posição de meses passados no site (item 8.6, ADR 0011). A build falha acima do orçamento.
 snapshots_site:
   retencao_meses: 36
-  orcamento_kb_mes: 600
+  orcamento_kb_mes: 700  # 600 até 2026-12-09; subiu com a liquidez e as faixas de ticket nos meses passados

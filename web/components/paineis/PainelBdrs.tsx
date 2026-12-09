@@ -159,8 +159,8 @@ export function PainelBdrs() {
         hoje={passado ? d.dados : null}
         fontes={d.dados.fontes_volume}
         pagina={d.dados.pagina_fonte}
-        quartis={passado ? {} : d.dados.ticket_quartis}
-        minNegocios={d.dados.min_negocios_mes}
+        quartis={passado ? passado.quartis : d.dados.ticket_quartis}
+        minNegocios={passado?.minNegocios ?? d.dados.min_negocios_mes}
       />
     </PaginaComHero>
   );
@@ -354,8 +354,9 @@ function Conteudo({
 }) {
   const todos = useMemo(() => derivarBdrs(bdrs), [bdrs]);
   const [fUrl, setF] = useEstadoUrl(FILTROS_BDR_PADRAO, codecBdrs);
-  // a faixa de ticket não existe no snapshot: um link compartilhado com ?faixa= não pode esvaziar a tela
-  const f = hoje && fUrl.faixa ? { ...fUrl, faixa: null } : fUrl;
+  // mês passado sem faixa (arquivo anterior à versão 1.1): um link com ?faixa= não pode esvaziar a tela
+  const faixaNoMes = !hoje || bdrs.some((b) => b.perfil);
+  const f = hoje && !faixaNoMes && fUrl.faixa ? { ...fUrl, faixa: null } : fUrl;
   const rot = rotuloMes(meses[meses.length - 1]);
   const alternar = (k: DimBdr, v: string) => setF((a) => ({ ...a, [k]: a[k] === v ? null : v }));
   const limpar = () => setF(() => ({ ...FILTROS_BDR_PADRAO }));
@@ -419,6 +420,36 @@ function Conteudo({
   const maxFaixa = Math.max(1, ...Object.values(faixas));
   const previa = useMemo(() => linhasDoMapa(base, 25, "volume"), [base]);
 
+  const graficoFaixas = (
+    <ChartCard
+      coluna="c4"
+      titulo="BDRs por faixa de ticket"
+      descricao={`Faixa em ${rot}, entre os BDRs com negócios suficientes · clique para filtrar`}
+      tabela={{
+        cabecalho: ["Faixa", "BDRs"],
+        linhas: Object.keys(FAIXA_NOME).map((k) => [FAIXA_NOME[k], faixas[k] ?? 0]),
+      }}
+    >
+      <BarList
+        selecionado={f.faixa}
+        onSelecionar={(k) => alternar("faixa", k)}
+        itens={["ticket_baixo", "intermediario", "ticket_alto", "dados_insuficientes"].map((k) => ({
+          k,
+          rotulo: FAIXA_NOME[k],
+          parte: (faixas[k] ?? 0) / maxFaixa,
+          fundo: FAIXA_COR[k],
+          valor: formatInt(faixas[k] ?? 0),
+          pct: formatPct(
+            faixas[k] ?? 0,
+            Object.values(faixas).reduce((a, b) => a + b, 0),
+          ),
+          complementoAria: "BDRs na faixa",
+          dica: () => <TipConteudo titulo={FAIXA_NOME[k]} linhas={[["BDRs", formatInt(faixas[k] ?? 0)]]} />,
+        }))}
+      />
+    </ChartCard>
+  );
+
   return (
     <>
       <div className="wrap">
@@ -460,7 +491,7 @@ function Conteudo({
                   { v: "off", texto: `Sem negócios em ${rot}` },
                 ]}
               />
-              {hoje ? null : (
+              {hoje && !faixaNoMes ? null : (
                 <Seletor
                   rotulo="Faixa de ticket"
                   valor={f.faixa ?? ""}
@@ -705,11 +736,22 @@ function Conteudo({
             </div>
           </ChartCard>
 
-          {hoje ? (
+          {hoje && faixaNoMes ? (
+            <>
+              <div className="sec-h" id="padrao">
+                <h2>Padrão de negociação</h2>
+                <p>
+                  Faixa de ticket médio de cada BDR no mês desta posição, calculada depois com as regras de
+                  hoje e os meses fechados até ele (COTAHIST). Mapa de calor e distribuição do ticket só
+                  aparecem na posição de hoje.
+                </p>
+              </div>
+              {graficoFaixas}
+            </>
+          ) : hoje ? (
             <section className="card c12" role="status">
               <p className="muted" style={{ margin: 0 }}>
-                O padrão de negociação não tem retrato de meses passados: esta seção só aparece na posição de
-                hoje.
+                O padrão de negociação não tem retrato deste mês: esta seção só aparece na posição de hoje.
               </p>
             </section>
           ) : (
@@ -783,35 +825,7 @@ function Conteudo({
                 )}
                 <NotaEstimativa />
               </ChartCard>
-              <ChartCard
-                coluna="c4"
-                titulo="BDRs por faixa de ticket"
-                descricao={`Faixa em ${rot}, entre os BDRs com negócios suficientes · clique para filtrar`}
-                tabela={{
-                  cabecalho: ["Faixa", "BDRs"],
-                  linhas: Object.keys(FAIXA_NOME).map((k) => [FAIXA_NOME[k], faixas[k] ?? 0]),
-                }}
-              >
-                <BarList
-                  selecionado={f.faixa}
-                  onSelecionar={(k) => alternar("faixa", k)}
-                  itens={["ticket_baixo", "intermediario", "ticket_alto", "dados_insuficientes"].map((k) => ({
-                    k,
-                    rotulo: FAIXA_NOME[k],
-                    parte: (faixas[k] ?? 0) / maxFaixa,
-                    fundo: FAIXA_COR[k],
-                    valor: formatInt(faixas[k] ?? 0),
-                    pct: formatPct(
-                      faixas[k] ?? 0,
-                      Object.values(faixas).reduce((a, b) => a + b, 0),
-                    ),
-                    complementoAria: "BDRs na faixa",
-                    dica: () => (
-                      <TipConteudo titulo={FAIXA_NOME[k]} linhas={[["BDRs", formatInt(faixas[k] ?? 0)]]} />
-                    ),
-                  }))}
-                />
-              </ChartCard>
+              {graficoFaixas}
             </>
           )}
 

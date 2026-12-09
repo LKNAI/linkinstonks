@@ -236,7 +236,9 @@ export default function Page() {
             mês segundo o histórico da CVM, só para companhias do cadastro atual: quem saiu da bolsa não
             aparece, e setor, segmento e tickers são os de hoje. Nos BDRs, o volume vem do COTAHIST, e a
             depositária e o tipo vêm do primeiro snapshot guardado. Por isso, em mês reconstituído, a
-            diferença contra hoje não equivale ao número de novas listagens.
+            diferença contra hoje não equivale ao número de novas listagens. A categoria de liquidez das
+            companhias e a faixa de ticket dos BDRs de um mês passado são calculadas depois, com as regras de
+            hoje e os meses fechados até aquele mês, a partir do COTAHIST.
           </p>
 
           <h3 id="metodologia-lista">Sua lista de acompanhamento</h3>

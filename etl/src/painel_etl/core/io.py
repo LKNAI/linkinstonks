@@ -42,6 +42,12 @@ def dumps_por_item(obj: Mapping[str, Any], chave: str) -> str:
     return "{\n" + ",\n".join(partes) + "\n}\n"
 
 
+def write_json_compacto(path: Path, obj: Any) -> bool:
+    """JSON determinístico sem espaços, para arquivos que o site baixa e que têm orçamento (meses passados)."""
+    texto = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
+    return write_bytes(path, texto.encode("utf-8"))
+
+
 def write_json_por_item(path: Path, obj: Mapping[str, Any], chave: str) -> bool:
     return write_bytes(path, dumps_por_item(obj, chave).encode("utf-8"))
 

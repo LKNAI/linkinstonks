@@ -308,6 +308,8 @@ export const snapshotAcoesSchema = z.object({
       setor: z.string(),
       segmento: z.enum(SEGMENTOS),
       tickers: z.array(z.object({ ticker: z.string(), classe: z.enum(CLASSES) })),
+      // 1.1: liquidez no mês (item 3), calculada com as janelas terminando nele
+      liquidez: z.optional(acaoSchema.shape.liquidez),
       escriturador: nomeOuNulo,
       escriturador_cvm: z.nullable(
         z.object({
@@ -329,10 +331,14 @@ export const snapshotBdrsSchema = z.object({
   reconstituido: z.boolean(),
   coletado_em: nomeOuNulo,
   meses: z.array(z.string()),
+  // 1.1: faixa de ticket no mês (item 3)
+  min_negocios_mes: z.optional(z.int()),
+  ticket_quartis: z.optional(bdrsDocSchema.shape.ticket_quartis),
   bdrs: z.array(
     z.object({
       ticker: z.string(),
       nome: z.string(),
+      perfil: z.optional(bdrSchema.shape.perfil),
       tipo: z.enum(TIPOS_BDR),
       isin: z.string(),
       depositaria: z.string(),

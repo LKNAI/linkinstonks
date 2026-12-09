@@ -25,6 +25,7 @@
           "setor": { "type": "string" },
           "segmento": { "type": "string" },
           "escriturador": { "type": ["string", "null"] },
+          "liquidez": {"oneOf": [{"type": "null"}, {"type": "object", "additionalProperties": false, "required": ["categoria", "criterio_texto"], "properties": {"categoria": {"enum": ["sem_ticker", "listagem_recente", "sem_cotacao_no_periodo", "sem_negocios", "presenca_baixa", "presenca_media", "presenca_alta"]}, "criterio_texto": {"type": "string", "minLength": 1}}}]},
           "tickers": {
             "type": "array",
             "items": {

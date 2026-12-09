@@ -36,6 +36,7 @@ from painel_etl.sources.b3_listed import B3Listed, CompanyDetail, EtfRow, Listed
 SCHEMA_VERSION = "1.1"
 SCHEMA_VERSION_NOVOS = "1.0"  # arquivos criados na Fase 8
 SCHEMA_VERSION_INSTITUICOES = "1.2"  # 1.2: campo `aliases`, usado pela busca global
+SCHEMA_VERSION_SNAPSHOTS = "1.1"  # 1.1: `liquidez` nas ações; `perfil`, `ticket_quartis` e `min_negocios_mes` nos BDRs
 HEARTBEAT_DIAS = 2  # meta.json só é regravado sem mudança de dados a cada (HEARTBEAT_DIAS + 1) dias
 QUEDA_SCRAPER = 0.20
 SPONSORED = {"DR1", "DR2", "DR3"}
@@ -696,11 +697,18 @@ def gerar_snapshot_site(ctx: Contexto, mes: str) -> list[str]:
     real_acoes = pasta / mes / "acoes.csv.gz"
     gerados = []
     if real_acoes.exists() and mes in coletas:
-        doc = ds_snapshots.acoes_real(pio.read_csv_gz(real_acoes), atuais, mes, coletas[mes], SCHEMA_VERSION_NOVOS)
+        doc = ds_snapshots.acoes_real(pio.read_csv_gz(real_acoes), atuais, mes, coletas[mes], SCHEMA_VERSION_SNAPSHOTS)
     else:
-        doc = ds_snapshots.acoes_reconstituido(atuais, historico, mes, SCHEMA_VERSION_NOVOS)
+        doc = ds_snapshots.acoes_reconstituido(atuais, historico, mes, SCHEMA_VERSION_SNAPSHOTS)
+    # liquidez no mês (item 3): os 24 meses fechados até ele, das partições de ações do COTAHIST
+    meses_liq = ds_bdrs.meses_fechados(dt.date.fromisoformat(ds_snapshots.fim_do_mes(mes)) + dt.timedelta(days=1))
+    pasta_liq = ctx.raiz / "history" / b3_cotahist.ACAO.pasta
+    part_liq = {m: p for m in meses_liq if (p := b3_cotahist.ler_particao(m, pasta_liq))}
+    valores = cvm_fca.carregar_valores_mobiliarios(cvm_fca.valores_mobiliarios_dir(ctx.raiz))
+    historicos = _tickers_historicos(ctx, Resultado("snapshots_site"), atuais, valores)
+    ds_snapshots.com_liquidez(doc, atuais, historicos, part_liq, meses_liq, carregar_indicadores().liquidez)
     schema.validar("snapshot_acoes", doc)
-    pio.write_json(destino / "acoes.json", ds_snapshots.compactar(doc, "companhias"), None)
+    pio.write_json_compacto(destino / "acoes.json", ds_snapshots.compactar(doc, "companhias"))
     gerados.append("acoes")
 
     particoes_dir = ctx.raiz / "history" / "bdr_volume"
@@ -716,10 +724,10 @@ def gerar_snapshot_site(ctx: Contexto, mes: str) -> list[str]:
             mes,
             not real,
             coletas[mes] if real else None,
-            SCHEMA_VERSION_NOVOS,
+            SCHEMA_VERSION_SNAPSHOTS,
         )
         schema.validar("snapshot_bdrs", doc_b)
-        pio.write_json(destino / "bdrs.json", ds_snapshots.compactar(doc_b, "bdrs"), None)
+        pio.write_json_compacto(destino / "bdrs.json", ds_snapshots.compactar(doc_b, "bdrs"))
         gerados.append("bdrs")
     return gerados
 
