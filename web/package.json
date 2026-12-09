@@ -6,6 +6,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/copy-data.mjs && node scripts/gen-colors.mjs && node scripts/gen-feed.mjs && node scripts/gen-busca.mjs",
     "build": "next build",
+    "postbuild": "node scripts/podar-export.mjs",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",

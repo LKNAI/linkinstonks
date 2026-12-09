@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { LinkInterno } from "@/components/layout/LinkInterno";
 import { notFound } from "next/navigation";
 import { Migalhas } from "@/components/paineis/Detalhe";
 import { BotaoImprimir } from "@/components/paineis/BotaoImprimir";
@@ -50,13 +50,7 @@ export default async function Page({ params }: Props) {
                   <ul>
                     {s.itens.map((i) => (
                       <li key={i.texto}>
-                        {i.href ? (
-                          <Link prefetch={false} href={i.href}>
-                            {i.texto}
-                          </Link>
-                        ) : (
-                          i.texto
-                        )}
+                        {i.href ? <LinkInterno href={i.href}>{i.texto}</LinkInterno> : i.texto}
                       </li>
                     ))}
                   </ul>

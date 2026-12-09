@@ -104,3 +104,21 @@ test.describe("cabeçalhos de segurança e cache (vercel.json)", () => {
     });
   }
 });
+
+// O deploy vai sem a pré-busca do Next e sem o index.txt das páginas de detalhe (scripts/podar-export.mjs).
+// Ir da busca para um detalhe e voltar pelo menu não pode pedir arquivo inexistente nem gerar erro.
+test("navegação até uma página de detalhe e de volta pelo menu não pede arquivo inexistente", async ({
+  page,
+}) => {
+  const erros = ouvirErros(page);
+  await page.goto("/sobre/");
+  await page.keyboard.press("Control+k");
+  await page.getByRole("combobox", { name: /Buscar companhia/ }).fill("petr4");
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/\/acoes\/9512\/$/);
+  await expect(page.locator(".tl li").first()).toBeVisible();
+  await page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "BDRs" }).click();
+  await expect(page).toHaveURL(/\/bdrs\/$/);
+  await expect(page.locator(".kpi").first()).toBeVisible();
+  expect(erros).toEqual([]);
+});

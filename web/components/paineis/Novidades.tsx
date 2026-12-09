@@ -1,7 +1,7 @@
 "use client";
 
 // /novidades: eventos (trocas de escriturador, novas listagens, novos BDRs...), filtráveis por tipo, dataset e período.
-import Link from "next/link";
+import { LinkInterno } from "@/components/layout/LinkInterno";
 import { useEffect, useMemo, useState } from "react";
 import { Carregando, ErroDados } from "@/components/layout/Pagina";
 import { Seletor } from "@/components/filters/Controles";
@@ -132,9 +132,7 @@ export function Novidades() {
                       <td>{formatDate(e.data)}</td>
                       <td>{ROTULO_TIPO[e.tipo] ?? e.tipo}</td>
                       <td>
-                        <Link href={linkDoEvento(e)} prefetch={false}>
-                          {nomeDoItem(e, acoesLista)}
-                        </Link>
+                        <LinkInterno href={linkDoEvento(e)}>{nomeDoItem(e, acoesLista)}</LinkInterno>
                         {eventoDaLista(e, minhaLista) ? (
                           <span className="selo-lista">na sua lista</span>
                         ) : null}

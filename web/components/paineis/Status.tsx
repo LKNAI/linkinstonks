@@ -1,7 +1,7 @@
 "use client";
 
 // /status: saúde dos dados (por fonte, defasagem, BDRs sem depositária).
-import Link from "next/link";
+import { LinkInterno } from "@/components/layout/LinkInterno";
 import { Carregando, ErroDados } from "@/components/layout/Pagina";
 import { Migalhas } from "@/components/paineis/Detalhe";
 import { useDados } from "@/lib/data";
@@ -139,9 +139,7 @@ export function Status() {
                     {semDep.map((b) => (
                       <tr key={b.ticker}>
                         <td>
-                          <Link href={`/bdrs/${b.ticker}/`} prefetch={false}>
-                            {b.ticker}
-                          </Link>
+                          <LinkInterno href={`/bdrs/${b.ticker}/`}>{b.ticker}</LinkInterno>
                         </td>
                         <td>{b.nome}</td>
                         <td className="r">{formatDinheiro(b.volume_24m)}</td>

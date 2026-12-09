@@ -32,7 +32,7 @@ docs/  arquitetura, fontes, metodologia, paridade, decisoes/ (ADRs)
 | lint/tipos ETL | `cd etl && uv run ruff check . && uv run ruff format --check . && uv run mypy` |
 | testes web | `cd web && pnpm test` |
 | lint/tipos web | `cd web && pnpm lint && pnpm typecheck && pnpm format:check` |
-| build estático | `cd web && pnpm build` (roda `prebuild`: copia `data/public` → `web/public/data`) |
+| build estático | `cd web && pnpm build` (roda `prebuild`: copia `data/public` → `web/public/data`; e `postbuild`: apaga do export a pré-busca e o `index.txt` das páginas de detalhe, ADR 0002) |
 | e2e | `cd web && pnpm test:e2e` (precisa do build; `pnpm exec playwright install chromium` na 1ª vez; inclui acessibilidade com axe) |
 | orçamento de JS | `cd web && pnpm build && pnpm budget` (≤ 200 KB gzip por rota; roda no CI) |
 | sondar fontes | `cd etl && uv run painel-etl probe [fonte]` (usa a rede; regrava fixtures) |
