@@ -1,5 +1,5 @@
 {
-  "desde": "2026-06-09",
+  "desde": "2026-06-10",
   "limite_salto_abertura": 0.4,
   "meses": [
     "2026-06",
@@ -12,5 +12,5 @@
   ],
   "pagina_fonte": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/mercado-a-vista/series-historicas/",
   "schema_version": "1.0",
-  "ultimo_pregao": "2026-12-08"
+  "ultimo_pregao": "2026-12-09"
 }
