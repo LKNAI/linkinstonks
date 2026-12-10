@@ -104,6 +104,66 @@ test("erro de carga: diz o que falhou e tenta de novo", async ({ page }) => {
   );
 });
 
+test("na página da companhia, «esta empresa» é ela; copiar e estrela na resposta", async ({
+  page,
+  context,
+}) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/acoes/4170/");
+  await page.getByRole("button", { name: /Perguntar/ }).click();
+  await expect(
+    painel(page).getByRole("button", { name: "Quem é o escriturador desta empresa?" }),
+  ).toBeVisible();
+  const r = await perguntar(page, "quem escritura esta empresa?");
+  await expect(r.locator(".assist-fato-titulo")).toContainText("VALE");
+
+  await r.getByRole("button", { name: "Copiar" }).click();
+  await expect(r.getByRole("button", { name: "Copiado" })).toBeVisible();
+  const copiado = await page.evaluate(() => navigator.clipboard.readText());
+  expect(copiado).toContain("VALE");
+  expect(copiado).toMatch(/Fonte: .*\d{2}\/\d{2}\/\d{4}/);
+
+  const estrela = r.getByRole("button", { name: /Acompanhar VALE/ });
+  await estrela.click();
+  await expect(r.getByRole("button", { name: /Na sua lista/ })).toHaveAttribute("aria-pressed", "true");
+  await semViolacoes(page);
+});
+
+test("com «Ver como em» num mês passado, a posição perguntada é a desse mês", async ({ page }) => {
+  await page.goto("/acoes/?em=2026-10");
+  await page.getByRole("button", { name: /Perguntar/ }).click();
+  const r = await perguntar(page, "Ranking de escrituradores");
+  await expect(r.locator(".assist-aviso").first()).toHaveText(
+    "Posição de out/26, o mês aberto em «Ver como em».",
+  );
+  await expect(r.getByRole("link", { name: "Ver Ações em out/26" })).toBeVisible();
+});
+
+test("Shift+Enter quebra a linha e Enter envia", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: /Perguntar/ }).click();
+  await campo(page).fill("Quem escritura");
+  await campo(page).press("Shift+Enter");
+  await campo(page).pressSequentially("PETR4?");
+  await expect(campo(page)).toHaveValue("Quem escritura\nPETR4?");
+  await expect(page.locator(".assist-resposta")).toHaveCount(0);
+  await campo(page).press("Enter");
+  await expect(page.locator(".assist-resposta .assist-fato-titulo")).toContainText("PETROBRAS");
+});
+
+test.describe("1024 px", () => {
+  test.use({ viewport: { width: 1024, height: 768 } });
+
+  test("sobre a página, não modal, sem violações", async ({ page }) => {
+    await page.goto("/acoes/");
+    await page.getByRole("button", { name: /Perguntar/ }).click();
+    await expect(painel(page)).toHaveAttribute("aria-modal", "false");
+    await perguntar(page, "Quantas companhias o Bradesco escritura?");
+    await expect(page.locator(".assist-opcao").first()).toContainText(/\d+ companhias?/);
+    await semViolacoes(page);
+  });
+});
+
 test.describe("celular, 390 px", () => {
   test.use({ viewport: { width: 390, height: 844 } });
 

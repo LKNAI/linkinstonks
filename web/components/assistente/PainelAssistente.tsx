@@ -14,13 +14,17 @@ import {
   type Conversa,
   type Entrada,
 } from "@/lib/assistente/conversa";
-import { prepararReconhecedor, type Reconhecedor } from "@/lib/assistente/entidades";
+import {
+  entidadeDaRota,
+  mesDaTela,
+  prepararReconhecedor,
+  type Reconhecedor,
+} from "@/lib/assistente/entidades";
 import { dadosDoNavegador } from "@/lib/assistente/navegador";
-import { dataLegivel } from "@/lib/assistente/resposta";
 import { sugestoesDaRota } from "@/lib/assistente/sugestoes";
-import type { Resposta } from "@/lib/assistente/tipos";
 import { hojeEmBrasilia } from "@/lib/stale";
-import { Blocos, LinkDoSite } from "./Blocos";
+import { Blocos } from "./Blocos";
+import { Origem } from "./Origem";
 
 const armazenamento = () => {
   try {
@@ -50,32 +54,8 @@ function useMidia(consulta: string): boolean {
   return casa;
 }
 
-const FOCAVEIS = 'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])';
-
-function Origem({ r }: { r: Resposta }) {
-  if (!r.origem && !r.verNaTela) return null;
-  const o = r.origem;
-  const fontes = o
-    ? o.fontes.length > 1
-      ? `${o.fontes.slice(0, -1).join(", ")} e ${o.fontes.at(-1)}`
-      : (o.fontes[0] ?? "")
-    : "";
-  return (
-    <footer className="assist-origem">
-      {o ? (
-        <p>
-          Fonte: {fontes}
-          {o.data ? ` · ${o.rotulo} ${dataLegivel(o.data)}` : ""}
-        </p>
-      ) : null}
-      {r.verNaTela ? (
-        <LinkDoSite href={r.verNaTela.href} className="assist-ver">
-          {r.verNaTela.rotulo}
-        </LinkDoSite>
-      ) : null}
-    </footer>
-  );
-}
+const FOCAVEIS =
+  'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 export default function PainelAssistente({
   id,
@@ -93,13 +73,14 @@ export default function PainelAssistente({
   const [pendente, setPendente] = useState<string | null>(null);
   const [falhaIndice, setFalhaIndice] = useState(false);
   const [texto, setTexto] = useState("");
+  const [rec, setRec] = useState<Reconhecedor | null>(null);
   const painel = useRef<HTMLElement>(null);
-  const campo = useRef<HTMLInputElement>(null);
+  const campo = useRef<HTMLTextAreaElement>(null);
   const fim = useRef<HTMLDivElement>(null);
   const titulo = useId();
 
   useEffect(() => {
-    carregarReconhecedor().catch(() => setFalhaIndice(true));
+    carregarReconhecedor().then(setRec, () => setFalhaIndice(true));
     if (focar) campo.current?.focus();
     const focarCampo = () => campo.current?.focus();
     window.addEventListener("linkinstonks:focar-assistente", focarCampo);
@@ -124,6 +105,13 @@ export default function PainelAssistente({
     gravarConversa(armazenamento(), conversa);
   }, [conversa]);
   useEffect(() => {
+    // O campo cresce com o texto até 3 linhas (o limite fica no CSS) e depois rola.
+    const c = campo.current;
+    if (!c) return;
+    c.style.height = "auto";
+    c.style.height = `${c.scrollHeight}px`;
+  }, [texto]);
+  useEffect(() => {
     // Com chaves: nos navegadores novos, scrollIntoView devolve uma Promise, que o React tomaria por limpeza.
     void fim.current?.scrollIntoView({ block: "end" });
   }, [conversa.mensagens.length, pendente]);
@@ -135,12 +123,14 @@ export default function PainelAssistente({
       setPendente(rotulo);
       try {
         const r = await carregarReconhecedor();
+        setRec(r);
         setFalhaIndice(false);
         const nova = await perguntar(conversa, entrada, {
           reconhecedor: r,
           dados: dadosDoNavegador,
           hoje: hojeEmBrasilia(),
-          pagina: { pagina: null, mesEm: null, rota },
+          // A companhia ou o BDR da página aberta e o mês do "Ver como em" entram como contexto da pergunta.
+          pagina: { pagina: entidadeDaRota(rota, r), mesEm: mesDaTela(window.location.search), rota },
         });
         setConversa(nova);
       } catch {
@@ -152,12 +142,20 @@ export default function PainelAssistente({
     [conversa, pendente, rota],
   );
 
-  const aoEnviar = (e: FormEvent) => {
-    e.preventDefault();
+  const aoEnviar = (e?: FormEvent) => {
+    e?.preventDefault();
     const t = texto.trim();
-    if (!t) return;
+    if (!t || pendente) return;
     setTexto("");
     void enviar({ texto: t });
+  };
+
+  // Enter envia; Shift+Enter quebra a linha. Durante a composição de acentos (IME), Enter não envia.
+  const teclasDoCampo = (e: KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
+      e.preventDefault();
+      aoEnviar();
+    }
   };
 
   const teclas = (e: KeyboardEvent<HTMLElement>) => {
@@ -189,6 +187,7 @@ export default function PainelAssistente({
         ref={painel}
         id={id}
         className="assist"
+        data-entrada={focar ? "" : undefined}
         role="dialog"
         aria-modal={modal}
         aria-labelledby={titulo}
@@ -231,7 +230,7 @@ export default function PainelAssistente({
             <div className="assist-vazio">
               <p className="assist-vazio-titulo">Pergunte sobre os dados</p>
               <ul className="assist-sugestoes" aria-label="Perguntas sugeridas">
-                {sugestoesDaRota({ rota, pagina: null }).map((s) => (
+                {sugestoesDaRota({ rota, pagina: rec ? entidadeDaRota(rota, rec) : null }).map((s) => (
                   <li key={s}>
                     <button type="button" className="assist-chip" onClick={() => sugerir(s)}>
                       {s}
@@ -240,8 +239,8 @@ export default function PainelAssistente({
                 ))}
               </ul>
               <p className="assist-nota">
-                Responde só com os dados públicos da B3 e da CVM que o site publica, sem recomendação de
-                investimento. A conversa fica neste navegador e some ao fechar a aba.
+                Responde só com dados públicos da B3 e da CVM publicados no linkinstonks. Não é recomendação
+                de investimento. A conversa fica neste navegador e some ao fechar a aba.
               </p>
             </div>
           ) : null}
@@ -320,24 +319,25 @@ export default function PainelAssistente({
         </div>
 
         <form className="assist-form" onSubmit={aoEnviar}>
-          <input
+          <textarea
             ref={campo}
-            type="text"
+            rows={1}
             value={texto}
             onChange={(e) => setTexto(e.target.value)}
+            onKeyDown={teclasDoCampo}
             aria-label="Pergunte sobre os dados"
+            aria-describedby={`${titulo}-dica`}
             placeholder="Ex.: quem escritura PETR4?"
             maxLength={200}
             autoComplete="off"
             enterKeyHint="send"
           />
-          <button
-            type="submit"
-            className="assist-enviar"
-            disabled={!texto.trim() || !!pendente}
-            aria-label="Enviar"
-          >
+          <span id={`${titulo}-dica`} className="sr-only">
+            Enter envia; Shift+Enter quebra a linha.
+          </span>
+          <button type="submit" className="assist-enviar" disabled={!texto.trim() || !!pendente}>
             <SendHorizontal size={16} strokeWidth={1.5} aria-hidden />
+            Enviar
           </button>
         </form>
       </section>

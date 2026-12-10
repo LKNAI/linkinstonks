@@ -6,7 +6,7 @@ import { Search } from "lucide-react";
 import { Estrela } from "@/components/acompanhamento/Estrela";
 import { BotaoBusca } from "@/components/busca/BotaoBusca";
 import { VerComoEm } from "@/components/paineis/VerComoEm";
-import { useEffect, useState, type ReactNode } from "react";
+import { lazy, Suspense, useEffect, useState, type ReactNode } from "react";
 import { BarrasComposicao } from "@/components/charts/BarrasComposicao";
 import { Donut } from "@/components/charts/Donut";
 import { Histograma } from "@/components/charts/Histograma";
@@ -30,6 +30,9 @@ import {
   textoSobre,
   type TipoGrupo,
 } from "@/lib/palette";
+
+// sob demanda, como o mapa: o catálogo cabe nos 200 KB por rota
+const AssistenteDemo = lazy(() => import("./AssistenteDemo"));
 
 const NEUTROS = ["bg", "surface", "surface-raised", "surface-sunken", "border", "border-strong"];
 const TEXTOS = ["text", "text-muted", "text-subtle"];
@@ -482,6 +485,16 @@ export function Catalogo() {
             <Estrela item={{ tipo: "bdr", chave: "EXEMPLO", nome: "item de exemplo" }} />
             <Estrela comTexto item={{ tipo: "bdr", chave: "EXEMPLO2", nome: "outro item de exemplo" }} />
           </div>
+        </Secao>
+        <Secao id="assistente" titulo="Assistente">
+          <p className="hint">
+            Botão «Perguntar» no cabeçalho (Alt P). A resposta é um lançamento: fio de destaque à esquerda,
+            fato principal, pares, tabela, série, ressalva e o rodapé com fonte, data, «ver na tela», copiar e
+            estrela. A pergunta fica à direita, num chip neutro. Dados de exemplo.
+          </p>
+          <Suspense fallback={<div className="skeleton" role="status" aria-label="Carregando o exemplo" />}>
+            <AssistenteDemo />
+          </Suspense>
         </Secao>
         <Secao id="mes-passado" titulo="Mês passado">
           <p className="hint">Seletor e faixa aparecem nas telas com ?em=AAAA-MM. Aqui, só o seletor.</p>

@@ -181,7 +181,11 @@ export function Blocos({
                     <li key={`${o.rotulo}-${o.detalhe ?? ""}`}>
                       <button type="button" className="assist-opcao" onClick={() => aoEscolher(o)}>
                         <b>{o.rotulo}</b>
-                        {o.detalhe ? <span>{o.detalhe}</span> : null}
+                        {o.detalhe ? (
+                          <span className={/^[A-Z0-9 ]+$/.test(o.detalhe) ? "mono" : undefined}>
+                            {o.detalhe}
+                          </span>
+                        ) : null}
                       </button>
                     </li>
                   ))}
