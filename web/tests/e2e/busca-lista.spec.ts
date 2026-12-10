@@ -1,15 +1,12 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
-
-const campo = (page: import("@playwright/test").Page) =>
-  page.getByRole("combobox", { name: /Buscar companhia/ });
+import { abrirBuscaComCtrlK, campoDaBusca } from "./apoio";
 
 test.describe("busca global (8.8)", () => {
   test("Ctrl+K abre, ticker exato vem primeiro, Enter navega", async ({ page }) => {
     await page.goto("/novidades/");
-    await page.keyboard.press("Control+k");
-    await expect(campo(page)).toBeFocused();
-    await campo(page).fill("petr4");
+    await abrirBuscaComCtrlK(page);
+    await campoDaBusca(page).fill("petr4");
     const primeira = page.getByRole("option").first();
     await expect(primeira).toContainText("PETROBRAS");
     await expect(primeira).toHaveAttribute("aria-selected", "true");
@@ -30,17 +27,17 @@ test.describe("busca global (8.8)", () => {
   test("setas navegam, Tab fica preso e o histórico guarda a busca", async ({ page }) => {
     await page.goto("/sobre/");
     await page.getByRole("button", { name: "Buscar" }).click();
-    await campo(page).fill("banco");
+    await campoDaBusca(page).fill("banco");
     await expect(page.getByRole("option").nth(1)).toBeVisible();
     await page.keyboard.press("ArrowDown");
     await expect(page.getByRole("option").nth(1)).toHaveAttribute("aria-selected", "true");
     await page.keyboard.press("Tab");
     await expect(page.getByRole("button", { name: "Fechar busca" })).toBeFocused();
     await page.keyboard.press("Tab");
-    await expect(campo(page)).toBeFocused();
+    await expect(campoDaBusca(page)).toBeFocused();
     await page.keyboard.press("Enter");
     await page.waitForURL((u) => !u.pathname.startsWith("/sobre"));
-    await page.keyboard.press("Control+k");
+    await abrirBuscaComCtrlK(page);
     await expect(page.getByRole("group", { name: "Buscas recentes" })).toContainText("banco");
   });
 
@@ -48,7 +45,7 @@ test.describe("busca global (8.8)", () => {
     await page.setViewportSize({ width: 390, height: 800 });
     await page.goto("/sobre/");
     await page.getByRole("button", { name: "Buscar" }).click();
-    await campo(page).fill("itau");
+    await campoDaBusca(page).fill("itau");
     await expect(page.getByRole("option").first()).toBeVisible();
     const caixa = await page.getByRole("dialog", { name: "Busca global" }).boundingBox();
     expect(caixa?.width).toBe(390);

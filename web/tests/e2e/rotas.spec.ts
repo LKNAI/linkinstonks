@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { abrirBuscaComCtrlK, campoDaBusca } from "./apoio";
 
 const ROTAS = [
   { rota: "/", pronto: ".kpi" },
@@ -112,8 +113,8 @@ test("navegação até uma página de detalhe e de volta pelo menu não pede arq
 }) => {
   const erros = ouvirErros(page);
   await page.goto("/sobre/");
-  await page.keyboard.press("Control+k");
-  await page.getByRole("combobox", { name: /Buscar companhia/ }).fill("petr4");
+  await abrirBuscaComCtrlK(page);
+  await campoDaBusca(page).fill("petr4");
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/\/acoes\/9512\/$/);
   await expect(page.locator(".tl li").first()).toBeVisible();
