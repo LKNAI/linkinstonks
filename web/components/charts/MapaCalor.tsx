@@ -24,7 +24,11 @@ export interface ColunaMapa {
 }
 
 const LIMITE_JANELA = 150;
-const ALTURA_LINHA = 20;
+/** Altura da linha no desktop. Abaixo de 1024 px o CSS (`--mapa-linha`) passa a 24 px: os links dos tickers ficam
+ * empilhados e precisam de 24 px entre si (WCAG 2.2, 2.5.8). A altura real vem sempre do CSS. */
+const ALTURA_LINHA_PADRAO = 20;
+const alturaLinha = (el: Element | null): number =>
+  (el && parseFloat(getComputedStyle(el).getPropertyValue("--mapa-linha"))) || ALTURA_LINHA_PADRAO;
 const FOLGA_LINHAS = 20;
 
 const classeDaCor = (escala: "seq" | "div", c: number): string =>
@@ -99,9 +103,10 @@ export function MapaCalor({
     if (!comJanela) return;
     const medir = () => {
       const topo = corpo.current?.getBoundingClientRect().top ?? 0;
-      const primeira = Math.floor(-topo / ALTURA_LINHA);
+      const altura = alturaLinha(corpo.current);
+      const primeira = Math.floor(-topo / altura);
       const ini = Math.max(0, primeira - FOLGA_LINHAS);
-      const fim = Math.min(m, primeira + Math.ceil(window.innerHeight / ALTURA_LINHA) + FOLGA_LINHAS);
+      const fim = Math.min(m, primeira + Math.ceil(window.innerHeight / altura) + FOLGA_LINHAS);
       setJanela((a) => (a.ini === ini && a.fim === fim ? a : { ini, fim }));
     };
     medir();
@@ -186,7 +191,7 @@ export function MapaCalor({
     setAviso(textoCelula(linhas[prox.i], prox.j));
     if (comJanela || foco) {
       const topo = corpo.current?.getBoundingClientRect().top ?? 0;
-      const y = topo + prox.i * ALTURA_LINHA;
+      const y = topo + prox.i * alturaLinha(corpo.current);
       if (y < 80 || y > window.innerHeight - 80) window.scrollBy({ top: y - window.innerHeight / 2 });
     }
   }
@@ -208,7 +213,6 @@ export function MapaCalor({
         {
           "--mapa-colunas": n,
           "--mapa-celula-min": `${larguraMinimaCelula}px`,
-          "--mapa-linha": `${ALTURA_LINHA}px`,
         } as React.CSSProperties
       }
     >
@@ -243,8 +247,11 @@ export function MapaCalor({
             </div>
             {tituloDireita ? <span className="mapa-titulo-dir">{tituloDireita}</span> : null}
           </div>
-          <div className="mapa-corpo" ref={corpo} style={{ height: m * ALTURA_LINHA }}>
-            <div className="mapa-janela" style={{ transform: `translateY(${ini * ALTURA_LINHA}px)` }}>
+          <div className="mapa-corpo" ref={corpo} style={{ height: `calc(var(--mapa-linha) * ${m})` }}>
+            <div
+              className="mapa-janela"
+              style={{ transform: `translateY(calc(var(--mapa-linha) * ${ini}))` }}
+            >
               <ul className="mapa-rotulos">
                 {linhas.slice(ini, fim).map((l) => (
                   <li key={l.id}>
@@ -277,7 +284,7 @@ export function MapaCalor({
                   viewBox={`0 0 ${n} ${visiveis || 1}`}
                   preserveAspectRatio="none"
                   aria-hidden="true"
-                  style={{ height: visiveis * ALTURA_LINHA }}
+                  style={{ height: `calc(var(--mapa-linha) * ${visiveis})` }}
                   onPointerMove={(e) => {
                     if (e.pointerType !== "mouse") return;
                     const c = celulaNoPonto(e.clientX, e.clientY);

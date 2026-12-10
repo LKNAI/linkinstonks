@@ -1987,7 +1987,7 @@ a.mc:focus-visible {
 
 /* mapa de calor: um SVG esticado à largura; cor, grade e estados em <path>, fios sem escala */
 .mapa {
-  /* padrões; o componente sobrescreve com as colunas e a altura de linha reais */
+  /* padrões; o componente sobrescreve com as colunas reais. A altura da linha vem só daqui (24 px no celular) */
   --mapa-colunas: 24;
   --mapa-celula-min: 26px;
   --mapa-linha: 20px;
@@ -2267,6 +2267,10 @@ a.mapa-tk:hover {
   stroke-width: 2;
 }
 @media (max-width: 1023px) {
+  /* links dos tickers empilhados: 24 px entre os centros (WCAG 2.2, 2.5.8, alvo de toque) */
+  .mapa {
+    --mapa-linha: 24px;
+  }
   .mapa-rolagem {
     overflow-x: auto;
   }
