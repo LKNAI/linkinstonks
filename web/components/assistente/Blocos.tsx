@@ -3,31 +3,9 @@
 // Blocos de uma resposta do assistente: componentes sem lógica de domínio, que só desenham o que o núcleo
 // (lib/assistente) montou. A cor de marca acompanha o nome da instituição, num ponto ao lado do texto.
 import { Info } from "lucide-react";
-import Link from "next/link";
+import { LinkInterno } from "@/components/layout/LinkInterno";
 import { corDepositaria, corEscriturador } from "@/lib/colors";
 import type { Bloco, Opcao } from "@/lib/assistente/tipos";
-
-/** Páginas de detalhe recarregam por inteiro (ADR 0002): link comum. As demais navegam sem recarregar. */
-export function LinkDoSite({
-  href,
-  children,
-  className,
-}: {
-  href: string;
-  children: React.ReactNode;
-  className?: string;
-}) {
-  const detalhe = /^\/(acoes\/\d+|bdrs\/[A-Z0-9]+)\//.test(href);
-  return detalhe ? (
-    <a href={href} className={className}>
-      {children}
-    </a>
-  ) : (
-    <Link prefetch={false} href={href} className={className}>
-      {children}
-    </Link>
-  );
-}
 
 function Serie({ b }: { b: Extract<Bloco, { tipo: "serie" }> }) {
   const w = 240;
@@ -122,7 +100,7 @@ export function Blocos({
                             .join(" ");
                           return (
                             <td key={k} className={cls || undefined}>
-                              {k === 0 && l.href ? <LinkDoSite href={l.href}>{c}</LinkDoSite> : c}
+                              {k === 0 && l.href ? <LinkInterno href={l.href}>{c}</LinkInterno> : c}
                             </td>
                           );
                         })}
@@ -148,7 +126,7 @@ export function Blocos({
                   <ul>
                     {b.itens.map((it, j) => (
                       <li key={j}>
-                        {it.href ? <LinkDoSite href={it.href}>{it.texto}</LinkDoSite> : it.texto}
+                        {it.href ? <LinkInterno href={it.href}>{it.texto}</LinkInterno> : it.texto}
                       </li>
                     ))}
                   </ul>
@@ -166,7 +144,7 @@ export function Blocos({
                   {b.link ? (
                     <>
                       {" "}
-                      <LinkDoSite href={b.link.href}>{b.link.rotulo}</LinkDoSite>
+                      <LinkInterno href={b.link.href}>{b.link.rotulo}</LinkInterno>
                     </>
                   ) : null}
                 </span>

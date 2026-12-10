@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import { Estrela } from "@/components/acompanhamento/Estrela";
 import { dataLegivel, paraTexto } from "@/lib/assistente/resposta";
 import type { Resposta } from "@/lib/assistente/tipos";
-import { LinkDoSite } from "./Blocos";
+import { LinkInterno } from "@/components/layout/LinkInterno";
 
 function Copiar({ texto }: { texto: string }) {
   const [copiou, setCopiou] = useState<boolean | null>(null);
@@ -57,9 +57,9 @@ export function Origem({ r }: { r: Resposta }) {
       ) : null}
       <div className="assist-acoes">
         {r.verNaTela ? (
-          <LinkDoSite href={r.verNaTela.href} className="assist-ver">
+          <LinkInterno href={r.verNaTela.href} className="assist-ver">
             {r.verNaTela.rotulo}
-          </LinkDoSite>
+          </LinkInterno>
         ) : null}
         {acoes ? <Copiar texto={paraTexto(r)} /> : null}
         {acoes && r.item ? <Estrela item={r.item} /> : null}
