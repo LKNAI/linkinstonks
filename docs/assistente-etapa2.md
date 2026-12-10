@@ -45,8 +45,9 @@ para mostrar a legenda (−1,1 KB). **Risco:** as páginas de detalhe têm só 1
   desambiguação, "Buscar «termo»", erro de carga e nova tentativa, sheet a 390 px com o foco preso e sem rolagem
   horizontal, e o painel empurrando a página a 1440 px. **axe sem violações** no painel com resposta, com
   desambiguação e a 390 px.
-- Suíte e2e completa: 132 passaram e 1 falhou, a pendência já conhecida dos links de ticker do mapa de calor de
-  `/bdrs/` a 390 px (`target-size`), que falha só no Windows e não envolve o assistente.
+- Suíte e2e completa: 132 passaram e 1 falhou: os links de ticker do mapa de calor de `/bdrs/` a 390 px
+  (`target-size`). Não envolve o assistente: a correção já existe no commit 9c47957 (branch
+  `fix/alvos-mapa-e-busca`), que ainda não está neste branch.
 
 **Um defeito achado no caminho:** no Chromium do Playwright 1.65, `scrollIntoView` devolve uma Promise; um efeito
 do React escrito em uma linha a devolvia como "limpeza" e derrubava o painel ("h is not a function"). Os efeitos
