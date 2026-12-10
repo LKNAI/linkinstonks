@@ -2,12 +2,13 @@ import * as z from "zod/mini";
 import { derivar, filtrar, FILTROS_PADRAO, normalizar } from "@/lib/acoes";
 import { formatDate, formatInt, formatPct, rotuloMes } from "@/lib/format";
 import { descreverPosicao, diferenca, UNIDADE_BDR, UNIDADE_COMPANHIA } from "@/lib/snapshots";
+import { cap, inst, lista, mesExtenso } from "../frase";
 import { nova, origemDe, semDado } from "../resposta";
 import type { Bloco, Dados, Origem, Resposta } from "../tipos";
 import { escrituradorCompanhia } from "./escriturador-companhia";
 import { passagemAtual } from "./historico-escrituradores";
 import { PAPEIS } from "./ranking-instituicoes";
-import { contarPor, definir, hrefLista, linhasAcoes, nomeDe, plural } from "./comum";
+import { contarPor, definir, hrefLista, linhasAcoes, nomeDe, plural, SEM_INSTITUICAO } from "./comum";
 
 const ultimoDia = (mes: string): string => {
   const [a, m] = mes.split("-").map(Number);
@@ -68,6 +69,19 @@ export const posicaoMesPassado = definir({
         }
       : { ...origemDe(meta, ["b3_listed"]), data: guardado.coletado_em, rotulo: "posição coletada em" };
     const blocos: Bloco[] = [];
+    let frase = "";
+    const emMes = `Em ${mesExtenso(mes)}`;
+    /** "o Banco Bradesco liderava, com 150 companhias (26%); depois vinham …" */
+    const lideranca = (cont: [string, number][], total: number, u: readonly [string, string]) => {
+      const [p1, ...seg] = cont.filter(([k]) => !SEM_INSTITUICAO.has(k)).slice(0, 3);
+      if (!p1) return "";
+      return (
+        `${emMes}, ${inst(p1[0])} liderava, com ${plural(p1[1], u[0], u[1])} (${formatPct(p1[1], total)})` +
+        (seg.length
+          ? `; depois ${seg.length > 1 ? "vinham" : "vinha"} ${lista(seg.map(([k, n]) => `${inst(k)} (${formatInt(n)})`))}.`
+          : ".")
+      );
+    };
     let verNaTela;
     let item: Resposta["item"] = null;
     let entidade: Resposta["entidade"] = null;
@@ -94,6 +108,15 @@ export const posicaoMesPassado = definir({
             tipo: "pares",
             itens: [{ chave: "Hoje", valor: agora === entao ? `${agora} (o mesmo)` : agora }],
           });
+        frase =
+          (entao === "Não informado"
+            ? `${emMes}, ${nomeDe(c)} não tinha escriturador informado.`
+            : `${emMes}, ${nomeDe(c)} tinha as ações escrituradas ${inst(entao, "por")}.`) +
+          (agora && agora !== "Não informado"
+            ? agora === entao
+              ? " É o mesmo escriturador de hoje."
+              : ` Hoje, segundo a B3, é ${inst(agora)}.`
+            : "");
         verNaTela = {
           rotulo: `Ver Ações em ${rotuloMes(mes)}`,
           href: hrefLista("/acoes/", { em: mes, q: normalizar(nomeDe(c)) }),
@@ -124,9 +147,13 @@ export const posicaoMesPassado = definir({
               ],
             },
           );
+          frase =
+            `${emMes}, ${inst(p.instituicao)} escriturava ${plural(n, "companhia", "companhias")}, ${formatPct(n, rows.length)} das companhias com código de negociação. ` +
+            `Hoje, são ${plural(nHoje, "companhia", "companhias")}.`;
           item = { tipo: "instituicao", chave: p.instituicao, nome: p.instituicao };
           entidade = { tipo: "instituicao", nome: p.instituicao };
-        } else
+        } else {
+          frase = lideranca(cont, rows.length, ["companhia", "companhias"]);
           blocos.push({
             tipo: "tabela",
             colunas: [
@@ -139,6 +166,7 @@ export const posicaoMesPassado = definir({
               .map(([k, n]) => ({ celulas: [k, formatInt(n), formatPct(n, rows.length)] })),
             total: cont.length,
           });
+        }
         verNaTela = {
           rotulo: `Ver Ações em ${rotuloMes(mes)}`,
           href: hrefLista("/acoes/", { em: mes, bank: p.instituicao }),
@@ -155,6 +183,10 @@ export const posicaoMesPassado = definir({
       if (p.ticker) {
         const b = snap.bdrs.find((x) => x.ticker === p.ticker);
         if (!b) return semDado(`${p.ticker} não está na posição de BDRs de ${rotuloMes(mes)}.`);
+        frase =
+          b.depositaria === "Não identificado"
+            ? `${emMes}, a depositária do ${b.ticker} não estava identificada.`
+            : `${emMes}, a depositária do ${b.ticker} era ${inst(b.depositaria)}.`;
         blocos.push({
           tipo: "fato",
           titulo: `${b.ticker} em ${rotuloMes(mes)}`,
@@ -173,6 +205,7 @@ export const posicaoMesPassado = definir({
         const total = snap.bdrs.length;
         if (p.instituicao) {
           const n = cont.find(([k]) => k === p.instituicao)?.[1] ?? 0;
+          frase = `${emMes}, ${inst(p.instituicao)} era a depositária de ${plural(n, ...UNIDADE_BDR)}, ${formatPct(n, total)} de ${plural(total, ...UNIDADE_BDR)}.`;
           blocos.push({
             tipo: "fato",
             titulo: `${p.instituicao} em ${rotuloMes(mes)}`,
@@ -180,7 +213,8 @@ export const posicaoMesPassado = definir({
             marca: p.instituicao,
             complemento: `${formatPct(n, total)} de ${plural(total, ...UNIDADE_BDR)} · ${posicao}`,
           });
-        } else
+        } else {
+          frase = lideranca(cont, total, UNIDADE_BDR);
           blocos.push({
             tipo: "tabela",
             colunas: [
@@ -191,6 +225,7 @@ export const posicaoMesPassado = definir({
             linhas: cont.map(([k, n]) => ({ celulas: [k, formatInt(n), formatPct(n, total)] })),
             total: cont.length,
           });
+        }
         verNaTela = {
           rotulo: `Ver BDRs em ${rotuloMes(mes)}`,
           href: hrefLista("/bdrs/", { em: mes, dep: p.instituicao }),
@@ -205,6 +240,7 @@ export const posicaoMesPassado = definir({
     }
     return nova({
       consulta: "posicao_mes_passado",
+      frase: cap(frase) || undefined,
       blocos,
       origem,
       verNaTela,
@@ -252,5 +288,9 @@ async function pelaHistoria(cvm: string, mes: string, d: Dados): Promise<Respost
       texto: `O FCA não informa a data exata de início: a passagem consta desde ${p.inicio ? `aprox. ${formatDate(p.inicio).slice(3)}` : p.primeiro_ano}.`,
       link: { rotulo: "Ver a metodologia", href: "/sobre/#metodologia" },
     });
-  return nova({ ...base, blocos });
+  return nova({
+    ...base,
+    frase: `Pelo histórico da CVM, em ${mesExtenso(mes)} a companhia ${nome} tinha as ações escrituradas ${inst(p.instituicao, "por")}.`,
+    blocos,
+  });
 }

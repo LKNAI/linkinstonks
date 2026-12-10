@@ -1,9 +1,18 @@
 import * as z from "zod/mini";
 import { formatDate, formatDinheiro, formatInt, formatPct, formatTicket, rotuloMes } from "@/lib/format";
 import { ROTULO_LIQUIDEZ } from "@/lib/rotulos-liquidez";
+import { mesExtenso } from "../frase";
 import { nova, origemDe } from "../resposta";
 import type { Bloco } from "../tipos";
-import { companhiaNaoEncontrada, definir, hrefCompanhia, hrefLista, nomeDe, tituloCompanhia } from "./comum";
+import {
+  companhiaNaoEncontrada,
+  definir,
+  hrefCompanhia,
+  hrefLista,
+  nomeComTickers,
+  nomeDe,
+  tituloCompanhia,
+} from "./comum";
 
 const JANELAS = ["3m", "6m", "12m"] as const;
 const NOME_JANELA = { "3m": "3 meses", "6m": "6 meses", "12m": "12 meses" } as const;
@@ -30,6 +39,14 @@ export const liquidezCompanhia = definir({
       },
     ];
     const fim = resumo.meses.at(-1);
+    const partes: string[] = [
+      cat
+        ? `${nomeComTickers(c)} está na categoria ${(ROTULO_LIQUIDEZ[cat] ?? cat).toLowerCase()}` +
+          (c.liquidez?.criterio_texto
+            ? `: ${c.liquidez.criterio_texto.charAt(0).toLowerCase()}${c.liquidez.criterio_texto.slice(1)}`
+            : ".")
+        : `${nomeComTickers(c)} não tem categoria de negociação.`,
+    ];
     if (v) {
       const n = (k: (typeof JANELAS)[number]) => Number(k.replace("m", ""));
       const mesesDe = (k: (typeof JANELAS)[number]) => resumo.meses.slice(-n(k));
@@ -62,6 +79,19 @@ export const liquidezCompanhia = definir({
         }),
         total: ordem.length,
       });
+      const k = janela ?? "12m";
+      const a = v.agregados[k];
+      const aprox = suspeito(k) ? "≈ " : "";
+      if (a.pregoes && fim)
+        partes.push(
+          `Nos ${NOME_JANELA[k]} fechados até ${mesExtenso(fim)}, teve negócio em ${formatInt(a.dias_com_negocio)} de ` +
+            `${formatInt(a.pregoes)} pregões (${formatPct(a.dias_com_negocio, a.pregoes)}), com ${aprox}${formatInt(a.negocios)} negócios` +
+            (a.volume ? ` e volume de ${formatDinheiro(a.volume)}` : "") +
+            (a.ticket_medio != null
+              ? `; o ticket médio foi de ${aprox}${formatTicket(a.ticket_medio)}.`
+              : "."),
+        );
+      if (v.ultimo_pregao) partes.push(`O último pregão com negócio foi em ${formatDate(v.ultimo_pregao)}.`);
       if (v.ultimo_pregao)
         blocos.push({
           tipo: "pares",
@@ -74,12 +104,12 @@ export const liquidezCompanhia = definir({
           texto: `Em ${suspeitos.map(rotuloMes).join(", ")}, o número de negócios pode estar subestimado e o ticket médio, superestimado (limite do arquivo da B3).`,
           link: { rotulo: "Ver a metodologia", href: "/sobre/#metodologia-negocios" },
         });
-    } else
-      blocos.push({
-        tipo: "texto",
-        texto:
-          "Sem registro de negociação das ações desta companhia nos últimos 24 meses no arquivo de cotações da B3.",
-      });
+    } else {
+      const texto =
+        "Sem registro de negociação das ações desta companhia nos últimos 24 meses no arquivo de cotações da B3.";
+      blocos.push({ tipo: "texto", texto });
+      partes.push(texto);
+    }
     blocos.push({
       tipo: "aviso",
       texto: "Janelas de meses fechados; a presença é o total de dias com negócio ÷ o total de pregões.",
@@ -87,6 +117,7 @@ export const liquidezCompanhia = definir({
     });
     return nova({
       consulta: "liquidez_companhia",
+      frase: partes.join(" "),
       blocos,
       origem: { ...origemDe(meta, ["b3_cotahist_acoes"]), data: fim ?? null, rotulo: "meses fechados até" },
       verNaTela: cat

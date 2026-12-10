@@ -2,6 +2,7 @@ import * as z from "zod/mini";
 import { formatDate, rotuloMes } from "@/lib/format";
 import { nomeDoItem } from "@/lib/rotulos";
 import type { Evento } from "@/lib/schemas";
+import { inst, mesExtenso } from "../frase";
 import { nova, origemDe, semDado } from "../resposta";
 import type { Bloco, Dados, Resposta } from "../tipos";
 import { PAPEIS } from "./ranking-instituicoes";
@@ -91,6 +92,22 @@ export const trocasRecentes = definir({
         })),
         total: lista.length,
       });
+    const periodo = p.mes ? ` em ${mesExtenso(p.mes)}` : p.ano ? ` em ${p.ano}` : " nas novidades";
+    const quemFrase = p.instituicao
+      ? p.sentido === "ganhou"
+        ? ` para ${inst(p.instituicao)}`
+        : p.sentido === "perdeu"
+          ? ` saindo ${inst(p.instituicao, "de")}`
+          : ` com ${inst(p.instituicao)}`
+      : "";
+    const recente = [...lista].sort((a, b) => b.data.localeCompare(a.data))[0];
+    const frase = lista.length
+      ? `Há ${plural(lista.length, `${oque} registrada`, `${oque.replace("troca", "trocas")} registradas`)}${periodo}${quemFrase}.` +
+        (recente?.de && recente.para
+          ? ` A mais recente, detectada em ${formatDate(recente.data)}, foi a de ${nomeDoItem(recente, acoes)}: ${inst(recente.de, "de")} para ${inst(recente.para)}.`
+          : "")
+      : `Não há ${oque} registrada${periodo}${quemFrase}.` +
+        (inicio ? ` As novidades começam em ${formatDate(inicio)}.` : "");
     blocos.push({
       tipo: "aviso",
       texto:
@@ -99,6 +116,7 @@ export const trocasRecentes = definir({
     });
     return nova({
       consulta: "trocas_recentes",
+      frase,
       blocos,
       origem: origemDe(meta, ["b3_listed", "cvm_fca"]),
       verNaTela: { rotulo: "Ver em Novidades", href: "/novidades/" },
@@ -162,8 +180,18 @@ async function pelaCvm(
     link: { rotulo: "Ver a metodologia", href: "/sobre/#metodologia" },
   });
   const ano = (p.mes ?? p.ano ?? "").slice(0, 4);
+  const periodo = p.mes ? `em ${mesExtenso(p.mes)}` : p.ano ? `em ${p.ano}` : "";
+  const com = p.instituicao ? ` com ${inst(p.instituicao)}` : "";
+  const ultima = trocas.at(-1);
+  const frase = trocas.length
+    ? `Pelo Formulário Cadastral da CVM, há ${plural(trocas.length, "troca de escriturador com início", "trocas de escriturador com início")} ${periodo}${com}.` +
+      (ultima
+        ? ` A mais recente foi a da companhia ${nomes.get(ultima.cvm) ?? `CVM ${ultima.cvm}`}, ${inst(ultima.de, "de")} para ${inst(ultima.para)}, em ${formatDate(ultima.data)}.`
+        : "")
+    : `Pelo Formulário Cadastral da CVM, não há troca de escriturador com início ${periodo}${com}.`;
   return nova({
     consulta: "trocas_recentes",
+    frase,
     blocos,
     origem: origemDe(meta, ["cvm_fca"]),
     verNaTela: ano

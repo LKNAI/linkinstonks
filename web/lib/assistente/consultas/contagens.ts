@@ -34,6 +34,9 @@ export const contagens = definir({
     if (p.dataset === "bdrs") {
       const todos = linhasBdr(await d.indice());
       const n = p.tipoBdr ? todos.filter((b) => grupoDoTipo(b.tipo) === p.tipoBdr).length : todos.length;
+      const frase = p.tipoBdr
+        ? `O linkinstonks tem ${plural(n, "BDR", "BDRs")} do tipo ${nomeTipoBdr(p.tipoBdr)}, ${formatPct(n, todos.length)} de ${plural(todos.length, "BDR", "BDRs")}.`
+        : `O linkinstonks tem ${plural(n, "BDR", "BDRs")}.`;
       blocos.push({
         tipo: "fato",
         titulo: p.tipoBdr ? `BDRs do tipo ${nomeTipoBdr(p.tipoBdr)}` : "BDRs",
@@ -44,6 +47,7 @@ export const contagens = definir({
       });
       return nova({
         consulta: "contagens",
+        frase,
         blocos,
         origem: origemDe(meta, ["b3_bdr_api", "b3_finservices"]),
         verNaTela: { rotulo: "Ver em BDRs", href: hrefLista("/bdrs/", { type: p.tipoBdr }) },
@@ -56,11 +60,13 @@ export const contagens = definir({
     let titulo: string;
     let nota: string;
     let href: string | null;
+    let frase: string;
     if (p.semTicker) {
       n = acoes.filter((c) => !c.tickers.length).length;
       titulo = "Companhias sem código de negociação";
       nota = `de ${plural(acoes.length, "companhia", "companhias")} no cadastro`;
       href = hrefLista("/acoes/", { t: "0" });
+      frase = `Há ${plural(n, "companhia", "companhias")} sem código de negociação, de ${plural(acoes.length, "companhia", "companhias")} no cadastro.`;
     } else {
       let rows = linhasAcoes(acoes, { mkt: p.segmento ?? null, liq: p.liquidez ?? null });
       if (p.divergente) rows = rows.filter((r) => r.divergente_b3_cvm);
@@ -73,6 +79,12 @@ export const contagens = definir({
       titulo = partes.length ? `Companhias ${partes.join(" e ")}` : "Companhias";
       nota = `contando as ${plural(comTicker.length, "companhia", "companhias")} com código de negociação; são ${plural(acoes.length, "companhia", "companhias")} no cadastro`;
       href = p.divergente ? "/acoes/" : hrefLista("/acoes/", { mkt: p.segmento, liq: p.liquidez });
+      frase =
+        `Há ${plural(n, "companhia", "companhias")}${partes.length ? ` ${partes.join(" e ")}` : " com código de negociação"}` +
+        (partes.length
+          ? `, contando as ${plural(comTicker.length, "companhia", "companhias")} com código de negociação`
+          : "") +
+        `. São ${plural(acoes.length, "companhia", "companhias")} no cadastro.`;
     }
     blocos.push({ tipo: "fato", titulo, valor: plural(n, "companhia", "companhias"), complemento: nota });
     if (p.divergente)
@@ -83,6 +95,7 @@ export const contagens = definir({
       });
     return nova({
       consulta: "contagens",
+      frase,
       blocos,
       origem: origemDe(
         meta,

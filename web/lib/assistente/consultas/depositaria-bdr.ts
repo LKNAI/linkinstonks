@@ -2,9 +2,10 @@ import * as z from "zod/mini";
 import { formatDinheiro } from "@/lib/format";
 import { grupoDoTipo, TIPO_GRUPO_NOME } from "@/lib/palette";
 import type { Bdr, Meta } from "@/lib/schemas";
+import { inst } from "../frase";
 import { nova, origemDe } from "../resposta";
 import type { Bloco, IndiceAssistente, Origem } from "../tipos";
-import { bdrNaoEncontrado, definir, hrefBdr } from "./comum";
+import { bdrNaoEncontrado, definir, hrefBdr, nomeTipoBdr } from "./comum";
 
 /** Fonte da depositária (campo `fonte_depositaria`) → id em meta.json, quando é uma fonte coletada. */
 const FONTE_META: Record<string, string> = {
@@ -82,8 +83,19 @@ export const depositariaBdr = definir({
         texto: "Informação mantida à mão, com fonte e data: a fonte coletada não traz este programa.",
         link: { rotulo: "Ver Sobre", href: "/sobre/" },
       });
+    const quem = `${ticker}${nome ? ` (${nome})` : ""}`;
+    const tipo = `É um BDR ${nomeTipoBdr(grupo)}${grupo === "SPO" ? ` (${b.tipo})` : ""}`;
+    const frase = [
+      b.depositaria === "Não identificado"
+        ? `A depositária do ${quem} não foi identificada nas fontes.`
+        : `A depositária do ${quem} é ${inst(b.depositaria)}.`,
+      b.volume24
+        ? `${tipo} e somou ${formatDinheiro(b.volume24)} em volume nos últimos 24 meses.`
+        : `${tipo} e não teve negócios nos últimos 24 meses.`,
+    ].join(" ");
     return nova({
       consulta: "depositaria_bdr",
+      frase,
       blocos,
       origem: origemDaDepositaria(meta, b.fonte),
       verNaTela: { rotulo: "Ver o BDR", href: hrefBdr(ticker) },

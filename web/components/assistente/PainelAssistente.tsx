@@ -23,7 +23,7 @@ import {
 import { dadosDoNavegador } from "@/lib/assistente/navegador";
 import { sugestoesDaRota } from "@/lib/assistente/sugestoes";
 import { hojeEmBrasilia } from "@/lib/stale";
-import { Blocos } from "./Blocos";
+import { CorpoResposta } from "./Blocos";
 import { Origem } from "./Origem";
 
 const armazenamento = () => {
@@ -252,7 +252,8 @@ export default function PainelAssistente({
               </p>
             ) : (
               <article key={m.id} className="assist-resposta" data-tipo={m.resposta.tipo}>
-                <Blocos
+                <CorpoResposta
+                  frase={m.resposta.frase}
                   blocos={m.resposta.blocos}
                   deBdr={
                     m.resposta.consulta === "depositaria_bdr" ||

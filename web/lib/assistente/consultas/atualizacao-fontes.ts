@@ -47,8 +47,21 @@ export const atualizacaoFontes = definir({
         ? { tipo: "aviso", texto: atrasos.map((a) => `${a.rotulo}: ${a.motivo}`).join("; ") + "." }
         : { tipo: "texto", texto: "Nenhuma fonte está atrasada em relação ao calendário de coleta." },
     ];
+    const de = fonte ? ` da ${fonte.toUpperCase()}` : "";
+    const frase = [
+      ultima ? `Os dados foram atualizados pela última vez em ${formatDate(ultima)}.` : "",
+      pregao ? `O último pregão publicado é o de ${formatDate(pregao)}.` : "",
+      atrasos.length
+        ? atrasos.length === 1
+          ? `Uma fonte${de} está atrasada em relação ao calendário de coleta.`
+          : `${atrasos.length} fontes${de} estão atrasadas em relação ao calendário de coleta.`
+        : `Nenhuma fonte${de} está atrasada em relação ao calendário de coleta.`,
+    ]
+      .filter(Boolean)
+      .join(" ");
     return nova({
       consulta: "atualizacao_fontes",
+      frase,
       blocos,
       origem: { fontes: ["meta.json"], data: ultima, rotulo: "atualizado em" },
       verNaTela: { rotulo: "Ver Status", href: "/status/" },

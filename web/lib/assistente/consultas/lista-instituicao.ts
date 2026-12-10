@@ -3,6 +3,7 @@ import { CATEGORIAS_LIQUIDEZ, SEGMENTOS } from "@/lib/constantes";
 import { formatDinheiro } from "@/lib/format";
 import { grupoDoTipo, SEGMENTO_NOME } from "@/lib/palette";
 import { ROTULO_LIQUIDEZ } from "@/lib/rotulos-liquidez";
+import { cap, inst, lista } from "../frase";
 import { nova, origemDe } from "../resposta";
 import type { Bloco } from "../tipos";
 import { linhasBdr } from "./depositaria-bdr";
@@ -39,6 +40,9 @@ export const listaInstituicao = definir({
     const meta = await d.meta();
     const blocos: Bloco[] = [];
     let verNaTela;
+    let frase: string;
+    /** Até 5 nomes na frase; o resto fica na tabela e na lista completa. */
+    const alguns = (xs: string[]) => lista(xs.slice(0, 5));
     if (papel === "escriturador") {
       const rows = linhasAcoes(await d.acoes(), {
         bank: instituicao,
@@ -75,6 +79,10 @@ export const listaInstituicao = definir({
           })),
           total: rows.length,
         });
+      const sujeito = cap(inst(instituicao));
+      frase = rows.length
+        ? `${sujeito} escritura ${plural(rows.length, "companhia", "companhias")} com código de negociação${filtro ? ` ${filtro}` : ""}, segundo a B3${rows.length <= 5 ? ": " : ". Entre elas, "}${alguns(rows.map(nomeDe))}.`
+        : `${sujeito} não escritura nenhuma companhia com código de negociação${filtro ? ` ${filtro}` : ""}, segundo a B3.`;
       verNaTela = {
         rotulo: rows.length > MAX_LINHAS ? "Ver a lista completa em Ações" : "Ver em Ações",
         href: hrefLista("/acoes/", { bank: instituicao, mkt: segmento, liq: liquidez }),
@@ -106,6 +114,13 @@ export const listaInstituicao = definir({
           })),
           total: rows.length,
         });
+      const tipo = tipoBdr ? ` do tipo ${nomeTipoBdr(tipoBdr)}` : "";
+      frase = rows.length
+        ? `${cap(inst(instituicao))} é a depositária de ${plural(rows.length, "BDR", "BDRs")}${tipo}. ` +
+          (rows.length > 1
+            ? `Os de maior volume em 24 meses são ${alguns(rows.slice(0, 3).map((b) => b.ticker))}.`
+            : `É o ${rows[0].ticker}.`)
+        : `${cap(inst(instituicao))} não é a depositária de nenhum BDR${tipo}.`;
       verNaTela = {
         rotulo: rows.length > MAX_LINHAS ? "Ver a lista completa em BDRs" : "Ver em BDRs",
         href: hrefLista("/bdrs/", { dep: instituicao, type: tipoBdr }),
@@ -113,6 +128,7 @@ export const listaInstituicao = definir({
     }
     return nova({
       consulta: "lista_instituicao",
+      frase,
       blocos,
       origem:
         papel === "escriturador"

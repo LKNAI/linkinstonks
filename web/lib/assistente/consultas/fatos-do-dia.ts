@@ -2,6 +2,7 @@ import * as z from "zod/mini";
 import { formatBRL, formatDate, formatDinheiro, formatInt, formatVariacaoPct, rotuloMes } from "@/lib/format";
 import { fatosDoDia, serieDaJanela, type FatoDoDia } from "@/lib/pregoes";
 import type { PregoesMes } from "@/lib/schemas";
+import { mesExtenso } from "../frase";
 import { nova, origemDe, semDado } from "../resposta";
 import type { Bloco, Par } from "../tipos";
 import { definir, hrefBdr, hrefCompanhia } from "./comum";
@@ -160,8 +161,37 @@ export const fatosDoDiaConsulta = definir({
         tipo: "aviso",
         texto: `O papel não negociou no lote padrão entre ${formatDate(f.anterior.data)} e este pregão; as variações usam o fechamento daquele dia.`,
       });
+    const dia = formatDate(f.data);
+    const mes = mesExtenso(doc.mes);
+    const negocios = `${formatDinheiro(f.volume)} em ${formatInt(f.negocios)} ${f.negocios === 1 ? "negócio" : "negócios"}`;
+    const partes: string[] = [];
+    if (f.fechamento == null)
+      partes.push(
+        `Em ${dia}, ${ticker} só teve negócios no mercado fracionário, sem preço no lote padrão: ${negocios}.`,
+      );
+    else {
+      const abertura =
+        criterio === "maior_volume"
+          ? `O maior volume de ${ticker} em ${mes} foi em ${dia}: ${negocios}.`
+          : criterio === "maior_alta" || criterio === "maior_queda"
+            ? `A maior ${criterio === "maior_alta" ? "alta" : "queda"} de ${ticker} em ${mes} foi em ${dia}, com variação de ${pct(f.varDia)} no dia.`
+            : `${criterio === "ultimo" ? `No último pregão publicado, em ${dia}` : `Em ${dia}`}, ${ticker} fechou a ${formatBRL(f.fechamento)}` +
+              (f.anterior && f.varDia != null
+                ? `, variação de ${pct(f.varDia)} sobre o fechamento de ${formatBRL(f.anterior.preco)} em ${formatDate(f.anterior.data)}.`
+                : ".");
+      partes.push(abertura);
+      const oscilou = `Abriu a ${preco(f.abertura)}, oscilou entre ${preco(f.minima)} e ${preco(f.maxima)}`;
+      partes.push(
+        criterio === "maior_volume"
+          ? `${oscilou} e fechou a ${formatBRL(f.fechamento)}.`
+          : criterio === "maior_alta" || criterio === "maior_queda"
+            ? `${oscilou} e fechou a ${formatBRL(f.fechamento)}, com ${negocios}.`
+            : `${oscilou} e somou ${negocios}.`,
+      );
+    }
     return nova({
       ...base,
+      frase: partes.join(" "),
       blocos,
       origem: {
         ...origemDe(meta, [FONTE[categoria]]),

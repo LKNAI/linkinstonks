@@ -1,9 +1,17 @@
 import * as z from "zod/mini";
 import { formatBRL, formatDate, formatDinheiro, formatInt, formatTicket, rotuloMes } from "@/lib/format";
 import { FAIXA_NOME } from "@/lib/palette";
+import { mesExtenso } from "../frase";
 import { nova, origemDe } from "../resposta";
 import type { Bloco, Par } from "../tipos";
 import { bdrNaoEncontrado, definir, hrefBdr } from "./comum";
+
+/** Nome da faixa no meio da frase: "Está na faixa de ticket alto". */
+const FAIXA_FRASE: Record<string, string> = {
+  ticket_alto: "ticket alto",
+  intermediario: "ticket intermediário",
+  ticket_baixo: "ticket baixo",
+};
 
 export const negociacaoBdr = definir({
   id: "negociacao_bdr",
@@ -69,8 +77,31 @@ export const negociacaoBdr = definir({
           "A faixa de ticket é uma estimativa baseada no tamanho médio dos negócios; não identifica investidores.",
         link: { rotulo: "Ver a metodologia", href: "/sobre/#metodologia-ticket" },
       });
+    const quem = `${ticker}${b.nome ? ` (${b.nome})` : ""}`;
+    const periodo = `de ${mesExtenso(inicio)} a ${mesExtenso(fim)}`;
+    const partes = [
+      b.volume_24m
+        ? `${quem} somou ${formatDinheiro(b.volume_24m)} em volume ${periodo}, em ${aprox}${formatInt(b.negocios_24m)} negócios.`
+        : `${quem} não teve negócios ${periodo}.`,
+    ];
+    if (b.ultimo_preco != null && b.ultimo_pregao)
+      partes.push(`O último preço foi ${formatBRL(b.ultimo_preco)}, em ${formatDate(b.ultimo_pregao)}.`);
+    if (b.perfil)
+      partes.push(
+        b.perfil.faixa === "dados_insuficientes"
+          ? "Não há dados suficientes para a faixa de ticket."
+          : `Está na faixa de ${FAIXA_FRASE[b.perfil.faixa] ?? FAIXA_NOME[b.perfil.faixa].toLowerCase()}` +
+              (b.perfil.ticket_medio_janela != null
+                ? `, com ticket médio de 12 meses de ${aprox}${formatTicket(b.perfil.ticket_medio_janela)}.`
+                : "."),
+      );
+    if (doc.mes_parcial && b.volume_mes_parcial != null)
+      partes.push(
+        `Em ${mesExtenso(doc.mes_parcial)}, ainda em andamento, o volume é de ${formatDinheiro(b.volume_mes_parcial)}.`,
+      );
     return nova({
       consulta: "negociacao_bdr",
+      frase: partes.join(" "),
       blocos,
       origem: { ...origemDe(meta, ["b3_cotahist"]), data: fim, rotulo: "meses fechados até" },
       verNaTela: { rotulo: "Ver o BDR", href: hrefBdr(ticker) },

@@ -49,6 +49,10 @@ test("responde com fonte, data e «ver na tela»; o painel segue aberto com a co
   await page.goto("/acoes/");
   await page.getByRole("button", { name: /Perguntar/ }).click();
   const r = await perguntar(page, "Quem escritura PETR4?");
+  // A resposta abre com a frase; a ficha fica em "Ver detalhes", fechada.
+  await expect(r.locator(".assist-frase")).toContainText(/PETROBRAS .* tem as ações escrituradas pel[oa] /);
+  await expect(r.locator(".assist-fato-titulo")).toBeHidden();
+  await r.getByText("Ver detalhes").click();
   await expect(r.locator(".assist-fato-titulo")).toContainText("PETROBRAS");
   await expect(r.locator(".assist-origem")).toContainText(/Fonte: B3 .* dados de \d{2}\/\d{2}\/\d{4}/);
   await semViolacoes(page);
@@ -77,9 +81,7 @@ test("desambiguação: a opção escolhida vira resposta", async ({ page }) => {
   await expect(r.getByRole("group", { name: "Qual destas instituições?" })).toBeVisible();
   await semViolacoes(page);
   await r.getByRole("button", { name: "Banco Bradesco" }).click();
-  await expect(page.locator(".assist-resposta").last().locator(".assist-fato-valor")).toContainText(
-    "companhias",
-  );
+  await expect(page.locator(".assist-resposta").last().locator(".assist-frase")).toContainText("companhias");
 });
 
 test("«não entendi» oferece a busca com o termo", async ({ page }) => {
@@ -99,9 +101,7 @@ test("erro de carga: diz o que falhou e tenta de novo", async ({ page }) => {
   await expect(r).toContainText("Não foi possível carregar o índice do assistente.");
   falhar = false;
   await r.getByRole("button", { name: "Tentar de novo" }).click();
-  await expect(page.locator(".assist-resposta").last().locator(".assist-fato-titulo")).toContainText(
-    "AAPL34",
-  );
+  await expect(page.locator(".assist-resposta").last().locator(".assist-frase")).toContainText("AAPL34");
 });
 
 test("na página da companhia, «esta empresa» é ela; copiar e estrela na resposta", async ({
@@ -115,7 +115,7 @@ test("na página da companhia, «esta empresa» é ela; copiar e estrela na resp
     painel(page).getByRole("button", { name: "Quem é o escriturador desta empresa?" }),
   ).toBeVisible();
   const r = await perguntar(page, "quem escritura esta empresa?");
-  await expect(r.locator(".assist-fato-titulo")).toContainText("VALE");
+  await expect(r.locator(".assist-frase")).toContainText("VALE");
 
   await r.getByRole("button", { name: "Copiar" }).click();
   await expect(r.getByRole("button", { name: "Copiado" })).toBeVisible();
@@ -148,7 +148,7 @@ test("Shift+Enter quebra a linha e Enter envia", async ({ page }) => {
   await expect(campo(page)).toHaveValue("Quem escritura\nPETR4?");
   await expect(page.locator(".assist-resposta")).toHaveCount(0);
   await campo(page).press("Enter");
-  await expect(page.locator(".assist-resposta .assist-fato-titulo")).toContainText("PETROBRAS");
+  await expect(page.locator(".assist-resposta .assist-frase")).toContainText("PETROBRAS");
 });
 
 test.describe("1024 px", () => {

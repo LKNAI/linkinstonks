@@ -1,5 +1,6 @@
 import * as z from "zod/mini";
 import { formatDinheiro, formatInt, rotuloMes, variacao } from "@/lib/format";
+import { mesExtenso, variacaoEmTexto } from "../frase";
 import { nova, semDado } from "../resposta";
 import type { Bloco } from "../tipos";
 import { definir } from "./comum";
@@ -65,8 +66,22 @@ export const relatorioMensal = definir({
             vazio: s.vazio,
           }))),
     ];
+    const sobre = "sobre o mês anterior";
+    const comVarTexto = (v: number, x: ReturnType<typeof variacao>) => {
+      const t = variacaoEmTexto(x, sobre);
+      return `${formatDinheiro(v)}${t ? `, ${t}` : ""}`;
+    };
+    const m = mesExtenso(alvo);
+    const frase =
+      foco === "volume_acoes"
+        ? `Em ${m}, o volume de ações foi de ${comVarTexto(r.resumo.volume_acoes, vA)}.`
+        : foco === "volume_bdrs"
+          ? `Em ${m}, o volume de BDRs foi de ${comVarTexto(r.resumo.volume_bdrs, vB)}.`
+          : `O relatório de ${m} cobre ${formatInt(r.resumo.companhias)} companhias e ${formatInt(r.resumo.bdrs)} BDRs. ` +
+            `O volume de ações foi de ${comVarTexto(r.resumo.volume_acoes, vA)}; o de BDRs, ${comVarTexto(r.resumo.volume_bdrs, vB)}.`;
     return nova({
       consulta: "relatorio_mensal",
+      frase,
       blocos,
       origem: { fontes: ["Relatório mensal (B3 e CVM)"], data: alvo, rotulo: "mês de" },
       verNaTela: { rotulo: "Ver o relatório", href: `/relatorios/${alvo}/` },

@@ -1,9 +1,18 @@
 import * as z from "zod/mini";
 import { formatDate } from "@/lib/format";
 import type { Passagem } from "@/lib/schemas";
+import { inst, lista, periodoEmTexto } from "../frase";
 import { nova, origemDe } from "../resposta";
 import type { Bloco } from "../tipos";
-import { companhiaNaoEncontrada, definir, hrefCompanhia, nomeDe, plural, tituloCompanhia } from "./comum";
+import {
+  companhiaNaoEncontrada,
+  definir,
+  hrefCompanhia,
+  nomeComTickers,
+  nomeDe,
+  plural,
+  tituloCompanhia,
+} from "./comum";
 
 /** Mesmo texto da linha do tempo da página da companhia (components/paineis/Detalhe.tsx). */
 export function periodoDaPassagem(p: Passagem, atual: boolean): string {
@@ -43,6 +52,7 @@ export const historicoEscrituradores = definir({
       return nova({
         ...base,
         tipo: "sem_dado",
+        frase: `O Formulário Cadastral da CVM não traz escriturador da companhia ${nomeDe(c)}. O escriturador segundo a B3 está na página dela.`,
         blocos: [
           { tipo: "fato", titulo: tituloCompanhia(c), valor: "Sem histórico de escriturador na CVM" },
           {
@@ -76,6 +86,17 @@ export const historicoEscrituradores = definir({
         texto: "Quando o FCA não informa a data de início, vale o primeiro ano em que a instituição aparece.",
         link: { rotulo: "Ver a metodologia", href: "/sobre/#metodologia" },
       });
-    return nova({ ...base, blocos });
+    const periodo = (p: Passagem) => periodoEmTexto({ ...p, atual: p === atual });
+    const outros = ps.filter((p) => p !== atual);
+    const frase = [
+      trocas
+        ? `${nomeComTickers(c)} registra ${plural(trocas, "troca", "trocas")} de escriturador no Formulário Cadastral da CVM, de 2010 em diante.`
+        : `${nomeComTickers(c)} não registra troca de escriturador no Formulário Cadastral da CVM, de 2010 em diante.`,
+      atual ? `O atual é ${inst(atual.instituicao)}, ${periodo(atual)}.` : "",
+      outros.length ? `Antes, ${lista(outros.map((p) => `${inst(p.instituicao)} (${periodo(p)})`))}.` : "",
+    ]
+      .filter(Boolean)
+      .join(" ");
+    return nova({ ...base, frase, blocos });
   },
 });
