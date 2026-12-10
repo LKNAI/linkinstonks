@@ -458,7 +458,9 @@ export const DOURADO: [string, Esperado][] = [
   ["quem escritura XPTO3", "nao_entendi"],
   ["quem escritura a Eletrobras", "nao_entendi"],
   ["escriturador do magalu", "nao_entendi"],
-  ["o que significa CNPJ", "nao_entendi"],
+  ["o que significa CNPJ", { id: "glossario", params: { termo: "cnpj" } }],
+  ["o que é um ticker", { id: "glossario", params: { termo: "ticker" } }],
+  ["o que é código de negociação", { id: "glossario", params: { termo: "ticker" } }],
   ["", "nao_entendi"],
 
   // lote de validação (10/12/2026): perguntas escritas depois do ajuste das regras; 42 de 50 certas na 1ª rodada

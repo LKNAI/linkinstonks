@@ -23,8 +23,11 @@ const plano = (s: string) =>
 const FONTES: Record<OrigemTrecho, string> = {
   metodologia: plano(ler("docs", "metodologia.md")),
   sobre: plano(ler("web", "app", "sobre", "page.tsx")),
-  // Só a seção 3 (glossário) do documento da Etapa 0, onde estão os textos aprovados pelo dono.
-  aprovado: plano(ler("docs", "assistente-etapa0.md").split("## 3. Glossário")[1].split("## 4.")[0]),
+  // Só as seções com os textos aprovados pelo dono: a 3 da Etapa 0 e a 6 da Etapa 1.
+  aprovado: plano(
+    ler("docs", "assistente-etapa0.md").split("## 3. Glossário")[1].split("## 4.")[0] +
+      ler("docs", "assistente-etapa1.md").split("## 6. Decisões para o dono")[1].split("## 7.")[0],
+  ),
 };
 
 describe("glossário do assistente", () => {

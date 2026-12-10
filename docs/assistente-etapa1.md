@@ -74,7 +74,7 @@ literal; a metodologia diz "acima do 3º quartil" (o teste do glossário achou).
 | houve troca de escriturador esta semana | as trocas recentes, sem o recorte "esta semana" | falta a expressão "semana" no tempo; Etapa 3 |
 | compare Petrobras e Vale | não entendi | comparação não está no catálogo |
 | qual empresa tem mais volume | não entendi | ranking por volume não está no catálogo (o relatório mensal tem os destaques do mês) |
-| o que significa CNPJ · o que é um ticker | "não há essa definição" | faltam textos; proposta abaixo |
+| o que significa CNPJ · o que é um ticker | "não há essa definição" (respondidas depois da aprovação, item 7) | faltavam textos |
 | perguntas com o mês aberto na tela (`?em=AAAA-MM`) | ignora o mês da tela | o contexto `mesEm` chega ao interpretador, mas ainda não é usado; Etapa 3 |
 
 ## 5. Medições
@@ -101,3 +101,8 @@ interface).
    - **Ticker (código de negociação):** código com que a B3 identifica cada ação, unit ou BDR no pregão, como PETR4
      ou AAPL34. Uma companhia pode ter mais de um.
 2. **Seguir para a Etapa 2 (painel)**, com a medição do pedaço lazy antes de qualquer outra coisa.
+
+## 7. Decisões do dono (quiz de 10/12/2026)
+
+- Os 2 verbetes do item 6.1 (CNPJ e ticker): **aprovados**, com o texto acima.
+- Etapa 2 (painel): **autorizada**.

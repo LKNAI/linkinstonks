@@ -1,5 +1,6 @@
 // Glossário do assistente. Nenhuma definição é escrita aqui: cada trecho é cópia literal de docs/metodologia.md,
-// de /sobre (app/sobre/page.tsx) ou dos textos aprovados pelo dono na Etapa 0 (docs/assistente-etapa0.md).
+// de /sobre (app/sobre/page.tsx) ou dos textos aprovados pelo dono (docs/assistente-etapa0.md, seção 3, e
+// docs/assistente-etapa1.md, seção 6).
 // tests/unit/assistente-glossario.test.ts confere cada trecho na origem.
 import type { Link } from "./tipos";
 
@@ -326,6 +327,32 @@ export const GLOSSARIO: Verbete[] = [
         rotulo: "Código CVM",
         texto:
           "número de registro da companhia na CVM, usado nos arquivos da CVM e no endereço da página dela no linkinstonks.",
+        origem: "aprovado",
+      },
+    ],
+    link: SOBRE("", "Ver Sobre"),
+  },
+  {
+    id: "cnpj",
+    titulo: "CNPJ",
+    termos: /\bcnpj\b/,
+    trechos: [
+      {
+        texto:
+          "número de inscrição da companhia no Cadastro Nacional da Pessoa Jurídica, da Receita Federal.",
+        origem: "aprovado",
+      },
+    ],
+    link: SOBRE("", "Ver Sobre"),
+  },
+  {
+    id: "ticker",
+    titulo: "Ticker (código de negociação)",
+    termos: /\btickers?\b|codigos? de negociacao/,
+    trechos: [
+      {
+        texto:
+          "código com que a B3 identifica cada ação, unit ou BDR no pregão, como PETR4 ou AAPL34. Uma companhia pode ter mais de um.",
         origem: "aprovado",
       },
     ],
