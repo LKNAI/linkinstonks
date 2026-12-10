@@ -1,7 +1,7 @@
 "use client";
 
 // /acompanhamento: itens da lista com os dados atuais, eventos dos últimos 90 dias, exportação e importação.
-import Link from "next/link";
+import { LinkInterno } from "@/components/layout/LinkInterno";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Estrela } from "@/components/acompanhamento/Estrela";
 import { ErroDados } from "@/components/layout/Pagina";
@@ -198,9 +198,7 @@ export function Acompanhamento() {
                         return (
                           <tr key={`${i.tipo}-${i.chave}`}>
                             <td>
-                              <Link prefetch={false} href={l.href}>
-                                {i.nome}
-                              </Link>
+                              <LinkInterno href={l.href}>{i.nome}</LinkInterno>
                             </td>
                             <td>{ROTULO_ITEM[i.tipo]}</td>
                             <td>{acoes.estado === "ok" && bdrs.estado === "ok" ? l.atual : "Carregando…"}</td>
@@ -242,12 +240,11 @@ export function Acompanhamento() {
                           <td>{formatDate(e.data)}</td>
                           <td>{ROTULO_TIPO[e.tipo] ?? e.tipo}</td>
                           <td>
-                            <Link
-                              prefetch={false}
+                            <LinkInterno
                               href={e.dataset === "acoes" ? `/acoes/${e.chave}/` : `/bdrs/${e.chave}/`}
                             >
                               {nomeDoItem(e, nomes)}
-                            </Link>
+                            </LinkInterno>
                           </td>
                           <td>{mudancaDoEvento(e) ?? "—"}</td>
                         </tr>

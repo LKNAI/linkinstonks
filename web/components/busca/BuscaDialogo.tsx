@@ -4,6 +4,7 @@
 // movem a opção ativa. A estrela da opção é só para ponteiro; pelo teclado, Alt+A faz o mesmo no resultado ativo.
 import { Search, Star, X } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { ehPaginaDeDetalhe } from "@/components/layout/LinkInterno";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { acompanha, alternar, useLista } from "@/lib/acompanhamento";
 import {
@@ -65,7 +66,9 @@ export default function BuscaDialogo({ aoFechar }: { aoFechar: () => void }) {
   const abrir = (r: Resultado) => {
     guardarHistorico(consulta);
     aoFechar();
-    router.push(r.href);
+    // Páginas de detalhe vão sem o index.txt do Next (scripts/podar-export.mjs): carregam a página inteira.
+    if (ehPaginaDeDetalhe(r.href)) window.location.assign(r.href);
+    else router.push(r.href);
   };
 
   const estrela = (r: Resultado) => {

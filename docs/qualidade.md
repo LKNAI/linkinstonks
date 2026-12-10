@@ -75,3 +75,6 @@ npx lighthouse@13.5.0 http://127.0.0.1:4173/bdrs/ --form-factor=mobile --only-ca
 
 ## Correções de acessibilidade desta fase
 Cinza de apoio `--ink-3` `#7c7b93` → `#66657f`; `--gain` `#14a06b` → `#0a7a50`; `--loss` `#e0413f` → `#c62a28` (todos ≥ 4,5:1 sobre os fundos do site); texto escuro nos chips de categoria claros (`textoSobre()`); tooltip só com papel `tooltip` quando aberto; `role="group"` nos filtros ativos; alvos de toque ≥ 24 px nos links de fonte. Divergência de cor em relação ao seed (registrada em `docs/paridade.md`): só estes tons de texto; as cores de gráfico e de marca não mudaram.
+
+## Pendências
+- **Alvo de toque no mapa de calor do `/bdrs/` a 390 px (dez/2026):** no Windows, o teste `acessibilidade.spec.ts` ("/bdrs/ ... em 390 px") acusa `target-size` em 25 tickers do mapa (`.mapa-tk`), abaixo de 24 px. Falha igual no `main` e no branch `perf/deploy-menor`; no CI (Linux) passa, provavelmente pela diferença de fonte. Corrigir num PR próprio, garantindo os 24 px sem depender da fonte.
