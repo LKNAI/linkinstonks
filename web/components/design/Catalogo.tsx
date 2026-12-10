@@ -18,7 +18,7 @@ import { Alternador, Chips, Segmentado, Seletor } from "@/components/filters/Con
 import { LinkNovaAba } from "@/components/layout/LinkNovaAba";
 import { ErroDados, KpiGrid, Notas } from "@/components/layout/Pagina";
 import { Aprox, NotaEstimativa, NotaSuspeitos } from "@/components/paineis/Avisos";
-import { LegendaMapa } from "@/components/paineis/SecaoMapa";
+import { LegendaMapa } from "@/components/paineis/LegendaMapa";
 import { COR_ESCRITURADOR, coresDoConjunto } from "@/lib/colors";
 import { formatInt, formatPct } from "@/lib/format";
 import {
