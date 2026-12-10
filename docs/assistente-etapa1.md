@@ -83,7 +83,7 @@ literal; a metodologia diz "acima do 3º quartil" (o teste do glossário achou).
 |---|---|---|
 | `assistente.json` | 10,0 KB gzip (1.154 BDRs, 2 relatórios) | ≤ 30 KB (derruba a build) |
 | motor (`lib/assistente` empacotado com rolldown, minificado) | 27,3 KB gzip sem o zod; 32,6 KB com `zod/mini` | estimativa da Etapa 0: 15 a 22 KB |
-| maior rota hoje (`pnpm budget`) | 191,6 KB gzip (`/`) | ≤ 200 KB; folga de 8,4 KB para o botão (meta < 2 KB) |
+| maior rota hoje (`pnpm budget`) | 199,4 KB gzip (`/design/`); `/` com 191,6 KB | ≤ 200 KB; folga de só 0,6 KB (corrigido na Etapa 2: a primeira versão deste relatório leu só o fim da lista) |
 
 O motor passou da estimativa. Parte dele (`lib/format`, `lib/acoes`, `lib/pregoes`, `lib/snapshots`, `lib/busca`)
 já está nos pedaços das rotas e não deve ser baixada de novo; o número real do pedaço lazy sai na Etapa 2, com o
