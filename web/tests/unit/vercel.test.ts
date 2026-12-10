@@ -54,8 +54,9 @@ describe.skipIf(!temSh)("ignoreCommand da Vercel", { timeout: 60_000 }, () => {
     }
   }, 60_000); // vários commits num repositório temporário: lento no Windows
 
-  it("SHA anterior desconhecido (clone raso) constrói por segurança", () => {
-    expect(rodar("0123456789012345678901234567890123456789")).not.toBe(0);
+  it("SHA anterior desconhecido (clone raso ou commit sumido num rebase) constrói, com exit 1 exato", () => {
+    // O git sai com 128 ("bad object"); a Vercel só aceita 0 ou 1 e falha o deploy com qualquer outro código.
+    expect(rodar("0123456789012345678901234567890123456789")).toBe(1);
   });
 });
 
