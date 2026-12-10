@@ -9,6 +9,9 @@ import {
   bdrSchema,
   bdrsDocSchema,
   eventosDocSchema,
+  historicoDocSchema,
+  instituicaoSchema,
+  instituicoesDocSchema,
   metaSchema,
   relatorioSchema,
   segmentosDocSchema,
@@ -27,6 +30,18 @@ describe("contrato com o ETL", () => {
     expect(() => eventosDocSchema.parse(publico("eventos.json"))).not.toThrow();
     expect(() => acoesLiquidezDocSchema.parse(publico("acoes_liquidez.json"))).not.toThrow();
     expect(() => segmentosDocSchema.parse(publico("acoes_historico_segmentos.json"))).not.toThrow();
+    expect(() => historicoDocSchema.parse(publico("acoes_historico_escrituradores.json"))).not.toThrow();
+    expect(() => instituicoesDocSchema.parse(publico("instituicoes.json"))).not.toThrow();
+  });
+
+  it("zod e JSON Schema de instituicoes declaram os mesmos campos", () => {
+    const js = schemaJson("instituicoes");
+    const props = js.properties.instituicoes.items.properties;
+    expect(Object.keys(instituicaoSchema.shape).sort()).toEqual(Object.keys(props).sort());
+    expect(Object.keys(instituicoesDocSchema.shape).sort()).toEqual(Object.keys(js.properties).sort());
+    expect([...instituicaoSchema.shape.papeis.def.element.options].sort()).toEqual(
+      [...props.papeis.items.enum].sort(),
+    );
   });
 
   it("relatório e snapshots passam no zod", () => {

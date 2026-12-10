@@ -12,6 +12,8 @@ const SCHEMAS = {
   "bdrs.json": () => import("@/lib/schemas").then((m) => m.bdrsDocSchema),
   "meta.json": () => import("@/lib/schemas").then((m) => m.metaSchema),
   "eventos.json": () => import("@/lib/schemas").then((m) => m.eventosDocSchema),
+  "acoes_historico_escrituradores.json": () => import("@/lib/schemas").then((m) => m.historicoDocSchema),
+  "instituicoes.json": () => import("@/lib/schemas").then((m) => m.instituicoesDocSchema),
 } as const;
 
 export type Arquivo = keyof typeof SCHEMAS;
@@ -24,15 +26,23 @@ export type Estado<T> =
 const cache = new Map<string, Promise<unknown>>();
 
 export function carregar<A extends Arquivo>(arquivo: A): Promise<Doc<A>> {
-  let p = cache.get(arquivo) as Promise<Doc<A>> | undefined;
+  return carregarCaminho(arquivo, SCHEMAS[arquivo] as unknown as () => Promise<ZodMiniType<Doc<A>>>);
+}
+
+/**
+ * Qualquer arquivo de /data (por exemplo `relatorios/2026-11.json`), validado pelo schema que `schema()` traz
+ * sob demanda. Mesmo cache de `carregar`: cada caminho é buscado uma vez por sessão.
+ */
+export function carregarCaminho<T>(caminho: string, schema: () => Promise<ZodMiniType<T>>): Promise<T> {
+  let p = cache.get(caminho) as Promise<T> | undefined;
   if (!p) {
-    const json = fetch(`/data/${arquivo}`).then((r) => {
-      if (!r.ok) throw new Error(`${arquivo}: HTTP ${r.status}`);
+    const json = fetch(`/data/${caminho}`).then((r) => {
+      if (!r.ok) throw new Error(`${caminho}: HTTP ${r.status}`);
       return r.json();
     });
-    p = Promise.all([json, SCHEMAS[arquivo]()]).then(([j, schema]) => schema.parse(j) as Doc<A>);
-    p.catch(() => cache.delete(arquivo)); // permite nova tentativa
-    cache.set(arquivo, p);
+    p = Promise.all([json, schema()]).then(([j, s]) => s.parse(j));
+    p.catch(() => cache.delete(caminho)); // permite nova tentativa
+    cache.set(caminho, p);
   }
   return p;
 }
