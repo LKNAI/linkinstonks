@@ -8,7 +8,7 @@ import {
   lerConversa,
   MAX_MENSAGENS,
 } from "@/lib/assistente/conversa";
-import { extrair, extrairFiltros } from "@/lib/assistente/entidades";
+import { entidadeDaRota, extrair, extrairFiltros, mesDaTela } from "@/lib/assistente/entidades";
 import { corrigirIntencoes } from "@/lib/assistente/intencoes";
 import { extrairTempo, normalizar } from "@/lib/assistente/texto";
 import { reconhecedor } from "../assistente-dados";
@@ -187,4 +187,28 @@ describe("conversa em sessionStorage", () => {
       ),
     ).not.toThrow();
   });
+});
+
+describe("contexto da página", () => {
+  it.each([
+    ["/acoes/4170/", { tipo: "companhia", cvm: "4170" }],
+    ["/acoes/4170", { tipo: "companhia", cvm: "4170" }],
+    ["/bdrs/AAPL34/", { tipo: "bdr", ticker: "AAPL34" }],
+    ["/bdrs/mapa/", null],
+    ["/acoes/liquidez/", null],
+    ["/acoes/", null],
+    ["/acoes/99999999/", null],
+  ])("%s", (rota, esperado) => {
+    const e = entidadeDaRota(rota, reconhecedor());
+    if (esperado === null) expect(e).toBeNull();
+    else expect(e).toEqual(expect.objectContaining(esperado));
+  });
+
+  it.each([
+    ["?em=2026-10", "2026-10"],
+    ["?q=x&em=2025-01", "2025-01"],
+    ["?em=2026-13", null],
+    ["?em=outubro", null],
+    ["", null],
+  ])("mês da tela em %s", (busca, esperado) => expect(mesDaTela(busca)).toBe(esperado));
 });

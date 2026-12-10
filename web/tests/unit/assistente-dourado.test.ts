@@ -3,15 +3,22 @@
 // de conversa e contexto da página. Os códigos (CVM, ticker) são estáveis; os valores das respostas são
 // conferidos em assistente-consultas.test.ts.
 import { describe, expect, it } from "vitest";
-import { CONVERSA_VAZIA, perguntar, type Ambiente, type Conversa } from "@/lib/assistente/conversa";
+import {
+  comContagens,
+  CONVERSA_VAZIA,
+  perguntar,
+  type Ambiente,
+  type Conversa,
+} from "@/lib/assistente/conversa";
 import {
   CONTEXTO_VAZIO,
   interpretar,
   type ContextoConversa,
   type Interpretacao,
 } from "@/lib/assistente/intencoes";
+import { executar } from "@/lib/assistente/consultas";
 import type { Entidade, Pedido } from "@/lib/assistente/tipos";
-import { dadosDoDisco, reconhecedor } from "../assistente-dados";
+import { dadosDoDisco, falhandoEm, reconhecedor } from "../assistente-dados";
 
 const HOJE = "2026-12-10";
 
@@ -661,4 +668,121 @@ describe("conjunto dourado: contexto da página", () => {
       expect(resumo(interpretar(pergunta, reconhecedor(), ctx, HOJE))).toEqual(esperado);
     },
   );
+});
+
+const OUTUBRO = "2026-10";
+
+/** Com um mês passado aberto na tela (?em=2026-10): [pergunta, esperado]. A página é a da Vale. */
+export const NO_MES: [string, Esperado][] = [
+  [
+    "quem escritura PETR4?",
+    { id: "posicao_mes_passado", params: { mes: OUTUBRO, papel: "escriturador", ...PETRO } },
+  ],
+  [
+    "Ranking de escrituradores",
+    { id: "posicao_mes_passado", params: { mes: OUTUBRO, papel: "escriturador" } },
+  ],
+  ["maiores depositárias", { id: "posicao_mes_passado", params: { mes: OUTUBRO, papel: "depositaria" } }],
+  [
+    "qual a depositária do AAPL34?",
+    { id: "posicao_mes_passado", params: { mes: OUTUBRO, papel: "depositaria", ticker: "AAPL34" } },
+  ],
+  [
+    "quem escritura esta empresa?",
+    { id: "posicao_mes_passado", params: { mes: OUTUBRO, papel: "escriturador", ...VALE } },
+  ],
+  // a data da pergunta vale mais que a da tela
+  [
+    "quem escritura PETR4 em março de 2025?",
+    { id: "posicao_mes_passado", params: { mes: "2025-03", papel: "escriturador", ...PETRO } },
+  ],
+  // liquidez, histórico, trocas e glossário não são posição: seguem sem o mês da tela
+  ["Liquidez da Vale", { id: "liquidez_companhia", params: VALE }],
+  ["a Petrobras já trocou de escriturador?", { id: "historico_escrituradores", params: PETRO }],
+  [
+    "Quais trocas de escriturador houve neste mês?",
+    { id: "trocas_recentes", params: { papel: "escriturador", mes: "2026-12" } },
+  ],
+  ["o que é escriturador?", { id: "glossario", params: { termo: "escriturador" } }],
+];
+
+describe("conjunto dourado: mês passado aberto na tela", () => {
+  const ctx: ContextoConversa = {
+    ...CONTEXTO_VAZIO,
+    mesEm: OUTUBRO,
+    pagina: { tipo: "companhia", cvm: "4170", nome: "VALE" },
+    rota: "/acoes/4170/",
+  };
+  it.each(NO_MES)("%s", (pergunta, esperado) => {
+    expect(resumo(interpretar(pergunta, reconhecedor(), ctx, HOJE))).toEqual(esperado);
+  });
+
+  it("o mês corrente na tela não muda nada", () => {
+    const hoje = { ...ctx, mesEm: "2026-12" };
+    expect(resumo(interpretar("quem escritura PETR4?", reconhecedor(), hoje, HOJE))).toEqual({
+      id: "escriturador_companhia",
+      params: PETRO,
+    });
+  });
+});
+
+describe("desambiguação com contagem", () => {
+  it("as opções de instituição mostram quantas companhias cada uma escritura hoje", async () => {
+    const i = interpretar("Quantas companhias o Itaú escritura?", reconhecedor(), CONTEXTO_VAZIO, HOJE);
+    expect(i.tipo).toBe("escolha");
+    if (i.tipo !== "escolha") return;
+    const { opcoes } = await comContagens(i, dadosDoDisco);
+    expect(opcoes.map((o) => o.rotulo)).toEqual(["Itaú Corretora", "Itaú Unibanco"]);
+    // o número é o mesmo que a resposta do ranking dá para a instituição
+    for (const o of opcoes) {
+      const r = await executar(
+        { id: "ranking_instituicoes", params: { papel: "escriturador", instituicao: o.rotulo } },
+        dadosDoDisco,
+        { hoje: HOJE },
+      );
+      const fato = r.blocos.find((x) => x.tipo === "fato");
+      expect(o.detalhe).toMatch(/^\d+ companhias?$/);
+      expect(fato && "valor" in fato ? fato.valor : "").toBe(o.detalhe);
+    }
+  });
+
+  it("num mês passado as opções ficam sem número, e a falha de carga não impede a escolha", async () => {
+    const ctx = { ...CONTEXTO_VAZIO, mesEm: OUTUBRO };
+    const passado = interpretar("Quantas companhias o Itaú escritura?", reconhecedor(), ctx, HOJE);
+    if (passado.tipo !== "escolha") throw new Error(passado.tipo);
+    expect((await comContagens(passado, dadosDoDisco)).opcoes.every((o) => !o.detalhe)).toBe(true);
+    const hoje = interpretar("Quantas companhias o Itaú escritura?", reconhecedor(), CONTEXTO_VAZIO, HOJE);
+    if (hoje.tipo !== "escolha") throw new Error(hoje.tipo);
+    expect((await comContagens(hoje, falhandoEm("acoes"))).opcoes).toEqual(hoje.opcoes);
+  });
+});
+
+describe("mês da tela na conversa", () => {
+  const amb = (mesEm: string | null): Ambiente => ({
+    reconhecedor: reconhecedor(),
+    dados: dadosDoDisco,
+    hoje: HOJE,
+    pagina: { pagina: null, mesEm, rota: "/acoes/" },
+  });
+  const primeiro = (c: Conversa) => {
+    const m = c.mensagens.at(-1);
+    return m?.autor === "assistente" ? m.resposta.blocos[0] : null;
+  };
+
+  it("sem data na pergunta, a resposta avisa que o mês veio da tela", async () => {
+    const c = await perguntar(CONVERSA_VAZIA, { texto: "Ranking de escrituradores" }, amb(OUTUBRO));
+    expect(primeiro(c)).toEqual({
+      tipo: "aviso",
+      texto: "Posição de out/26, o mês aberto em «Ver como em».",
+    });
+  });
+
+  it("com data na pergunta, sem aviso", async () => {
+    const c = await perguntar(
+      CONVERSA_VAZIA,
+      { texto: "Ranking de escrituradores em outubro de 2026" },
+      amb(OUTUBRO),
+    );
+    expect(primeiro(c)?.tipo).not.toBe("aviso");
+  });
 });

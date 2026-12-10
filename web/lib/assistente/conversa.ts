@@ -1,9 +1,13 @@
 // Estado da conversa: mensagens, contexto de seguimento e gravação em sessionStorage (a conversa não sai do
 // navegador e some ao fechar a aba). Funções puras: o armazenamento chega como parâmetro.
+import { rotuloMes } from "@/lib/format";
 import { executar } from "./consultas";
+import { plural } from "./consultas/comum";
+import { contagemDoPapel } from "./consultas/ranking-instituicoes";
 import { interpretar, type ContextoConversa, type Interpretacao } from "./intencoes";
 import type { Reconhecedor } from "./entidades";
 import { nova } from "./resposta";
+import { extrairTempo } from "./texto";
 import {
   NOME_DO_DADO,
   type ContextoExecucao,
@@ -91,6 +95,38 @@ export async function executarPedido(pedido: Pedido, d: Dados, ctx: ContextoExec
   }
 }
 
+type Escolha = Extract<Interpretacao, { tipo: "escolha" }>;
+
+/** Nas opções de instituição, o número de companhias ou de BDRs de hoje ajuda a escolher ("Itaú Corretora · 177"). */
+export async function comContagens(i: Escolha, d: Dados): Promise<Escolha> {
+  const papeis = i.opcoes.map((o) =>
+    typeof o.pedido.params.instituicao !== "string"
+      ? null
+      : o.pedido.params.papel === "depositaria"
+        ? ("depositaria" as const)
+        : ("escriturador" as const),
+  );
+  // Num mês passado, a contagem de hoje confundiria: as opções ficam sem número.
+  if (papeis.some((p) => p === null) || i.opcoes.some((o) => o.pedido.params.mes)) return i;
+  try {
+    const contagens = new Map<string, Map<string, number>>();
+    for (const p of new Set(papeis)) contagens.set(p!, new Map(await contagemDoPapel(p!, d)));
+    return {
+      ...i,
+      opcoes: i.opcoes.map((o, k) => {
+        const n = contagens.get(papeis[k]!)!.get(o.pedido.params.instituicao as string) ?? 0;
+        return {
+          ...o,
+          detalhe:
+            papeis[k] === "escriturador" ? plural(n, "companhia", "companhias") : plural(n, "BDR", "BDRs"),
+        };
+      }),
+    };
+  } catch {
+    return i; // sem a contagem, as opções continuam valendo
+  }
+}
+
 export function respostaDaInterpretacao(i: Exclude<Interpretacao, { tipo: "pedido" }>): Resposta {
   if (i.tipo === "escolha")
     return nova({ tipo: "escolha", blocos: [{ tipo: "escolha", pergunta: i.pergunta, opcoes: i.opcoes }] });
@@ -127,9 +163,25 @@ export async function perguntar(c: Conversa, entrada: Entrada, amb: Ambiente): P
       amb.hoje,
     );
     if (i.tipo === "pedido") pedido = i.pedido;
-    else resposta = respostaDaInterpretacao(i);
+    else resposta = respostaDaInterpretacao(i.tipo === "escolha" ? await comContagens(i, amb.dados) : i);
   }
   if (pedido) resposta = await executarPedido(pedido, amb.dados, { hoje: amb.hoje });
+  const mesEm = amb.pagina.mesEm;
+  if (
+    pedido?.params.mes === mesEm &&
+    mesEm &&
+    "texto" in entrada &&
+    !Object.keys(extrairTempo(entrada.texto, amb.hoje).tempo).length &&
+    resposta!.tipo === "resposta"
+  )
+    // O mês veio da tela, não da pergunta: a resposta diz isso antes de tudo.
+    resposta = {
+      ...resposta!,
+      blocos: [
+        { tipo: "aviso", texto: `Posição de ${rotuloMes(mesEm)}, o mês aberto em «Ver como em».` },
+        ...resposta!.blocos,
+      ],
+    };
   const r = resposta!;
   const respondeu = r.tipo === "resposta" || r.tipo === "sem_dado";
   return {

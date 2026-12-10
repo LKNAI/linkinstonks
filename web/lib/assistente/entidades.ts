@@ -97,6 +97,21 @@ export function prepararReconhecedor(ind: IndiceBusca, instituicoes: readonly In
   return { alvos, porCodigo, porCnpj, porCvm };
 }
 
+/** Companhia ou BDR da página de detalhe aberta (/acoes/<cvm>/, /bdrs/<ticker>/); nas outras rotas, nenhum. */
+export function entidadeDaRota(rota: string, r: Reconhecedor): Entidade | null {
+  const acao = /^\/acoes\/(\d+)\/?$/.exec(rota);
+  if (acao) return r.porCvm.get(acao[1])?.ent ?? null;
+  const bdr = /^\/bdrs\/([A-Za-z0-9]+)\/?$/.exec(rota);
+  if (bdr) return r.porCodigo.get(normalizar(bdr[1]))?.find((a) => a.ent.tipo === "bdr")?.ent ?? null;
+  return null;
+}
+
+/** Mês passado aberto na tela pelo "Ver como em" (?em=AAAA-MM). */
+export function mesDaTela(busca: string): string | null {
+  const m = new URLSearchParams(busca).get("em");
+  return m && /^\d{4}-(0[1-9]|1[0-2])$/.test(m) ? m : null;
+}
+
 // ------------------------------------------------------------------------------------------- filtros
 export type Segmento = (typeof SEGMENTOS)[number];
 export type CategoriaLiquidez = (typeof CATEGORIAS_LIQUIDEZ)[number];

@@ -76,6 +76,9 @@ const G = {
   /** Plural de companhia ou BDR: "BDRs do Bradesco" é um pedido sobre a instituição; "ações do Bradesco", não. */
   plural: /\bcompanhias\b|\bempresas\b|\bbdrs\b/,
   demonstrativo: /\b(?:est[ea]|dest[ea]|nest[ea])\b/,
+  /** "esta empresa", "deste BDR", "ela": o ativo da página ou da conversa (e não "neste mês"). */
+  doContexto:
+    /\b(?:est[ea]|dest[ea]|nest[ea]|ess[ea]|dess[ea]|ness[ea])\s+(?:empresa|companhia|bdr|acao|ativo|papel)\b|\b(?:ela|dela)\b/,
   seguimento: /^e\s|^e$|^(?:tambem|e\s+quanto|e\s+sobre)\b/,
 };
 
@@ -228,6 +231,25 @@ function entidadeDoContexto(ctx: ContextoConversa, texto: string, aceita: Precis
       aceita === null);
   const ordem = G.demonstrativo.test(texto) ? [ctx.pagina, ctx.entidade] : [ctx.entidade, ctx.pagina];
   return ordem.find(ok) ?? null;
+}
+
+/**
+ * Com um mês passado aberto na tela (?em=AAAA-MM), uma pergunta sobre a posição (quem escritura, depositária,
+ * ranking) sem data própria vale para esse mês. Liquidez, pregões, trocas e histórico seguem sem mês.
+ */
+function comMesDaTela(ex: Extraido, mesEm: string | null, mesAtual: string): Extraido {
+  const { tempo } = ex;
+  const t = ` ${ex.texto} `;
+  if (!mesEm || mesEm >= mesAtual) return ex;
+  if (tempo.mes || tempo.ano || tempo.data || tempo.ultimoPregao || tempo.janela) return ex;
+  if (!G.escritur.test(t) && !G.deposit.test(t) && !G.ranking.test(t)) return ex;
+  if (
+    [G.historico, G.trocas, G.liquidez, G.preco, G.pregao, G.atualiz, G.relatorio, G.glossario].some((re) =>
+      re.test(t),
+    )
+  )
+    return ex;
+  return { ...ex, tempo: { ...tempo, mes: mesEm } };
 }
 
 // ------------------------------------------------------------------------------------------- decisão
@@ -519,9 +541,9 @@ export function interpretar(
   hoje: string,
 ): Interpretacao {
   pergunta = corrigirIntencoes(pergunta);
-  const ex = extrair(pergunta, r, hoje);
-  const t = ` ${ex.texto} `;
   const mesAtual = hoje.slice(0, 7);
+  const ex = comMesDaTela(extrair(pergunta, r, hoje), ctx.mesEm, mesAtual);
+  const t = ` ${ex.texto} `;
   const naoEntendi = (mensagem: string): Interpretacao => ({
     tipo: "nao_entendi",
     mensagem,
@@ -609,8 +631,9 @@ export function interpretar(
     if (res) return res;
   }
 
-  // 6. Sem entidade: perguntas gerais.
-  const geral = planoSemEntidade(t, ex, mesAtual, ctx);
+  // 6. Sem entidade: perguntas gerais ("esta empresa" vai para o passo 7, com o ativo da página ou da conversa).
+  const doContexto = G.doContexto.test(t) && !!(ctx.pagina || ctx.entidade);
+  const geral = doContexto ? null : planoSemEntidade(t, ex, mesAtual, ctx);
   if (geral)
     return completarPapel(
       { tipo: "pedido", pedido: { id: geral.id, params: semIndefinidos(geral.params) } },

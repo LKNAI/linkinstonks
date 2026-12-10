@@ -3,12 +3,19 @@ import { formatDinheiro, formatInt, formatPct } from "@/lib/format";
 import { grupoDoTipo, SEGMENTO_NOME } from "@/lib/palette";
 import { SEGMENTOS } from "@/lib/constantes";
 import { nova, origemDe } from "../resposta";
-import type { Bloco } from "../tipos";
+import type { Bloco, Dados } from "../tipos";
 import { linhasBdr } from "./depositaria-bdr";
 import { contarPor, definir, hrefLista, linhasAcoes, nomeTipoBdr, plural } from "./comum";
 
 export const PAPEIS = ["escriturador", "depositaria"] as const;
 export const GRUPOS_BDR = ["DRN", "DRE", "SPO"] as const;
+
+/** Companhias (segundo a B3, com código de negociação) ou BDRs de cada instituição: a conta do ranking. */
+export async function contagemDoPapel(papel: (typeof PAPEIS)[number], d: Dados): Promise<[string, number][]> {
+  return papel === "escriturador"
+    ? contarPor(linhasAcoes(await d.acoes(), { mkt: null }), (r) => r.b)
+    : contarPor(linhasBdr(await d.indice()), (b) => b.depositaria);
+}
 
 export const rankingInstituicoes = definir({
   id: "ranking_instituicoes",
