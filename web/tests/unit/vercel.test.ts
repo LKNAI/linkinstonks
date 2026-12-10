@@ -77,3 +77,12 @@ describe("branches do Dependabot", () => {
     expect(config.git?.deploymentEnabled?.["dependabot/**"]).toBe(false);
   });
 });
+
+describe("saída publicada", () => {
+  it("a Vercel publica o web/out como site estático, sem o preset Next.js", () => {
+    // Com o preset Next.js a Vercel monta o deploy a partir do .next e ignora a poda do postbuild (ADR 0002);
+    // com o preset e outputDirectory "out", o deploy falha com NEXT_NO_ROUTES_MANIFEST.
+    expect(config.framework).toBeNull();
+    expect(config.outputDirectory).toBe("out");
+  });
+});

@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs",
+  "framework": null,
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "rm -rf .next && pnpm build && pnpm check:css",
-  "outputDirectory": ".next",
+  "outputDirectory": "out",
   "trailingSlash": true,
   "git": {
     "deploymentEnabled": { "dependabot/**": false }
