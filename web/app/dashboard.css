@@ -2643,6 +2643,36 @@ tr.da-lista {
     right: var(--assistente-w);
   }
 }
+/* Com o painel empurrando, o conteúdo tem 400 px a menos que a janela: as grades que dependem da largura da janela
+   (1180 e 1023 px, acima) seguem a largura que sobra. 1580 = 1180 + 400; 1423 = 1023 + 400. */
+@media (min-width: 1280px) and (max-width: 1580px) {
+  body[data-assistente="aberto"] .kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: var(--space-4);
+  }
+  body[data-assistente="aberto"] .kpi:nth-child(3n + 1) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  body[data-assistente="aberto"] :is(.c3, .c4, .c5, .c8) {
+    grid-column: span 12;
+  }
+  body[data-assistente="aberto"] .tall {
+    grid-row: auto;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1423px) {
+  body[data-assistente="aberto"] .mapa-rolagem {
+    overflow-x: auto;
+  }
+  body[data-assistente="aberto"] :is(.mapa-tabela, .mapa-tabela.com-direita) {
+    --mapa-rot: 64px;
+    --mapa-dir: 0px;
+  }
+  body[data-assistente="aberto"] :is(.mapa-sub, .mapa-direita, .mapa-titulo-dir) {
+    display: none;
+  }
+}
 @media (max-width: 1279px) {
   .assist {
     box-shadow: var(--shadow-modal);

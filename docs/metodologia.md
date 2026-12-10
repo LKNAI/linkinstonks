@@ -136,6 +136,36 @@ Os preços são o campo ÷ 100 ÷ `FATCOT`. O fator quase sempre é 1; em nov/20
 
 Código exato (ticker, emissor, CNPJ, código CVM, ISIN) vem primeiro, depois prefixo de código, início de palavra do nome, trecho do nome e, por último, aproximação por distância de edição (1 erro até 6 letras, 2 a partir de 7), só com 4 caracteres ou mais. Sem acentos nem maiúsculas. Até 8 resultados por grupo. Ver [ADR 0010](decisoes/0010-busca-sem-biblioteca.md).
 
+## Assistente de perguntas
+
+Regras e alternativas no [ADR 0014](decisoes/0014-assistente-sem-ia-generativa.md). Sem modelo de linguagem: a
+pergunta vira um pedido a uma de 16 consultas exatas (`web/lib/assistente/consultas/`), que leem os mesmos JSON
+das telas.
+
+- **O que responde:** escriturador de uma companhia e o histórico de escrituradores (CVM), depositária e
+  negociação de um BDR, liquidez e fatos do dia de um ticker, ficha da companhia (CNPJ, tickers, setor,
+  segmento), quantas companhias ou BDRs cada instituição tem (o ranking das telas), listas e contagens com
+  filtros (segmento, liquidez, tipo de BDR), trocas recentes, posição de um mês passado, relatório mensal,
+  atualização das fontes e definições do glossário (os textos de `/sobre`).
+- **Como entende:** palavras de intenção ("escritura", "depositária", "liquidez", "quantas"), nomes, tickers e
+  CNPJs do índice da busca, com as mesmas tolerâncias a acento e a erro de digitação, e expressões de tempo
+  ("em março de 2025", "no último pregão", "em 12 meses"). Nome com mais de um dono (Bradesco: Banco Bradesco
+  e Bradesco CTVM) vira uma escolha; nas opções de instituição, o número de companhias ou BDRs de hoje ajuda a
+  escolher.
+- **Contexto:** na página de uma companhia ou de um BDR, "esta empresa" e "este BDR" são o item aberto. Com
+  "Ver como em" num mês passado, uma pergunta sobre a posição sem data própria vale para esse mês, e a resposta
+  avisa. "E a VALE3?" e "e em 12 meses?" repetem a pergunta anterior com o que mudou.
+- **Origem:** cada resposta diz a fonte e a data do dado e leva à tela correspondente.
+- **Acerto medido:** 50 perguntas escritas depois das regras, sem ajuste prévio: 42 certas (84%) na primeira
+  medição e 46 (92%) depois das correções (`docs/assistente-etapa1.md`).
+
+### Limitações
+
+- Nomes antigos e apelidos não são reconhecidos (Magalu, Google, Eletrobras).
+- Comparações ("PETR4 ou VALE3?"), "qual empresa tem mais volume" e "esta semana" não estão no catálogo.
+- Pergunta sobre dado que o site não publica (cotação em tempo real, dividendos, balanço, câmbio, índices)
+  recebe "não há esse dado no linkinstonks".
+
 ## Relatório mensal
 
 Frases fixas, sem modelo de linguagem: a mesma entrada produz o mesmo texto (`etl/tests/golden/test_relatorio_golden.py`).

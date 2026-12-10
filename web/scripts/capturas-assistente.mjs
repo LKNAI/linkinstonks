@@ -41,7 +41,7 @@ const telas = [
   ["390", { width: 390, height: 844 }],
 ];
 
-/** [nome, pergunta, preparar a página antes de perguntar] */
+/** [nome, pergunta, preparar a página antes de perguntar, rota (padrão /acoes/)] */
 const ESTADOS = [
   ["vazio", null, null],
   // Carregando e erro: o assistente.json só é baixado quando a consulta pede (acoes.json já veio com a página).
@@ -52,6 +52,8 @@ const ESTADOS = [
   ],
   ["resposta", "Quem escritura PETR4?", null],
   ["desambiguacao", "Quantas companhias o Bradesco escritura?", null],
+  ["contexto", "quem escritura esta empresa?", null, "/acoes/4170/"],
+  ["mes-passado", "Ranking de escrituradores", null, "/acoes/?em=2026-10"],
   ["nao-entendi", "quem escritura a Eletrobras", null],
   [
     "erro",
@@ -71,14 +73,14 @@ for (const [tela, viewport] of telas) {
     await ctx.close();
     continue;
   }
-  for (const [nome, pergunta, preparar] of ESTADOS) {
+  for (const [nome, pergunta, preparar, rota = "/acoes/"] of ESTADOS) {
     const ctx = await navegador.newContext({ viewport, deviceScaleFactor: 1 });
     const p = await ctx.newPage();
     p.on("pageerror", (e) => {
       erros++;
       console.error(`${tela} ${nome}: ${e.message}`);
     });
-    await p.goto(`${base}/acoes/`, { waitUntil: "networkidle" });
+    await p.goto(`${base}${rota}`, { waitUntil: "networkidle" });
     await p.getByRole("button", { name: /Perguntar/ }).click();
     const campo = p.getByRole("textbox", { name: "Pergunte sobre os dados" });
     await campo.waitFor();
