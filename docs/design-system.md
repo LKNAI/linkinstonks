@@ -50,6 +50,25 @@ Dentro do sistema existente, sem mudança de direção.
 - **Faixa de mês passado:** fixa no rodapé da janela, para não competir com os filtros, que ficam fixos no topo. Usa o fio de destaque, sem cor de status: não é um alerta.
 - **Relatório:** usa `.prose` dentro de um cartão, como `/sobre`; na impressão, A4 com cabeçalho e rodapé repetidos em cada página, e sem menu.
 
+## Assistente de perguntas
+
+Dentro do sistema existente, com um token novo, `--assistente-w` (400 px). Relatórios das etapas e capturas:
+`docs/assistente-etapa1.md`, `docs/assistente-etapa2.md` e `docs/capturas/assistente/`.
+
+- **Botão:** "Perguntar", irmão do "Buscar" e com o mesmo peso, ícone de conversa (sem nada que sugira IA) e
+  atalho Alt P. Ctrl/Cmd K e `/` são da busca, e Alt A é da estrela.
+- **Painel:** à direita, raio de 12 px só à esquerda. A partir de 1280 px empurra a página (a faixa de mês
+  passado acompanha); de 641 a 1279 px fica sobre ela com `--shadow-modal`, sem véu e sem prender o foco; até
+  640 px é um sheet de tela cheia, modal, com `--scrim`. Entra em `--dur` com `--ease`, só quando aberto agora
+  e sem `prefers-reduced-motion`.
+- **Resposta como lançamento de livro-razão:** fio de destaque à esquerda (o da opção ativa da busca), fato
+  principal em `--fs-xl` com o ponto da cor de marca, pares chave-valor, mini-tabela sem raio, série com área
+  sob a linha na cor de destaque, ressalvas com ícone. Rodapé com fonte e data, "ver na tela" (mesma aba),
+  copiar e estrela. Erro usa fio `--error`; escolha, "não entendi" e "sem dado" usam fio neutro.
+- **Pergunta:** à direita, num chip neutro (`--surface-sunken`).
+- **Campo:** de 1 a 3 linhas; Enter envia e Shift+Enter quebra a linha. Botão "Enviar" com texto.
+- **Catálogo:** seção "Assistente" em `/design`, com dados de exemplo e baixada sob demanda.
+
 ## Acessibilidade dos nomes
 
 O nome lido pelo leitor de tela contém o texto visível, na mesma ordem (WCAG 2.5.3, cobrado pelo axe 4.14): quem usa comando de voz fala o que vê. Texto em elementos vizinhos precisa de um espaço no DOM, mesmo quando o layout já os separa. `BarList` monta o nome a partir do que mostra; quem chama passa só o `complementoAria`.

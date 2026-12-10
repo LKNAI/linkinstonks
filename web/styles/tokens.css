@@ -115,6 +115,7 @@
 
   /* layout */
   --container: 1440px;
+  --assistente-w: 400px; /* painel do assistente: empurra a página a partir de 1280 px */
   --gutter: var(--space-4);
 }
 

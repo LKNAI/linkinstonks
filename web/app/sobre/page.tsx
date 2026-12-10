@@ -222,6 +222,17 @@ export default function Page() {
             digitação. A busca ignora acentos e maiúsculas e mostra até 8 resultados por grupo.
           </p>
 
+          <h3 id="metodologia-assistente">Assistente de perguntas</h3>
+          <p>
+            O botão Perguntar, no topo, responde perguntas como «Quem escritura PETR4?» com os mesmos dados
+            das telas, sempre com a fonte e a data. Não usa inteligência artificial: reconhece palavras,
+            nomes, tickers e CNPJs e faz consultas exatas, então a mesma pergunta sempre dá a mesma resposta.
+            Quando não entende, diz isso e sugere outras perguntas. Não reconhece nomes antigos nem apelidos,
+            não compara duas companhias e não responde sobre dados que o site não publica, como cotação em
+            tempo real, dividendos ou balanço. Não é recomendação de investimento. A pergunta não sai do
+            navegador, e a conversa some ao fechar a aba.
+          </p>
+
           <h3 id="metodologia-relatorio">Relatório mensal</h3>
           <p>
             O texto usa frases fixas, sem modelo de linguagem. Os eventos são os detectados no mês, com a data

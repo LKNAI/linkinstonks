@@ -44,6 +44,7 @@ docs/  arquitetura, fontes, metodologia, paridade, decisoes/ (ADRs)
 | validar / resumir | `painel-etl validate` (JSON Schema de `data/public`) · `painel-etl report` (Markdown) |
 | carga inicial do seed | `painel-etl seed-import` (só para ter dados; um `run` normal os substitui) |
 | testes golden | `cd etl && uv run pytest tests/golden` (paridade com o seed, sem rede) |
+| capturas do assistente | `cd web && pnpm build && node scripts/capturas-assistente.mjs [antes\|depois]` (1440, 1024 e 390 px em `docs/capturas/assistente/`) |
 | tudo do CI | `make check` |
 
 Sem `make` (Windows): rode os comandos da tabela. Se o Controle de Aplicativo do Windows bloquear os executáveis de `.venv/Scripts`, use `uv run python -m pytest` (também `ruff` e `mypy`) e `uv run python -c "from painel_etl.cli import app; app()" <comando>`.
@@ -68,6 +69,7 @@ Sem `make` (Windows): rode os comandos da tabela. Se o Controle de Aplicativo do
 - Em YAML, `ON` sem aspas vira booleano: as espécies em `config/indicadores.yaml` ficam entre aspas.
 - `TOTNEG` tem 5 dígitos e parece estourar em 99.999 (`docs/metodologia.md`). `CODBDI` não filtra ações.
 - **Não coletar** das páginas "Boletim diário" e "Pesquisa por pregão" da B3: elas vedam a coleta automatizada (ADR 0006).
+- **Efeito do React em uma linha:** `useEffect(() => el.scrollIntoView())` quebra no Chromium novo, que devolve uma Promise tomada como limpeza ("h is not a function"). Use chaves no corpo do efeito.
 - **Termos da B3:** o site publica dados de negociação sem autorização da B3, por decisão do dono (ADR 0009). O texto do pedido de autorização está nesse ADR.
 
 ## Fases

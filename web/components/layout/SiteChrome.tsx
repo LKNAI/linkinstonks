@@ -3,6 +3,7 @@
 // Cabeçalho, faixa de dados desatualizados e rodapé (com a data real do meta.json) de todas as páginas.
 import Link from "next/link";
 import { ContadorLista } from "@/components/acompanhamento/ContadorLista";
+import { BotaoAssistente } from "@/components/assistente/BotaoAssistente";
 import { BotaoBusca } from "@/components/busca/BotaoBusca";
 import { Logo } from "./Logo";
 import { usePathname } from "next/navigation";
@@ -52,6 +53,7 @@ export function SiteHeader() {
         <div className="cab-acoes">
           <ContadorLista />
           <BotaoBusca />
+          <BotaoAssistente />
         </div>
       </div>
     </header>

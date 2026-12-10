@@ -29,10 +29,10 @@ function carregarIndice() {
   return indice;
 }
 
-export default function BuscaDialogo({ aoFechar }: { aoFechar: () => void }) {
+export default function BuscaDialogo({ aoFechar, inicial = "" }: { aoFechar: () => void; inicial?: string }) {
   const router = useRouter();
   const lista = useLista();
-  const [consulta, setConsulta] = useState("");
+  const [consulta, setConsulta] = useState(inicial);
   const [ativo, setAtivo] = useState(0);
   const [dados, setDados] = useState<Awaited<ReturnType<typeof prepararIndice>> | null>(null);
   const [erro, setErro] = useState(false);

@@ -269,6 +269,25 @@ export const historicoDocSchema = z.object({
 
 export type Passagem = z.infer<typeof passagemSchema>;
 
+// Instituições (config/instituicoes.yaml): papéis e aliases, usados pelo assistente para reconhecer nomes.
+export const instituicaoSchema = z.object({
+  id: z.string(),
+  nome: z.string(),
+  nome_curto: z.string(),
+  cor: z.string(),
+  cor_depositaria: nomeOuNulo,
+  papeis: z.array(z.enum(["escriturador", "depositaria"])),
+  cnpjs: z.array(z.string()),
+  aliases: z.optional(z.array(z.string())),
+});
+
+export const instituicoesDocSchema = z.object({
+  schema_version: versaoSchema,
+  instituicoes: z.array(instituicaoSchema),
+});
+
+export type Instituicao = z.infer<typeof instituicaoSchema>;
+
 // Relatório mensal (lido na build) e posição compacta de um mês passado (lida sob demanda).
 export const relatorioSchema = z.object({
   schema_version: versaoSchema,

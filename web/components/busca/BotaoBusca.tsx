@@ -16,10 +16,12 @@ const emCampo = (el: EventTarget | null) => {
 
 export function BotaoBusca() {
   const [aberto, setAberto] = useState(false);
+  const [inicial, setInicial] = useState("");
   const origem = useRef<HTMLElement | null>(null);
 
-  const abrir = useCallback(() => {
+  const abrir = useCallback((termo = "") => {
     origem.current = document.activeElement as HTMLElement | null;
+    setInicial(termo);
     setAberto(true);
   }, []);
   const fechar = useCallback(() => {
@@ -37,8 +39,14 @@ export function BotaoBusca() {
         abrir();
       }
     };
+    // "Buscar «termo»" do assistente, quando ele não entende a pergunta.
+    const pedido = (e: Event) => abrir((e as CustomEvent<string>).detail ?? "");
     window.addEventListener("keydown", tecla);
-    return () => window.removeEventListener("keydown", tecla);
+    window.addEventListener("linkinstonks:buscar", pedido);
+    return () => {
+      window.removeEventListener("keydown", tecla);
+      window.removeEventListener("linkinstonks:buscar", pedido);
+    };
   }, [abrir]);
 
   return (
@@ -46,7 +54,7 @@ export function BotaoBusca() {
       <button
         type="button"
         className="busca-botao"
-        onClick={abrir}
+        onClick={() => abrir()}
         aria-haspopup="dialog"
         aria-keyshortcuts="Control+K Meta+K /"
       >
@@ -56,7 +64,7 @@ export function BotaoBusca() {
       </button>
       {aberto ? (
         <Suspense fallback={null}>
-          <Dialogo aoFechar={fechar} />
+          <Dialogo aoFechar={fechar} inicial={inicial} />
         </Suspense>
       ) : null}
     </>
