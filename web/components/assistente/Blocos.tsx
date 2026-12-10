@@ -175,3 +175,40 @@ export function Blocos({
     </>
   );
 }
+
+/** Avisos (incerteza) e escolhas seguem à vista; o resto vira os detalhes da frase. */
+const AVISTA = new Set<Bloco["tipo"]>(["aviso", "escolha"]);
+
+/**
+ * Corpo de uma resposta. Com frase, ela vem primeiro, em linguagem natural; os blocos que só a detalham ficam
+ * num "Ver detalhes" fechado. Sem frase (glossário, "não entendi", erro), os blocos aparecem como antes.
+ */
+export function CorpoResposta({
+  frase,
+  blocos,
+  deBdr,
+  aoEscolher,
+}: {
+  frase?: string;
+  blocos: readonly Bloco[];
+  deBdr: boolean;
+  aoEscolher: (o: Opcao) => void;
+}) {
+  if (!frase) return <Blocos blocos={blocos} deBdr={deBdr} aoEscolher={aoEscolher} />;
+  const avista = blocos.filter((b) => AVISTA.has(b.tipo));
+  const detalhes = blocos.filter((b) => !AVISTA.has(b.tipo));
+  return (
+    <>
+      <p className="assist-frase">{frase}</p>
+      <Blocos blocos={avista} deBdr={deBdr} aoEscolher={aoEscolher} />
+      {detalhes.length ? (
+        <details className="assist-detalhes">
+          <summary>Ver detalhes</summary>
+          <div className="assist-detalhes-corpo">
+            <Blocos blocos={detalhes} deBdr={deBdr} aoEscolher={aoEscolher} />
+          </div>
+        </details>
+      ) : null}
+    </>
+  );
+}

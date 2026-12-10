@@ -93,6 +93,9 @@ describe("contrato das consultas", () => {
       if (r.tipo === "resposta" && pedido.id !== "glossario") {
         expect(r.origem?.fontes.length, "origem").toBeGreaterThan(0);
         expect(r.origem?.data, "data de referência").toMatch(/^\d{4}-\d{2}(-\d{2})?$/);
+        // Resposta em linguagem natural: uma frase completa, que abre o texto copiado.
+        expect(r.frase, "frase").toMatch(/^[A-ZÀ-Ú0-9][^]*\.$/);
+        expect(paraTexto(r).startsWith(r.frase!)).toBe(true);
       }
       if (r.verNaTela) expect(r.verNaTela.href).toMatch(/^\/[a-z]/);
       const texto = paraTexto(r);
@@ -110,6 +113,7 @@ describe("valores das respostas", () => {
     expect(r.verNaTela?.href).toBe("/acoes/9512/");
     expect(r.entidade).toMatchObject({ tipo: "companhia", cvm: "9512" });
     if (petro.escriturador_cvm?.anterior) expect(paraTexto(r)).toContain(petro.escriturador_cvm.anterior);
+    expect(r.frase).toContain(`escrituradas pelo ${fato(r)?.valor}`);
   });
 
   it("depositária: a do índice do assistente, igual à de bdrs.json", async () => {

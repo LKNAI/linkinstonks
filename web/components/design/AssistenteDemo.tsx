@@ -2,12 +2,15 @@
 
 // Painel e blocos de resposta do assistente no catálogo /design, com dados de exemplo (não são do site). Baixado
 // sob demanda: o catálogo cabe no orçamento de 200 KB gzip por rota.
-import { Blocos } from "@/components/assistente/Blocos";
+import { Blocos, CorpoResposta } from "@/components/assistente/Blocos";
 import { Origem } from "@/components/assistente/Origem";
 import { nova } from "@/lib/assistente/resposta";
 
 const RESPOSTA = nova({
   consulta: "escriturador_companhia",
+  frase:
+    "COMPANHIA DE EXEMPLO (EXMP3 e EXMP4) tem as ações escrituradas pelo Banco Bradesco, segundo a B3 e a CVM. " +
+    "No Formulário Cadastral da CVM, o Banco Bradesco consta desde 01/02/2020.",
   blocos: [
     {
       tipo: "fato",
@@ -77,7 +80,7 @@ export default function AssistenteDemo() {
     <div className="ds-assist">
       <p className="assist-pergunta">Quem escritura EXMP3?</p>
       <article className="assist-resposta" data-tipo="resposta">
-        <Blocos blocos={RESPOSTA.blocos} deBdr={false} aoEscolher={() => {}} />
+        <CorpoResposta frase={RESPOSTA.frase} blocos={RESPOSTA.blocos} deBdr={false} aoEscolher={() => {}} />
         <Origem r={RESPOSTA} />
       </article>
       <p className="assist-pergunta">Quantas companhias o Itaú escritura?</p>

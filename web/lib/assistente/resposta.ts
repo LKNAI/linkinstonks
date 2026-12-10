@@ -75,5 +75,9 @@ function blocoEmTexto(b: Bloco): string[] {
 
 /** Texto puro da resposta, com a origem, para o botão "copiar". */
 export function paraTexto(r: Resposta): string {
-  return [...r.blocos.flatMap(blocoEmTexto), ...(r.origem ? [textoOrigem(r.origem)] : [])].join("\n");
+  return [
+    ...(r.frase ? [r.frase, ""] : []),
+    ...r.blocos.flatMap(blocoEmTexto),
+    ...(r.origem ? [textoOrigem(r.origem)] : []),
+  ].join("\n");
 }

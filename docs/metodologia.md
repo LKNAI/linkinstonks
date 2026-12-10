@@ -155,6 +155,11 @@ das telas.
 - **Contexto:** na página de uma companhia ou de um BDR, "esta empresa" e "este BDR" são o item aberto. Com
   "Ver como em" num mês passado, uma pergunta sobre a posição sem data própria vale para esse mês, e a resposta
   avisa. "E a VALE3?" e "e em 12 meses?" repetem a pergunta anterior com o que mudou.
+- **Resposta em linguagem natural:** cada consulta escreve uma frase corrida ("PETROBRAS (PETR3 e PETR4) tem as
+  ações escrituradas pelo Banco Bradesco, segundo a B3 e a CVM…") montada por modelos de texto fixos com os
+  mesmos campos que os detalhes mostram; nenhum número é calculado só para a frase. As frases estão em cada
+  arquivo de `web/lib/assistente/consultas/`, e as peças comuns (artigo da instituição, mês por extenso,
+  variação) em `web/lib/assistente/frase.ts`. Glossário, "fora do escopo" e "não entendi" já eram texto.
 - **Origem:** cada resposta diz a fonte e a data do dado e leva à tela correspondente.
 - **Acerto medido:** 50 perguntas escritas depois das regras, sem ajuste prévio: 42 certas (84%) na primeira
   medição e 46 (92%) depois das correções (`docs/assistente-etapa1.md`).

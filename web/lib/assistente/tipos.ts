@@ -179,6 +179,9 @@ export type TipoResposta = "resposta" | "escolha" | "nao_entendi" | "sem_dado" |
 export interface Resposta {
   tipo: TipoResposta;
   consulta: IdConsulta | null;
+  /** A resposta em linguagem natural, montada só com os campos que os blocos mostram. Com ela, os blocos viram
+   * os detalhes (recolhidos no painel), menos avisos e escolhas, que seguem à vista. */
+  frase?: string;
   blocos: Bloco[];
   origem: Origem | null;
   verNaTela: Link | null;

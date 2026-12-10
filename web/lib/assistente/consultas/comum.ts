@@ -5,6 +5,7 @@ import { formatInt } from "@/lib/format";
 import { TIPO_GRUPO_NOME, type TipoGrupo } from "@/lib/palette";
 import type { Acao } from "@/lib/schemas";
 import { paraQuery } from "@/lib/url-state";
+import { lista } from "../frase";
 import { semDado } from "../resposta";
 import type { ContextoExecucao, Dados, IdConsulta, Resposta } from "../tipos";
 
@@ -47,6 +48,12 @@ export const tickersDe = (c: Acao, max = 3): string =>
 
 /** "PETROBRAS · PETR3 PETR4" */
 export const tituloCompanhia = (c: Acao): string => [nomeDe(c), tickersDe(c)].filter(Boolean).join(" · ");
+
+/** "PETROBRAS (PETR3 e PETR4)", para começar uma frase. */
+export const nomeComTickers = (c: Acao, max = 3): string => {
+  const t = c.tickers.slice(0, max).map((x) => x.ticker);
+  return t.length ? `${nomeDe(c)} (${lista(t)})` : nomeDe(c);
+};
 
 export const companhiaNaoEncontrada = (cvm: string): Resposta =>
   semDado(`Não há companhia com código CVM ${cvm} no linkinstonks.`, {

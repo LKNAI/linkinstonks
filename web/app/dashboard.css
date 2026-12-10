@@ -2952,6 +2952,29 @@ tr.da-lista {
   font-size: var(--fs-xs);
   color: var(--text-muted);
 }
+.assist-frase {
+  margin: 0;
+  font-size: var(--fs-md);
+  line-height: var(--lh-md);
+  text-wrap: pretty;
+}
+.assist-detalhes > summary {
+  width: fit-content;
+  min-height: var(--space-6);
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-sm);
+}
+.assist-detalhes > summary:hover {
+  color: var(--text);
+}
+.assist-detalhes-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
 .assist-aviso {
   display: flex;
   gap: var(--space-2);

@@ -2,10 +2,11 @@ import * as z from "zod/mini";
 import { formatDinheiro, formatInt, formatPct } from "@/lib/format";
 import { grupoDoTipo, SEGMENTO_NOME } from "@/lib/palette";
 import { SEGMENTOS } from "@/lib/constantes";
+import { cap, inst, lista } from "../frase";
 import { nova, origemDe } from "../resposta";
 import type { Bloco, Dados } from "../tipos";
 import { linhasBdr } from "./depositaria-bdr";
-import { contarPor, definir, hrefLista, linhasAcoes, nomeTipoBdr, plural } from "./comum";
+import { contarPor, definir, hrefLista, linhasAcoes, nomeTipoBdr, plural, SEM_INSTITUICAO } from "./comum";
 
 export const PAPEIS = ["escriturador", "depositaria"] as const;
 export const GRUPOS_BDR = ["DRN", "DRE", "SPO"] as const;
@@ -63,6 +64,20 @@ export const rankingInstituicoes = definir({
           }
         : { rotulo: "Ver em BDRs", href: hrefLista("/bdrs/", { dep: instituicao, type: tipoBdr }) };
     const blocos: Bloco[] = [];
+    let frase: string;
+    // Na frase, a posição conta só instituições de verdade (sem "Própria empresa" e "Não informado").
+    const reais = contagem.filter(([k]) => !SEM_INSTITUICAO.has(k));
+    const filtroFrase =
+      papel === "escriturador"
+        ? ` com código de negociação${segmento ? ` no ${SEGMENTO_NOME[segmento]}` : ""}`
+        : tipoBdr
+          ? ` do tipo ${nomeTipoBdr(tipoBdr)}`
+          : "";
+    const recorteFrase = `${papel === "escriturador" ? "das" : "de"} ${plural(total, ...unidade)}${filtroFrase}`;
+    const verbo = (n: number) =>
+      papel === "escriturador"
+        ? `escritura ${plural(n, ...unidade)}`
+        : `é a depositária de ${plural(n, ...unidade)}`;
     if (instituicao) {
       const i = contagem.findIndex(([k]) => k === instituicao);
       const n = i >= 0 ? contagem[i][1] : 0;
@@ -78,8 +93,22 @@ export const rankingInstituicoes = definir({
           tipo: "pares",
           itens: [{ chave: "Posição no ranking", valor: `${i + 1}ª de ${contagem.length}` }],
         });
+      const pos = reais.findIndex(([k]) => k === instituicao);
+      frase = n
+        ? `${cap(inst(instituicao))} ${verbo(n)}, ${formatPct(n, total)} ${recorteFrase}.` +
+          (pos >= 0
+            ? ` É ${pos === 0 ? "a primeira" : `a ${pos + 1}ª`} entre ${reais.length} instituições.`
+            : "")
+        : `${cap(inst(instituicao))} não ${papel === "escriturador" ? "escritura nenhuma companhia" : "é a depositária de nenhum BDR"}${filtroFrase}.`;
     } else {
       const top = contagem.slice(0, 10);
+      const [p1, ...seg] = reais.slice(0, 3);
+      frase = p1
+        ? `${cap(inst(p1[0]))} lidera: ${verbo(p1[1])}, ${formatPct(p1[1], total)} ${recorteFrase}.` +
+          (seg.length
+            ? ` Depois ${seg.length > 1 ? "vêm" : "vem"} ${lista(seg.map(([k, n]) => `${inst(k)} (${formatInt(n)})`))}.`
+            : "")
+        : `Não há ${unidade[1]}${filtroFrase} no linkinstonks.`;
       blocos.push(
         {
           tipo: "fato",
@@ -123,6 +152,7 @@ export const rankingInstituicoes = definir({
       });
     return nova({
       consulta: "ranking_instituicoes",
+      frase,
       blocos,
       origem,
       verNaTela: instituicao ? verNaTela : { rotulo: "Ver Instituições", href: "/instituicoes/" },

@@ -61,8 +61,9 @@ Dentro do sistema existente, com um token novo, `--assistente-w` (400 px). Relat
   passado acompanha); de 641 a 1279 px fica sobre ela com `--shadow-modal`, sem véu e sem prender o foco; até
   640 px é um sheet de tela cheia, modal, com `--scrim`. Entra em `--dur` com `--ease`, só quando aberto agora
   e sem `prefers-reduced-motion`.
-- **Resposta como lançamento de livro-razão:** fio de destaque à esquerda (o da opção ativa da busca), fato
-  principal em `--fs-xl` com o ponto da cor de marca, pares chave-valor, mini-tabela sem raio, série com área
+- **Resposta como lançamento de livro-razão:** fio de destaque à esquerda (o da opção ativa da busca). Abre com
+  a frase em linguagem natural (`.assist-frase`, `--fs-md`); ressalvas e escolhas seguem à vista, e o resto fica
+  em "Ver detalhes" (`<details>` fechado, `.assist-detalhes`): fato principal em `--fs-xl` com o ponto da cor de marca, pares chave-valor, mini-tabela sem raio, série com área
   sob a linha na cor de destaque, ressalvas com ícone. Rodapé com fonte e data, "ver na tela" (mesma aba),
   copiar e estrela. Erro usa fio `--error`; escolha, "não entendi" e "sem dado" usam fio neutro.
 - **Pergunta:** à direita, num chip neutro (`--surface-sunken`).
