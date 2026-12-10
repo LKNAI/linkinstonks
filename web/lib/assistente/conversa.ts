@@ -25,7 +25,7 @@ export interface Conversa {
 
 export const CONVERSA_VAZIA: Conversa = { mensagens: [], ultimo: null, entidade: null, proximo: 1 };
 export const CHAVE_CONVERSA = "painelb3:assistente:conversa:v1";
-export const CHAVE_ABERTO = "painelb3:assistente:aberto:v1";
+export { CHAVE_ABERTO } from "./aberto";
 export const MAX_MENSAGENS = 60;
 
 type Leitor = Pick<Storage, "getItem">;
