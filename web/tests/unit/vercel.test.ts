@@ -54,8 +54,9 @@ describe.skipIf(!temSh)("ignoreCommand da Vercel", { timeout: 60_000 }, () => {
     }
   }, 60_000); // vários commits num repositório temporário: lento no Windows
 
-  it("SHA anterior desconhecido (clone raso) constrói por segurança", () => {
-    expect(rodar("0123456789012345678901234567890123456789")).not.toBe(0);
+  it("SHA anterior desconhecido (clone raso ou commit sumido num rebase) constrói, com exit 1 exato", () => {
+    // O git sai com 128 ("bad object"); a Vercel só aceita 0 ou 1 e falha o deploy com qualquer outro código.
+    expect(rodar("0123456789012345678901234567890123456789")).toBe(1);
   });
 });
 
@@ -75,5 +76,14 @@ describe("redirects das abas unificadas", () => {
 describe("branches do Dependabot", () => {
   it("não geram deploy: a Vercel (Hobby) recusa commits do dependabot[bot] e o preview sempre falharia", () => {
     expect(config.git?.deploymentEnabled?.["dependabot/**"]).toBe(false);
+  });
+});
+
+describe("saída publicada", () => {
+  it("a Vercel publica o web/out como site estático, sem o preset Next.js", () => {
+    // Com o preset Next.js a Vercel monta o deploy a partir do .next e ignora a poda do postbuild (ADR 0002);
+    // com o preset e outputDirectory "out", o deploy falha com NEXT_NO_ROUTES_MANIFEST.
+    expect(config.framework).toBeNull();
+    expect(config.outputDirectory).toBe("out");
   });
 });

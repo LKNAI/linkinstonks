@@ -1,14 +1,14 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs",
+  "framework": null,
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "rm -rf .next && pnpm build && pnpm check:css",
-  "outputDirectory": ".next",
+  "outputDirectory": "out",
   "trailingSlash": true,
   "git": {
     "deploymentEnabled": { "dependabot/**": false }
   },
-  "ignoreCommand": "[ -n \"$VERCEL_GIT_PREVIOUS_SHA\" ] && git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- . ../data/public ../data/snapshots_site ../schemas",
+  "ignoreCommand": "[ -n \"$VERCEL_GIT_PREVIOUS_SHA\" ] && git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- . ../data/public ../data/snapshots_site ../schemas || exit 1",
   "redirects": [
     { "source": "/acoes/tabela", "destination": "/acoes/", "permanent": true },
     { "source": "/acoes/tabela/", "destination": "/acoes/", "permanent": true },
