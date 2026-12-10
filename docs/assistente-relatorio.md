@@ -46,3 +46,22 @@ Escrito em 10/12/2026, no branch `feat/assistente` (atualizado com o `main` em 0
 2. Decidir se instituições sem companhias hoje (ex.: Bradesco CTVM, só escrituradora anterior de 3) continuam nas
    opções de escolha.
 3. Comparação entre dois tickers, se o orçamento permitir.
+
+## 6. Respostas em linguagem natural (PR #35, 10/12/2026)
+
+Depois do lançamento, o dono pediu respostas em linguagem natural, baseadas nos dados publicados. Das duas opções
+apresentadas (frases montadas sem IA, ou um modelo de linguagem com função no servidor, que revogaria parte do
+ADR 0002), escolheu **frases sem IA**, com a ficha recolhida.
+
+- Cada consulta com dado monta uma frase corrida com os mesmos campos que a ficha mostra; nenhum número é calculado
+  só para a frase. Peças comuns em `web/lib/assistente/frase.ts` (artigo da instituição, mês por extenso, listas,
+  variação em texto). Glossário, "fora do escopo" e "não entendi" já eram texto.
+- No painel: a frase primeiro, avisos e escolhas à vista, o resto em "Ver detalhes" (fechado). O texto copiado
+  começa pela frase.
+- Medições: 582 unitários e 138 e2e passando; maior rota segue em 199,3 KB (`/design/`), detalhes em 198,2 KB. O
+  pedaço do painel não foi medido de novo pela rede, como na seção 2.
+- Limite: a frase soa natural, mas o assistente continua entendendo só as perguntas das 16 consultas.
+- Teste intermitente: o e2e "celular, 390 px, sheet de tela cheia" falhou uma vez no CI do `main` após o #34 e
+  passou em todas as execuções seguintes. Se voltar a falhar, investigar a medida da largura do sheet.
+
+Com isso, o trabalho do assistente está encerrado. Os próximos passos da seção 5 continuam valendo.
