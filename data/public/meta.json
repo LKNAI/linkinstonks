@@ -5,33 +5,33 @@
       "contagem": 567
     },
     "acoes_liquidez": {
-      "atualizado_em": "2026-12-10",
+      "atualizado_em": "2026-12-11",
       "contagem": 321
     },
     "bdrs": {
-      "atualizado_em": "2026-12-10",
+      "atualizado_em": "2026-12-11",
       "contagem": 1154
     },
     "pregoes": {
-      "atualizado_em": "2026-12-10",
-      "contagem": 1509
+      "atualizado_em": "2026-12-11",
+      "contagem": 1511
     }
   },
   "fontes": {
     "b3_bdr_api": {
       "contagem": 325,
       "status": "ok",
-      "ultimo_sucesso": "2026-12-10"
+      "ultimo_sucesso": "2026-12-11"
     },
     "b3_cotahist": {
       "status": "ok",
-      "ultimo_pregao": "2026-12-09",
-      "ultimo_sucesso": "2026-12-10"
+      "ultimo_pregao": "2026-12-10",
+      "ultimo_sucesso": "2026-12-11"
     },
     "b3_cotahist_acoes": {
       "status": "ok",
-      "ultimo_pregao": "2026-12-09",
-      "ultimo_sucesso": "2026-12-10"
+      "ultimo_pregao": "2026-12-10",
+      "ultimo_sucesso": "2026-12-11"
     },
     "b3_finservices": {
       "contagem": 1074,
@@ -39,7 +39,7 @@
       "ultimo_sucesso": "2026-12-05"
     },
     "b3_listed": {
-      "contagem": 3586,
+      "contagem": 3594,
       "status": "ok",
       "ultimo_sucesso": "2026-12-09"
     },
