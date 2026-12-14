@@ -9012,8 +9012,8 @@
     },
     "52475549000136": {
       "codigo_cvm": "27685",
-      "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "data_cancelamento": "2026-12-08",
+      "situacao": "CANCELADA"
     },
     "52502945000105": {
       "codigo_cvm": "8699",
@@ -12676,5 +12676,5 @@
       "situacao": "CANCELADA"
     }
   },
-  "etag": "\"6b13b02b-16d668\""
+  "etag": "\"6b1ccb29-16d62d\""
 }

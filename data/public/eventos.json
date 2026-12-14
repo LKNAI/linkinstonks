@@ -1,6 +1,24 @@
 {
 "eventos": [
 {
+"chave": "2437",
+"data": "2026-12-13",
+"dataset": "acoes",
+"de": "AXIA23",
+"fonte": "B3",
+"para": null,
+"tipo": "ticker_removido"
+},
+{
+"chave": "17485",
+"data": "2026-12-13",
+"dataset": "acoes",
+"de": "Nível 2 de Governança Corporativa",
+"fonte": "CVM",
+"para": "Básico",
+"tipo": "mudanca_segmento"
+},
+{
 "chave": "23264",
 "data": "2026-12-06",
 "dataset": "acoes",

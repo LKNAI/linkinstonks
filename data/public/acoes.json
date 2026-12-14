@@ -2684,11 +2684,6 @@
 {
 "classe": "Outros",
 "negociacao_desde": null,
-"ticker": "AXIA23"
-},
-{
-"classe": "Outros",
-"negociacao_desde": null,
 "ticker": "AXIA98"
 },
 {
@@ -8813,7 +8808,7 @@
 "criterio_texto": "Negociou em 122 de 126 pregões nos últimos 6 meses."
 },
 "listagem": {
-"desde": "2021-07-26",
+"desde": "2021-07-28",
 "desde_incerto": false,
 "fonte_desde": "CVM FCA",
 "mercado": "Bolsa",
@@ -8828,7 +8823,7 @@
 "tickers": [
 {
 "classe": "ON",
-"negociacao_desde": "2021-07-26",
+"negociacao_desde": "2021-07-28",
 "ticker": "ECOM3"
 }
 ]
@@ -9129,8 +9124,8 @@
 "desde_incerto": false,
 "fonte_desde": "CVM FCA",
 "mercado": "Bolsa",
-"segmento_cvm": "Nível 2 de Governança Corporativa",
-"segmento_divergente": true
+"segmento_cvm": "Básico",
+"segmento_divergente": false
 },
 "pregao": "ELEKTRO",
 "razao_social": "ELEKTRO REDES S.A.",
