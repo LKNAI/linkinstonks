@@ -1,6 +1,15 @@
 {
 "eventos": [
 {
+"chave": "BSDG39",
+"data": "2026-12-15",
+"dataset": "bdrs",
+"de": null,
+"fonte": "B3",
+"para": "iShares MSCI Global Sustainable Develop Goals ETF",
+"tipo": "novo_bdr"
+},
+{
 "chave": "2437",
 "data": "2026-12-13",
 "dataset": "acoes",

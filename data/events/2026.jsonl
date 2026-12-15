@@ -47,3 +47,4 @@
 {"chave": "23264", "data": "2026-12-06", "dataset": "acoes", "de": "Banco Bradesco", "fonte": "CVM", "para": "Itaú Unibanco", "tipo": "troca_escriturador"}
 {"chave": "17485", "data": "2026-12-13", "dataset": "acoes", "de": "Nível 2 de Governança Corporativa", "fonte": "CVM", "para": "Básico", "tipo": "mudanca_segmento"}
 {"chave": "2437", "data": "2026-12-13", "dataset": "acoes", "de": "AXIA23", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
+{"chave": "BSDG39", "data": "2026-12-15", "dataset": "bdrs", "de": null, "fonte": "B3", "para": "iShares MSCI Global Sustainable Develop Goals ETF", "tipo": "novo_bdr"}
