@@ -48,3 +48,14 @@
 {"chave": "17485", "data": "2026-12-13", "dataset": "acoes", "de": "Nível 2 de Governança Corporativa", "fonte": "CVM", "para": "Básico", "tipo": "mudanca_segmento"}
 {"chave": "2437", "data": "2026-12-13", "dataset": "acoes", "de": "AXIA23", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
 {"chave": "BSDG39", "data": "2026-12-15", "dataset": "bdrs", "de": null, "fonte": "B3", "para": "iShares MSCI Global Sustainable Develop Goals ETF", "tipo": "novo_bdr"}
+{"chave": "AURA33", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco Bradesco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "DEFT31", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco B3", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "EVEB31", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco Bradesco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "EVTC31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "EXPB31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "G2DI33", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco Bradesco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "GROP31", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco Bradesco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "HMRN31", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco B3", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "JBSS32", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco Bradesco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "PRXB31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "XPBR31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
