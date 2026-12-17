@@ -1,6 +1,24 @@
 {
 "eventos": [
 {
+"chave": "25887",
+"data": "2026-12-17",
+"dataset": "acoes",
+"de": "ARANDU",
+"fonte": "B3",
+"para": null,
+"tipo": "deslistagem"
+},
+{
+"chave": "16993",
+"data": "2026-12-17",
+"dataset": "acoes",
+"de": "EMAE",
+"fonte": "B3",
+"para": null,
+"tipo": "deslistagem"
+},
+{
 "chave": "XPBR31",
 "data": "2026-12-16",
 "dataset": "bdrs",

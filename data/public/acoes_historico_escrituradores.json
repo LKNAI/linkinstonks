@@ -1183,35 +1183,6 @@
 "ultimo_ano": 2026
 }
 ],
-"16993": [
-{
-"fim": "2025-10-24",
-"fonte": "CVM FCA",
-"inicio": "2010-01-08",
-"inicio_aproximado": false,
-"instituicao": "Banco Bradesco",
-"primeiro_ano": 2010,
-"ultimo_ano": 2026
-},
-{
-"fim": "2026-09-30",
-"fonte": "CVM FCA",
-"inicio": "2025-10-27",
-"inicio_aproximado": false,
-"instituicao": "BTG Pactual",
-"primeiro_ano": 2025,
-"ultimo_ano": 2026
-},
-{
-"fim": null,
-"fonte": "CVM FCA",
-"inicio": "2026-10-01",
-"inicio_aproximado": false,
-"instituicao": "Itaú Corretora",
-"primeiro_ano": 2026,
-"ultimo_ano": 2026
-}
-],
 "17329": [
 {
 "fim": null,
@@ -5069,26 +5040,6 @@
 "inicio_aproximado": false,
 "instituicao": "Itaú Corretora",
 "primeiro_ano": 2021,
-"ultimo_ano": 2026
-}
-],
-"25887": [
-{
-"fim": "2023-07-09",
-"fonte": "CVM FCA",
-"inicio": "2021-02-19",
-"inicio_aproximado": false,
-"instituicao": "Itaú Corretora",
-"primeiro_ano": 2021,
-"ultimo_ano": 2026
-},
-{
-"fim": null,
-"fonte": "CVM FCA",
-"inicio": "2023-07-10",
-"inicio_aproximado": false,
-"instituicao": "BTG Pactual",
-"primeiro_ano": 2023,
 "ultimo_ano": 2026
 }
 ],

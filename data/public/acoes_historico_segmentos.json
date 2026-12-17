@@ -558,20 +558,6 @@
 "segmento": "Básico"
 }
 ],
-"16993": [
-{
-"data_aproximada": true,
-"desde": "2018-01-01",
-"fonte": "CVM FCA",
-"segmento": "Novo Mercado"
-},
-{
-"data_aproximada": true,
-"desde": "2019-01-01",
-"fonte": "CVM FCA",
-"segmento": "Básico"
-}
-],
 "17329": [
 {
 "data_aproximada": true,
@@ -2249,14 +2235,6 @@
 }
 ],
 "25879": [
-{
-"data_aproximada": true,
-"desde": "2022-01-01",
-"fonte": "CVM FCA",
-"segmento": "Novo Mercado"
-}
-],
-"25887": [
 {
 "data_aproximada": true,
 "desde": "2022-01-01",

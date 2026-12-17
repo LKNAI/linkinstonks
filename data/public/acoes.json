@@ -1782,48 +1782,6 @@
 "tickers": []
 },
 {
-"cnpj": "14.127.813/0001-51",
-"codigo_cvm": "25887",
-"detalhe_b3": true,
-"divergente_b3_cvm": false,
-"emissor": "ARND",
-"escriturador_b3": {
-"bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
-"bruto_pn": "",
-"on": "BTG Pactual",
-"pn": null
-},
-"escriturador_cvm": {
-"anterior": "Itaú Corretora",
-"anterior_fim": "2023-07-09",
-"anterior_inicio": "2021-02-19",
-"anterior_ultimo_ano": 2026,
-"atual": "BTG Pactual",
-"inicio": "2023-07-10",
-"inicio_aproximado": false,
-"n_escrituradores": 2
-},
-"indicador_mercado": "1",
-"liquidez": {
-"categoria": "sem_ticker",
-"criterio_texto": "A B3 não informa código de negociação."
-},
-"listagem": {
-"desde": "2021-05-17",
-"desde_incerto": false,
-"fonte_desde": "CVM FCA",
-"mercado": "Bolsa",
-"segmento_cvm": "Novo Mercado",
-"segmento_divergente": true
-},
-"pregao": "ARANDU",
-"razao_social": "ARANDU INVESTIMENTOS S.A.",
-"segmento": "B",
-"setor": "Holdings Diversificadas",
-"situacao_cvm": "CANCELADA",
-"tickers": []
-},
-{
 "cnpj": "24.624.551/0001-94",
 "codigo_cvm": "24120",
 "detalhe_b3": true,
@@ -9226,48 +9184,6 @@
 "razao_social": "ELFA MEDICAMENTOS SA",
 "segmento": "BN",
 "setor": "Medicamentos",
-"situacao_cvm": "ATIVO",
-"tickers": []
-},
-{
-"cnpj": "02.302.101/0001-42",
-"codigo_cvm": "16993",
-"detalhe_b3": true,
-"divergente_b3_cvm": false,
-"emissor": "EMAE",
-"escriturador_b3": {
-"bruto_on": "ITAU CORRETORA ACOES",
-"bruto_pn": "ITAU CORRETORA ACOES",
-"on": "Itaú Corretora",
-"pn": "Itaú Corretora"
-},
-"escriturador_cvm": {
-"anterior": "BTG Pactual",
-"anterior_fim": "2026-09-30",
-"anterior_inicio": "2025-10-27",
-"anterior_ultimo_ano": 2026,
-"atual": "Itaú Corretora",
-"inicio": "2026-10-01",
-"inicio_aproximado": false,
-"n_escrituradores": 3
-},
-"indicador_mercado": "1",
-"liquidez": {
-"categoria": "sem_ticker",
-"criterio_texto": "A B3 não informa código de negociação."
-},
-"listagem": {
-"desde": "1998-03-27",
-"desde_incerto": false,
-"fonte_desde": "CVM FCA",
-"mercado": "Bolsa",
-"segmento_cvm": "Básico",
-"segmento_divergente": false
-},
-"pregao": "EMAE",
-"razao_social": "EMAE - EMPRESA METROP.AGUAS ENERGIA S.A.",
-"segmento": "B",
-"setor": "Energia Elétrica",
 "situacao_cvm": "ATIVO",
 "tickers": []
 },

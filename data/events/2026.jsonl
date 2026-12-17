@@ -59,3 +59,5 @@
 {"chave": "JBSS32", "data": "2026-12-16", "dataset": "bdrs", "de": "Banco Bradesco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
 {"chave": "PRXB31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
 {"chave": "XPBR31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "16993", "data": "2026-12-17", "dataset": "acoes", "de": "EMAE", "fonte": "B3", "para": null, "tipo": "deslistagem"}
+{"chave": "25887", "data": "2026-12-17", "dataset": "acoes", "de": "ARANDU", "fonte": "B3", "para": null, "tipo": "deslistagem"}
