@@ -5,7 +5,7 @@
       "contagem": 565
     },
     "acoes_liquidez": {
-      "atualizado_em": "2026-12-18",
+      "atualizado_em": "2026-12-19",
       "contagem": 319
     },
     "bdrs": {
@@ -13,25 +13,25 @@
       "contagem": 1155
     },
     "pregoes": {
-      "atualizado_em": "2026-12-18",
-      "contagem": 1513
+      "atualizado_em": "2026-12-19",
+      "contagem": 1514
     }
   },
   "fontes": {
     "b3_bdr_api": {
-      "contagem": 325,
-      "status": "ok",
+      "mensagem": "The read operation timed out",
+      "status": "erro",
       "ultimo_sucesso": "2026-12-18"
     },
     "b3_cotahist": {
       "status": "ok",
-      "ultimo_pregao": "2026-12-17",
-      "ultimo_sucesso": "2026-12-18"
+      "ultimo_pregao": "2026-12-18",
+      "ultimo_sucesso": "2026-12-19"
     },
     "b3_cotahist_acoes": {
       "status": "ok",
-      "ultimo_pregao": "2026-12-17",
-      "ultimo_sucesso": "2026-12-18"
+      "ultimo_pregao": "2026-12-18",
+      "ultimo_sucesso": "2026-12-19"
     },
     "b3_finservices": {
       "contagem": 1074,
