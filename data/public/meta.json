@@ -1,15 +1,15 @@
 {
   "datasets": {
     "acoes": {
-      "atualizado_em": "2026-12-17",
-      "contagem": 565
+      "atualizado_em": "2026-12-20",
+      "contagem": 564
     },
     "acoes_liquidez": {
       "atualizado_em": "2026-12-19",
       "contagem": 319
     },
     "bdrs": {
-      "atualizado_em": "2026-12-18",
+      "atualizado_em": "2026-12-20",
       "contagem": 1155
     },
     "pregoes": {
@@ -19,14 +19,14 @@
   },
   "fontes": {
     "b3_bdr_api": {
-      "mensagem": "The read operation timed out",
-      "status": "erro",
-      "ultimo_sucesso": "2026-12-18"
+      "contagem": 325,
+      "status": "ok",
+      "ultimo_sucesso": "2026-12-20"
     },
     "b3_cotahist": {
       "status": "ok",
       "ultimo_pregao": "2026-12-18",
-      "ultimo_sucesso": "2026-12-19"
+      "ultimo_sucesso": "2026-12-20"
     },
     "b3_cotahist_acoes": {
       "status": "ok",
@@ -34,22 +34,22 @@
       "ultimo_sucesso": "2026-12-19"
     },
     "b3_finservices": {
-      "contagem": 1074,
+      "contagem": 1073,
       "status": "ok",
-      "ultimo_sucesso": "2026-12-13"
+      "ultimo_sucesso": "2026-12-20"
     },
     "b3_listed": {
-      "mensagem": "The read operation timed out",
-      "status": "erro",
-      "ultimo_sucesso": "2026-12-17"
+      "contagem": 3597,
+      "status": "ok",
+      "ultimo_sucesso": "2026-12-20"
     },
     "cvm_cad": {
       "status": "ok",
-      "ultimo_sucesso": "2026-12-17"
+      "ultimo_sucesso": "2026-12-20"
     },
     "cvm_fca": {
       "status": "ok",
-      "ultimo_sucesso": "2026-12-17"
+      "ultimo_sucesso": "2026-12-20"
     }
   },
   "schema_version": "1.1"

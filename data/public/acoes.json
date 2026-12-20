@@ -655,9 +655,9 @@
 "emissor": "ASER",
 "escriturador_b3": {
 "bruto_on": "BTG PACTUAL SERVIÇOS FINANC. S.A. DTVM",
-"bruto_pn": "",
+"bruto_pn": "BTG PACTUAL SERVIÇOS FINANC. S.A. DTVM",
 "on": "BTG Pactual",
-"pn": null
+"pn": "BTG Pactual"
 },
 "escriturador_cvm": null,
 "indicador_mercado": "8",
@@ -1286,7 +1286,7 @@
 "razao_social": "ALTHAIA S.A. INDÚSTRIA FARMACÊUTICA",
 "segmento": "BN",
 "setor": "Medicamentos e Outros Produtos",
-"situacao_cvm": "ATIVO",
+"situacao_cvm": "CANCELADA",
 "tickers": []
 },
 {
@@ -2642,6 +2642,11 @@
 {
 "classe": "Outros",
 "negociacao_desde": null,
+"ticker": "AXIA25"
+},
+{
+"classe": "Outros",
+"negociacao_desde": null,
 "ticker": "AXIA98"
 },
 {
@@ -2754,7 +2759,7 @@
 "cnpj": "61.351.532/0001-68",
 "codigo_cvm": "11975",
 "detalhe_b3": true,
-"divergente_b3_cvm": false,
+"divergente_b3_cvm": true,
 "emissor": "AZEV",
 "escriturador_b3": {
 "bruto_on": "ITAU CORRETORA ACOES",
@@ -2763,14 +2768,14 @@
 "pn": "Itaú Corretora"
 },
 "escriturador_cvm": {
-"anterior": null,
-"anterior_fim": null,
-"anterior_inicio": null,
-"anterior_ultimo_ano": null,
-"atual": "Itaú Corretora",
-"inicio": "1991-11-01",
+"anterior": "Itaú Corretora",
+"anterior_fim": "2026-12-17",
+"anterior_inicio": "1991-11-01",
+"anterior_ultimo_ano": 2026,
+"atual": "BTG Pactual",
+"inicio": "2026-12-18",
 "inicio_aproximado": false,
-"n_escrituradores": 1
+"n_escrituradores": 2
 },
 "indicador_mercado": "1",
 "liquidez": {
@@ -5908,20 +5913,20 @@
 "divergente_b3_cvm": false,
 "emissor": "CMIG",
 "escriturador_b3": {
-"bruto_on": "ITAU CORRETORA ACOES",
-"bruto_pn": "ITAU CORRETORA ACOES",
-"on": "Itaú Corretora",
-"pn": "Itaú Corretora"
+"bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
+"bruto_pn": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
+"on": "BTG Pactual",
+"pn": "BTG Pactual"
 },
 "escriturador_cvm": {
-"anterior": "Banco Bradesco",
-"anterior_fim": null,
-"anterior_inicio": "2007-11-21",
-"anterior_ultimo_ano": 2012,
-"atual": "Itaú Corretora",
-"inicio": "2013-01-02",
+"anterior": "Itaú Corretora",
+"anterior_fim": "2026-12-14",
+"anterior_inicio": "2013-01-02",
+"anterior_ultimo_ano": 2026,
+"atual": "BTG Pactual",
+"inicio": "2026-12-15",
 "inicio_aproximado": false,
-"n_escrituradores": 2
+"n_escrituradores": 3
 },
 "indicador_mercado": "16",
 "liquidez": {
@@ -18839,20 +18844,20 @@
 "divergente_b3_cvm": false,
 "emissor": "PLPL",
 "escriturador_b3": {
-"bruto_on": "ITAU CORRETORA ACOES",
+"bruto_on": "BTG PACTUAL SERVIÇOS FINANCEIROS SA DTVM",
 "bruto_pn": "",
-"on": "Itaú Corretora",
+"on": "BTG Pactual",
 "pn": null
 },
 "escriturador_cvm": {
-"anterior": null,
-"anterior_fim": null,
-"anterior_inicio": null,
-"anterior_ultimo_ano": null,
-"atual": "Itaú Corretora",
-"inicio": "2020-08-24",
+"anterior": "Itaú Corretora",
+"anterior_fim": "2026-12-16",
+"anterior_inicio": "2020-08-24",
+"anterior_ultimo_ano": 2026,
+"atual": "BTG Pactual",
+"inicio": "2026-12-17",
 "inicio_aproximado": false,
-"n_escrituradores": 1
+"n_escrituradores": 2
 },
 "indicador_mercado": "18",
 "liquidez": {
@@ -24317,48 +24322,6 @@
 "ticker": "VBBR3"
 }
 ]
-},
-{
-"cnpj": "87.870.952/0001-44",
-"codigo_cvm": "26980",
-"detalhe_b3": true,
-"divergente_b3_cvm": false,
-"emissor": "BVPL",
-"escriturador_b3": {
-"bruto_on": "BRADESCO",
-"bruto_pn": "",
-"on": "Banco Bradesco",
-"pn": null
-},
-"escriturador_cvm": {
-"anterior": null,
-"anterior_fim": null,
-"anterior_inicio": null,
-"anterior_ultimo_ano": null,
-"atual": "Banco Bradesco",
-"inicio": "2022-04-20",
-"inicio_aproximado": false,
-"n_escrituradores": 1
-},
-"indicador_mercado": "8",
-"liquidez": {
-"categoria": "sem_ticker",
-"criterio_texto": "A B3 não informa código de negociação."
-},
-"listagem": {
-"desde": "2023-09-11",
-"desde_incerto": true,
-"fonte_desde": "B3",
-"mercado": null,
-"segmento_cvm": null,
-"segmento_divergente": false
-},
-"pregao": "VIPAL",
-"razao_social": "BORRACHAS VIPAL S.A.",
-"segmento": "BN",
-"setor": "Não Classificados",
-"situacao_cvm": "ATIVO",
-"tickers": []
 },
 {
 "cnpj": "02.536.066/0001-26",

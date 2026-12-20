@@ -61,3 +61,12 @@
 {"chave": "XPBR31", "data": "2026-12-16", "dataset": "bdrs", "de": "Itaú Unibanco", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
 {"chave": "16993", "data": "2026-12-17", "dataset": "acoes", "de": "EMAE", "fonte": "B3", "para": null, "tipo": "deslistagem"}
 {"chave": "25887", "data": "2026-12-17", "dataset": "acoes", "de": "ARANDU", "fonte": "B3", "para": null, "tipo": "deslistagem"}
+{"chave": "26980", "data": "2026-12-20", "dataset": "acoes", "de": "VIPAL", "fonte": "B3", "para": null, "tipo": "deslistagem"}
+{"chave": "11975", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "CVM", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "11975", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "B3/CVM", "para": "BTG Pactual", "tipo": "divergencia_b3_cvm"}
+{"chave": "2437", "data": "2026-12-20", "dataset": "acoes", "de": null, "fonte": "B3", "para": "AXIA25", "tipo": "ticker_novo"}
+{"chave": "2453", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "CVM", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "2453", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "B3", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "25070", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "CVM", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "25070", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "B3", "para": "BTG Pactual", "tipo": "troca_escriturador"}
+{"chave": "T1CH34", "data": "2026-12-20", "dataset": "bdrs", "de": "Banco B3", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}

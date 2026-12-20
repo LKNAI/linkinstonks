@@ -1272,8 +1272,8 @@
     },
     "02302101000142": {
       "codigo_cvm": "16993",
-      "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "data_cancelamento": "2026-12-18",
+      "situacao": "CANCELADA"
     },
     "02305131000102": {
       "codigo_cvm": "17523",
@@ -8742,8 +8742,8 @@
     },
     "48344725000719": {
       "codigo_cvm": "27030",
-      "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "data_cancelamento": "2026-12-15",
+      "situacao": "CANCELADA"
     },
     "48539407000118": {
       "codigo_cvm": "1538",
@@ -11872,8 +11872,8 @@
     },
     "87870952000144": {
       "codigo_cvm": "26980",
-      "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "data_cancelamento": "2026-12-14",
+      "situacao": "CANCELADA"
     },
     "87876033000188": {
       "codigo_cvm": "8001",
@@ -12676,5 +12676,5 @@
       "situacao": "CANCELADA"
     }
   },
-  "etag": "\"6b1ccb29-16d62d\""
+  "etag": "\"6b260575-16d6b1\""
 }
