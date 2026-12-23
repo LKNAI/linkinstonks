@@ -70,3 +70,5 @@
 {"chave": "25070", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "CVM", "para": "BTG Pactual", "tipo": "troca_escriturador"}
 {"chave": "25070", "data": "2026-12-20", "dataset": "acoes", "de": "Itaú Corretora", "fonte": "B3", "para": "BTG Pactual", "tipo": "troca_escriturador"}
 {"chave": "T1CH34", "data": "2026-12-20", "dataset": "bdrs", "de": "Banco B3", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "25917", "data": "2026-12-23", "dataset": "acoes", "de": null, "fonte": "B3", "para": "RAIZ44", "tipo": "ticker_novo"}
+{"chave": "25917", "data": "2026-12-23", "dataset": "acoes", "de": null, "fonte": "B3", "para": "RAIZ53", "tipo": "ticker_novo"}

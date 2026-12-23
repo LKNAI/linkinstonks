@@ -1,6 +1,24 @@
 {
 "eventos": [
 {
+"chave": "25917",
+"data": "2026-12-23",
+"dataset": "acoes",
+"de": null,
+"fonte": "B3",
+"para": "RAIZ44",
+"tipo": "ticker_novo"
+},
+{
+"chave": "25917",
+"data": "2026-12-23",
+"dataset": "acoes",
+"de": null,
+"fonte": "B3",
+"para": "RAIZ53",
+"tipo": "ticker_novo"
+},
+{
 "chave": "T1CH34",
 "data": "2026-12-20",
 "dataset": "bdrs",
