@@ -1,7 +1,7 @@
 {
   "datasets": {
     "acoes": {
-      "atualizado_em": "2026-12-23",
+      "atualizado_em": "2026-12-25",
       "contagem": 564
     },
     "acoes_liquidez": {
@@ -41,15 +41,15 @@
     "b3_listed": {
       "contagem": 3603,
       "status": "ok",
-      "ultimo_sucesso": "2026-12-23"
+      "ultimo_sucesso": "2026-12-25"
     },
     "cvm_cad": {
       "status": "ok",
-      "ultimo_sucesso": "2026-12-23"
+      "ultimo_sucesso": "2026-12-25"
     },
     "cvm_fca": {
       "status": "ok",
-      "ultimo_sucesso": "2026-12-23"
+      "ultimo_sucesso": "2026-12-25"
     }
   },
   "schema_version": "1.1"

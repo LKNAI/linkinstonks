@@ -1,6 +1,24 @@
 {
 "eventos": [
 {
+"chave": "11975",
+"data": "2026-12-25",
+"dataset": "acoes",
+"de": "Itaú Corretora",
+"fonte": "B3",
+"para": "BTG Pactual",
+"tipo": "troca_escriturador"
+},
+{
+"chave": "22608",
+"data": "2026-12-25",
+"dataset": "acoes",
+"de": null,
+"fonte": "B3",
+"para": "PGMN1",
+"tipo": "ticker_novo"
+},
+{
 "chave": "25917",
 "data": "2026-12-23",
 "dataset": "acoes",
