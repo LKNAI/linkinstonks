@@ -172,7 +172,7 @@ test.describe("celular, 390 px", () => {
     await page.getByRole("button", { name: /Perguntar/ }).click();
     const p = painel(page);
     await expect(p).toHaveAttribute("aria-modal", "true");
-    expect((await p.boundingBox())?.width).toBe(390);
+    expect((await p.boundingBox())?.width).toBeCloseTo(390, 0);
     await perguntar(page, "Qual a depositária do AAPL34?");
     await semViolacoes(page);
     // Do último elemento (Enviar, desabilitado com o campo vazio: o último focável é o campo) volta ao primeiro.

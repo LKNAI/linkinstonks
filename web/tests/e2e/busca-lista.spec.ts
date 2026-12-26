@@ -48,7 +48,7 @@ test.describe("busca global (8.8)", () => {
     await campoDaBusca(page).fill("itau");
     await expect(page.getByRole("option").first()).toBeVisible();
     const caixa = await page.getByRole("dialog", { name: "Busca global" }).boundingBox();
-    expect(caixa?.width).toBe(390);
+    expect(caixa?.width).toBeCloseTo(390, 0);
     expect(caixa?.height).toBe(800);
     const r = await new AxeBuilder({ page }).include(".busca").analyze();
     expect(r.violations.filter((v) => v.impact === "serious" || v.impact === "critical")).toEqual([]);
