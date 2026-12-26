@@ -57,6 +57,9 @@ export const acaoSchema = z.object({
     }),
   ),
   liquidez: z.nullable(z.object({ categoria: z.enum(CATEGORIAS_LIQUIDEZ), criterio_texto: z.string() })),
+  // 1.2: nomes empresariais anteriores (FCA da CVM) e apelidos de marca (curadoria com fonte)
+  nomes_anteriores: z.array(z.string()),
+  apelidos: z.array(z.string()),
 });
 
 export const acoesDocSchema = z.object({

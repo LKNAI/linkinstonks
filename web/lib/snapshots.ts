@@ -97,6 +97,9 @@ export function expandirAcoes(doc: {
       situacao_cvm: null,
       listagem: null,
       liquidez: liquidez ?? null,
+      // Nomes e apelidos não entram no snapshot: a busca usa sempre os de hoje.
+      nomes_anteriores: [],
+      apelidos: [],
     })),
   };
 }

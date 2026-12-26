@@ -121,3 +121,43 @@ describe("lista de acompanhamento", () => {
     expect(ok.ultima_visita).toBeNull();
   });
 });
+
+describe("busca por nome anterior e apelido", () => {
+  const indice = prepararIndice({
+    c: [
+      [
+        "AXIA ENERGIA",
+        "AXIA ENERGIA S.A.",
+        "AXIA",
+        "00001180000126",
+        "2437",
+        "AXIA3",
+        "CENTRAIS ELET BRAS S.A. - ELETROBRAS|CENTRAIS ELETRICAS BRASILEIRAS SA",
+        "",
+      ],
+      [
+        "DIMED",
+        "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+        "PNVL",
+        "92665611000177",
+        "9342",
+        "PNVL3",
+        "",
+        "Panvel",
+      ],
+    ],
+    b: [],
+    i: [],
+  });
+  it("acha pelo nome anterior e mostra «antes:»", () => {
+    const [g] = buscar(indice, "eletrobras");
+    expect(g.itens[0].chave).toBe("2437");
+    expect(g.itens[0].detalhe).toMatch(/^antes: CENTRAIS ELET BRAS S\.A\. - ELETROBRAS · /);
+  });
+  it("pelo nome de hoje, sem «antes:»", () => {
+    expect(buscar(indice, "axia")[0].itens[0].detalhe).not.toMatch(/antes:/);
+  });
+  it("acha pelo apelido", () => {
+    expect(buscar(indice, "panvel")[0].itens[0].chave).toBe("9342");
+  });
+});

@@ -65,3 +65,16 @@ ADR 0002), escolheu **frases sem IA**, com a ficha recolhida.
   passou em todas as execuções seguintes. Se voltar a falhar, investigar a medida da largura do sheet.
 
 Com isso, o trabalho do assistente está encerrado. Os próximos passos da seção 5 continuam valendo.
+
+## 7. Nomes anteriores e apelidos (26/12/2026)
+
+Item 1 da seção 5. O assistente e a busca global passam a achar a companhia:
+- pelos **nomes anteriores do FCA da CVM**, desde 2010 (`nomes_anteriores` em `acoes.json`, `schema_version` 1.2): 217
+  nomes de 168 companhias, como Eletrobras (AXIA ENERGIA), Via Varejo (Casas Bahia), Kroton (Cogna) e CCR (Motiva).
+  A resposta avisa "X é um nome anterior (FCA da CVM). Hoje: Y", e a busca mostra "antes: X";
+- por **apelidos de marca** da curadoria com fonte, `config/overrides/apelidos.csv`, sem aviso.
+
+Regras: no empate, vence o nome de hoje ("pretobras" é a Petrobras, não a Vibra pelo antigo "Petrobras Distribuidora");
+palavra comum de nome anterior não identifica a companhia sozinha ("via", de VIA S.A.). Limite: companhias fora do
+cadastro atual continuam fora, e o apelido só entra com fonte na página da própria companhia (vários sites de RI
+recusam acesso automático, e o bloqueio não é contornado).

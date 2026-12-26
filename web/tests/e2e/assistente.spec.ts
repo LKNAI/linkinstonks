@@ -87,9 +87,16 @@ test("desambiguação: a opção escolhida vira resposta", async ({ page }) => {
 test("«não entendi» oferece a busca com o termo", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("button", { name: /Perguntar/ }).click();
+  const r = await perguntar(page, "quem escritura a Boticário");
+  await r.getByRole("button", { name: "Buscar «boticario»" }).click();
+  await expect(page.getByRole("combobox")).toHaveValue("boticario");
+});
+
+test("nome anterior (FCA): responde pela companhia de hoje e avisa", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: /Perguntar/ }).click();
   const r = await perguntar(page, "quem escritura a Eletrobras");
-  await r.getByRole("button", { name: "Buscar «eletrobras»" }).click();
-  await expect(page.getByRole("combobox")).toHaveValue("eletrobras");
+  await expect(r).toContainText("é um nome anterior (FCA da CVM). Hoje: AXIA ENERGIA.");
 });
 
 test("erro de carga: diz o que falhou e tenta de novo", async ({ page }) => {

@@ -264,3 +264,33 @@ def test_fontes_volume_cobre_todos_os_meses_e_o_parcial() -> None:
     assert [v["tipo"] for v in f.values()] == ["mensal", "mensal", "diario"]
     assert len(f["2026-10"]["arquivos"]) == 2
     assert list(bdrs.fontes_volume(particoes, ["2026-08", "2026-09"], None)) == ["2026-08", "2026-09"]
+
+
+def test_nomes_anteriores_do_fca_sem_variantes_de_sufixo() -> None:
+    from painel_etl.sources.cvm_fca import FcaRow
+
+    def linha(ano: int, nome: str) -> FcaRow:
+        return FcaRow(
+            cnpj="1", referencia=f"{ano}-01-01", versao=1, empresa=nome, escriturador="X", cnpj_escriturador="",
+            inicio="", fim="",
+        )  # fmt: skip
+
+    linhas = [
+        linha(2015, "CENTRAIS ELETRICAS BRASILEIRAS SA"),
+        linha(2020, "CENTRAIS ELET BRAS S.A. - ELETROBRAS"),
+        linha(2021, "Centrais Elet Bras S/A - Eletrobras"),
+        linha(2025, "AXIA ENERGIA S.A."),
+    ]
+    assert acoes.nomes_anteriores(linhas, ["AXIA ENERGIA SA", "AXIA ENERGIA"]) == [
+        "Centrais Elet Bras S/A - Eletrobras",
+        "CENTRAIS ELETRICAS BRASILEIRAS SA",
+    ]
+
+
+def test_apelidos_so_com_fonte(tmp_path: Path) -> None:
+    arq = tmp_path / "apelidos.csv"
+    arq.write_text(
+        "\ufeffcodigo_cvm;apelido;fonte;data;observacao\n9342;Panvel;https://exemplo;2026-12-26;\n1;Sem fonte;;2026-12-26;\n",
+        encoding="utf-8",
+    )
+    assert acoes.ler_apelidos(arq) == {"9342": ["Panvel"]}

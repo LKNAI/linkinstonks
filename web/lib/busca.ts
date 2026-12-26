@@ -2,7 +2,8 @@
 import type { TipoItem } from "@/lib/acompanhamento";
 
 export interface IndiceBusca {
-  c: [string, string, string, string, string, string][];
+  /** pregão, razão social, emissor, CNPJ, código CVM, tickers, nomes anteriores e apelidos (separados por "|"). */
+  c: [string, string, string, string, string, string, string?, string?][];
   b: [string, string, string][];
   i: [string, string, string, number][];
 }
@@ -27,7 +28,11 @@ interface Entrada {
   codigos: string[]; // ticker, emissor, ISIN, código CVM, CNPJ
   palavras: string[];
   texto: string;
+  /** Nomes anteriores (FCA): só contam quando os nomes de hoje não casam, e o resultado diz "antes: …". */
+  anteriores?: { nome: string; palavras: string[]; texto: string }[];
 }
+
+const lista = (s?: string): string[] => (s ? s.split("|").filter(Boolean) : []);
 
 export const normalizar = (s: string): string =>
   s
@@ -44,8 +49,8 @@ function entrada(r: Omit<Resultado, "nivel">, codigos: string[], nomes: string[]
 
 export function prepararIndice(ind: IndiceBusca): Entrada[] {
   return [
-    ...ind.c.map(([pregao, razao, emissor, cnpj, cvm, tickers]) =>
-      entrada(
+    ...ind.c.map(([pregao, razao, emissor, cnpj, cvm, tickers, anteriores, apelidos]) => ({
+      ...entrada(
         {
           tipo: "companhia" as const,
           chave: cvm,
@@ -54,9 +59,13 @@ export function prepararIndice(ind: IndiceBusca): Entrada[] {
           href: `/acoes/${cvm}/`,
         },
         [...tickers.split(" "), emissor, cvm, cnpj],
-        [pregao, razao],
+        [pregao, razao, ...lista(apelidos)],
       ),
-    ),
+      anteriores: lista(anteriores).map((nome) => {
+        const texto = normalizar(nome);
+        return { nome, palavras: texto.split(" "), texto };
+      }),
+    })),
     ...ind.b.map(([ticker, nome, isin]) =>
       entrada(
         { tipo: "bdr" as const, chave: ticker, titulo: ticker, detalhe: nome, href: `/bdrs/${ticker}/` },
@@ -139,8 +148,16 @@ export function buscar(indice: readonly Entrada[], consulta: string): Grupo[] {
   const digitos = /^[\d.\-/\s]+$/.test(consulta.trim()) ? consulta.replace(/\D/g, "") : "";
   const achados: Record<TipoItem, Resultado[]> = { companhia: [], bdr: [], instituicao: [] };
   for (const e of indice) {
-    const nivel = nivelDe(e, q, termos, digitos);
-    if (nivel != null) achados[e.r.tipo].push({ ...e.r, nivel });
+    let nivel = nivelDe(e, q, termos, digitos);
+    let r = e.r;
+    for (const a of nivel == null ? (e.anteriores ?? []) : []) {
+      nivel = nivelDe({ ...e, codigos: [], palavras: a.palavras, texto: a.texto }, q, termos, digitos);
+      if (nivel != null) {
+        r = { ...e.r, detalhe: [`antes: ${a.nome}`, e.r.detalhe].join(" · ") };
+        break;
+      }
+    }
+    if (nivel != null) achados[r.tipo].push({ ...r, nivel });
   }
   return (Object.keys(achados) as TipoItem[])
     .filter((t) => achados[t].length)

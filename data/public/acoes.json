@@ -1,6 +1,7 @@
 {
 "companhias": [
 {
+"apelidos": [],
 "cnpj": "08.773.135/0001-00",
 "codigo_cvm": "25224",
 "detalhe_b3": true,
@@ -35,6 +36,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "2W ENERGIA",
 "razao_social": "2W ECOBANK S.A.",
 "segmento": "BN",
@@ -43,6 +45,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "94.813.102/0001-70",
 "codigo_cvm": "25950",
 "detalhe_b3": true,
@@ -77,6 +80,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "3TENTOS",
 "razao_social": "TRÊS TENTOS AGROINDUSTRIAL S/A",
 "segmento": "NM",
@@ -91,6 +95,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.851.771/0001-55",
 "codigo_cvm": "16284",
 "detalhe_b3": true,
@@ -125,6 +130,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "524 PARTICIP",
 "razao_social": "524 PARTICIPACOES S.A.",
 "segmento": "B",
@@ -139,6 +145,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "28.195.667/0001-06",
 "codigo_cvm": "20958",
 "detalhe_b3": true,
@@ -173,6 +180,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO ABC BRASIL S/A"
+],
 "pregao": "ABC BRASIL",
 "razao_social": "BCO ABC BRASIL S.A.",
 "segmento": "N2",
@@ -187,6 +197,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "82.643.537/0001-34",
 "codigo_cvm": "5380",
 "detalhe_b3": true,
@@ -221,6 +232,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "ACO ALTONA",
 "razao_social": "ELECTRO ACO ALTONA S.A.",
 "segmento": "B",
@@ -240,6 +252,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.636.657/0001-99",
 "codigo_cvm": "26425",
 "detalhe_b3": true,
@@ -265,6 +278,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ACO VERDE",
 "razao_social": "AÇO VERDE DO BRASIL S.A.",
 "segmento": "BN",
@@ -273,6 +287,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.827.501/0001-58",
 "codigo_cvm": "23396",
 "detalhe_b3": true,
@@ -298,6 +313,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AEGEA",
 "razao_social": "AEGEA SANEAMENTO PARTICIPAÇÕES S.A.",
 "segmento": "BN",
@@ -306,6 +322,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "12.528.708/0001-07",
 "codigo_cvm": "25283",
 "detalhe_b3": true,
@@ -340,6 +357,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A."
+],
 "pregao": "AERIS",
 "razao_social": "AERIS IND. E COM. DE EQUIP. GERACAO DE ENERGIA S/A",
 "segmento": "NM",
@@ -354,6 +374,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.016.440/0001-62",
 "codigo_cvm": "16527",
 "detalhe_b3": true,
@@ -388,6 +409,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AES SUL DISTRIB. GAÚCHA DE ENERGIA S.A."
+],
 "pregao": "AES SUL",
 "razao_social": "RGE SUL DISTRIBUIDORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -396,6 +420,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.194.724/0001-13",
 "codigo_cvm": "26174",
 "detalhe_b3": true,
@@ -430,6 +455,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AES Brasil Operações S.A."
+],
 "pregao": "AESOPERACOES",
 "razao_social": "AUREN OPERAÇÕES S.A.",
 "segmento": "B",
@@ -444,6 +472,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.338.320/0001-00",
 "codigo_cvm": "22179",
 "detalhe_b3": true,
@@ -478,6 +507,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AFLUENTE T",
 "razao_social": "AFLUENTE TRANSMISSÃO DE ENERGIA ELÉTRICA S/A",
 "segmento": "B",
@@ -492,6 +522,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.212.396/0001-91",
 "codigo_cvm": "27324",
 "detalhe_b3": true,
@@ -526,6 +557,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AGASUS S.A.",
 "razao_social": "VOKE S.A.",
 "segmento": "BN",
@@ -534,6 +566,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "21.240.146/0001-84",
 "codigo_cvm": "25658",
 "detalhe_b3": true,
@@ -568,6 +601,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AGROGALAXY",
 "razao_social": "AGROGALAXY PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -582,6 +616,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "42.310.775/0001-03",
 "codigo_cvm": "26735",
 "detalhe_b3": true,
@@ -607,6 +642,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AGUAS RIO 1",
 "razao_social": "ÁGUAS DO RIO 1 SPE S.A.",
 "segmento": "BN",
@@ -615,6 +651,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.644.220/0001-06",
 "codigo_cvm": "26743",
 "detalhe_b3": true,
@@ -640,6 +677,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AGUAS RIO 4",
 "razao_social": "ÁGUAS DO RIO 4 SPE S.A.",
 "segmento": "BN",
@@ -648,6 +686,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "45.456.117/0001-12",
 "codigo_cvm": "27359",
 "detalhe_b3": true,
@@ -673,6 +712,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AGUASSERTAO",
 "razao_social": "ÁGUAS DO SERTÃO S.A.",
 "segmento": "BN",
@@ -681,6 +721,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "27.157.474/0001-06",
 "codigo_cvm": "25615",
 "detalhe_b3": true,
@@ -706,6 +747,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AGUASTERESIN",
 "razao_social": "AGUAS DE TERESINA SANEAMENTO SPE S.A.",
 "segmento": "BN",
@@ -714,6 +756,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "23.438.929/0001-00",
 "codigo_cvm": "25194",
 "detalhe_b3": true,
@@ -748,6 +791,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"TRIPLE PLAY BRASIL PARTICIPAÇÕES S.A."
+],
 "pregao": "ALARES",
 "razao_social": "ALARES INTERNET PARTICIPACOES S/A",
 "segmento": "BN",
@@ -756,6 +802,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "17.167.396/0001-69",
 "codigo_cvm": "9954",
 "detalhe_b3": true,
@@ -790,6 +837,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALFA HOLDING",
 "razao_social": "ALFA HOLDINGS S.A.",
 "segmento": "B",
@@ -814,6 +862,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "71.208.516/0001-74",
 "codigo_cvm": "21032",
 "detalhe_b3": true,
@@ -848,6 +897,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALGAR TELEC",
 "razao_social": "ALGAR TELECOM S/A",
 "segmento": "BN",
@@ -856,6 +906,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "61.156.931/0001-78",
 "codigo_cvm": "12823",
 "detalhe_b3": true,
@@ -890,6 +941,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"SIDERURGICA J. L. ALIPERTI S.A."
+],
 "pregao": "ALIPERTI",
 "razao_social": "ALIPERTI S.A.",
 "segmento": "B",
@@ -909,6 +963,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "24.962.466/0001-36",
 "codigo_cvm": "15300",
 "detalhe_b3": true,
@@ -943,6 +998,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ALL - AMÉRICA LATINA LOGÍSTICA MALHA NORTE S.A."
+],
 "pregao": "ALL NORTE",
 "razao_social": "RUMO MALHA NORTE S.A.",
 "segmento": "BN",
@@ -951,6 +1009,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.502.844/0001-66",
 "codigo_cvm": "17930",
 "detalhe_b3": true,
@@ -985,6 +1044,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ALL - AMÉRICA LATINA LOGÍSTICA MALHA PAULISTA S.A."
+],
 "pregao": "ALL PAULISTA",
 "razao_social": "RUMO MALHA PAULISTA S.A.",
 "segmento": "BN",
@@ -993,6 +1055,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.771.949/0001-35",
 "codigo_cvm": "24058",
 "detalhe_b3": true,
@@ -1027,6 +1090,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CENTRO DE IMAGEM DIAGNOSTICOS S.A."
+],
 "pregao": "ALLIAR",
 "razao_social": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -1041,6 +1107,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "20.247.322/0001-47",
 "codigo_cvm": "25330",
 "detalhe_b3": true,
@@ -1075,6 +1142,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALLIED",
 "razao_social": "ALLIED TECNOLOGIA S.A.",
 "segmento": "NM",
@@ -1089,6 +1157,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "05.878.397/0001-32",
 "codigo_cvm": "22357",
 "detalhe_b3": true,
@@ -1123,6 +1192,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Aliansce Sonae Shopping Centers S.A.",
+"SONAE SIERRA BRASIL S.A."
+],
 "pregao": "ALLOS",
 "razao_social": "ALLOS S.A",
 "segmento": "NM",
@@ -1137,6 +1210,9 @@
 ]
 },
 {
+"apelidos": [
+"Havaianas"
+],
 "cnpj": "61.079.117/0001-05",
 "codigo_cvm": "10456",
 "detalhe_b3": true,
@@ -1171,6 +1247,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"SAO PAULO ALPARGATAS SA"
+],
 "pregao": "ALPARGATAS",
 "razao_social": "ALPARGATAS S.A.",
 "segmento": "N1",
@@ -1190,6 +1269,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.811.931/0001-00",
 "codigo_cvm": "25275",
 "detalhe_b3": true,
@@ -1224,6 +1304,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALPHAVILLE",
 "razao_social": "ALPHAVILLE S.A.",
 "segmento": "NM",
@@ -1248,6 +1329,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "48.344.725/0007-19",
 "codigo_cvm": "27030",
 "detalhe_b3": true,
@@ -1282,6 +1364,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALTHAIA SA",
 "razao_social": "ALTHAIA S.A. INDÚSTRIA FARMACÊUTICA",
 "segmento": "BN",
@@ -1290,6 +1373,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.262.121/0001-13",
 "codigo_cvm": "27430",
 "detalhe_b3": true,
@@ -1315,6 +1399,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALUBARMETAIS",
 "razao_social": "ALUBAR METAIS E CABOS S.A.",
 "segmento": "BN",
@@ -1323,6 +1408,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.364.948/0001-38",
 "codigo_cvm": "21490",
 "detalhe_b3": true,
@@ -1357,6 +1443,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ALUPAR",
 "razao_social": "ALUPAR INVESTIMENTO S/A",
 "segmento": "N2",
@@ -1381,6 +1468,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.974.211/0001-25",
 "codigo_cvm": "24937",
 "detalhe_b3": true,
@@ -1415,6 +1503,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AMARELA",
 "razao_social": "LINHA AMARELA S.A. - LAMSA",
 "segmento": "BN",
@@ -1423,6 +1512,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.902.979/0001-44",
 "codigo_cvm": "922",
 "detalhe_b3": true,
@@ -1457,6 +1547,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO DA AMAZÔNIA S.A."
+],
 "pregao": "AMAZONIA",
 "razao_social": "BCO AMAZONIA S.A.",
 "segmento": "B",
@@ -1471,6 +1564,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.526.557/0001-00",
 "codigo_cvm": "23264",
 "detalhe_b3": true,
@@ -1505,6 +1599,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AMBEV S/A",
 "razao_social": "AMBEV S.A.",
 "segmento": "B",
@@ -1519,6 +1614,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.648.266/0001-24",
 "codigo_cvm": "24961",
 "detalhe_b3": true,
@@ -1553,6 +1649,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AMBIPAR PARTICIP. E EMPREEND. S.A. - EM RECUPERAÇÃO JUDICIAL"
+],
 "pregao": "AMBIPAR",
 "razao_social": "AMBIPAR PARTICIPACOES E EMPREENDIMENTOS S/A",
 "segmento": "NM",
@@ -1567,6 +1666,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.776.574/0001-56",
 "codigo_cvm": "20990",
 "detalhe_b3": true,
@@ -1601,6 +1701,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"B2W - COMPANHIA DIGITAL",
+"B2W - COMPANHIA GLOBAL DO VAREJO"
+],
 "pregao": "AMERICANAS",
 "razao_social": "AMERICANAS S.A",
 "segmento": "NM",
@@ -1620,6 +1724,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.050.071/0001-58",
 "codigo_cvm": "3050",
 "detalhe_b3": true,
@@ -1654,6 +1759,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AMPLA ENERG",
 "razao_social": "AMPLA ENERGIA E SERVICOS S.A.",
 "segmento": "B",
@@ -1668,6 +1774,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.560.878/0001-07",
 "codigo_cvm": "26468",
 "detalhe_b3": true,
@@ -1693,6 +1800,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ANCHIETA",
 "razao_social": "HOSPITAL ANCHIETA S.A.",
 "segmento": "BN",
@@ -1701,6 +1809,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.288.252/0001-32",
 "codigo_cvm": "23248",
 "detalhe_b3": true,
@@ -1735,6 +1844,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"GAEC EDUCAÇÃO S/A"
+],
 "pregao": "ANIMA",
 "razao_social": "ANIMA HOLDING S.A.",
 "segmento": "NM",
@@ -1749,6 +1861,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "18.903.785/0001-78",
 "codigo_cvm": "26565",
 "detalhe_b3": true,
@@ -1774,6 +1887,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARAGUAIA",
 "razao_social": "HOLDING DO ARAGUAIA S.A",
 "segmento": "BN",
@@ -1782,6 +1896,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "24.624.551/0001-94",
 "codigo_cvm": "24120",
 "detalhe_b3": true,
@@ -1816,6 +1931,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARGO ENERGIA",
 "razao_social": "ARGO ENERGIA EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
 "segmento": "BN",
@@ -1824,6 +1940,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "24.624.490/0001-65",
 "codigo_cvm": "24210",
 "detalhe_b3": true,
@@ -1849,6 +1966,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARGOTRANSM",
 "razao_social": "ARGO TRANSMISSAO DE ENERGIA S.A.",
 "segmento": "BN",
@@ -1857,6 +1975,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "21.728.083/0001-00",
 "codigo_cvm": "26654",
 "detalhe_b3": true,
@@ -1882,6 +2001,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARGOTRANSVII",
 "razao_social": "ARGO VII TRANSMISSÃO DE ENERGIA S.A.",
 "segmento": "BN",
@@ -1890,6 +2010,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "20.514.555/0001-69",
 "codigo_cvm": "26670",
 "detalhe_b3": true,
@@ -1915,6 +2036,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARGOVITRANS",
 "razao_social": "ARGO VI TRASMISSAO DE ENERGIA SA",
 "segmento": "BN",
@@ -1923,6 +2045,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "20.514.590/0001-88",
 "codigo_cvm": "26662",
 "detalhe_b3": true,
@@ -1948,6 +2071,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARGOVTRANS",
 "razao_social": "ARGO V TRANSMISSAO DE ENERGIA SA",
 "segmento": "BN",
@@ -1956,6 +2080,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.242.184/0001-04",
 "codigo_cvm": "26069",
 "detalhe_b3": true,
@@ -1990,6 +2115,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ARMAC",
 "razao_social": "ARMAC LOCAÇÃO. LOGÍSTICA E SERVIÇOS S.A.",
 "segmento": "NM",
@@ -2004,6 +2130,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.919.555/0001-67",
 "codigo_cvm": "19771",
 "detalhe_b3": true,
@@ -2038,6 +2165,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"OBRASCON HUARTE LAIN BRASIL S/A"
+],
 "pregao": "ARTERIS",
 "razao_social": "ARTERIS S.A.",
 "segmento": "BN",
@@ -2046,6 +2176,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.359.927/0001-97",
 "codigo_cvm": "26514",
 "detalhe_b3": false,
@@ -2071,6 +2202,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ASABRANCAH",
 "razao_social": "ASA BRANCA HOLDING S.A.",
 "segmento": "?",
@@ -2079,6 +2211,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "06.057.223/0001-71",
 "codigo_cvm": "25372",
 "detalhe_b3": true,
@@ -2113,6 +2246,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ASSAI",
 "razao_social": "SENDAS DISTRIBUIDORA S.A.",
 "segmento": "NM",
@@ -2127,6 +2261,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "38.286.323/0001-66",
 "codigo_cvm": "27545",
 "detalhe_b3": true,
@@ -2152,6 +2287,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ASSURUA",
 "razao_social": "ASSURUÁ 4 E 5 HOLDING ENERGIA S.A.",
 "segmento": "BN",
@@ -2160,6 +2296,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "23.994.857/0001-70",
 "codigo_cvm": "27677",
 "detalhe_b3": true,
@@ -2194,6 +2331,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ATOM EDUC",
 "razao_social": "ATOM EDUCAÇÃO E EDITORA S.A.",
 "segmento": "B",
@@ -2208,6 +2346,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.213.823/0001-07",
 "codigo_cvm": "26590",
 "detalhe_b3": true,
@@ -2233,6 +2372,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AURAALMASMIN",
 "razao_social": "AURA ALMAS MINERAÇÃO S.A.",
 "segmento": "BN",
@@ -2241,6 +2381,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "28.594.234/0001-23",
 "codigo_cvm": "26620",
 "detalhe_b3": true,
@@ -2275,6 +2416,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AUREN",
 "razao_social": "AUREN ENERGIA S.A.",
 "segmento": "NM",
@@ -2289,6 +2431,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.451.848/0001-62",
 "codigo_cvm": "20192",
 "detalhe_b3": true,
@@ -2323,6 +2466,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONCESSIONÁRIA SO SISTEMA ANHANGUERA BANDEIRANTES S/A",
+"CONCESSIONÁRIA DO SISTEMA ANHANGUERA BANDEIRANTES S/A"
+],
 "pregao": "AUTOBAN",
 "razao_social": "CONC SIST ANHANG-BANDEIRANT S.A. AUTOBAN",
 "segmento": "BN",
@@ -2331,6 +2478,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.326.342/0001-70",
 "codigo_cvm": "21989",
 "detalhe_b3": true,
@@ -2365,6 +2513,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AUTOFERDIAS",
 "razao_social": "AUTOPISTA FERNÃO DIAS SA",
 "segmento": "BN",
@@ -2373,6 +2522,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.313.969/0001-97",
 "codigo_cvm": "21997",
 "detalhe_b3": true,
@@ -2407,6 +2557,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AUTOLITSUL",
 "razao_social": "AUTOPISTA LITORAL SUL",
 "segmento": "BN",
@@ -2415,6 +2566,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "35.654.688/0001-08",
 "codigo_cvm": "27707",
 "detalhe_b3": true,
@@ -2449,6 +2601,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AUTOMOB",
 "razao_social": "AUTOMOB PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -2463,6 +2616,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.324.949/0001-11",
 "codigo_cvm": "22004",
 "detalhe_b3": true,
@@ -2497,6 +2651,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AUTOPISTA",
 "razao_social": "AUTOPISTA FLUMINENSE S.A.",
 "segmento": "BN",
@@ -2505,6 +2660,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.325.109/0001-73",
 "codigo_cvm": "21970",
 "detalhe_b3": true,
@@ -2539,6 +2695,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AUTOPLANSUL",
 "razao_social": "AUTOPISTA PLANALTO SUL SA",
 "segmento": "BN",
@@ -2547,6 +2704,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.001.180/0001-26",
 "codigo_cvm": "2437",
 "detalhe_b3": true,
@@ -2581,6 +2739,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CENTRAIS ELET BRAS S.A. - ELETROBRAS",
+"CENTRAIS ELETRICAS BRASILEIRAS SA"
+],
 "pregao": "AXIA ENERGIA",
 "razao_social": "AXIA ENERGIA S.A.",
 "segmento": "NM",
@@ -2615,6 +2777,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.541.368/0001-16",
 "codigo_cvm": "3328",
 "detalhe_b3": true,
@@ -2640,6 +2803,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AXIA NORDEST",
 "razao_social": "AXIA ENERGIA NORDESTE S.A.",
 "segmento": "BN",
@@ -2648,6 +2812,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.357.038/0001-16",
 "codigo_cvm": "27472",
 "detalhe_b3": true,
@@ -2673,6 +2838,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AXIA NORTE",
 "razao_social": "CENTRAIS ELÉTRICAS DO NORTE DO BRASIL S.A",
 "segmento": "BN",
@@ -2681,6 +2847,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.016.507/0001-69",
 "codigo_cvm": "27480",
 "detalhe_b3": true,
@@ -2706,6 +2873,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AXIASUL",
 "razao_social": "AXIA ENERGIA SUL S.A.",
 "segmento": "BN",
@@ -2714,6 +2882,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "61.351.532/0001-68",
 "codigo_cvm": "11975",
 "detalhe_b3": true,
@@ -2748,6 +2917,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AZEVEDO & TRAVASSOS SA"
+],
 "pregao": "AZEVEDO",
 "razao_social": "AZEVEDO E TRAVASSOS S.A.",
 "segmento": "B",
@@ -2767,6 +2939,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "52.017.473/0001-03",
 "codigo_cvm": "27626",
 "detalhe_b3": true,
@@ -2801,6 +2974,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AZT ENERGIA",
 "razao_social": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
 "segmento": "B",
@@ -2820,6 +2994,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.305.994/0001-29",
 "codigo_cvm": "24112",
 "detalhe_b3": true,
@@ -2854,6 +3029,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "AZUL",
 "razao_social": "AZUL S.A.",
 "segmento": "N2",
@@ -2888,6 +3064,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.590.234/0001-76",
 "codigo_cvm": "22349",
 "detalhe_b3": true,
@@ -2922,6 +3099,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AREZZO INDÚSTRIA E COMÉRCIO S.A."
+],
 "pregao": "AZZAS 2154",
 "razao_social": "AZZAS 2154 S.A.",
 "segmento": "NM",
@@ -2936,6 +3116,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "52.270.350/0001-71",
 "codigo_cvm": "27634",
 "detalhe_b3": true,
@@ -2970,6 +3151,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Companhia Brasileira de Serviços Financeiros",
+"REAG TRUST S.A"
+],
 "pregao": "B100 S.A.",
 "razao_social": "B100 S.A.",
 "segmento": "NM",
@@ -2984,6 +3169,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.346.601/0001-25",
 "codigo_cvm": "21610",
 "detalhe_b3": true,
@@ -3018,6 +3204,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BM&F BOVESPA S/A - BOLSA DE VALORES, MERCADORIAS E FUTUROS"
+],
 "pregao": "B3",
 "razao_social": "B3 S.A. - BRASIL. BOLSA. BALCÃO",
 "segmento": "NM",
@@ -3032,6 +3221,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.186.680/0001-74",
 "codigo_cvm": "24600",
 "detalhe_b3": true,
@@ -3066,6 +3256,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BANCO BMG",
 "razao_social": "BANCO BMG S.A.",
 "segmento": "N1",
@@ -3080,6 +3271,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "13.009.717/0001-46",
 "codigo_cvm": "1120",
 "detalhe_b3": true,
@@ -3114,6 +3306,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO ESTADO SERGIPE SA"
+],
 "pregao": "BANESE",
 "razao_social": "BCO ESTADO DE SERGIPE S.A. - BANESE",
 "segmento": "B",
@@ -3133,6 +3328,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "28.127.603/0001-78",
 "codigo_cvm": "1155",
 "detalhe_b3": true,
@@ -3167,6 +3363,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO"
+],
 "pregao": "BANESTES",
 "razao_social": "BANESTES S.A. - BCO EST ESPIRITO SANTO",
 "segmento": "B",
@@ -3186,6 +3385,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.913.711/0001-08",
 "codigo_cvm": "1171",
 "detalhe_b3": true,
@@ -3220,6 +3420,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO DO ESTADO DO PARÁ S/A."
+],
 "pregao": "BANPARA",
 "razao_social": "BCO ESTADO DO PARA S.A.",
 "segmento": "B",
@@ -3234,6 +3437,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.702.067/0001-96",
 "codigo_cvm": "1210",
 "detalhe_b3": true,
@@ -3259,6 +3463,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BANRISUL",
 "razao_social": "BCO ESTADO DO RIO GRANDE DO SUL S.A.",
 "segmento": "N1",
@@ -3283,6 +3488,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.851.615/0001-53",
 "codigo_cvm": "1520",
 "detalhe_b3": true,
@@ -3317,6 +3523,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BARDELLA SA INDS MECANICAS"
+],
 "pregao": "BARDELLA",
 "razao_social": "BARDELLA S.A. INDUSTRIAS MECANICAS",
 "segmento": "B",
@@ -3336,6 +3545,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.374.161/0001-30",
 "codigo_cvm": "1562",
 "detalhe_b3": true,
@@ -3370,6 +3580,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BAUMER",
 "razao_social": "BAUMER S.A.",
 "segmento": "B",
@@ -3389,6 +3600,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.107.327/0001-20",
 "codigo_cvm": "24660",
 "detalhe_b3": true,
@@ -3423,6 +3635,7 @@
 "segmento_cvm": "Bovespa Mais",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "BBMLOGISTICA",
 "razao_social": "BBM LOGISTICA S.A.",
 "segmento": "B",
@@ -3437,6 +3650,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.344.597/0001-94",
 "codigo_cvm": "23159",
 "detalhe_b3": true,
@@ -3471,6 +3685,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BBSEGURIDADE",
 "razao_social": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -3485,6 +3700,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.042.817/0001-05",
 "codigo_cvm": "25500",
 "detalhe_b3": true,
@@ -3519,6 +3735,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BEMOBI TECH",
 "razao_social": "BEMOBI MOBILE TECH S.A.",
 "segmento": "NM",
@@ -3533,6 +3750,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.762.124/0001-30",
 "codigo_cvm": "17884",
 "detalhe_b3": true,
@@ -3567,6 +3785,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BETAPART",
 "razao_social": "BETAPART PARTICIPACOES S.A.",
 "segmento": "B",
@@ -3581,6 +3800,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "56.992.423/0001-90",
 "codigo_cvm": "1694",
 "detalhe_b3": true,
@@ -3615,6 +3835,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "BIC MONARK",
 "razao_social": "BICICLETAS MONARK S.A.",
 "segmento": "MP",
@@ -3629,6 +3850,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "45.987.245/0001-92",
 "codigo_cvm": "701",
 "detalhe_b3": true,
@@ -3663,6 +3885,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BAHEMA EDUCAÇÃO S.A.",
+"BAHEMA SA"
+],
 "pregao": "BIOMA EDUC",
 "razao_social": "BIOMA EDUCAÇÃO S.A.",
 "segmento": "B",
@@ -3677,6 +3903,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.752.991/0001-10",
 "codigo_cvm": "19305",
 "detalhe_b3": true,
@@ -3711,6 +3938,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BIOMM",
 "razao_social": "BIOMM S.A.",
 "segmento": "N2",
@@ -3745,6 +3973,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "58.430.828/0001-60",
 "codigo_cvm": "24627",
 "detalhe_b3": true,
@@ -3779,6 +4008,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BLAU",
 "razao_social": "BLAU FARMACÊUTICA S.A.",
 "segmento": "NM",
@@ -3793,6 +4023,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "24.921.465/0001-43",
 "codigo_cvm": "26204",
 "detalhe_b3": true,
@@ -3827,6 +4058,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BLUEFIT",
 "razao_social": "BLUEFIT ACADEMIAS DE GINÁSTICA E PARTICIPAÇÕES S.A",
 "segmento": "BN",
@@ -3835,6 +4067,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.807.374/0001-77",
 "codigo_cvm": "25704",
 "detalhe_b3": true,
@@ -3869,6 +4102,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BOA SAFRA",
 "razao_social": "BOA SAFRA SEMENTES S.A.",
 "segmento": "NM",
@@ -3883,6 +4117,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "50.564.053/0001-03",
 "codigo_cvm": "12190",
 "detalhe_b3": true,
@@ -3917,6 +4152,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BOMBRIL",
 "razao_social": "BOMBRIL S.A.",
 "segmento": "B",
@@ -3936,6 +4172,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.977.745/0001-91",
 "codigo_cvm": "19909",
 "detalhe_b3": true,
@@ -3970,6 +4207,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BR MALLS PAR",
 "razao_social": "BR MALLS PARTICIPACOES S.A.",
 "segmento": "BN",
@@ -3978,6 +4216,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.739.356/0001-03",
 "codigo_cvm": "25860",
 "detalhe_b3": true,
@@ -4012,6 +4251,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BR ADVISORY PARTNERS PARTICIPAÇÕES S.A."
+],
 "pregao": "BR PARTNERS",
 "razao_social": "BRBI BR PARTNERS S.A.",
 "segmento": "N2",
@@ -4026,6 +4268,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "35.764.708/0001-01",
 "codigo_cvm": "27499",
 "detalhe_b3": true,
@@ -4051,6 +4294,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BR TECNO",
 "razao_social": "BRASIL TECNOLOGIA E PARTICIPAÇÕES S.A.",
 "segmento": "BN",
@@ -4059,6 +4303,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.041.460/0001-93",
 "codigo_cvm": "27022",
 "detalhe_b3": true,
@@ -4084,6 +4329,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BR TELECMULT",
 "razao_social": "V. TAL  REDE NEUTRA DE TELECOMUNICAÇÕES S.A.",
 "segmento": "BN",
@@ -4092,6 +4338,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.746.948/0001-12",
 "codigo_cvm": "906",
 "detalhe_b3": true,
@@ -4126,6 +4373,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO BRADESCO S.A."
+],
 "pregao": "BRADESCO",
 "razao_social": "BCO BRADESCO S.A.",
 "segmento": "N1",
@@ -4145,6 +4395,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "47.509.120/0001-82",
 "codigo_cvm": "19640",
 "detalhe_b3": true,
@@ -4179,6 +4430,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BRADESCO LEASING S.A. - ARRENDAMENTO MERCANTIL"
+],
 "pregao": "BRADESCO LSG",
 "razao_social": "BRADESCO LEASING S.A. ARREND MERCANTIL",
 "segmento": "BN",
@@ -4187,6 +4441,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "03.847.461/0001-92",
 "codigo_cvm": "18724",
 "detalhe_b3": true,
@@ -4221,6 +4476,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRADESPAR",
 "razao_social": "BRADESPAR S.A.",
 "segmento": "N1",
@@ -4240,6 +4496,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "58.119.199/0001-51",
 "codigo_cvm": "20125",
 "detalhe_b3": true,
@@ -4274,6 +4531,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ODONTOPREV S.A."
+],
 "pregao": "BRADSAUDE",
 "razao_social": "BRADSAUDE S.A.",
 "segmento": "NM",
@@ -4288,6 +4548,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.000.000/0001-91",
 "codigo_cvm": "1023",
 "detalhe_b3": true,
@@ -4322,6 +4583,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO DO BRASIL S.A."
+],
 "pregao": "BRASIL",
 "razao_social": "BCO BRASIL S.A.",
 "segmento": "NM",
@@ -4346,6 +4610,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.267.630/0001-03",
 "codigo_cvm": "28002",
 "detalhe_b3": true,
@@ -4371,6 +4636,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRASIL EDUCA",
 "razao_social": "COMPANHIA BRASILEIRA DE EDUCAÇÃO E SISTEMAS DE ENS",
 "segmento": "BN",
@@ -4379,6 +4645,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "07.628.528/0001-59",
 "codigo_cvm": "20036",
 "detalhe_b3": true,
@@ -4413,6 +4680,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRASILAGRO",
 "razao_social": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
 "segmento": "NM",
@@ -4427,6 +4695,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "42.150.391/0001-70",
 "codigo_cvm": "4820",
 "detalhe_b3": true,
@@ -4461,6 +4730,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRASKEM",
 "razao_social": "BRASKEM S.A.",
 "segmento": "N1",
@@ -4485,6 +4755,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.091.809/0001-55",
 "codigo_cvm": "25291",
 "detalhe_b3": true,
@@ -4519,6 +4790,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"3R Petroleum Óleo e Gás S.A."
+],
 "pregao": "BRAVA",
 "razao_social": "BRAVA ENERGIA S.A.",
 "segmento": "NM",
@@ -4533,6 +4807,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "14.292.540/0001-09",
 "codigo_cvm": "27316",
 "detalhe_b3": true,
@@ -4558,6 +4833,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRAZIL TOWER",
 "razao_social": "BRAZIL TOWER. CESSÃO DE INFRA-ESTRUTURAS S.A",
 "segmento": "BN",
@@ -4566,6 +4842,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.000.208/0001-00",
 "codigo_cvm": "14206",
 "detalhe_b3": true,
@@ -4600,6 +4877,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BRB BANCO DE BRASILIA S.A."
+],
 "pregao": "BRB BANCO",
 "razao_social": "BRB BCO DE BRASILIA S.A.",
 "segmento": "B",
@@ -4629,6 +4909,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.838.723/0001-27",
 "codigo_cvm": "16292",
 "detalhe_b3": true,
@@ -4663,6 +4944,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BRF - BRASIL FOODS SA"
+],
 "pregao": "BRF SA",
 "razao_social": "BRF S.A.",
 "segmento": "BN",
@@ -4671,6 +4955,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.601.397/0001-28",
 "codigo_cvm": "27693",
 "detalhe_b3": true,
@@ -4705,6 +4990,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRISANET",
 "razao_social": "BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.",
 "segmento": "NM",
@@ -4719,6 +5005,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "24.396.489/0001-20",
 "codigo_cvm": "24830",
 "detalhe_b3": true,
@@ -4753,6 +5040,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRK AMBI PAR",
 "razao_social": "BRK AMBIENTAL PARTICIPACOES S/A",
 "segmento": "BN",
@@ -4761,6 +5049,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "39.580.673/0001-01",
 "codigo_cvm": "26999",
 "detalhe_b3": true,
@@ -4786,6 +5075,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRK AMBIENTA",
 "razao_social": "BRK AMBIENTAL - REGIÃO METROPOLITANA DE MACEIÓ S.A",
 "segmento": "BN",
@@ -4794,6 +5084,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "36.542.025/0001-64",
 "codigo_cvm": "23817",
 "detalhe_b3": true,
@@ -4828,6 +5119,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BRQ",
 "razao_social": "BRQ SOLUCOES EM INFORMATICA S.A.",
 "segmento": "B",
@@ -4842,6 +5134,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.626.426/0001-06",
 "codigo_cvm": "27774",
 "detalhe_b3": true,
@@ -4867,6 +5160,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "BTG COMMOD",
 "razao_social": "BTG PACTUAL COMMODITIES SERTRADING S.A",
 "segmento": "BN",
@@ -4875,6 +5169,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "30.306.294/0001-45",
 "codigo_cvm": "22616",
 "detalhe_b3": true,
@@ -4909,6 +5204,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO BTG PACTUAL S/A"
+],
 "pregao": "BTGP BANCO",
 "razao_social": "BCO BTG PACTUAL S.A.",
 "segmento": "N2",
@@ -4933,6 +5231,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "05.336.882/0001-84",
 "codigo_cvm": "22683",
 "detalhe_b3": true,
@@ -4958,6 +5257,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CACHOEIRA",
 "razao_social": "CACHOEIRA PAULISTA TRANSMISSORA ENERGIA S.A.",
 "segmento": "BN",
@@ -4966,6 +5266,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "07.040.108/0001-57",
 "codigo_cvm": "18546",
 "detalhe_b3": true,
@@ -4991,6 +5292,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CAGECE",
 "razao_social": "CAGECE - CIA DE AGUA E ESGOTO DO CEARA",
 "segmento": "BN",
@@ -4999,6 +5301,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "22.543.331/0001-00",
 "codigo_cvm": "23795",
 "detalhe_b3": true,
@@ -5033,6 +5336,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CAIXA SEGURI",
 "razao_social": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -5047,6 +5351,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.088.894/0001-08",
 "codigo_cvm": "2100",
 "detalhe_b3": true,
@@ -5081,6 +5386,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CAMBUCI",
 "razao_social": "CAMBUCI S.A.",
 "segmento": "B",
@@ -5095,6 +5401,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "64.904.295/0001-03",
 "codigo_cvm": "24228",
 "detalhe_b3": true,
@@ -5129,6 +5436,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CAMIL",
 "razao_social": "CAMIL ALIMENTOS S.A.",
 "segmento": "NM",
@@ -5143,6 +5451,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "82.508.433/0001-17",
 "codigo_cvm": "16861",
 "detalhe_b3": true,
@@ -5177,6 +5486,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA CATARINENSE DE AGUAS E SANEAMENTO-CASAN",
+"CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN"
+],
 "pregao": "CASAN",
 "razao_social": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN",
 "segmento": "B",
@@ -5196,6 +5509,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.041.260/0652-90",
 "codigo_cvm": "6505",
 "detalhe_b3": true,
@@ -5230,6 +5544,11 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VIA S.A.",
+"VIA VAREJO S.A.",
+"GLOBEX UTILIDADES SA"
+],
 "pregao": "CASAS BAHIA",
 "razao_social": "GRUPO CASAS BAHIA S.A.",
 "segmento": "NM",
@@ -5244,6 +5563,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.409.892/0001-73",
 "codigo_cvm": "25984",
 "detalhe_b3": true,
@@ -5278,6 +5598,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CBA",
 "razao_social": "COMPANHIA BRASILEIRA DE ALUMÍNIO",
 "segmento": "NM",
@@ -5292,6 +5613,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "45.242.914/0001-05",
 "codigo_cvm": "24848",
 "detalhe_b3": true,
@@ -5326,6 +5648,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"C&A Modas S.A."
+],
 "pregao": "CEA MODAS",
 "razao_social": "CEA MODAS S.A.",
 "segmento": "NM",
@@ -5340,6 +5665,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.070.698/0001-11",
 "codigo_cvm": "14451",
 "detalhe_b3": true,
@@ -5374,6 +5700,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB"
+],
 "pregao": "CEB",
 "razao_social": "CIA ENERGETICA DE BRASILIA",
 "segmento": "B",
@@ -5398,6 +5727,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.245.234/0001-00",
 "codigo_cvm": "3077",
 "detalhe_b3": true,
@@ -5432,6 +5762,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA"
+],
 "pregao": "CEDRO",
 "razao_social": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
 "segmento": "N1",
@@ -5451,6 +5784,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.467.115/0001-00",
 "codigo_cvm": "20648",
 "detalhe_b3": true,
@@ -5485,6 +5819,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA"
+],
 "pregao": "CEEE-D",
 "razao_social": "CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D",
 "segmento": "B",
@@ -5504,6 +5841,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "39.881.421/0001-04",
 "codigo_cvm": "27154",
 "detalhe_b3": true,
@@ -5538,6 +5876,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Companhia Estadual de Geração de Energia Elétrica - CEEE-G"
+],
 "pregao": "CEEE-G",
 "razao_social": "CIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA-CEEE-G",
 "segmento": "BN",
@@ -5546,6 +5887,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "92.715.812/0001-31",
 "codigo_cvm": "3204",
 "detalhe_b3": true,
@@ -5580,6 +5922,11 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ESTADUAL DE TRANSMISSÃO DE ENERGIA ELETRICA - CEEE-T",
+"CIA ESTADUAL GER.TRANS.ENER.ELET-CEEE-GT",
+"CIA ESTADUAL DE GERACAO E TRANSMISSAO DE ENERGIA ELETRICA"
+],
 "pregao": "CEEE-T",
 "razao_social": "CPFL TRANSMISSÃO S.A.",
 "segmento": "BN",
@@ -5588,6 +5935,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.938.119/0001-69",
 "codigo_cvm": "16616",
 "detalhe_b3": true,
@@ -5622,6 +5970,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO"
+],
 "pregao": "CEG",
 "razao_social": "CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG",
 "segmento": "B",
@@ -5636,6 +5987,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "31.001.230/0001-07",
 "codigo_cvm": "24597",
 "detalhe_b3": true,
@@ -5661,6 +6013,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CELEO",
 "razao_social": "CELEO REDES TRANSMISSAO DE ENERGIA S/A",
 "segmento": "BN",
@@ -5669,6 +6022,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "83.878.892/0001-55",
 "codigo_cvm": "2461",
 "detalhe_b3": true,
@@ -5703,6 +6057,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CENTRAIS ELETRICAS DE SANTA CATARINA S.A"
+],
 "pregao": "CELESC",
 "razao_social": "CENTRAIS ELET DE SANTA CATARINA S.A.",
 "segmento": "N2",
@@ -5722,6 +6079,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.560.444/0001-93",
 "codigo_cvm": "21393",
 "detalhe_b3": true,
@@ -5756,6 +6114,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA CELG DE PARTICIPAÇÕES"
+],
 "pregao": "CELGPAR",
 "razao_social": "CIA CELG DE PARTICIPACOES - CELGPAR",
 "segmento": "B",
@@ -5770,6 +6131,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.835.932/0001-08",
 "codigo_cvm": "14362",
 "detalhe_b3": true,
@@ -5804,6 +6166,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CELPE",
 "razao_social": "CIA ENERGETICA DE PERNAMBUCO - CELPE",
 "segmento": "BN",
@@ -5812,6 +6175,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "93.828.986/0001-73",
 "codigo_cvm": "13854",
 "detalhe_b3": true,
@@ -5846,6 +6210,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "CEMEPE",
 "razao_social": "CEMEPE INVESTIMENTOS S.A.",
 "segmento": "B",
@@ -5865,6 +6230,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.155.730/0001-64",
 "codigo_cvm": "2453",
 "detalhe_b3": true,
@@ -5899,6 +6265,10 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ENERG MINAS GERAIS - CEMIG",
+"COMPANHIA ENERGETICA DE MINAS GERAIS - CEMIG"
+],
 "pregao": "CEMIG",
 "razao_social": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
 "segmento": "N1",
@@ -5918,6 +6288,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.981.180/0001-16",
 "codigo_cvm": "20303",
 "detalhe_b3": true,
@@ -5943,6 +6314,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CEMIG DIST",
 "razao_social": "CEMIG DISTRIBUICAO S.A.",
 "segmento": "BN",
@@ -5951,6 +6323,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "06.981.176/0001-58",
 "codigo_cvm": "20320",
 "detalhe_b3": true,
@@ -5976,6 +6349,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CEMIG GT",
 "razao_social": "CEMIG GERACAO E TRANSMISSAO S.A.",
 "segmento": "BN",
@@ -5984,6 +6358,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.322.396/0001-03",
 "codigo_cvm": "26522",
 "detalhe_b3": true,
@@ -6018,6 +6393,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CERRADINHO",
 "razao_social": "CERRADINHO BIOENERGIA S.A.",
 "segmento": "BN",
@@ -6026,6 +6402,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.933.603/0001-78",
 "codigo_cvm": "2577",
 "detalhe_b3": true,
@@ -6060,6 +6437,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CESP - COMPANHIA ENERGÉTICA DE SÃO PAULO"
+],
 "pregao": "CESP",
 "razao_social": "CESP - CIA ENERGETICA DE SAO PAULO",
 "segmento": "BN",
@@ -6068,6 +6448,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "19.014.221/0001-47",
 "codigo_cvm": "27103",
 "detalhe_b3": false,
@@ -6102,6 +6483,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CHINA THREE",
 "razao_social": "CHINA THREE GORGES BRASIL ENERGIA S.A.",
 "segmento": "?",
@@ -6110,6 +6492,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "27.137.879/0001-74",
 "codigo_cvm": "24147",
 "detalhe_b3": true,
@@ -6135,6 +6518,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CIA SEC BMG",
 "razao_social": "CIA SECURITIZADORA CRÉD. FINANC. CONSIGNADOS BMG",
 "segmento": "BN",
@@ -6143,6 +6527,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "35.522.178/0001-87",
 "codigo_cvm": "26107",
 "detalhe_b3": false,
@@ -6168,6 +6553,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CIASECURIT",
 "razao_social": "CIA SECURIT. DE CRÉDITOS FINA. CARTOES CONSIG. II",
 "segmento": "?",
@@ -6176,6 +6562,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.319.900/0001-50",
 "codigo_cvm": "26921",
 "detalhe_b3": true,
@@ -6201,6 +6588,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CICLUS AMBIE",
 "razao_social": "REGENERA RIO S.A",
 "segmento": "BN",
@@ -6209,6 +6597,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "01.027.058/0001-91",
 "codigo_cvm": "21733",
 "detalhe_b3": true,
@@ -6243,6 +6632,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CIELO",
 "razao_social": "CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO",
 "segmento": "BN",
@@ -6251,6 +6641,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "43.514.079/0001-81",
 "codigo_cvm": "27243",
 "detalhe_b3": true,
@@ -6276,6 +6667,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CLI SUL S.A.",
 "razao_social": "CLI SUL S.A.",
 "segmento": "BN",
@@ -6284,6 +6676,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.324.624/0001-18",
 "codigo_cvm": "22144",
 "detalhe_b3": true,
@@ -6318,6 +6711,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CMTRJ",
 "razao_social": "CONCESSÃO METROVIÁRIA DO RIO DE JANEIRO S.A.",
 "segmento": "BN",
@@ -6326,6 +6720,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "15.139.629/0001-94",
 "codigo_cvm": "14524",
 "detalhe_b3": true,
@@ -6360,6 +6755,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ELETRICIDADE DA BAHIA",
+"COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA"
+],
 "pregao": "COELBA",
 "razao_social": "CIA ELETRICIDADE EST. DA BAHIA - COELBA",
 "segmento": "B",
@@ -6384,6 +6783,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.047.251/0001-70",
 "codigo_cvm": "14869",
 "detalhe_b3": true,
@@ -6418,6 +6818,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ENERG CEARA - COELCE"
+],
 "pregao": "COELCE",
 "razao_social": "CIA ENERGETICA DO CEARA - COELCE",
 "segmento": "B",
@@ -6442,6 +6845,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.800.026/0001-40",
 "codigo_cvm": "17973",
 "detalhe_b3": true,
@@ -6476,6 +6880,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"KROTON EDUCACIONAL S.A."
+],
 "pregao": "COGNA ON",
 "razao_social": "COGNA EDUCAÇÃO S.A.",
 "segmento": "NM",
@@ -6490,6 +6897,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "25.369.840/0001-57",
 "codigo_cvm": "26280",
 "detalhe_b3": true,
@@ -6524,6 +6932,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMERC PARTICIPAÇÕES S.A."
+],
 "pregao": "COMERC PAR",
 "razao_social": "COMERC ENERGIA S.A.",
 "segmento": "B",
@@ -6538,6 +6949,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.856.571/0001-17",
 "codigo_cvm": "15636",
 "detalhe_b3": true,
@@ -6572,6 +6984,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS"
+],
 "pregao": "COMGAS",
 "razao_social": "CIA GAS DE SAO PAULO - COMGAS",
 "segmento": "B",
@@ -6591,6 +7006,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "21.389.501/0001-81",
 "codigo_cvm": "25127",
 "detalhe_b3": true,
@@ -6625,6 +7041,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "COMPASS",
 "razao_social": "COMPASS GAS E ENERGIA S.A.",
 "segmento": "NM",
@@ -6639,6 +7056,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "19.642.306/0001-70",
 "codigo_cvm": "23833",
 "detalhe_b3": true,
@@ -6664,6 +7082,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CONC MT SA",
 "razao_social": "CONCESSIONÁRIA DE RODOVIA SUL-MATOGROSSENSE S.A.",
 "segmento": "BN",
@@ -6672,6 +7091,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.531.501/0001-58",
 "codigo_cvm": "22268",
 "detalhe_b3": true,
@@ -6706,6 +7126,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONCESSIONARIA AUTO RAPOSO TAVARES S.A."
+],
 "pregao": "CONC RAPOSO",
 "razao_social": "CONC AUTO RAPOSO TAVARES S.A.",
 "segmento": "BN",
@@ -6714,6 +7137,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.938.574/0001-05",
 "codigo_cvm": "19208",
 "detalhe_b3": true,
@@ -6739,6 +7163,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CONC RIO TER",
 "razao_social": "CONC RIO-TERESOPOLIS S.A.",
 "segmento": "B",
@@ -6758,6 +7183,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "35.593.905/0001-05",
 "codigo_cvm": "26581",
 "detalhe_b3": true,
@@ -6783,6 +7209,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CONCECOVIAS",
 "razao_social": "CONCESSIONARIA ECOVIAS DO CERRADO S.A.",
 "segmento": "BN",
@@ -6791,6 +7218,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "19.521.322/0001-04",
 "codigo_cvm": "23922",
 "detalhe_b3": true,
@@ -6816,6 +7244,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CONCOESTE",
 "razao_social": "CONCESSIONÁRIA ROTA DO OESTE S.A.",
 "segmento": "BN",
@@ -6824,6 +7253,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "44.319.688/0001-42",
 "codigo_cvm": "27421",
 "detalhe_b3": true,
@@ -6849,6 +7279,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CONCRIOSP",
 "razao_social": "CONCESSIONÁRIA DO SISTEMA RODOVIÁRIO RIO - SP",
 "segmento": "BN",
@@ -6857,6 +7288,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "61.022.042/0001-18",
 "codigo_cvm": "4723",
 "detalhe_b3": true,
@@ -6891,6 +7323,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONST ADOLPHO LINDENBERG SA"
+],
 "pregao": "CONST A LIND",
 "razao_social": "CONSTRUTORA ADOLPHO LINDENBERG S.A.",
 "segmento": "B",
@@ -6910,6 +7345,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.032.433/0001-80",
 "codigo_cvm": "19100",
 "detalhe_b3": true,
@@ -6944,6 +7380,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ATMA PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL",
+"LIQ PARTICIPAÇÕES S.A."
+],
 "pregao": "CONTAX",
 "razao_social": "CONTAX PARTICIPAÇÕES S.A",
 "segmento": "B",
@@ -6958,6 +7398,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.802.794/0001-56",
 "codigo_cvm": "26158",
 "detalhe_b3": true,
@@ -6983,6 +7424,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CONTOUR",
 "razao_social": "ESSENTIA PCHS S.A",
 "segmento": "BN",
@@ -6991,6 +7433,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "17.281.106/0001-03",
 "codigo_cvm": "19445",
 "detalhe_b3": true,
@@ -7025,6 +7468,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA DE SANEAMENTO DE MINAS GERAIS"
+],
 "pregao": "COPASA",
 "razao_social": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
 "segmento": "NM",
@@ -7039,6 +7485,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "76.483.817/0001-20",
 "codigo_cvm": "14311",
 "detalhe_b3": true,
@@ -7073,6 +7520,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "COPEL",
 "razao_social": "CIA PARANAENSE DE ENERGIA - COPEL",
 "segmento": "NM",
@@ -7092,6 +7540,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.370.282/0001-70",
 "codigo_cvm": "24740",
 "detalhe_b3": true,
@@ -7117,6 +7566,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "COPEL G T SA",
 "razao_social": "COPEL GERACAO E TRANSMISSAO S.A.",
 "segmento": "BN",
@@ -7125,6 +7575,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.368.898/0001-06",
 "codigo_cvm": "26808",
 "detalhe_b3": true,
@@ -7150,6 +7601,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "COPELSA",
 "razao_social": "COPEL DISTRIBUIÇÃO S A",
 "segmento": "BN",
@@ -7158,6 +7610,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.845.676/0001-98",
 "codigo_cvm": "27669",
 "detalhe_b3": true,
@@ -7183,6 +7636,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CORPOREOS",
 "razao_social": "CORPOREOS SERVICOS TERAPEUTICOS SA",
 "segmento": "BN",
@@ -7191,6 +7645,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "15.114.494/0001-02",
 "codigo_cvm": "27260",
 "detalhe_b3": true,
@@ -7216,6 +7671,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CORREDOR LOG",
 "razao_social": "CORREDOR LOGÍSTICA E INFRAESTRUTURA S.A.",
 "segmento": "BN",
@@ -7224,6 +7680,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "92.802.784/0001-90",
 "codigo_cvm": "16748",
 "detalhe_b3": true,
@@ -7258,6 +7715,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Companhia Riograndense de Saneamento - CORSAN"
+],
 "pregao": "CORSAN",
 "razao_social": "CIA RIOGRANDENSE DE SANEAMENTO",
 "segmento": "BN",
@@ -7266,6 +7726,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "50.746.577/0001-15",
 "codigo_cvm": "19836",
 "detalhe_b3": true,
@@ -7300,6 +7761,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COSAN SA INDUSTRIA E COMERCIO"
+],
 "pregao": "COSAN",
 "razao_social": "COSAN S.A.",
 "segmento": "NM",
@@ -7314,6 +7778,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.324.196/0001-81",
 "codigo_cvm": "18139",
 "detalhe_b3": true,
@@ -7348,6 +7813,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ENERGÉTICA DO RIO GRANDE DO NORTE"
+],
 "pregao": "COSERN",
 "razao_social": "CIA ENERGETICA DO RIO GDE NORTE - COSERN",
 "segmento": "BN",
@@ -7356,6 +7824,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.429.144/0001-93",
 "codigo_cvm": "18660",
 "detalhe_b3": true,
@@ -7390,6 +7859,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CPFL ENERGIA",
 "razao_social": "CPFL ENERGIA S.A.",
 "segmento": "NM",
@@ -7404,6 +7874,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.172.213/0001-51",
 "codigo_cvm": "19275",
 "detalhe_b3": true,
@@ -7438,6 +7909,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CPFL PIRATIN",
 "razao_social": "CIA PIRATININGA DE FORCA E LUZ",
 "segmento": "BN",
@@ -7446,6 +7918,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.439.659/0001-50",
 "codigo_cvm": "20540",
 "detalhe_b3": true,
@@ -7480,6 +7953,11 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"EMPRESA DE INVESTIMENTOS EM ENERGIAS RENOVAVEIS",
+"CPFL ENERGIA RENOVAVEIS S.A.",
+"Empresa de Investimento em Energias Renováveis S.A."
+],
 "pregao": "CPFL RENOVAV",
 "razao_social": "CPFL ENERGIAS RENOVÁVEIS S.A.",
 "segmento": "BN",
@@ -7488,6 +7966,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.158.356/0001-01",
 "codigo_cvm": "27839",
 "detalhe_b3": true,
@@ -7522,6 +8001,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CPX DISTRIBU",
 "razao_social": "CPX DISTRIBUIDORA S.A.",
 "segmento": "BN",
@@ -7530,6 +8010,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "48.127.008/0001-40",
 "codigo_cvm": "27596",
 "detalhe_b3": true,
@@ -7555,6 +8036,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CR SUL MINAS",
 "razao_social": "EPR SUL DE MINAS S.A.",
 "segmento": "BN",
@@ -7563,6 +8045,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "51.742.485/0001-20",
 "codigo_cvm": "27588",
 "detalhe_b3": true,
@@ -7588,6 +8071,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CRCAFE SPE",
 "razao_social": "CONCESSIONARIA RODOVIAS DO CAFE SPE",
 "segmento": "BN",
@@ -7596,6 +8080,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "15.115.504/0001-24",
 "codigo_cvm": "11398",
 "detalhe_b3": true,
@@ -7630,6 +8115,11 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CRISTAL PIGMENTOS DO BRASIL S.A.",
+"MILLENNIUM INORGANIC CHEMICALS DO BRASIL",
+"Cristal Pigmentos do Brasils S.A."
+],
 "pregao": "CRISTAL",
 "razao_social": "TRONOX PIGMENTOS DO BRASIL S.A.",
 "segmento": "B",
@@ -7654,6 +8144,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "62.984.091/0001-02",
 "codigo_cvm": "25526",
 "detalhe_b3": true,
@@ -7688,6 +8179,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CRUZEIRO EDU",
 "razao_social": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
 "segmento": "NM",
@@ -7702,6 +8194,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.902.291/0001-15",
 "codigo_cvm": "25585",
 "detalhe_b3": true,
@@ -7736,6 +8229,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CSNMINERACAO",
 "razao_social": "CSN MINERAÇÃO S.A.",
 "segmento": "N2",
@@ -7750,6 +8244,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.896.779/0001-38",
 "codigo_cvm": "20044",
 "detalhe_b3": true,
@@ -7784,6 +8279,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CSU CARDSYSTEM S.A."
+],
 "pregao": "CSU DIGITAL",
 "razao_social": "CSU DIGITAL S.A.",
 "segmento": "NM",
@@ -7798,6 +8296,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.981.381/0001-13",
 "codigo_cvm": "23981",
 "detalhe_b3": true,
@@ -7832,6 +8331,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CTC S.A.",
 "razao_social": "CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A.",
 "segmento": "B",
@@ -7846,6 +8346,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.797.760/0001-83",
 "codigo_cvm": "25100",
 "detalhe_b3": true,
@@ -7880,6 +8381,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CURY S/A",
 "razao_social": "CURY CONSTRUTORA E INCORPORADORA S.A.",
 "segmento": "NM",
@@ -7894,6 +8396,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.760.260/0001-19",
 "codigo_cvm": "23310",
 "detalhe_b3": true,
@@ -7928,6 +8431,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "CVC BRASIL",
 "razao_social": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
 "segmento": "NM",
@@ -7942,6 +8446,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "73.178.600/0001-18",
 "codigo_cvm": "14460",
 "detalhe_b3": true,
@@ -7976,6 +8481,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CYRELA BRAZIL REALTY SA EMPRS E PARTS",
+"CYRELA BRAZIL REALTY S.A. EMPREENDIMENTOS E PARTICIPAÇÕES"
+],
 "pregao": "CYRELA REALT",
 "razao_social": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
 "segmento": "NM",
@@ -8000,6 +8509,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.108.897/0001-50",
 "codigo_cvm": "25046",
 "detalhe_b3": true,
@@ -8034,6 +8544,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "D1000VFARMA",
 "razao_social": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -8048,6 +8559,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.486.650/0001-83",
 "codigo_cvm": "19623",
 "detalhe_b3": true,
@@ -8082,6 +8594,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DASA",
 "razao_social": "DIAGNOSTICOS DA AMERICA S.A.",
 "segmento": "NM",
@@ -8096,6 +8609,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.170.849/0001-15",
 "codigo_cvm": "26026",
 "detalhe_b3": true,
@@ -8130,6 +8644,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DESKTOP",
 "razao_social": "DESKTOP S.A.",
 "segmento": "NM",
@@ -8144,6 +8659,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "97.837.181/0001-47",
 "codigo_cvm": "21091",
 "detalhe_b3": true,
@@ -8178,6 +8694,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"DURATEX S.A."
+],
 "pregao": "DEXCO",
 "razao_social": "DEXCO S.A.",
 "segmento": "NM",
@@ -8192,6 +8711,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.193.750/0001-52",
 "codigo_cvm": "16632",
 "detalhe_b3": true,
@@ -8226,6 +8746,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [
+"GPC PARTICIPACOES S.A."
+],
 "pregao": "DEXXOS PAR",
 "razao_social": "DEXXOS PARTICIPACOES S.A.",
 "segmento": "N1",
@@ -8245,6 +8768,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "65.654.303/0001-73",
 "codigo_cvm": "14214",
 "detalhe_b3": true,
@@ -8279,6 +8803,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DIBENS LSG",
 "razao_social": "DIBENS LEASING S.A. - ARREND.MERCANTIL",
 "segmento": "BN",
@@ -8287,6 +8812,9 @@
 "tickers": []
 },
 {
+"apelidos": [
+"Panvel"
+],
 "cnpj": "92.665.611/0001-77",
 "codigo_cvm": "9342",
 "detalhe_b3": true,
@@ -8321,6 +8849,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DIMED",
 "razao_social": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
 "segmento": "NM",
@@ -8335,6 +8864,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.614.075/0001-00",
 "codigo_cvm": "21350",
 "detalhe_b3": true,
@@ -8369,6 +8899,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DIRECIONAL",
 "razao_social": "DIRECIONAL ENGENHARIA S.A.",
 "segmento": "NM",
@@ -8383,6 +8914,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "84.683.408/0001-03",
 "codigo_cvm": "5207",
 "detalhe_b3": true,
@@ -8417,6 +8949,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DOHLER",
 "razao_social": "DOHLER S.A.",
 "segmento": "B",
@@ -8436,6 +8969,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "18.174.270/0001-84",
 "codigo_cvm": "25836",
 "detalhe_b3": true,
@@ -8470,6 +9004,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DOTZ SA",
 "razao_social": "DOTZ S.A.",
 "segmento": "NM",
@@ -8484,6 +9019,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.303.999/0001-36",
 "codigo_cvm": "18597",
 "detalhe_b3": true,
@@ -8518,6 +9054,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "DTCOM-DIRECT",
 "razao_social": "DTCOM - DIRECT TO COMPANY S.A.",
 "segmento": "B",
@@ -8537,6 +9074,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.302.100/0001-06",
 "codigo_cvm": "16985",
 "detalhe_b3": true,
@@ -8562,6 +9100,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EBE",
 "razao_social": "EDP SÃO PAULO DISTRIBUIÇÃO DE ENERGIA S.A.",
 "segmento": "BN",
@@ -8570,6 +9109,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "15.090.690/0001-94",
 "codigo_cvm": "26638",
 "detalhe_b3": true,
@@ -8595,6 +9135,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECAR",
 "razao_social": "CONCESSIONARIA ECOVIAS DO ARAGUAIA S.A.",
 "segmento": "BN",
@@ -8603,6 +9144,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "19.208.022/0001-70",
 "codigo_cvm": "2388",
 "detalhe_b3": true,
@@ -8628,6 +9170,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECO050RODO",
 "razao_social": "ECO050 - CONCESSIONARIA DE RODOVIAS S.A.",
 "segmento": "BN",
@@ -8636,6 +9179,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "15.484.093/0001-44",
 "codigo_cvm": "23582",
 "detalhe_b3": true,
@@ -8661,6 +9205,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECO101",
 "razao_social": "ECO101 CONCESSIONÁRIA DE RODOVIAS S.A.",
 "segmento": "BN",
@@ -8669,6 +9214,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.873.873/0001-10",
 "codigo_cvm": "21903",
 "detalhe_b3": true,
@@ -8694,6 +9240,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECON",
 "razao_social": "ECORODOVIAS CONCESSÕES E SERVIÇOS S.A.",
 "segmento": "BN",
@@ -8702,6 +9249,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "26.345.998/0001-50",
 "codigo_cvm": "26077",
 "detalhe_b3": true,
@@ -8736,6 +9284,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"TC S.A.",
+"TC TRADERS CLUB S.A."
+],
 "pregao": "ECONOMATICA",
 "razao_social": "ECONOMATICA S.A.",
 "segmento": "NM",
@@ -8750,6 +9302,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.841.050/0001-55",
 "codigo_cvm": "22411",
 "detalhe_b3": true,
@@ -8784,6 +9337,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONC ROD AYRTON SENNA E CARV PINTO S.A"
+],
 "pregao": "ECOPISTAS",
 "razao_social": "CONC ROD AYRTON SENNA E CARV PINTO S.A.-ECOPISTAS",
 "segmento": "BN",
@@ -8792,6 +9348,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "22.163.297/0001-49",
 "codigo_cvm": "24139",
 "detalhe_b3": true,
@@ -8817,6 +9374,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECOPONTE",
 "razao_social": "CONCESSIONÁRIA PONTE RIO-NITERÓI S.A. - ECOPONTE",
 "segmento": "BN",
@@ -8825,6 +9383,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "29.884.545/0001-90",
 "codigo_cvm": "27456",
 "detalhe_b3": true,
@@ -8850,6 +9409,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECORODOANEL",
 "razao_social": "ECORIOMINAS CONCESSIONARIA DE RODOVIAS SA",
 "segmento": "BN",
@@ -8858,6 +9418,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.149.454/0001-80",
 "codigo_cvm": "19453",
 "detalhe_b3": true,
@@ -8892,6 +9453,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ECORODOVIAS",
 "razao_social": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
 "segmento": "NM",
@@ -8906,6 +9468,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.509.491/0001-26",
 "codigo_cvm": "20397",
 "detalhe_b3": true,
@@ -8940,6 +9503,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONCESSIONARIA ECOVIAS DOS IMIGRANTES S.A."
+],
 "pregao": "ECOVIAS",
 "razao_social": "CONC ECOVIAS IMIGRANTES S.A.",
 "segmento": "BN",
@@ -8948,6 +9514,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "07.401.436/0001-31",
 "codigo_cvm": "22810",
 "detalhe_b3": true,
@@ -8973,6 +9540,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ELDORADO",
 "razao_social": "ELDORADO BRASIL CELULOSE S.A.",
 "segmento": "BN",
@@ -8981,6 +9549,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "35.980.592/0001-30",
 "codigo_cvm": "26948",
 "detalhe_b3": true,
@@ -9006,6 +9575,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ELEA DIGITAL",
 "razao_social": "ELEA DIGITAL INFRAESTRUTURA E REDES DE TELECOMUNIC",
 "segmento": "BN",
@@ -9014,6 +9584,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.328.280/0001-97",
 "codigo_cvm": "17485",
 "detalhe_b3": true,
@@ -9048,6 +9619,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ELEKTRO ELETRICIDADE E SERVIÇOS S.A."
+],
 "pregao": "ELEKTRO",
 "razao_social": "ELEKTRO REDES S.A.",
 "segmento": "B",
@@ -9067,6 +9641,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.695.227/0001-93",
 "codigo_cvm": "14176",
 "detalhe_b3": true,
@@ -9101,6 +9676,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ELETROPAULO METROPOLITANA EL.S.PAULO S.A"
+],
 "pregao": "ELETROPAULO",
 "razao_social": "ELETROPAULO METROP. ELET. SAO PAULO S.A.",
 "segmento": "BN",
@@ -9109,6 +9687,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.053.134/0001-45",
 "codigo_cvm": "25348",
 "detalhe_b3": true,
@@ -9143,6 +9722,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ELFAMED",
 "razao_social": "ELFA MEDICAMENTOS SA",
 "segmento": "BN",
@@ -9151,6 +9731,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.331.462/0001-31",
 "codigo_cvm": "15458",
 "detalhe_b3": true,
@@ -9185,6 +9766,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BATTISTELLA ADM PARTICIPACOES S.A.",
+"BATTISTELLA ADM E PARTICIPAÇÕES S A"
+],
 "pregao": "EMBPAR S/A",
 "razao_social": "EMBPAR PARTICIPACOES S.A.",
 "segmento": "B",
@@ -9199,6 +9784,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.689.002/0001-89",
 "codigo_cvm": "20087",
 "detalhe_b3": true,
@@ -9233,6 +9819,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"EMBRAER EMPR BRAS. DE AERONAUTICA S/A"
+],
 "pregao": "EMBRAER",
 "razao_social": "EMBRAER S.A.",
 "segmento": "NM",
@@ -9247,6 +9836,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.282.377/0001-20",
 "codigo_cvm": "24864",
 "detalhe_b3": true,
@@ -9272,6 +9862,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERG SUL SU",
 "razao_social": "ENERGISA SUL-SUDESTE DISTRIBUIDORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -9280,6 +9871,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "13.017.462/0001-63",
 "codigo_cvm": "18996",
 "detalhe_b3": true,
@@ -9305,6 +9897,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERGIPE",
 "razao_social": "ENERGISA SERGIPE - DIST. DE ENERGIA S.A.",
 "segmento": "BN",
@@ -9313,6 +9906,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.864.214/0001-06",
 "codigo_cvm": "15253",
 "detalhe_b3": true,
@@ -9347,6 +9941,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERGISA",
 "razao_social": "ENERGISA S.A.",
 "segmento": "N2",
@@ -9376,6 +9971,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.467.321/0001-99",
 "codigo_cvm": "14605",
 "detalhe_b3": true,
@@ -9410,6 +10006,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CENTRAIS ELETRICAS MATOGROSSENSES SA",
+"CENTRAIS ELETRICAS MATOGROSSENSES S.A. - CEMAT"
+],
 "pregao": "ENERGISA MT",
 "razao_social": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
 "segmento": "B",
@@ -9429,6 +10029,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.095.183/0001-40",
 "codigo_cvm": "21938",
 "detalhe_b3": true,
@@ -9454,6 +10055,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERGISA PB",
 "razao_social": "ENERGISA PARAÍBA DISTRIBUIDORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -9462,6 +10064,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "19.527.639/0001-58",
 "codigo_cvm": "3271",
 "detalhe_b3": true,
@@ -9487,6 +10090,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERGISAMRIO",
 "razao_social": "ENERGISA MINAS RIO - DISTRIBUIDORA DE ENERGIA S/A",
 "segmento": "BN",
@@ -9495,6 +10099,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "28.201.130/0001-01",
 "codigo_cvm": "24589",
 "detalhe_b3": true,
@@ -9520,6 +10125,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERGISATRAN",
 "razao_social": "ENERGISA TRANSMISSAO DE ENERGIA S.A.",
 "segmento": "BN",
@@ -9528,6 +10134,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "15.413.826/0001-50",
 "codigo_cvm": "5576",
 "detalhe_b3": true,
@@ -9553,6 +10160,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENERSUL",
 "razao_social": "ENERGISA MATO GROSSO DO SUL - DIST DE ENERGIA S.A.",
 "segmento": "BN",
@@ -9561,6 +10169,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.423.567/0001-21",
 "codigo_cvm": "21237",
 "detalhe_b3": true,
@@ -9595,6 +10204,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"MPX ENERGIA SA"
+],
 "pregao": "ENEVA",
 "razao_social": "ENEVA S.A",
 "segmento": "NM",
@@ -9609,6 +10221,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.474.103/0001-19",
 "codigo_cvm": "17329",
 "detalhe_b3": true,
@@ -9643,6 +10256,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"TRACTEBEL ENERGIA SA"
+],
 "pregao": "ENGIE BRASIL",
 "razao_social": "ENGIE BRASIL ENERGIA S.A.",
 "segmento": "NM",
@@ -9657,6 +10273,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.922.038/0001-51",
 "codigo_cvm": "25259",
 "detalhe_b3": true,
@@ -9691,6 +10308,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ENJOEI.COM.BR ATIVIDADES DE INTERNET S.A."
+],
 "pregao": "ENJOEI",
 "razao_social": "ENJOEI S.A.",
 "segmento": "NM",
@@ -9705,6 +10325,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "26.664.057/0001-89",
 "codigo_cvm": "24341",
 "detalhe_b3": true,
@@ -9739,6 +10360,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENTREVIAS",
 "razao_social": "ENTREVIAS CONCESSIONARIA DE RODOVIAS S.A",
 "segmento": "BN",
@@ -9747,6 +10369,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.527.023/0001-23",
 "codigo_cvm": "26271",
 "detalhe_b3": true,
@@ -9781,6 +10404,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ENVIRONMENT",
 "razao_social": "ENVIRONMENTAL ESG PARTICIPAÇÕES S.A.",
 "segmento": "BN",
@@ -9789,6 +10413,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.978.495/0001-50",
 "codigo_cvm": "28070",
 "detalhe_b3": true,
@@ -9814,6 +10439,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EPR 5",
 "razao_social": "EPR PARANA S.A.",
 "segmento": "BN",
@@ -9822,6 +10448,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "51.136.974/0001-38",
 "codigo_cvm": "27715",
 "detalhe_b3": true,
@@ -9847,6 +10474,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EPR INFRA",
 "razao_social": "EPR INFRAESTRUTURA PR S.A",
 "segmento": "BN",
@@ -9855,6 +10483,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.336.431/0001-06",
 "codigo_cvm": "21962",
 "detalhe_b3": true,
@@ -9889,6 +10518,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"AUTOPISTA REGIS BITTENCOURT SA"
+],
 "pregao": "EPR REGIS",
 "razao_social": "EPR RÉGIS S.A",
 "segmento": "BN",
@@ -9897,6 +10529,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "58.056.046/0001-02",
 "codigo_cvm": "27928",
 "detalhe_b3": true,
@@ -9922,6 +10555,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EPRIGUACU",
 "razao_social": "EPR IGUAÇU S.A.",
 "segmento": "BN",
@@ -9930,6 +10564,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "51.137.031/0001-20",
 "codigo_cvm": "27723",
 "detalhe_b3": true,
@@ -9955,6 +10590,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EPRLIPIOSA",
 "razao_social": "EPR LITORAL PIONEIRO S.A.",
 "segmento": "BN",
@@ -9963,6 +10599,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "55.231.969/0001-65",
 "codigo_cvm": "27863",
 "detalhe_b3": true,
@@ -9988,6 +10625,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EPRVIAMIN",
 "razao_social": "EPR VIA MINEIRA S.A.",
 "segmento": "BN",
@@ -9996,6 +10634,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "01.543.032/0001-04",
 "codigo_cvm": "25577",
 "detalhe_b3": true,
@@ -10021,6 +10660,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EQTL GOIAS",
 "razao_social": "EQUATORIAL GOIAS DISTRIBUIDORA DE ENERGIA S/A",
 "segmento": "BN",
@@ -10029,6 +10669,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.895.728/0001-80",
 "codigo_cvm": "18309",
 "detalhe_b3": true,
@@ -10063,6 +10704,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CENTRAIS ELET DO PARA S.A. - CELPA",
+"CENTRAIS ELÉTRICAS DO PARÁ S.A - CELPA"
+],
 "pregao": "EQTL PARA",
 "razao_social": "EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA S.A.",
 "segmento": "B",
@@ -10092,6 +10737,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.272.793/0001-84",
 "codigo_cvm": "16608",
 "detalhe_b3": true,
@@ -10126,6 +10772,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA ENERGETICA DO MARANHAO - CEMAR",
+"COMPANHIA ENERGÉTICA DO MARANHÃO CEMAR"
+],
 "pregao": "EQTLMARANHAO",
 "razao_social": "EQUATORIAL MARANHÃO DISTRIBUIDORA DE ENERGIA S.A.",
 "segmento": "SO",
@@ -10150,6 +10800,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "26.845.702/0001-60",
 "codigo_cvm": "24457",
 "detalhe_b3": true,
@@ -10175,6 +10826,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EQUATO 7 SPE",
 "razao_social": "BELÉM TRANSMISSORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -10183,6 +10835,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "27.967.244/0001-02",
 "codigo_cvm": "24481",
 "detalhe_b3": true,
@@ -10208,6 +10861,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EQUATO 8 SPE",
 "razao_social": "TAPAJÓS TRANSMISSORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -10216,6 +10870,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "03.220.438/0001-73",
 "codigo_cvm": "20010",
 "detalhe_b3": true,
@@ -10250,6 +10905,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"EQUATORIAL ENERGIA S.A."
+],
 "pregao": "EQUATORIAL",
 "razao_social": "EQUATORIAL S.A.",
 "segmento": "NM",
@@ -10264,6 +10922,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "15.385.166/0001-40",
 "codigo_cvm": "27642",
 "detalhe_b3": true,
@@ -10289,6 +10948,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EQUIPAV",
 "razao_social": "EQUIPAV SANEAMENTO S.A.",
 "segmento": "BN",
@@ -10297,6 +10957,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "28.152.650/0001-71",
 "codigo_cvm": "15342",
 "detalhe_b3": true,
@@ -10322,6 +10983,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ESCELSA",
 "razao_social": "EDP ESPIRITO SANTO DISTRIBUIÇÃO DE ENERGIA S.A.",
 "segmento": "BN",
@@ -10330,6 +10992,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "26.659.061/0001-59",
 "codigo_cvm": "25445",
 "detalhe_b3": true,
@@ -10364,6 +11027,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ESPACOLASER",
 "razao_social": "MPM CORPÓREOS S.A.",
 "segmento": "NM",
@@ -10378,6 +11042,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.537.263/0001-66",
 "codigo_cvm": "24953",
 "detalhe_b3": true,
@@ -10412,6 +11077,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A."
+],
 "pregao": "ESTAPAR",
 "razao_social": "ALLPARK EMPREENDIMENTOS PARTICIPACOES SERVICOS S.A",
 "segmento": "NM",
@@ -10426,6 +11094,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.082.004/0001-50",
 "codigo_cvm": "8427",
 "detalhe_b3": true,
@@ -10460,6 +11129,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ESTRELA",
 "razao_social": "MANUFATURA DE BRINQUEDOS ESTRELA S.A.",
 "segmento": "B",
@@ -10479,6 +11149,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.092.037/0001-81",
 "codigo_cvm": "5762",
 "detalhe_b3": true,
@@ -10513,6 +11184,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ETERNIT",
 "razao_social": "ETERNIT S.A.",
 "segmento": "NM",
@@ -10527,6 +11199,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "56.643.018/0001-66",
 "codigo_cvm": "5770",
 "detalhe_b3": true,
@@ -10561,6 +11234,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"EUCATEX SA IND E COMERCIO"
+],
 "pregao": "EUCATEX",
 "razao_social": "EUCATEX S.A. INDUSTRIA E COMERCIO",
 "segmento": "N1",
@@ -10580,6 +11256,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.190.096/0001-92",
 "codigo_cvm": "26700",
 "detalhe_b3": false,
@@ -10614,6 +11291,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EUROFARMA SA",
 "razao_social": "EUROFARMA LABORATORIOS S.A",
 "segmento": "?",
@@ -10622,6 +11300,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "43.470.988/0001-65",
 "codigo_cvm": "20524",
 "detalhe_b3": true,
@@ -10656,6 +11335,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EVEN",
 "razao_social": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
 "segmento": "NM",
@@ -10670,6 +11350,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "95.426.862/0001-97",
 "codigo_cvm": "1570",
 "detalhe_b3": true,
@@ -10704,6 +11385,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EXCELSIOR",
 "razao_social": "EXCELSIOR ALIMENTOS S.A.",
 "segmento": "B",
@@ -10723,6 +11405,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.312.229/0001-73",
 "codigo_cvm": "20770",
 "detalhe_b3": true,
@@ -10757,6 +11440,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "EZTEC",
 "razao_social": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
 "segmento": "NM",
@@ -10771,6 +11455,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.359.742/0001-08",
 "codigo_cvm": "15423",
 "detalhe_b3": true,
@@ -10805,6 +11490,12 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"FICTOR ALIMENTOS S.A.",
+"ATOM EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
+"ATOM Participações S.A. - Em Recuperação Judicial",
+"INEPAR TELECOMUNICAÇÕES SA - em Recuperação Judicial"
+],
 "pregao": "FASA",
 "razao_social": "FASA S.A.",
 "segmento": "B",
@@ -10819,6 +11510,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.924.429/0001-75",
 "codigo_cvm": "15369",
 "detalhe_b3": true,
@@ -10853,6 +11545,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FER C ATLANT",
 "razao_social": "FERROVIA CENTRO-ATLANTICA S.A.",
 "segmento": "B",
@@ -10872,6 +11565,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "22.266.175/0001-88",
 "codigo_cvm": "20621",
 "detalhe_b3": true,
@@ -10906,6 +11600,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FER HERINGER",
 "razao_social": "FERTILIZANTES HERINGER S.A.",
 "segmento": "NM",
@@ -10920,6 +11615,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "15.141.799/0001-03",
 "codigo_cvm": "3069",
 "detalhe_b3": true,
@@ -10954,6 +11650,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA FERRO LIGAS BAHIA FERBASA"
+],
 "pregao": "FERBASA",
 "razao_social": "CIA FERRO LIGAS DA BAHIA - FERBASA",
 "segmento": "N1",
@@ -10973,6 +11672,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.257.877/0001-37",
 "codigo_cvm": "21814",
 "detalhe_b3": true,
@@ -10998,6 +11698,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FERROVNS",
 "razao_social": "FERROVIA NORTE SUL S/A",
 "segmento": "BN",
@@ -11006,6 +11707,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "12.489.315/0001-23",
 "codigo_cvm": "22977",
 "detalhe_b3": true,
@@ -11031,6 +11733,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FGENERGIA",
 "razao_social": "FERREIRA GOMES ENERGIA S.A.",
 "segmento": "BN",
@@ -11039,6 +11742,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "07.820.907/0001-46",
 "codigo_cvm": "20630",
 "detalhe_b3": true,
@@ -11073,6 +11777,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CR2 EMPREENDIMENTOS IMOBILIARIOS S.A."
+],
 "pregao": "FICA",
 "razao_social": "FICA EMPREENDIMENTOS IMOBILIÁRIOS S.A",
 "segmento": "B",
@@ -11087,6 +11794,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "59.546.515/0001-34",
 "codigo_cvm": "27529",
 "detalhe_b3": true,
@@ -11112,6 +11820,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FISIA",
 "razao_social": "FISIA COMÉRCIO DE PRODUTOS ESPORTIVOS S.A.",
 "segmento": "BN",
@@ -11120,6 +11829,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.840.055/0001-31",
 "codigo_cvm": "21881",
 "detalhe_b3": true,
@@ -11154,6 +11864,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FLEURY",
 "razao_social": "FLEURY S.A.",
 "segmento": "NM",
@@ -11168,6 +11879,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.823.262/0001-03",
 "codigo_cvm": "26697",
 "detalhe_b3": true,
@@ -11193,6 +11905,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FOZDORIOCLAR",
 "razao_social": "FOZ DO RIO CLARO ENERGIA S.A.",
 "segmento": "BN",
@@ -11201,6 +11914,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "88.610.126/0001-29",
 "codigo_cvm": "6211",
 "detalhe_b3": true,
@@ -11235,6 +11949,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "FRAS-LE",
 "razao_social": "FRASLE MOBILITY S.A.",
 "segmento": "N1",
@@ -11249,6 +11964,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.545.826/0001-07",
 "codigo_cvm": "16101",
 "detalhe_b3": true,
@@ -11283,6 +11999,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GAFISA",
 "razao_social": "GAFISA S.A.",
 "segmento": "NM",
@@ -11307,6 +12024,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.796.775/0001-40",
 "codigo_cvm": "17965",
 "detalhe_b3": true,
@@ -11341,6 +12059,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GAMA PART",
 "razao_social": "GAMA PARTICIPACOES S.A.",
 "segmento": "B",
@@ -11355,6 +12074,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "22.261.473/0001-85",
 "codigo_cvm": "25178",
 "detalhe_b3": true,
@@ -11380,6 +12100,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GASMIG",
 "razao_social": "COMPANHIA DE GAS DE MINAS GERAIS GASMIG",
 "segmento": "BN",
@@ -11388,6 +12109,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.764.621/0001-53",
 "codigo_cvm": "21008",
 "detalhe_b3": true,
@@ -11422,6 +12144,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A.",
+"GENERAL SHOPPING BRASIL SA"
+],
 "pregao": "GENERALSHOPP",
 "razao_social": "GENERAL SHOPPING E OUTLETS DO BRASIL S.A.",
 "segmento": "B",
@@ -11436,6 +12162,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.998.301/0001-81",
 "codigo_cvm": "18368",
 "detalhe_b3": true,
@@ -11470,6 +12197,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"DUKE ENERGY INT,GERAÇÃO PARANAPANEMA SA"
+],
 "pregao": "GER PARANAP",
 "razao_social": "RIO PARANAPANEMA ENERGIA S.A.",
 "segmento": "B",
@@ -11489,6 +12219,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.611.500/0001-19",
 "codigo_cvm": "3980",
 "detalhe_b3": true,
@@ -11523,6 +12254,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GERDAU",
 "razao_social": "GERDAU S.A.",
 "segmento": "N1",
@@ -11542,6 +12274,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.690.783/0001-09",
 "codigo_cvm": "8656",
 "detalhe_b3": true,
@@ -11576,6 +12309,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GERDAU MET",
 "razao_social": "METALURGICA GERDAU S.A.",
 "segmento": "N1",
@@ -11595,6 +12329,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.714.104/0001-07",
 "codigo_cvm": "27502",
 "detalhe_b3": true,
@@ -11620,6 +12355,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GIGAMAIS",
 "razao_social": "GIGA MAIS FIBRA TELECOMUNICAÇÕES S.A.",
 "segmento": "BN",
@@ -11628,6 +12364,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "01.616.929/0001-02",
 "codigo_cvm": "1918",
 "detalhe_b3": true,
@@ -11662,6 +12399,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GOIAS SANEAM",
 "razao_social": "SANEAMENTO DE GOIAS S/A",
 "segmento": "BN",
@@ -11670,6 +12408,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.229.201/0001-30",
 "codigo_cvm": "25712",
 "detalhe_b3": true,
@@ -11704,6 +12443,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GPS",
 "razao_social": "GPS PARTICIPACOES E EMPREENDIMENTOS S.A.",
 "segmento": "NM",
@@ -11718,6 +12458,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "81.616.807/0001-55",
 "codigo_cvm": "27219",
 "detalhe_b3": true,
@@ -11752,6 +12493,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GRANJA FARIA",
 "razao_social": "GRANJA FARIA S.A.",
 "segmento": "B",
@@ -11766,6 +12508,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.012.467/0001-70",
 "codigo_cvm": "4537",
 "detalhe_b3": true,
@@ -11800,6 +12543,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GRAZZIOTIN",
 "razao_social": "GRAZZIOTIN S.A.",
 "segmento": "B",
@@ -11819,6 +12563,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "89.850.341/0001-60",
 "codigo_cvm": "19615",
 "detalhe_b3": true,
@@ -11853,6 +12598,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GRENDENE",
 "razao_social": "GRENDENE S.A.",
 "segmento": "NM",
@@ -11867,6 +12613,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "15.578.569/0001-06",
 "codigo_cvm": "23515",
 "detalhe_b3": true,
@@ -11901,6 +12648,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONCESSIONARIA DO AEROPORTO INTERNACIONAL DE GUARULHOS S.A."
+],
 "pregao": "GRUAIRPORT",
 "razao_social": "CONC DO AEROPORTO INTERNACIONAL DE GUARULHOS S.A",
 "segmento": "B",
@@ -11909,6 +12659,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "24.990.777/0001-09",
 "codigo_cvm": "25186",
 "detalhe_b3": true,
@@ -11943,6 +12694,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GRUPO MATEUS",
 "razao_social": "GRUPO MATEUS S.A.",
 "segmento": "NM",
@@ -11957,6 +12709,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.765.891/0001-70",
 "codigo_cvm": "27820",
 "detalhe_b3": true,
@@ -11991,6 +12744,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GRUPO SALTA",
 "razao_social": "GRUPO SALTA EDUCAÇÃO S.A.",
 "segmento": "N2",
@@ -12015,6 +12769,9 @@
 ]
 },
 {
+"apelidos": [
+"Centauro"
+],
 "cnpj": "13.217.485/0001-11",
 "codigo_cvm": "24694",
 "detalhe_b3": true,
@@ -12049,6 +12806,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GRUPO SBF",
 "razao_social": "GRUPO SBF SA",
 "segmento": "NM",
@@ -12063,6 +12821,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "31.553.627/0001-01",
 "codigo_cvm": "25461",
 "detalhe_b3": true,
@@ -12097,6 +12856,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"MOBLY S.A."
+],
 "pregao": "GRUPO TOKY",
 "razao_social": "GRUPO TOKY S.A.",
 "segmento": "NM",
@@ -12121,6 +12883,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.397.078/0001-01",
 "codigo_cvm": "26603",
 "detalhe_b3": true,
@@ -12146,6 +12909,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GSH CORP PAR",
 "razao_social": "GSH CORP PARTICIPACOES S.A.",
 "segmento": "BN",
@@ -12154,6 +12918,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.089.570/0001-50",
 "codigo_cvm": "23442",
 "detalhe_b3": true,
@@ -12179,6 +12944,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "GUARIROBA",
 "razao_social": "AGUAS GUARIROBA S.A.",
 "segmento": "BN",
@@ -12187,6 +12953,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "87.762.563/0001-03",
 "codigo_cvm": "3298",
 "detalhe_b3": true,
@@ -12212,6 +12979,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HABITASUL",
 "razao_social": "CIA HABITASUL DE PARTICIPACOES",
 "segmento": "B",
@@ -12236,6 +13004,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "30.540.991/0001-66",
 "codigo_cvm": "13366",
 "detalhe_b3": true,
@@ -12270,6 +13039,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HAGA S/A",
 "razao_social": "HAGA S.A. INDUSTRIA E COMERCIO",
 "segmento": "B",
@@ -12289,6 +13059,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "05.197.443/0001-38",
 "codigo_cvm": "24392",
 "detalhe_b3": true,
@@ -12323,6 +13094,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HAPVIDA",
 "razao_social": "HAPVIDA PARTICIPACOES E INVESTIMENTOS SA",
 "segmento": "NM",
@@ -12337,6 +13109,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "56.444.250/0001-75",
 "codigo_cvm": "14850",
 "detalhe_b3": true,
@@ -12362,6 +13135,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HAUSCENTER",
 "razao_social": "HAUSCENTER S/A",
 "segmento": "BN",
@@ -12370,6 +13144,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "14.785.152/0001-51",
 "codigo_cvm": "25402",
 "detalhe_b3": true,
@@ -12404,6 +13179,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HBR REALTY",
 "razao_social": "HBR REALTY EMPREENDIMENTOS IMOBILIARIOS S/A",
 "segmento": "NM",
@@ -12418,6 +13194,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "49.263.189/0001-02",
 "codigo_cvm": "20877",
 "detalhe_b3": true,
@@ -12452,6 +13229,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "HELBOR",
 "razao_social": "HELBOR EMPREENDIMENTOS S.A.",
 "segmento": "B",
@@ -12466,6 +13244,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "32.431.519/0001-10",
 "codigo_cvm": "27332",
 "detalhe_b3": true,
@@ -12491,6 +13270,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HELIO",
 "razao_social": "HELIO VALGAS SOLAR PARTICIPACOES S.A.",
 "segmento": "BN",
@@ -12499,6 +13279,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "92.749.225/0001-63",
 "codigo_cvm": "6629",
 "detalhe_b3": true,
@@ -12533,6 +13314,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HERCULES",
 "razao_social": "HERCULES S.A. FABRICA DE TALHERES",
 "segmento": "B",
@@ -12552,6 +13334,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.648.327/0001-53",
 "codigo_cvm": "22675",
 "detalhe_b3": true,
@@ -12586,6 +13369,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HIDROVIAS",
 "razao_social": "HIDROVIAS DO BRASIL S.A.",
 "segmento": "NM",
@@ -12600,6 +13384,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "27.902.165/0002-96",
 "codigo_cvm": "27880",
 "detalhe_b3": true,
@@ -12625,6 +13410,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HIGHLINEBRII",
 "razao_social": "HIGHLINE BRASIL II INFRAESTRUTURA DE TELECOM",
 "segmento": "BN",
@@ -12633,6 +13419,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "40.159.947/0001-64",
 "codigo_cvm": "25674",
 "detalhe_b3": true,
@@ -12667,6 +13454,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HMOBI S.A",
 "razao_social": "HMOBI PARTICIPAÇÕES S.A.",
 "segmento": "B",
@@ -12681,6 +13469,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "25.249.439/0001-83",
 "codigo_cvm": "25771",
 "detalhe_b3": true,
@@ -12715,6 +13504,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HOSPITALCARE",
 "razao_social": "HOSPITAL CARE CALEDONIA S.A.",
 "segmento": "BN",
@@ -12723,6 +13513,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.200.049/0001-47",
 "codigo_cvm": "6700",
 "detalhe_b3": true,
@@ -12757,6 +13548,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "HOTEIS OTHON",
 "razao_social": "HOTEIS OTHON S.A.",
 "segmento": "B",
@@ -12776,6 +13568,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.932.074/0001-91",
 "codigo_cvm": "21431",
 "detalhe_b3": true,
@@ -12810,6 +13603,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"HYPERMARCAS S/A"
+],
 "pregao": "HYPERA",
 "razao_social": "HYPERA S.A.",
 "segmento": "NM",
@@ -12824,6 +13620,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "40.593.395/0001-06",
 "codigo_cvm": "26905",
 "detalhe_b3": false,
@@ -12849,6 +13646,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IFIN PARTICI",
 "razao_social": "IFIN PARTICIPACOES S.A.",
 "segmento": "?",
@@ -12857,6 +13655,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.159.965/0001-33",
 "codigo_cvm": "23175",
 "detalhe_b3": true,
@@ -12891,6 +13690,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA DE ÁGUAS DO BRASIL - CAB AMBIENTAL"
+],
 "pregao": "IGUA SA",
 "razao_social": "IGUA SANEAMENTO S.A.",
 "segmento": "B",
@@ -12905,6 +13707,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "58.070.452/0001-20",
 "codigo_cvm": "27812",
 "detalhe_b3": true,
@@ -12930,6 +13733,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IGUA SERGIPE",
 "razao_social": "IGUA SERGIPE S.A.",
 "segmento": "BN",
@@ -12938,6 +13742,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.353.180/0001-35",
 "codigo_cvm": "26727",
 "detalhe_b3": true,
@@ -12963,6 +13768,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IGUARIO",
 "razao_social": "IGUÁ RIO DE JANEIRO S.A.",
 "segmento": "BN",
@@ -12971,6 +13777,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "51.218.147/0001-93",
 "codigo_cvm": "20494",
 "detalhe_b3": true,
@@ -13005,6 +13812,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IGUATEMI",
 "razao_social": "IGUATEMI EMPRESA DE SHOPPING CENTERS S.A",
 "segmento": "BN",
@@ -13013,6 +13821,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.543.816/0001-93",
 "codigo_cvm": "8672",
 "detalhe_b3": true,
@@ -13047,6 +13856,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"JEREISSATI PARTICIPACOES S.A."
+],
 "pregao": "IGUATEMI S.A",
 "razao_social": "IGUATEMI S.A.",
 "segmento": "N1",
@@ -13071,6 +13883,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.314.329/0001-20",
 "codigo_cvm": "23574",
 "detalhe_b3": true,
@@ -13105,6 +13918,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IMC S/A",
 "razao_social": "INTERNATIONAL MEAL COMPANY ALIMENTACAO S.A.",
 "segmento": "NM",
@@ -13119,6 +13933,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.054.385/0001-44",
 "codigo_cvm": "22560",
 "detalhe_b3": true,
@@ -13153,6 +13968,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "INBRANDS",
 "razao_social": "INBRANDS S.A.",
 "segmento": "BN",
@@ -13161,6 +13977,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.611.768/0001-76",
 "codigo_cvm": "24279",
 "detalhe_b3": true,
@@ -13195,6 +14012,9 @@
 "segmento_cvm": "Bovespa Mais",
 "segmento_divergente": true
 },
+"nomes_anteriores": [
+"INTER CONSTRUTORA E INCORPORADORA S.A."
+],
 "pregao": "INC SA",
 "razao_social": "INC EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
 "segmento": "B",
@@ -13209,6 +14029,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "19.526.748/0001-50",
 "codigo_cvm": "3395",
 "detalhe_b3": true,
@@ -13234,6 +14055,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IND CATAGUAS",
 "razao_social": "CIA INDUSTRIAL CATAGUASES",
 "segmento": "B",
@@ -13253,6 +14075,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "76.627.504/0001-06",
 "codigo_cvm": "7595",
 "detalhe_b3": true,
@@ -13287,6 +14110,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"INEPAR SA IND E CONSTRUCOES - EM RECUPERAÇÃO JUDICIAL"
+],
 "pregao": "INEPAR",
 "razao_social": "INEPAR S.A. INDUSTRIA E CONSTRUCOES",
 "segmento": "B",
@@ -13306,6 +14132,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "38.456.921/0001-36",
 "codigo_cvm": "25747",
 "detalhe_b3": true,
@@ -13340,6 +14167,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "INFRACOMM",
 "razao_social": "INFRACOMMERCE CXAAS S.A.",
 "segmento": "NM",
@@ -13354,6 +14182,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "35.822.503/0001-27",
 "codigo_cvm": "27251",
 "detalhe_b3": true,
@@ -13379,6 +14208,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "INSPIRALI SA",
 "razao_social": "INSPIRALI EDUCACAO S.A.",
 "segmento": "BN",
@@ -13387,6 +14217,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "82.901.000/0001-27",
 "codigo_cvm": "25453",
 "detalhe_b3": true,
@@ -13421,6 +14252,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Intelbras S.A. Ind. de Telecomunicação Eletrônica Brasileira"
+],
 "pregao": "INTELBRAS",
 "razao_social": "INTELBRAS S.A. IND DE TELEC ELETRONICA BRASILEIRA",
 "segmento": "NM",
@@ -13435,6 +14269,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.758.318/0001-24",
 "codigo_cvm": "18775",
 "detalhe_b3": true,
@@ -13469,6 +14304,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"INVEST.E PART.EM INFRA-ESTR.S/A-INVEPAR",
+"INVESTIMENTOS E PARTICIPAÇÕES EM INFRA-ESTRUTURA .S.A. - INVEPAR"
+],
 "pregao": "INVEPAR",
 "razao_social": "INVESTIMENTOS E PARTICIP. EM INFRA S.A. - INVEPAR",
 "segmento": "SO",
@@ -13488,6 +14327,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.548.981/0001-79",
 "codigo_cvm": "6041",
 "detalhe_b3": true,
@@ -13522,6 +14362,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "INVEST BEMGE",
 "razao_social": "INVESTIMENTOS BEMGE S.A.",
 "segmento": "B",
@@ -13541,6 +14382,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.156.113/0001-75",
 "codigo_cvm": "11932",
 "detalhe_b3": true,
@@ -13575,6 +14417,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IOCHP-MAXION",
 "razao_social": "IOCHPE MAXION S.A.",
 "segmento": "NM",
@@ -13589,6 +14432,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.791.243/0001-03",
 "codigo_cvm": "2429",
 "detalhe_b3": true,
@@ -13623,6 +14467,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CELULOSE IRANI S.A."
+],
 "pregao": "IRANI",
 "razao_social": "IRANI PAPEL E EMBALAGEM S.A.",
 "segmento": "NM",
@@ -13637,6 +14484,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.376.989/0001-91",
 "codigo_cvm": "24180",
 "detalhe_b3": true,
@@ -13671,6 +14519,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "IRBBRASIL RE",
 "razao_social": "IRB - BRASIL RESSEGUROS S.A.",
 "segmento": "NM",
@@ -13685,6 +14534,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.998.611/0001-04",
 "codigo_cvm": "18376",
 "detalhe_b3": true,
@@ -13719,6 +14569,10 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CTEEP - CIA TRANSMISSÃO ENERGIA ELÉTRICA PAULISTA",
+"CTEEP-CIA TRANSM ENERGIA ELÉTR. PAULISTA"
+],
 "pregao": "ISA ENERGIA",
 "razao_social": "ISA ENERGIA BRASIL S.A",
 "segmento": "N1",
@@ -13738,6 +14592,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.532.644/0001-15",
 "codigo_cvm": "7617",
 "detalhe_b3": true,
@@ -13772,6 +14627,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ITAUSA INVESTIMENTOS ITAU S.A."
+],
 "pregao": "ITAUSA",
 "razao_social": "ITAUSA S.A.",
 "segmento": "N1",
@@ -13791,6 +14649,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.872.504/0001-23",
 "codigo_cvm": "19348",
 "detalhe_b3": true,
@@ -13825,6 +14684,7 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ITAUUNIBANCO",
 "razao_social": "ITAU UNIBANCO HOLDING S.A.",
 "segmento": "N1",
@@ -13844,6 +14704,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "14.998.371/0001-19",
 "codigo_cvm": "21156",
 "detalhe_b3": true,
@@ -13878,6 +14739,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "J.MACEDO",
 "razao_social": "J. MACEDO S.A.",
 "segmento": "BN",
@@ -13886,6 +14748,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "28.925.264/0001-75",
 "codigo_cvm": "24442",
 "detalhe_b3": true,
@@ -13911,6 +14774,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "JAGUARA",
 "razao_social": "COMPANHIA ENERGETICA JAGUARA",
 "segmento": "BN",
@@ -13919,6 +14783,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.635.522/0001-95",
 "codigo_cvm": "25496",
 "detalhe_b3": true,
@@ -13953,6 +14818,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "JALLESMACHAD",
 "razao_social": "JALLES MACHADO S.A.",
 "segmento": "NM",
@@ -13967,6 +14833,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.294.224/0001-65",
 "codigo_cvm": "20605",
 "detalhe_b3": true,
@@ -14001,6 +14868,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "JHSF PART",
 "razao_social": "JHSF PARTICIPACOES S.A.",
 "segmento": "NM",
@@ -14015,6 +14883,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.035.536/0001-00",
 "codigo_cvm": "7811",
 "detalhe_b3": true,
@@ -14049,6 +14918,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "JOAO FORTES",
 "razao_social": "JOAO FORTES ENGENHARIA S.A.",
 "segmento": "B",
@@ -14068,6 +14938,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "87.456.562/0001-22",
 "codigo_cvm": "13285",
 "detalhe_b3": true,
@@ -14102,6 +14973,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "JOSAPAR",
 "razao_social": "JOSAPAR-JOAQUIM OLIVEIRA S.A. - PARTICIP",
 "segmento": "B",
@@ -14121,6 +14993,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "52.548.435/0001-79",
 "codigo_cvm": "22020",
 "detalhe_b3": true,
@@ -14155,6 +15028,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"JULIO SIMåES LOGISTICA SA"
+],
 "pregao": "JSL",
 "razao_social": "JSL S.A.",
 "segmento": "NM",
@@ -14169,6 +15045,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.146.451/0001-06",
 "codigo_cvm": "25798",
 "detalhe_b3": true,
@@ -14203,6 +15080,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "KALLAS",
 "razao_social": "KALLAS INCORPORACOES E CONSTRUCOES S.A.",
 "segmento": "B",
@@ -14217,6 +15095,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "82.640.558/0001-04",
 "codigo_cvm": "4146",
 "detalhe_b3": true,
@@ -14251,6 +15130,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "KARSTEN",
 "razao_social": "KARSTEN S.A.",
 "segmento": "B",
@@ -14270,6 +15150,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "91.983.056/0001-69",
 "codigo_cvm": "7870",
 "detalhe_b3": true,
@@ -14304,6 +15185,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "KEPLER WEBER",
 "razao_social": "KEPLER WEBER S.A.",
 "segmento": "NM",
@@ -14318,6 +15200,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "89.637.490/0001-45",
 "codigo_cvm": "12653",
 "detalhe_b3": true,
@@ -14352,6 +15235,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "KLABIN S/A",
 "razao_social": "KLABIN S.A.",
 "segmento": "N2",
@@ -14376,6 +15260,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "13.270.520/0001-66",
 "codigo_cvm": "25879",
 "detalhe_b3": true,
@@ -14410,6 +15295,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "KORA SAUDE",
 "razao_social": "KORA SAÚDE PARTICIPAÇÕES S.A",
 "segmento": "BN",
@@ -14418,6 +15304,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "17.159.229/0001-76",
 "codigo_cvm": "26182",
 "detalhe_b3": true,
@@ -14452,6 +15339,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LABTEUTOBR",
 "razao_social": "LABORATORIO TEUTO BRASILEIRO S.A.",
 "segmento": "BN",
@@ -14460,6 +15348,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "26.462.693/0001-28",
 "codigo_cvm": "25062",
 "detalhe_b3": true,
@@ -14494,6 +15383,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LAVVI",
 "razao_social": "LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
 "segmento": "NM",
@@ -14508,6 +15398,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.233.389/0001-55",
 "codigo_cvm": "25542",
 "detalhe_b3": true,
@@ -14542,6 +15433,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CVLB Brasil S.A em Recuperação Judical",
+"Lojas Le Biscuit S.A."
+],
 "pregao": "LE BISCUIT",
 "razao_social": "CVLB BRASIL S.A.  EM RECUPERAÇÃO JUDICIAL",
 "segmento": "B",
@@ -14556,6 +15451,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.873.894/0001-24",
 "codigo_cvm": "27383",
 "detalhe_b3": true,
@@ -14581,6 +15477,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LETSRENTACAR",
 "razao_social": "LETS RENT A CAR S/A",
 "segmento": "BN",
@@ -14589,6 +15486,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.357.251/0001-53",
 "codigo_cvm": "24872",
 "detalhe_b3": true,
@@ -14623,6 +15521,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"LIFEMED INDUSTRIAL DE EQUIP. E ART. MEDICOS E HOSP. S.A"
+],
 "pregao": "LIFEMED",
 "razao_social": "LIFEMED INDUSTRIAL EQUIP. DE ART. MÉD. HOSP. S.A.",
 "segmento": "B",
@@ -14637,6 +15538,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.444.437/0001-46",
 "codigo_cvm": "8036",
 "detalhe_b3": true,
@@ -14671,6 +15573,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LIGHT",
 "razao_social": "LIGHT SERVICOS DE ELETRICIDADE S.A.",
 "segmento": "B",
@@ -14679,6 +15582,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "03.378.521/0001-75",
 "codigo_cvm": "19879",
 "detalhe_b3": true,
@@ -14713,6 +15617,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LIGHT S/A",
 "razao_social": "LIGHT S.A.",
 "segmento": "NM",
@@ -14727,6 +15632,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.917.818/0001-36",
 "codigo_cvm": "2300",
 "detalhe_b3": true,
@@ -14761,6 +15667,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LIGHTENERG",
 "razao_social": "LIGHT ENERGIA S.A.",
 "segmento": "BN",
@@ -14769,6 +15676,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "00.743.065/0001-27",
 "codigo_cvm": "15091",
 "detalhe_b3": true,
@@ -14803,6 +15711,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LITEL",
 "razao_social": "LITEL PARTICIPACOES S.A.",
 "segmento": "SO",
@@ -14817,6 +15726,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "05.495.546/0001-84",
 "codigo_cvm": "24759",
 "detalhe_b3": true,
@@ -14842,6 +15752,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LITELA",
 "razao_social": "LITELA PARTICIPAÇÕES S.A.",
 "segmento": "SO",
@@ -14856,6 +15767,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.389.481/0001-79",
 "codigo_cvm": "24880",
 "detalhe_b3": true,
@@ -14881,6 +15793,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LM TRANSPORT",
 "razao_social": "LM TRANSPORTES INTERESTADUAIS SERVIÇOS E COMÉRCIO",
 "segmento": "BN",
@@ -14889,6 +15802,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.286.479/0001-08",
 "codigo_cvm": "24813",
 "detalhe_b3": true,
@@ -14923,6 +15837,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LOCALFLEET",
 "razao_social": "LOCALIZA FLEET S.A.",
 "segmento": "BN",
@@ -14931,6 +15846,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "16.670.085/0001-55",
 "codigo_cvm": "19739",
 "detalhe_b3": true,
@@ -14965,6 +15881,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LOCALIZA",
 "razao_social": "LOCALIZA RENT A CAR S.A.",
 "segmento": "NM",
@@ -14989,6 +15906,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.041.168/0001-10",
 "codigo_cvm": "23272",
 "detalhe_b3": true,
@@ -15023,6 +15941,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES"
+],
 "pregao": "LOG COM PROP",
 "razao_social": "LOG COMMERCIAL PROPERTIES",
 "segmento": "NM",
@@ -15037,6 +15958,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "42.278.291/0001-24",
 "codigo_cvm": "20710",
 "detalhe_b3": true,
@@ -15071,6 +15993,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LOG-IN",
 "razao_social": "LOG-IN LOGISTICA INTERMODAL S.A.",
 "segmento": "NM",
@@ -15085,6 +16008,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.189.288/0001-89",
 "codigo_cvm": "22055",
 "detalhe_b3": true,
@@ -15119,6 +16043,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LOJAS MARISA",
 "razao_social": "MARISA LOJAS S.A.",
 "segmento": "NM",
@@ -15133,6 +16058,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.754.738/0001-62",
 "codigo_cvm": "8133",
 "detalhe_b3": true,
@@ -15167,6 +16093,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LOJAS RENNER",
 "razao_social": "LOJAS RENNER S.A.",
 "segmento": "NM",
@@ -15181,6 +16108,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.078.847/0001-09",
 "codigo_cvm": "20370",
 "detalhe_b3": true,
@@ -15215,6 +16143,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LOPES BRASIL",
 "razao_social": "LPS BRASIL - CONSULTORIA DE IMOVEIS S.A.",
 "segmento": "NM",
@@ -15229,6 +16158,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "89.463.822/0001-12",
 "codigo_cvm": "20060",
 "detalhe_b3": true,
@@ -15263,6 +16193,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "LUPATECH",
 "razao_social": "LUPATECH S.A.",
 "segmento": "NM",
@@ -15282,6 +16213,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.351.877/0001-52",
 "codigo_cvm": "24910",
 "detalhe_b3": true,
@@ -15316,6 +16248,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"LOCAWEB SERVIÇOS DE INTERNET S.A."
+],
 "pregao": "LWSA",
 "razao_social": "LWSA S.A.",
 "segmento": "NM",
@@ -15330,6 +16265,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.206.816/0001-15",
 "codigo_cvm": "20338",
 "detalhe_b3": true,
@@ -15364,6 +16300,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"M DIAS BRANCO SA IND E COM DE ALIMENTOS",
+"M DIAS BRANCO S.A. INDÚSTRIA E COMÉRCIO DE ALIMENTOS"
+],
 "pregao": "M.DIASBRANCO",
 "razao_social": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS",
 "segmento": "NM",
@@ -15378,6 +16318,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "13.783.221/0004-78",
 "codigo_cvm": "26379",
 "detalhe_b3": true,
@@ -15412,6 +16353,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MADERO IND",
 "razao_social": "MADERO INDUSTRIA E COMERCIO S.A.",
 "segmento": "BN",
@@ -15420,6 +16362,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.795.211/0001-70",
 "codigo_cvm": "23612",
 "detalhe_b3": true,
@@ -15454,6 +16397,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MAESTROLOC",
 "razao_social": "MAESTRO LOCADORA DE VEICULOS S.A.",
 "segmento": "BN",
@@ -15462,6 +16406,9 @@
 "tickers": []
 },
 {
+"apelidos": [
+"Magalu"
+],
 "cnpj": "47.960.950/0001-21",
 "codigo_cvm": "22470",
 "detalhe_b3": true,
@@ -15496,6 +16443,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MAGAZ LUIZA",
 "razao_social": "MAGAZINE LUIZA S.A.",
 "segmento": "NM",
@@ -15510,6 +16458,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.584.854/0001-37",
 "codigo_cvm": "26719",
 "detalhe_b3": false,
@@ -15535,6 +16484,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MANAUS TRANS",
 "razao_social": "MANAUS TRANSMISSORA DE ENERGIA S.A.",
 "segmento": "?",
@@ -15543,6 +16493,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "61.065.298/0001-02",
 "codigo_cvm": "8397",
 "detalhe_b3": true,
@@ -15577,6 +16528,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MANGELS INDL",
 "razao_social": "MANGELS INDUSTRIAL S.A.",
 "segmento": "B",
@@ -15596,6 +16548,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "88.611.835/0001-29",
 "codigo_cvm": "8451",
 "detalhe_b3": true,
@@ -15630,6 +16583,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MARCOPOLO",
 "razao_social": "MARCOPOLO S.A.",
 "segmento": "N2",
@@ -15649,6 +16603,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.853.896/0001-40",
 "codigo_cvm": "20788",
 "detalhe_b3": true,
@@ -15683,6 +16638,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"MARFRIG ALIMENTOS SA"
+],
 "pregao": "MARFRIG",
 "razao_social": "MARFRIG GLOBAL FOODS S.A.",
 "segmento": "NM",
@@ -15697,6 +16655,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.676.520/0001-59",
 "codigo_cvm": "25690",
 "detalhe_b3": true,
@@ -15731,6 +16690,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MATER DEI",
 "razao_social": "HOSPITAL MATER DEI S/A",
 "segmento": "NM",
@@ -15745,6 +16705,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.730.348/0001-66",
 "codigo_cvm": "3654",
 "detalhe_b3": true,
@@ -15779,6 +16740,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA MELHORAMENTOS DE SÃO PAULO"
+],
 "pregao": "MELHOR SP",
 "razao_social": "CIA MELHORAMENTOS DE SAO PAULO",
 "segmento": "B",
@@ -15798,6 +16762,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "14.110.585/0001-07",
 "codigo_cvm": "25232",
 "detalhe_b3": true,
@@ -15832,6 +16797,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MELIUZ",
 "razao_social": "MÉLIUZ S.A.",
 "segmento": "NM",
@@ -15846,6 +16812,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.181.987/0001-77",
 "codigo_cvm": "25119",
 "detalhe_b3": true,
@@ -15880,6 +16847,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MELNICK",
 "razao_social": "MELNICK DESENVOLVIMENTO IMOBILIÁRIO S.A.",
 "segmento": "NM",
@@ -15894,6 +16862,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "34.169.557/0001-72",
 "codigo_cvm": "1309",
 "detalhe_b3": true,
@@ -15928,6 +16897,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BCO MERCANTIL INVS SA"
+],
 "pregao": "MERC INVEST",
 "razao_social": "BCO MERCANTIL DE INVESTIMENTOS S.A.",
 "segmento": "B",
@@ -15947,6 +16919,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.184.037/0001-10",
 "codigo_cvm": "1325",
 "detalhe_b3": true,
@@ -15981,6 +16954,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [
+"BANCO MERCANTIL BRASIL SA",
+"BANCO MERCANTIL DO BRASIL SA"
+],
 "pregao": "MERCANTIL",
 "razao_social": "BCO MERCANTIL DO BRASIL S.A.",
 "segmento": "N1",
@@ -16000,6 +16977,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.476.884/0001-87",
 "codigo_cvm": "8575",
 "detalhe_b3": true,
@@ -16034,6 +17012,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "METAL LEVE",
 "razao_social": "MAHLE-METAL LEVE S.A.",
 "segmento": "NM",
@@ -16048,6 +17027,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.821.041/0001-08",
 "codigo_cvm": "20613",
 "detalhe_b3": true,
@@ -16082,6 +17062,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "METALFRIO",
 "razao_social": "METALFRIO SOLUTIONS S.A.",
 "segmento": "NM",
@@ -16096,6 +17077,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "86.375.425/0001-09",
 "codigo_cvm": "8753",
 "detalhe_b3": true,
@@ -16130,6 +17112,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "METISA",
 "razao_social": "METISA METALURGICA TIMBOENSE S.A.",
 "segmento": "B",
@@ -16149,6 +17132,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "62.070.362/0001-06",
 "codigo_cvm": "27065",
 "detalhe_b3": true,
@@ -16174,6 +17158,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "METRO-SP",
 "razao_social": "COMPANHIA DO METROPOLITANO DE SAO PAULO - METRO",
 "segmento": "BN",
@@ -16182,6 +17167,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "27.743.642/0001-37",
 "codigo_cvm": "27340",
 "detalhe_b3": true,
@@ -16216,6 +17202,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "METROCASA",
 "razao_social": "CONSTRUTORA METROCASA S.A.",
 "segmento": "BN",
@@ -16224,6 +17211,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "27.093.558/0001-15",
 "codigo_cvm": "22012",
 "detalhe_b3": true,
@@ -16258,6 +17246,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"MILLS ESTRUTURAS E SERVIÇOS DE ENGENHARIA S.A.",
+"MILLS ESTRUTURAS E SERVI?OS DE ENGENHARIA S/A"
+],
 "pregao": "MILLS",
 "razao_social": "MILLS LOCAÇÃO. SERVIÇOS E LOGÍSTICA S.A",
 "segmento": "NM",
@@ -16272,6 +17264,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "17.161.241/0001-15",
 "codigo_cvm": "8818",
 "detalhe_b3": true,
@@ -16297,6 +17290,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MINASMAQUINA",
 "razao_social": "MINASMAQUINAS S.A.",
 "segmento": "B",
@@ -16316,6 +17310,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "67.620.377/0001-14",
 "codigo_cvm": "20931",
 "detalhe_b3": true,
@@ -16350,6 +17345,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MINERVA",
 "razao_social": "MINERVA S.A.",
 "segmento": "NM",
@@ -16369,6 +17365,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "90.076.886/0001-40",
 "codigo_cvm": "13765",
 "detalhe_b3": true,
@@ -16403,6 +17400,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MINUPAR",
 "razao_social": "MINUPAR PARTICIPACOES S.A.",
 "segmento": "B",
@@ -16417,6 +17415,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "28.942.127/0001-49",
 "codigo_cvm": "24430",
 "detalhe_b3": true,
@@ -16442,6 +17441,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MIRANDA",
 "razao_social": "COMPANHIA ENERGETICA MIRANDA",
 "segmento": "BN",
@@ -16450,6 +17450,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "07.882.930/0001-65",
 "codigo_cvm": "24902",
 "detalhe_b3": true,
@@ -16484,6 +17485,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MITRE REALTY",
 "razao_social": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -16498,6 +17500,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.846.056/0001-97",
 "codigo_cvm": "18821",
 "detalhe_b3": true,
@@ -16532,6 +17535,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CCR S.A.",
+"COMPANHIA DE CONCESSÕES RODOVIÁRIAS"
+],
 "pregao": "MOTIVA SA",
 "razao_social": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
 "segmento": "NM",
@@ -16546,6 +17553,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.049.631/0001-84",
 "codigo_cvm": "21067",
 "detalhe_b3": true,
@@ -16580,6 +17588,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MOURA DUBEUX",
 "razao_social": "MOURA DUBEUX ENGENHARIA S/A",
 "segmento": "NM",
@@ -16594,6 +17603,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "21.314.559/0001-66",
 "codigo_cvm": "23825",
 "detalhe_b3": true,
@@ -16628,6 +17638,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MOVIDA",
 "razao_social": "MOVIDA PARTICIPACOES SA",
 "segmento": "NM",
@@ -16642,6 +17653,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.417.222/0001-77",
 "codigo_cvm": "17949",
 "detalhe_b3": true,
@@ -16676,6 +17688,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MRS LOGIST",
 "razao_social": "MRS LOGISTICA S.A.",
 "segmento": "SO",
@@ -16700,6 +17713,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.343.492/0001-20",
 "codigo_cvm": "20915",
 "detalhe_b3": true,
@@ -16734,6 +17748,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MRV",
 "razao_social": "MRV ENGENHARIA E PARTICIPACOES S.A.",
 "segmento": "NM",
@@ -16748,6 +17763,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "59.717.553/0001-02",
 "codigo_cvm": "26034",
 "detalhe_b3": true,
@@ -16782,6 +17798,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"GRUPO MULTILASER S.A.",
+"MULTILASER INDUSTRIAL S.A."
+],
 "pregao": "MULTILASER",
 "razao_social": "GRUPO MULTI S.A.",
 "segmento": "NM",
@@ -16796,6 +17816,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.816.890/0001-53",
 "codigo_cvm": "20982",
 "detalhe_b3": true,
@@ -16830,6 +17851,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"MULTIPLAN EMP. IMOBILIARIOS S/A"
+],
 "pregao": "MULTIPLAN",
 "razao_social": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
 "segmento": "N2",
@@ -16844,6 +17868,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "88.610.191/0001-54",
 "codigo_cvm": "5312",
 "detalhe_b3": true,
@@ -16878,6 +17903,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "MUNDIAL",
 "razao_social": "MUNDIAL S.A. - PRODUTOS DE CONSUMO",
 "segmento": "B",
@@ -16892,6 +17918,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "71.673.990/0001-77",
 "codigo_cvm": "19550",
 "detalhe_b3": true,
@@ -16926,6 +17953,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "NATURA",
 "razao_social": "NATURA COSMETICOS S.A.",
 "segmento": "NM",
@@ -16940,6 +17968,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.083.200/0001-18",
 "codigo_cvm": "15539",
 "detalhe_b3": true,
@@ -16974,6 +18003,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "NEOENERGIA",
 "razao_social": "NEOENERGIA S.A.",
 "segmento": "BN",
@@ -16982,6 +18012,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.613.550/0001-98",
 "codigo_cvm": "21180",
 "detalhe_b3": true,
@@ -17016,6 +18047,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BRASIL BROKERS PARTICIPACOES S.A."
+],
 "pregao": "NEXPE",
 "razao_social": "NEXPE PARTICIPAÇÕES S.A",
 "segmento": "B",
@@ -17030,6 +18064,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "79.430.682/0001-22",
 "codigo_cvm": "25429",
 "detalhe_b3": true,
@@ -17064,6 +18099,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "NISSEI FARMA",
 "razao_social": "FARMÁCIA E DROGARIA NISSEI S.A.",
 "segmento": "BN",
@@ -17072,6 +18108,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "07.237.373/0001-20",
 "codigo_cvm": "1228",
 "detalhe_b3": true,
@@ -17106,6 +18143,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO DO NORDESTE DO BRASIL SA"
+],
 "pregao": "NORD BRASIL",
 "razao_social": "BCO NORDESTE DO BRASIL S.A.",
 "segmento": "B",
@@ -17120,6 +18160,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.884.319/0001-59",
 "codigo_cvm": "9083",
 "detalhe_b3": true,
@@ -17154,6 +18195,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"NORDON INDS METALURGICAS SA"
+],
 "pregao": "NORDON MET",
 "razao_social": "NORDON INDUSTRIAS METALURGICAS S.A.",
 "segmento": "B",
@@ -17168,6 +18212,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "49.314.049/0001-08",
 "codigo_cvm": "27464",
 "detalhe_b3": true,
@@ -17193,6 +18238,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "NORPAULIS",
 "razao_social": "CONCESSIONÁRIA DE RODOVIAS NOROESTE PAULISTA S.A",
 "segmento": "BN",
@@ -17201,6 +18247,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.625.321/0001-56",
 "codigo_cvm": "24988",
 "detalhe_b3": true,
@@ -17226,6 +18273,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "NORTEBR",
 "razao_social": "NORTE BRASIL TRANSMISSORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -17234,6 +18282,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "12.300.288/0001-07",
 "codigo_cvm": "25097",
 "detalhe_b3": true,
@@ -17268,6 +18317,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "NORTEENERGIA",
 "razao_social": "NORTE ENERGIA S/A",
 "segmento": "BN",
@@ -17276,6 +18326,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "04.992.714/0001-84",
 "codigo_cvm": "24708",
 "detalhe_b3": true,
@@ -17301,6 +18352,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "NOVANTS",
 "razao_social": "NOVA TRANSPORTADORA DO SUDESTE S/A - NTS",
 "segmento": "BN",
@@ -17309,6 +18361,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "51.128.999/0001-90",
 "codigo_cvm": "21334",
 "detalhe_b3": true,
@@ -17343,6 +18396,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "NUTRIPLANT",
 "razao_social": "NUTRIPLANT INDUSTRIA E COMERCIO S.A.",
 "segmento": "MP",
@@ -17357,6 +18411,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.972.092/0001-22",
 "codigo_cvm": "26166",
 "detalhe_b3": true,
@@ -17391,6 +18446,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "OBAHORTIFRUT",
 "razao_social": "GRUPO FARTURA DE HORTIFRUT S/A",
 "segmento": "BN",
@@ -17399,6 +18455,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "29.980.141/0001-08",
 "codigo_cvm": "26956",
 "detalhe_b3": true,
@@ -17433,6 +18490,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "OCEANICA S.A",
 "razao_social": "OCEÂNICA ENGENHARIA E CONSULTORIA S.A.",
 "segmento": "BN",
@@ -17441,6 +18499,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.114.805/0001-30",
 "codigo_cvm": "25534",
 "detalhe_b3": true,
@@ -17475,6 +18534,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "OCEANPACT",
 "razao_social": "OCEANPACT SERVICOS MARITIMOS S.A.",
 "segmento": "NM",
@@ -17489,6 +18549,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "97.191.902/0001-94",
 "codigo_cvm": "4693",
 "detalhe_b3": true,
@@ -17514,6 +18575,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ODERICH",
 "razao_social": "CONSERVAS ODERICH S.A.",
 "segmento": "B",
@@ -17533,6 +18595,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.104.241/0004-02",
 "codigo_cvm": "26123",
 "detalhe_b3": true,
@@ -17567,6 +18630,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ONCOCLINICAS",
 "razao_social": "ONCOCLINICAS DO BRASIL SERVICOS MEDICOS S.A.",
 "segmento": "NM",
@@ -17586,6 +18650,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "59.693.110/0001-29",
 "codigo_cvm": "27910",
 "detalhe_b3": true,
@@ -17620,6 +18685,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ORANJEBTC",
 "razao_social": "ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO",
 "segmento": "B",
@@ -17634,6 +18700,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "32.021.201/0001-61",
 "codigo_cvm": "27227",
 "detalhe_b3": true,
@@ -17668,6 +18735,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ORIGEMENERGI",
 "razao_social": "ORIGEM ENERGIA S.A.",
 "segmento": "BN",
@@ -17676,6 +18744,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "11.421.994/0001-36",
 "codigo_cvm": "25550",
 "detalhe_b3": true,
@@ -17710,6 +18779,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ORIZON",
 "razao_social": "ORIZON VALORIZACAO DE RESIDUOS S.A.",
 "segmento": "NM",
@@ -17729,6 +18799,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.279.285/0001-30",
 "codigo_cvm": "27049",
 "detalhe_b3": true,
@@ -17754,6 +18825,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ORIZON MA",
 "razao_social": "ORIZON MEIO AMBIENTE S.A.",
 "segmento": "BN",
@@ -17762,6 +18834,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.112.685/0001-32",
 "codigo_cvm": "21342",
 "detalhe_b3": true,
@@ -17796,6 +18869,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "OSX BRASIL",
 "razao_social": "OSX BRASIL S.A.",
 "segmento": "NM",
@@ -17810,6 +18884,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "75.609.123/0001-23",
 "codigo_cvm": "23280",
 "detalhe_b3": true,
@@ -17844,6 +18919,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"OURO VERDE LOCACAO E SERVICO S.A."
+],
 "pregao": "OURO VERDE",
 "razao_social": "UNIDAS LOCAÇÕES E SERVIÇOS S/A",
 "segmento": "BN",
@@ -17852,6 +18930,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "20.258.278/0001-70",
 "codigo_cvm": "23507",
 "detalhe_b3": true,
@@ -17886,6 +18965,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"OURO FINO SAUDE ANIMAL PARTICIPACOES S.A."
+],
 "pregao": "OUROFINO S/A",
 "razao_social": "OUROFINO S.A.",
 "segmento": "NM",
@@ -17900,6 +18982,10 @@
 ]
 },
 {
+"apelidos": [
+"GPA",
+"Pão de Açúcar"
+],
 "cnpj": "47.508.411/0001-56",
 "codigo_cvm": "14826",
 "detalhe_b3": true,
@@ -17934,6 +19020,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO"
+],
 "pregao": "P.ACUCAR-CBD",
 "razao_social": "CIA BRASILEIRA DE DISTRIBUICAO",
 "segmento": "NM",
@@ -17948,6 +19037,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "96.298.013/0001-68",
 "codigo_cvm": "25143",
 "detalhe_b3": true,
@@ -17982,6 +19072,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PACAEMBU CON",
 "razao_social": "PACAEMBU CONSTRUTORA S.A.",
 "segmento": "BN",
@@ -17990,6 +19081,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.365.069/0001-44",
 "codigo_cvm": "18414",
 "detalhe_b3": true,
@@ -18024,6 +19116,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"IDEIASNET S.A."
+],
 "pregao": "PADTEC",
 "razao_social": "PADTEC HOLDING S.A.",
 "segmento": "NM",
@@ -18038,6 +19133,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.626.253/0001-51",
 "codigo_cvm": "22608",
 "detalhe_b3": true,
@@ -18072,6 +19168,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PAGUE MENOS",
 "razao_social": "EMPREENDIMENTOS PAGUE MENOS S.A.",
 "segmento": "NM",
@@ -18091,6 +19188,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.693.019/0001-89",
 "codigo_cvm": "94",
 "detalhe_b3": true,
@@ -18125,6 +19223,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PANATLANTICA",
 "razao_social": "PANATLANTICA S.A.",
 "segmento": "B",
@@ -18144,6 +19243,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.938.783/0001-11",
 "codigo_cvm": "18708",
 "detalhe_b3": true,
@@ -18178,6 +19278,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA DE PARTICIPAÇÕES ALIANÇA DA BAHIA"
+],
 "pregao": "PAR AL BAHIA",
 "razao_social": "CIA PARTICIPACOES ALIANCA DA BAHIA",
 "segmento": "B",
@@ -18197,6 +19300,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.067.904/0001-29",
 "codigo_cvm": "27987",
 "detalhe_b3": true,
@@ -18222,6 +19326,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PARA",
 "razao_social": "AGUAS DO PARA D SPE S.A",
 "segmento": "BN",
@@ -18230,6 +19335,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "61.067.902/0001-30",
 "codigo_cvm": "27960",
 "detalhe_b3": true,
@@ -18255,6 +19361,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PARA B",
 "razao_social": "AGUAS DO PARA B SPE S.A.",
 "segmento": "BN",
@@ -18263,6 +19370,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "61.067.901/0001-95",
 "codigo_cvm": "27979",
 "detalhe_b3": true,
@@ -18288,6 +19396,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PARA SPE",
 "razao_social": "AGUAS DO PARA A SPE S.A.",
 "segmento": "BN",
@@ -18296,6 +19405,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "14.388.334/0001-99",
 "codigo_cvm": "20729",
 "detalhe_b3": true,
@@ -18330,6 +19440,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PARANA BCO S.A."
+],
 "pregao": "PARANA",
 "razao_social": "PARANA BANCO S/A",
 "segmento": "BN",
@@ -18338,6 +19451,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.398.369/0004-79",
 "codigo_cvm": "9393",
 "detalhe_b3": true,
@@ -18372,6 +19486,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PARANAPANEMA",
 "razao_social": "PARANAPANEMA S.A.",
 "segmento": "NM",
@@ -18386,6 +19501,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "44.854.238/0001-50",
 "codigo_cvm": "27448",
 "detalhe_b3": true,
@@ -18411,6 +19527,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PARSAN",
 "razao_social": "PARSAN S.A.",
 "segmento": "BN",
@@ -18419,6 +19536,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "23.236.821/0001-27",
 "codigo_cvm": "25305",
 "detalhe_b3": true,
@@ -18453,6 +19571,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PATRIMAR",
 "razao_social": "PATRIMAR ENGENHARIA S.A.",
 "segmento": "BN",
@@ -18461,6 +19580,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.050.196/0001-88",
 "codigo_cvm": "3824",
 "detalhe_b3": true,
@@ -18495,6 +19615,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"COMPANHIA PAULISTA DE FORCA LUZ - CPFL"
+],
 "pregao": "PAUL F LUZ",
 "razao_social": "CIA PAULISTA DE FORCA E LUZ",
 "segmento": "BN",
@@ -18503,6 +19626,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.950.811/0001-89",
 "codigo_cvm": "20478",
 "detalhe_b3": true,
@@ -18537,6 +19661,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PDG REALTY SA EMP. E PARTS - Em Recuperação Judicial",
+"PDG REALTY SA EMPREENDIMENTOS E PARTS"
+],
 "pregao": "PDG REALT",
 "razao_social": "PDG REALTY S.A. EMPREEND E PARTICIPACOES",
 "segmento": "NM",
@@ -18551,6 +19679,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.538.973/0001-53",
 "codigo_cvm": "21644",
 "detalhe_b3": true,
@@ -18576,6 +19705,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PDG SECURIT",
 "razao_social": "PDG COMPANHIA SECURITIZADORA",
 "segmento": "BN",
@@ -18584,6 +19714,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.000.167/0001-01",
 "codigo_cvm": "9512",
 "detalhe_b3": true,
@@ -18618,6 +19749,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PETROBRAS",
 "razao_social": "PETROLEO BRASILEIRO S.A. PETROBRAS",
 "segmento": "N2",
@@ -18637,6 +19769,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.342.704/0001-30",
 "codigo_cvm": "25780",
 "detalhe_b3": true,
@@ -18671,6 +19804,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PETRORECSA",
 "razao_social": "PETRORECÔNCAVO S.A.",
 "segmento": "NM",
@@ -18685,6 +19819,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "88.613.658/0001-10",
 "codigo_cvm": "9539",
 "detalhe_b3": true,
@@ -18719,6 +19854,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PETTENATI SA IND TEXTIL"
+],
 "pregao": "PETTENATI",
 "razao_social": "PETTENATI S.A. INDUSTRIA TEXTIL",
 "segmento": "BN",
@@ -18727,6 +19865,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "53.153.938/0001-08",
 "codigo_cvm": "27766",
 "detalhe_b3": true,
@@ -18761,6 +19900,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Cobasi Comércio de Produtos Básicos e Industrializados S.A."
+],
 "pregao": "PETZCOBASI",
 "razao_social": "UNIÃO PET PARTICIPAÇÕES S.A.",
 "segmento": "NM",
@@ -18780,6 +19922,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "62.144.175/0001-20",
 "codigo_cvm": "20567",
 "detalhe_b3": true,
@@ -18814,6 +19957,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BANCO PINE S/A"
+],
 "pregao": "PINE",
 "razao_social": "BCO PINE S.A.",
 "segmento": "N2",
@@ -18843,6 +19989,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "24.230.275/0001-80",
 "codigo_cvm": "25070",
 "detalhe_b3": true,
@@ -18877,6 +20024,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PLANOEPLANO",
 "razao_social": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
 "segmento": "NM",
@@ -18891,6 +20039,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "51.928.174/0001-50",
 "codigo_cvm": "13471",
 "detalhe_b3": true,
@@ -18925,6 +20074,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PLASCAR PART",
 "razao_social": "PLASCAR PARTICIPACOES INDUSTRIAIS S.A.",
 "segmento": "B",
@@ -18939,6 +20089,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "59.789.545/0001-71",
 "codigo_cvm": "13447",
 "detalhe_b3": true,
@@ -18973,6 +20124,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "POLPAR",
 "razao_social": "POLPAR S.A.",
 "segmento": "B",
@@ -18987,6 +20139,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.149.205/0001-69",
 "codigo_cvm": "16659",
 "detalhe_b3": true,
@@ -19021,6 +20174,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PORTO SEGURO",
 "razao_social": "PORTO SEGURO S.A.",
 "segmento": "NM",
@@ -19035,6 +20189,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "18.494.485/0001-82",
 "codigo_cvm": "23523",
 "detalhe_b3": true,
@@ -19060,6 +20215,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PORTO VM",
 "razao_social": "PORTO SUDESTE V.M. S.A.",
 "segmento": "B",
@@ -19074,6 +20230,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "83.475.913/0001-91",
 "codigo_cvm": "13773",
 "detalhe_b3": true,
@@ -19108,6 +20265,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PORTOBELLO",
 "razao_social": "PBG S/A",
 "segmento": "NM",
@@ -19122,6 +20280,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "81.243.735/0001-48",
 "codigo_cvm": "20362",
 "detalhe_b3": true,
@@ -19156,6 +20315,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"POSITIVO INFORMATICA SA"
+],
 "pregao": "POSITIVO TEC",
 "razao_social": "POSITIVO TECNOLOGIA S.A.",
 "segmento": "NM",
@@ -19170,6 +20332,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.574.411/0001-00",
 "codigo_cvm": "24546",
 "detalhe_b3": true,
@@ -19204,6 +20367,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PRÁTICA KLIMAQUIP INDÚSTRIA E COMÉRCIO S.A."
+],
 "pregao": "PRATICA",
 "razao_social": "PRATICA PRODUTOS S.A.",
 "segmento": "B",
@@ -19218,6 +20384,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "18.593.815/0001-97",
 "codigo_cvm": "24236",
 "detalhe_b3": true,
@@ -19252,6 +20419,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PRINER",
 "razao_social": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
 "segmento": "NM",
@@ -19266,6 +20434,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.629.105/0001-68",
 "codigo_cvm": "22187",
 "detalhe_b3": true,
@@ -19300,6 +20469,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PETRO RIO S.A.",
+"HRT PARTICIPAÇÕES EM PETRÓLEO S.A."
+],
 "pregao": "PRIO",
 "razao_social": "PRIO S.A.",
 "segmento": "NM",
@@ -19314,6 +20487,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.926.302/0001-05",
 "codigo_cvm": "27740",
 "detalhe_b3": true,
@@ -19348,6 +20522,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"DOMMO ENERGIA S.A.",
+"OGX PETRÓLEO E GÁS S/A - EM RECUPERAÇÃO JUDICIAL"
+],
 "pregao": "PRIO FORTE",
 "razao_social": "PRIO FORTE S.A.",
 "segmento": "BN",
@@ -19356,6 +20534,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "45.453.214/0001-51",
 "codigo_cvm": "20346",
 "detalhe_b3": true,
@@ -19390,6 +20569,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PROFARMA DISTRIB. PRODUTOS FARMACEUTICOS",
+"PROFARMA DISTRIBUIDORA DE PRODUTOS FARMACEUTICOS S.A"
+],
 "pregao": "PROFARMA",
 "razao_social": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
 "segmento": "NM",
@@ -19404,6 +20587,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.382.073/0001-10",
 "codigo_cvm": "23469",
 "detalhe_b3": true,
@@ -19429,6 +20613,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PROLAGOS",
 "razao_social": "PROLAGOS S/A CONC. DE SERVIÇOS PÚBLICOS",
 "segmento": "BN",
@@ -19437,6 +20622,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.291.077/0001-93",
 "codigo_cvm": "19232",
 "detalhe_b3": true,
@@ -19471,6 +20657,10 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PRODUTORES ENERGETICOS DE MANSO SA",
+"PRODUTORES ENERGETICOS DE MANSO SA - PROMAN"
+],
 "pregao": "PROMAN",
 "razao_social": "PRODUTORES ENERGET.DE MANSO S.A.- PROMAN",
 "segmento": "SO",
@@ -19485,6 +20675,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.992.449/0001-09",
 "codigo_cvm": "18333",
 "detalhe_b3": true,
@@ -19519,6 +20710,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "PROMPT PART",
 "razao_social": "PROMPT PARTICIPACOES S.A.",
 "segmento": "B",
@@ -19533,6 +20725,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "11.992.680/0001-93",
 "codigo_cvm": "22497",
 "detalhe_b3": true,
@@ -19567,6 +20760,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "QUALICORP",
 "razao_social": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A.",
 "segmento": "NM",
@@ -19581,6 +20775,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "35.791.391/0001-94",
 "codigo_cvm": "23302",
 "detalhe_b3": true,
@@ -19615,6 +20810,7 @@
 "segmento_cvm": "Bovespa Mais",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "QUALITY SOFT",
 "razao_social": "QUALITY SOFTWARE S.A.",
 "segmento": "B",
@@ -19629,6 +20825,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "96.418.264/0218-02",
 "codigo_cvm": "25038",
 "detalhe_b3": true,
@@ -19663,6 +20860,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "QUERO-QUERO",
 "razao_social": "LOJAS QUERO-QUERO S/A",
 "segmento": "NM",
@@ -19677,6 +20875,9 @@
 ]
 },
 {
+"apelidos": [
+"Droga Raia"
+],
 "cnpj": "61.585.865/0001-51",
 "codigo_cvm": "5258",
 "detalhe_b3": true,
@@ -19711,6 +20912,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"DROGASIL S/A"
+],
 "pregao": "RAIADROGASIL",
 "razao_social": "RAIA DROGASIL S.A.",
 "segmento": "NM",
@@ -19725,6 +20929,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.453.598/0001-23",
 "codigo_cvm": "25917",
 "detalhe_b3": true,
@@ -19759,6 +20964,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RAIZEN",
 "razao_social": "RAIZEN S.A.",
 "segmento": "N2",
@@ -19783,6 +20989,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.070.508/0001-78",
 "codigo_cvm": "23230",
 "detalhe_b3": true,
@@ -19817,6 +21024,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RAIZEN ENERG",
 "razao_social": "RAIZEN ENERGIA S.A.",
 "segmento": "BN",
@@ -19825,6 +21033,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "89.086.144/0001-16",
 "codigo_cvm": "14109",
 "detalhe_b3": true,
@@ -19859,6 +21068,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"RANDON S.A. IMPLEMENTOS E PARTICIPACOES"
+],
 "pregao": "RANDON PART",
 "razao_social": "RANDONCORP S.A.",
 "segmento": "N1",
@@ -19878,6 +21090,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "52.805.925/0001-03",
 "codigo_cvm": "27570",
 "detalhe_b3": true,
@@ -19912,6 +21125,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RDVC CITY",
 "razao_social": "BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.",
 "segmento": "NM",
@@ -19926,6 +21140,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "91.333.666/0001-17",
 "codigo_cvm": "12572",
 "detalhe_b3": true,
@@ -19960,6 +21175,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RECRUSUL",
 "razao_social": "RECRUSUL S.A.",
 "segmento": "B",
@@ -19979,6 +21195,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.047.087/0001-39",
 "codigo_cvm": "24821",
 "detalhe_b3": true,
@@ -20013,6 +21230,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "REDE D OR",
 "razao_social": "REDE DOR SÃO LUIZ S.A.",
 "segmento": "NM",
@@ -20027,6 +21245,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.584.140/0001-49",
 "codigo_cvm": "3190",
 "detalhe_b3": true,
@@ -20061,6 +21280,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "REDE ENERGIA",
 "razao_social": "REDE ENERGIA PARTICIPAÇÕES S.A.",
 "segmento": "B",
@@ -20075,6 +21295,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.534.605/0001-74",
 "codigo_cvm": "21636",
 "detalhe_b3": true,
@@ -20109,6 +21330,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RENOVA",
 "razao_social": "RENOVA ENERGIA S.A.",
 "segmento": "N2",
@@ -20128,6 +21350,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "52.841.191/0001-18",
 "codigo_cvm": "27650",
 "detalhe_b3": true,
@@ -20162,6 +21385,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "REVEE",
 "razao_social": "REVEE S.A.",
 "segmento": "B",
@@ -20176,6 +21400,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.402.943/0001-52",
 "codigo_cvm": "4669",
 "detalhe_b3": true,
@@ -20210,6 +21435,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [],
 "pregao": "RIACHUELO",
 "razao_social": "GUARARAPES CONFECCOES S.A.",
 "segmento": "NM",
@@ -20224,6 +21450,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "23.096.269/0001-19",
 "codigo_cvm": "25623",
 "detalhe_b3": true,
@@ -20249,6 +21476,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RIO PARANA",
 "razao_social": "RIO PARANA ENERGIA S/A",
 "segmento": "BN",
@@ -20257,6 +21485,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.292.007/0001-74",
 "codigo_cvm": "27146",
 "detalhe_b3": true,
@@ -20282,6 +21511,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RIOSANEAMENT",
 "razao_social": "RIO+ SANEAMENTO BL 3 S.A",
 "segmento": "BN",
@@ -20290,6 +21520,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "85.778.074/0001-06",
 "codigo_cvm": "13439",
 "detalhe_b3": true,
@@ -20324,6 +21555,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RIOSULENSE",
 "razao_social": "METALURGICA RIOSULENSE S.A.",
 "segmento": "B",
@@ -20343,6 +21575,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.025.305/0001-46",
 "codigo_cvm": "23167",
 "detalhe_b3": true,
@@ -20377,6 +21610,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ROD COLINAS",
 "razao_social": "RODOVIAS DAS COLINAS S.A.",
 "segmento": "BN",
@@ -20385,6 +21619,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.678.505/0001-63",
 "codigo_cvm": "22721",
 "detalhe_b3": true,
@@ -20410,6 +21645,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ROD TIETE",
 "razao_social": "CONC RODOVIAS DO TIETÊ S.A.",
 "segmento": "BN",
@@ -20418,6 +21654,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "59.981.829/0001-65",
 "codigo_cvm": "25801",
 "detalhe_b3": true,
@@ -20452,6 +21689,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODOBENS",
 "razao_social": "RODOBENS S.A",
 "segmento": "B",
@@ -20466,6 +21704,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "48.851.242/0001-15",
 "codigo_cvm": "27790",
 "detalhe_b3": true,
@@ -20491,6 +21730,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODOLESTE",
 "razao_social": "CONCESSIONÁRIA DAS RODOVIAS DO LESTE MS S.A.",
 "segmento": "BN",
@@ -20499,6 +21739,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "50.399.553/0001-37",
 "codigo_cvm": "27782",
 "detalhe_b3": true,
@@ -20524,6 +21765,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODONORTE",
 "razao_social": "CONCESSIONÁRIA RODOANEL NORTE SPE S.A.",
 "segmento": "BN",
@@ -20532,6 +21774,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.822.767/0001-08",
 "codigo_cvm": "24104",
 "detalhe_b3": true,
@@ -20557,6 +21800,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODOV MG-050",
 "razao_social": "CONCESSIONARIA DA RODOVIA MG-050 S.A.",
 "segmento": "BN",
@@ -20565,6 +21809,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "41.508.382/0001-46",
 "codigo_cvm": "26352",
 "detalhe_b3": false,
@@ -20590,6 +21835,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODOVIAS DO",
 "razao_social": "RODOVIAS DO BRASIL HOLDING S.A.",
 "segmento": "?",
@@ -20598,6 +21844,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "03.207.703/0001-83",
 "codigo_cvm": "21849",
 "detalhe_b3": true,
@@ -20632,6 +21879,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODPAULISTA",
 "razao_social": "CONCESSIONARIA DE RODOVIAS DO INTERIOR PAULISTA SA",
 "segmento": "BN",
@@ -20640,6 +21888,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "36.146.575/0001-64",
 "codigo_cvm": "26875",
 "detalhe_b3": true,
@@ -20674,6 +21923,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODPIRA-PANO",
 "razao_social": "EIXO SP CONCESSIONARIA DE RODOVIAS S.A.",
 "segmento": "BN",
@@ -20682,6 +21932,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "32.161.500/0001-00",
 "codigo_cvm": "25356",
 "detalhe_b3": true,
@@ -20707,6 +21958,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODSUL",
 "razao_social": "CONCESSIONÁRIA DAS RODOVIAS INTEGRADAS DO SUL S.A.",
 "segmento": "BN",
@@ -20715,6 +21967,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "48.127.012/0001-08",
 "codigo_cvm": "27537",
 "detalhe_b3": true,
@@ -20740,6 +21993,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RODTRIANG",
 "razao_social": "CONCESSIONARIA RODOVIAS DO TRIANGULO SPE SA",
 "segmento": "BN",
@@ -20748,6 +22002,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "56.720.428/0001-63",
 "codigo_cvm": "7510",
 "detalhe_b3": true,
@@ -20782,6 +22037,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"INDUSTRIAS ROMI S.A."
+],
 "pregao": "ROMI",
 "razao_social": "ROMI S.A.",
 "segmento": "NM",
@@ -20796,6 +22054,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "61.065.751/0001-80",
 "codigo_cvm": "16306",
 "detalhe_b3": true,
@@ -20830,6 +22089,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ROSSI RESID",
 "razao_social": "ROSSI RESIDENCIAL S.A.",
 "segmento": "NM",
@@ -20844,6 +22104,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.647.979/0001-48",
 "codigo_cvm": "22071",
 "detalhe_b3": true,
@@ -20878,6 +22139,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CONCESSIONÁRIA ROTA DAS BANDEIRAS S.A."
+],
 "pregao": "RT BANDEIRAS",
 "razao_social": "CONC ROTA DAS BANDEIRAS S.A.",
 "segmento": "BN",
@@ -20886,6 +22150,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.572.408/0001-97",
 "codigo_cvm": "26484",
 "detalhe_b3": true,
@@ -20920,6 +22185,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "RUMO CENTRAL",
 "razao_social": "RUMO MALHA CENTRAL S.A.",
 "segmento": "BN",
@@ -20928,6 +22194,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.387.241/0001-60",
 "codigo_cvm": "17450",
 "detalhe_b3": true,
@@ -20962,6 +22229,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ALL - AMÉRICA LATINA LOGISTICA S.A."
+],
 "pregao": "RUMO S.A.",
 "razao_social": "RUMO S.A.",
 "segmento": "NM",
@@ -20976,6 +22246,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "43.776.517/0001-80",
 "codigo_cvm": "14443",
 "detalhe_b3": true,
@@ -21010,6 +22281,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA SANEAMENTO BÁSICO ESTADO SÃO PAULO",
+"COMPANHIA DE SANEAMENTO BÁSICO DO ESTADO DE SÃO PAULO - SABESP"
+],
 "pregao": "SABESP",
 "razao_social": "CIA SANEAMENTO BASICO EST SAO PAULO",
 "segmento": "NM",
@@ -21024,6 +22299,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "76.484.013/0001-45",
 "codigo_cvm": "18627",
 "detalhe_b3": true,
@@ -21058,6 +22334,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"CIA. DE SANEAMENTO DO PARANÁ - SANEPAR"
+],
 "pregao": "SANEPAR",
 "razao_social": "CIA SANEAMENTO DO PARANA - SANEPAR",
 "segmento": "N2",
@@ -21082,6 +22361,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "14.807.945/0001-24",
 "codigo_cvm": "12696",
 "detalhe_b3": true,
@@ -21116,6 +22396,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SANSUY",
 "razao_social": "SANSUY S.A. INDUSTRIA DE PLASTICOS",
 "segmento": "B",
@@ -21140,6 +22421,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "90.400.888/0001-42",
 "codigo_cvm": "20532",
 "detalhe_b3": true,
@@ -21174,6 +22456,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SANTANDER BR",
 "razao_social": "BCO SANTANDER (BRASIL) S.A.",
 "segmento": "B",
@@ -21198,6 +22481,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "21.255.567/0001-89",
 "codigo_cvm": "4081",
 "detalhe_b3": true,
@@ -21223,6 +22507,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SANTANENSE",
 "razao_social": "CIA TECIDOS SANTANENSE",
 "segmento": "B",
@@ -21242,6 +22527,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.762.121/0001-04",
 "codigo_cvm": "17892",
 "detalhe_b3": true,
@@ -21276,6 +22562,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SANTOS BRP",
 "razao_social": "SANTOS BRASIL PARTICIPACOES S.A.",
 "segmento": "BN",
@@ -21284,6 +22571,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "29.780.061/0001-09",
 "codigo_cvm": "13781",
 "detalhe_b3": true,
@@ -21318,6 +22606,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"SÃO CARLOS EMPREENDS E PARTICIPAÇÕES S.A"
+],
 "pregao": "SAO CARLOS",
 "razao_social": "SAO CARLOS EMPREEND E PARTICIPACOES S.A.",
 "segmento": "NM",
@@ -21332,6 +22623,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "51.466.860/0001-56",
 "codigo_cvm": "20516",
 "detalhe_b3": true,
@@ -21366,6 +22658,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SAO MARTINHO",
 "razao_social": "SAO MARTINHO S.A.",
 "segmento": "NM",
@@ -21380,6 +22673,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "06.347.409/0001-65",
 "codigo_cvm": "25410",
 "detalhe_b3": false,
@@ -21405,6 +22699,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SBF COM PROD",
 "razao_social": "SBF COMÉRCIO DE PRODUTOS ESPORTIVOS S.A.",
 "segmento": "?",
@@ -21413,6 +22708,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "84.693.183/0001-68",
 "codigo_cvm": "14664",
 "detalhe_b3": true,
@@ -21447,6 +22743,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SCHULZ",
 "razao_social": "SCHULZ S.A.",
 "segmento": "B",
@@ -21466,6 +22763,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.599.101/0001-93",
 "codigo_cvm": "25160",
 "detalhe_b3": true,
@@ -21500,6 +22798,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SEQUOIA LOG",
 "razao_social": "SEQUOIA LOGISTICA E TRANSPORTES S.A",
 "segmento": "NM",
@@ -21514,6 +22813,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.986.320/0001-13",
 "codigo_cvm": "23221",
 "detalhe_b3": true,
@@ -21548,6 +22848,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SER EDUCA",
 "razao_social": "SER EDUCACIONAL S.A.",
 "segmento": "NM",
@@ -21562,6 +22863,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "42.500.384/0001-51",
 "codigo_cvm": "26441",
 "detalhe_b3": true,
@@ -21596,6 +22898,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"OMEGA ENERGIA S.A."
+],
 "pregao": "SERENA",
 "razao_social": "SERENA ENERGIA S.A.",
 "segmento": "BN",
@@ -21604,6 +22909,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "09.149.503/0001-06",
 "codigo_cvm": "23426",
 "detalhe_b3": true,
@@ -21638,6 +22944,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"OMEGA GERAÇÃO S.A."
+],
 "pregao": "SERENA GER",
 "razao_social": "SERENA GERACAO S.A",
 "segmento": "BN",
@@ -21646,6 +22955,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.042.730/0001-04",
 "codigo_cvm": "4030",
 "detalhe_b3": true,
@@ -21680,6 +22990,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SID NACIONAL",
 "razao_social": "CIA SIDERURGICA NACIONAL",
 "segmento": "B",
@@ -21694,6 +23005,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.415.333/0001-20",
 "codigo_cvm": "25003",
 "detalhe_b3": true,
@@ -21728,6 +23040,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SIMPAR",
 "razao_social": "SIMPAR S.A.",
 "segmento": "NM",
@@ -21742,6 +23055,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "19.527.586/0001-75",
 "codigo_cvm": "2415",
 "detalhe_b3": true,
@@ -21767,6 +23081,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SINOPENERG",
 "razao_social": "COMPANHIA ENERGETICA SINOP S.A.",
 "segmento": "BN",
@@ -21775,6 +23090,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "89.096.457/0001-55",
 "codigo_cvm": "20745",
 "detalhe_b3": true,
@@ -21809,6 +23125,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SLC AGRICOLA",
 "razao_social": "SLC AGRICOLA S.A.",
 "segmento": "NM",
@@ -21823,6 +23140,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.594.978/0001-78",
 "codigo_cvm": "24260",
 "detalhe_b3": true,
@@ -21857,6 +23175,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SMART FIT",
 "razao_social": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
 "segmento": "NM",
@@ -21876,6 +23195,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "73.903.718/0001-61",
 "codigo_cvm": "14303",
 "detalhe_b3": true,
@@ -21910,6 +23230,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SNB PARTICIP",
 "razao_social": "SNB PARTICIPACOES S.A.",
 "segmento": "BN",
@@ -21918,6 +23239,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "40.263.170/0001-83",
 "codigo_cvm": "27073",
 "detalhe_b3": true,
@@ -21943,6 +23265,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SOLVI ESSENC",
 "razao_social": "SOLVI ESSENCIS AMBIENTAL S.A.",
 "segmento": "BN",
@@ -21951,6 +23274,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.386.210/0001-19",
 "codigo_cvm": "10880",
 "detalhe_b3": true,
@@ -21985,6 +23309,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": true
 },
+"nomes_anteriores": [
+"SONDOTECNICA ENGENHARIA DE SOLOS S/A."
+],
 "pregao": "SONDOTECNICA",
 "razao_social": "SONDOTECNICA ENGENHARIA SOLOS S.A.",
 "segmento": "MP",
@@ -22009,6 +23336,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "62.002.886/0001-60",
 "codigo_cvm": "9415",
 "detalhe_b3": true,
@@ -22043,6 +23371,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SPTURIS",
 "razao_social": "SAO PAULO TURISMO S.A.",
 "segmento": "B",
@@ -22067,6 +23396,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.062.747/0001-08",
 "codigo_cvm": "16586",
 "detalhe_b3": true,
@@ -22101,6 +23431,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SUDESTE S/A",
 "razao_social": "SUDESTE S.A.",
 "segmento": "B",
@@ -22115,6 +23446,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "01.957.772/0001-89",
 "codigo_cvm": "16438",
 "detalhe_b3": true,
@@ -22149,6 +23481,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "SUL 116 PART",
 "razao_social": "SUL 116 PARTICIPACOES S.A.",
 "segmento": "B",
@@ -22163,6 +23496,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.651.809/0001-05",
 "codigo_cvm": "9067",
 "detalhe_b3": true,
@@ -22197,6 +23531,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"SUZANO HOLDING S.A. (EX-NEMOFEFFER S.A.)"
+],
 "pregao": "SUZANO HOLD",
 "razao_social": "SUZANO HOLDING S.A.",
 "segmento": "B",
@@ -22211,6 +23548,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "16.404.287/0001-55",
 "codigo_cvm": "13986",
 "detalhe_b3": true,
@@ -22245,6 +23583,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"SUZANO PAPEL E CELULOSE S.A."
+],
 "pregao": "SUZANO S.A.",
 "razao_social": "SUZANO S.A.",
 "segmento": "NM",
@@ -22259,6 +23600,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.801.621/0001-86",
 "codigo_cvm": "21040",
 "detalhe_b3": true,
@@ -22293,6 +23635,11 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"SYN PROP & TECH S.A.",
+"CYRELA COMMERCIAL PROPERT S.A. EMPR PART",
+"CYRELA COMMERCIAL PROPERTIES SA EMP PART"
+],
 "pregao": "SYN PROP TEC",
 "razao_social": "SYN PROP E TECH S.A.",
 "segmento": "NM",
@@ -22307,6 +23654,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "07.859.971/0001-30",
 "codigo_cvm": "20257",
 "detalhe_b3": true,
@@ -22341,6 +23689,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TAESA",
 "razao_social": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
 "segmento": "N2",
@@ -22365,6 +23714,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "92.781.335/0001-02",
 "codigo_cvm": "6173",
 "detalhe_b3": true,
@@ -22399,6 +23749,9 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"FORJAS TAURUS SA"
+],
 "pregao": "TAURUS ARMAS",
 "razao_social": "TAURUS ARMAS S.A.",
 "segmento": "N2",
@@ -22418,6 +23771,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.295.063/0001-97",
 "codigo_cvm": "22519",
 "detalhe_b3": true,
@@ -22452,6 +23806,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TECHNOS",
 "razao_social": "TECHNOS S.A.",
 "segmento": "NM",
@@ -22466,6 +23821,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.065.557/0001-12",
 "codigo_cvm": "20435",
 "detalhe_b3": true,
@@ -22500,6 +23856,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TECNISA",
 "razao_social": "TECNISA S.A.",
 "segmento": "NM",
@@ -22514,6 +23871,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.100.057/0001-74",
 "codigo_cvm": "27847",
 "detalhe_b3": true,
@@ -22548,6 +23906,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"Tecnogera-Locação e Transformação de Energia S.A."
+],
 "pregao": "TECNOGERA",
 "razao_social": "TECNOGERA LOCACAO O E TRANSFORMACAO DE ENERGIA S.A",
 "segmento": "BN",
@@ -22556,6 +23917,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.351.144/0001-18",
 "codigo_cvm": "20800",
 "detalhe_b3": true,
@@ -22590,6 +23952,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TEGMA",
 "razao_social": "TEGMA GESTAO LOGISTICA S.A.",
 "segmento": "NM",
@@ -22604,6 +23967,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "00.336.701/0001-04",
 "codigo_cvm": "11258",
 "detalhe_b3": true,
@@ -22638,6 +24002,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TELEBRAS",
 "razao_social": "TELEC BRASILEIRAS S.A. TELEBRAS",
 "segmento": "B",
@@ -22657,6 +24022,9 @@
 ]
 },
 {
+"apelidos": [
+"Vivo"
+],
 "cnpj": "02.558.157/0001-62",
 "codigo_cvm": "17671",
 "detalhe_b3": true,
@@ -22691,6 +24059,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"TELECOMUNICAÇÕES DE SÃO PAULO S/A TELESP"
+],
 "pregao": "TELEF BRASIL",
 "razao_social": "TELEFÔNICA BRASIL S.A",
 "segmento": "B",
@@ -22705,6 +24076,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "71.476.527/0001-35",
 "codigo_cvm": "21148",
 "detalhe_b3": true,
@@ -22739,6 +24111,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TENDA",
 "razao_social": "CONSTRUTORA TENDA S.A.",
 "segmento": "NM",
@@ -22753,6 +24126,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.502.676/0001-37",
 "codigo_cvm": "23329",
 "detalhe_b3": true,
@@ -22787,6 +24161,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TERM. PE III",
 "razao_social": "TERMELÉTRICA PERNAMBUCO III S.A.",
 "segmento": "BN",
@@ -22795,6 +24170,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "21.748.188/0001-20",
 "codigo_cvm": "27804",
 "detalhe_b3": true,
@@ -22820,6 +24196,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TERP GLBL BR",
 "razao_social": "TERP GLBL BRASIL I PARTICIPACOES S.A.",
 "segmento": "BN",
@@ -22828,6 +24205,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "40.337.136/0001-06",
 "codigo_cvm": "26000",
 "detalhe_b3": true,
@@ -22862,6 +24240,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TERRASANTAPA",
 "razao_social": "TERRA SANTA PROPRIEDADES AGRICOLAS S.A.",
 "segmento": "NM",
@@ -22876,6 +24255,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "82.982.075/0001-80",
 "codigo_cvm": "7544",
 "detalhe_b3": true,
@@ -22910,6 +24290,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TEX RENAUX",
 "razao_social": "TEXTIL RENAUXVIEW S.A.",
 "segmento": "B",
@@ -22929,6 +24310,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "84.684.455/0001-63",
 "codigo_cvm": "26255",
 "detalhe_b3": true,
@@ -22954,6 +24336,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TIGRE",
 "razao_social": "TIGRE S.A. PARTICIPAÇÕES",
 "segmento": "BN",
@@ -22962,6 +24345,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.421.421/0001-11",
 "codigo_cvm": "24929",
 "detalhe_b3": true,
@@ -22996,6 +24380,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TIM",
 "razao_social": "TIM S.A.",
 "segmento": "NM",
@@ -23010,6 +24395,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.600.854/0001-34",
 "codigo_cvm": "27090",
 "detalhe_b3": true,
@@ -23035,6 +24421,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TIMBRASIL",
 "razao_social": "TIM BRASIL SERVIÇOS E PARTICIPAÇÕES S.A.",
 "segmento": "BN",
@@ -23043,6 +24430,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "53.113.791/0001-22",
 "codigo_cvm": "19992",
 "detalhe_b3": true,
@@ -23077,6 +24465,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TOTVS",
 "razao_social": "TOTVS S.A.",
 "segmento": "NM",
@@ -23091,6 +24480,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "59.418.806/0001-47",
 "codigo_cvm": "25208",
 "detalhe_b3": true,
@@ -23125,6 +24515,7 @@
 "segmento_cvm": "Nível 2 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TRACK FIELD",
 "razao_social": "TRACK & FIELD CO S.A.",
 "segmento": "N2",
@@ -23139,6 +24530,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.074.183/0001-64",
 "codigo_cvm": "22225",
 "detalhe_b3": true,
@@ -23164,6 +24556,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TRANSBRASIL",
 "razao_social": "TRANSBRASILIANA CONCESSIONÁRIA DE RODOVIA S.A.",
 "segmento": "BN",
@@ -23172,6 +24565,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "26.609.050/0001-64",
 "codigo_cvm": "24082",
 "detalhe_b3": true,
@@ -23206,6 +24600,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TRAVSEC",
 "razao_social": "TRAVESSIA SECURITIZADORA S.A.",
 "segmento": "BN",
@@ -23214,6 +24609,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "92.660.570/0001-26",
 "codigo_cvm": "8192",
 "detalhe_b3": true,
@@ -23248,6 +24644,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TREVISA",
 "razao_social": "TREVISA INVESTIMENTOS S.A.",
 "segmento": "B",
@@ -23267,6 +24664,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "08.811.643/0001-27",
 "codigo_cvm": "21130",
 "detalhe_b3": true,
@@ -23301,6 +24699,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TRISUL",
 "razao_social": "TRISUL S.A.",
 "segmento": "NM",
@@ -23315,6 +24714,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "03.014.553/0001-91",
 "codigo_cvm": "19330",
 "detalhe_b3": true,
@@ -23349,6 +24749,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A."
+],
 "pregao": "TRIUNFO PART",
 "razao_social": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
 "segmento": "NM",
@@ -23363,6 +24766,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "38.042.694/0001-00",
 "codigo_cvm": "2524",
 "detalhe_b3": true,
@@ -23397,6 +24801,9 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"TRAVESSIA SECURITIZADORA DE CRÉDITOS FINANCEIROS S.A."
+],
 "pregao": "TSCRED",
 "razao_social": "TRAVESSIA SECURITIZADORA DE CRÉDITOS FINANCEIROS S",
 "segmento": "BN",
@@ -23405,6 +24812,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "84.683.374/0003-00",
 "codigo_cvm": "6343",
 "detalhe_b3": true,
@@ -23430,6 +24838,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TUPY",
 "razao_social": "TUPY S.A.",
 "segmento": "NM",
@@ -23444,6 +24853,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "26.982.634/0001-80",
 "codigo_cvm": "27197",
 "detalhe_b3": true,
@@ -23469,6 +24879,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "TURBICOMPART",
 "razao_social": "TURBI COMPARTILHAMENTO DE VEICULOS S/A",
 "segmento": "BN",
@@ -23477,6 +24888,10 @@
 "tickers": []
 },
 {
+"apelidos": [
+"Ipiranga",
+"Ultragaz"
+],
 "cnpj": "33.256.439/0001-39",
 "codigo_cvm": "18465",
 "detalhe_b3": true,
@@ -23511,6 +24926,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "ULTRAPAR",
 "razao_social": "ULTRAPAR PARTICIPACOES S.A.",
 "segmento": "NM",
@@ -23525,6 +24941,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "60.665.981/0001-18",
 "codigo_cvm": "26867",
 "detalhe_b3": true,
@@ -23550,6 +24967,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "UNIAOQUIMICA",
 "razao_social": "UNIAO QUIMICA FARMACEUTICA NACIONAL S.A.",
 "segmento": "BN",
@@ -23558,6 +24976,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "90.441.460/0001-48",
 "codigo_cvm": "22780",
 "detalhe_b3": true,
@@ -23592,6 +25011,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "UNICASA",
 "razao_social": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
 "segmento": "NM",
@@ -23606,6 +25026,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "45.736.131/0001-70",
 "codigo_cvm": "27162",
 "detalhe_b3": true,
@@ -23631,6 +25052,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "UNIDAS LOCAD",
 "razao_social": "UNIDAS LOCADORAS S.A.",
 "segmento": "BN",
@@ -23639,6 +25061,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "02.255.187/0001-08",
 "codigo_cvm": "26050",
 "detalhe_b3": true,
@@ -23673,6 +25096,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "UNIFIQUE",
 "razao_social": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
 "segmento": "NM",
@@ -23687,6 +25111,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.958.695/0001-78",
 "codigo_cvm": "11592",
 "detalhe_b3": true,
@@ -23721,6 +25146,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"UNIPAR PARTICIPAÇÕES S.A."
+],
 "pregao": "UNIPAR",
 "razao_social": "UNIPAR CARBOCLORO S.A.",
 "segmento": "B",
@@ -23745,6 +25173,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.571.175/0001-02",
 "codigo_cvm": "25437",
 "detalhe_b3": true,
@@ -23779,6 +25208,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "URBAMAIS",
 "razao_social": "URBA DESENVOLVIMENTO URBANO S/A",
 "segmento": "BN",
@@ -23787,6 +25217,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "60.894.730/0001-05",
 "codigo_cvm": "14320",
 "detalhe_b3": true,
@@ -23821,6 +25252,9 @@
 "segmento_cvm": "Nível 1 de Governança Corporativa",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"USINAS SIDERURGICAS DE MINAS GERAIS SA"
+],
 "pregao": "USIMINAS",
 "razao_social": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
 "segmento": "N1",
@@ -23845,6 +25279,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "04.739.720/0001-24",
 "codigo_cvm": "24945",
 "detalhe_b3": true,
@@ -23870,6 +25305,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "USIPAMPASUL",
 "razao_social": "USINA TERMELETRICA PAMPA SUL S/A",
 "segmento": "BN",
@@ -23878,6 +25314,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "33.592.510/0001-54",
 "codigo_cvm": "4170",
 "detalhe_b3": true,
@@ -23912,6 +25349,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VALE",
 "razao_social": "VALE S.A.",
 "segmento": "NM",
@@ -23926,6 +25364,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.113.309/0001-47",
 "codigo_cvm": "20028",
 "detalhe_b3": true,
@@ -23960,6 +25399,11 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VALID SOLUÇÕES E SERV. SEG. MEIOS PAG. IDENT. S.A.",
+"Valid Sol. e Serv. de Segurança em Meios de Pagto e ID S.A",
+"VALID SOLUC. E SERV DE SEG. EM MEIO PGTO.E ID. S.A."
+],
 "pregao": "VALID",
 "razao_social": "VALID SOLUÇÕES S.A.",
 "segmento": "NM",
@@ -23974,6 +25418,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "23.373.000/0001-32",
 "codigo_cvm": "24716",
 "detalhe_b3": true,
@@ -24008,6 +25453,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A."
+],
 "pregao": "VAMOS",
 "razao_social": "VAMOS LOCAÇÃO DE CAMINHÕES. MÁQUINAS E EQUIP. S.A.",
 "segmento": "NM",
@@ -24027,6 +25475,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "31.748.174/0001-60",
 "codigo_cvm": "26409",
 "detalhe_b3": true,
@@ -24061,6 +25510,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VERO S.A.",
 "razao_social": "VERO S.A.",
 "segmento": "BN",
@@ -24069,6 +25519,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "49.669.856/0001-43",
 "codigo_cvm": "21440",
 "detalhe_b3": true,
@@ -24103,6 +25554,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"RESTOQUE COMÉRCIO E CONFECÇÕES DE ROUPAS S.A."
+],
 "pregao": "VESTE",
 "razao_social": "VESTE S.A. ESTILO",
 "segmento": "NM",
@@ -24117,6 +25571,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "36.763.716/0001-98",
 "codigo_cvm": "26859",
 "detalhe_b3": true,
@@ -24142,6 +25597,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIA COSTEIRA",
 "razao_social": "CONCESSIONÁRIA CATARINENSE DE RODOVIAS S.A.",
 "segmento": "BN",
@@ -24150,6 +25606,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "47.155.252/0001-53",
 "codigo_cvm": "27936",
 "detalhe_b3": true,
@@ -24175,6 +25632,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIAARAUC",
 "razao_social": "VIA ARAUCÁRIA CONCESSIONÁRIA DE RODOVIAS S.A.",
 "segmento": "BN",
@@ -24183,6 +25641,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "44.067.725/0001-72",
 "codigo_cvm": "26913",
 "detalhe_b3": true,
@@ -24208,6 +25667,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIABRASIL163",
 "razao_social": "VIA BRASIL BR 163 CONCESSIONARIA DE RODOVIAS S.A.",
 "segmento": "BN",
@@ -24216,6 +25676,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "28.019.100/0001-89",
 "codigo_cvm": "25607",
 "detalhe_b3": true,
@@ -24250,6 +25711,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIAPAULISTA",
 "razao_social": "VIAPAULISTA S.A.",
 "segmento": "BN",
@@ -24258,6 +25720,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "10.635.691/0001-53",
 "codigo_cvm": "2254",
 "detalhe_b3": true,
@@ -24283,6 +25746,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIARONDON",
 "razao_social": "VIARONDON CONCESSIONARIA DE RODOVIA S/A",
 "segmento": "BN",
@@ -24291,6 +25755,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "34.274.233/0001-02",
 "codigo_cvm": "24295",
 "detalhe_b3": true,
@@ -24325,6 +25790,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"PETROBRAS DISTRIBUIDORA S/A"
+],
 "pregao": "VIBRA",
 "razao_social": "VIBRA ENERGIA S.A.",
 "segmento": "NM",
@@ -24339,6 +25807,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "02.536.066/0001-26",
 "codigo_cvm": "27510",
 "detalhe_b3": true,
@@ -24364,6 +25833,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VITALENG",
 "razao_social": "VITAL ENGENHARIA AMBIENTAL SA",
 "segmento": "BN",
@@ -24372,6 +25842,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "20.512.706/0001-40",
 "codigo_cvm": "27057",
 "detalhe_b3": true,
@@ -24406,6 +25877,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VITRU BRASIL EMPREENDIMENTOS, PARTICIPAÇÕES E COMÉRCIO S.A."
+],
 "pregao": "VITRUEDUCA",
 "razao_social": "VITRU EDUCAÇÃO S.A",
 "segmento": "NM",
@@ -24420,6 +25894,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "45.365.558/0001-09",
 "codigo_cvm": "25763",
 "detalhe_b3": true,
@@ -24454,6 +25929,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VITTIA FERTILIZANTES E BIOLÓGICOS S.A."
+],
 "pregao": "VITTIA",
 "razao_social": "VITTIA S.A.",
 "segmento": "NM",
@@ -24468,6 +25946,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.839.910/0001-11",
 "codigo_cvm": "24805",
 "detalhe_b3": true,
@@ -24502,6 +25981,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIVARA S.A.",
 "razao_social": "VIVARA PARTICIPAÇOES S.A",
 "segmento": "NM",
@@ -24516,6 +25996,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "12.420.164/0001-57",
 "codigo_cvm": "25682",
 "detalhe_b3": true,
@@ -24550,6 +26031,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIVEO",
 "razao_social": "CM HOSPITALAR S.A.",
 "segmento": "NM",
@@ -24564,6 +26046,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "67.571.414/0001-41",
 "codigo_cvm": "20702",
 "detalhe_b3": true,
@@ -24598,6 +26081,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VIVER INCORP. E CONSTRUTORA S.A.- Em Recuperação Judicial",
+"INPAR S/A"
+],
 "pregao": "VIVER",
 "razao_social": "VIVER INCORPORADORA E CONSTRUTORA S.A.",
 "segmento": "NM",
@@ -24622,6 +26109,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "32.681.371/0001-72",
 "codigo_cvm": "2120",
 "detalhe_b3": true,
@@ -24656,6 +26144,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VIXLOGISTICA",
 "razao_social": "VIX LOGISTICA S/A",
 "segmento": "BN",
@@ -24664,6 +26153,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.276.907/0001-28",
 "codigo_cvm": "28045",
 "detalhe_b3": true,
@@ -24689,6 +26179,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VLI",
 "razao_social": "VLI MULTIMODAL S.A.",
 "segmento": "BN",
@@ -24697,6 +26188,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "01.637.895/0001-32",
 "codigo_cvm": "27189",
 "detalhe_b3": true,
@@ -24731,6 +26223,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VOTOCIMENTOS",
 "razao_social": "VOTORANTIM CIMENTOS S.A.",
 "segmento": "BN",
@@ -24739,6 +26232,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "41.570.356/0001-48",
 "codigo_cvm": "27235",
 "detalhe_b3": true,
@@ -24764,6 +26258,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "VRENTAL",
 "razao_social": "VRENTAL LOCACAO DE MAQUINAS E EQUIPAMENTOS S.A.",
 "segmento": "BN",
@@ -24772,6 +26267,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "50.926.955/0001-42",
 "codigo_cvm": "11762",
 "detalhe_b3": true,
@@ -24806,6 +26302,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"VULCABRAS/AZALEIA S.A."
+],
 "pregao": "VULCABRAS",
 "razao_social": "VULCABRAS S.A.",
 "segmento": "NM",
@@ -24820,6 +26319,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "05.917.486/0001-40",
 "codigo_cvm": "25895",
 "detalhe_b3": true,
@@ -24854,6 +26354,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "WDC NETWORKS",
 "razao_social": "LIVETECH DA BAHIA INDUSTRIA E COMERCIO S/A",
 "segmento": "NM",
@@ -24868,6 +26369,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "84.429.695/0001-11",
 "codigo_cvm": "5410",
 "detalhe_b3": true,
@@ -24902,6 +26404,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "WEG",
 "razao_social": "WEG S.A.",
 "segmento": "NM",
@@ -24916,6 +26419,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "14.776.142/0001-50",
 "codigo_cvm": "25518",
 "detalhe_b3": true,
@@ -24950,6 +26454,7 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "WESTWING",
 "razao_social": "WESTWING COMERCIO VAREJISTA S.A.",
 "segmento": "NM",
@@ -24964,6 +26469,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "84.683.671/0001-94",
 "codigo_cvm": "11991",
 "detalhe_b3": true,
@@ -24998,6 +26504,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "WETZEL S/A",
 "razao_social": "WETZEL S.A.",
 "segmento": "B",
@@ -25017,6 +26524,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "59.105.999/0001-86",
 "codigo_cvm": "14346",
 "detalhe_b3": true,
@@ -25051,6 +26559,7 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "WHIRLPOOL",
 "razao_social": "WHIRLPOOL S.A.",
 "segmento": "B",
@@ -25070,6 +26579,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "09.813.204/0001-16",
 "codigo_cvm": "25852",
 "detalhe_b3": true,
@@ -25104,6 +26614,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "WINE",
 "razao_social": "W2W E-COMMERCE DE VINHOS S.A.",
 "segmento": "BN",
@@ -25112,6 +26623,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "42.278.473/0001-03",
 "codigo_cvm": "23590",
 "detalhe_b3": true,
@@ -25146,6 +26658,10 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"WIZ SOLUÇÕES E CORRETAGEM DE SEGUROS S.A.",
+"FPC PAR CORRETORA DE SEGUROS S.A."
+],
 "pregao": "WIZ CO",
 "razao_social": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
 "segmento": "NM",
@@ -25160,6 +26676,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "33.228.024/0001-51",
 "codigo_cvm": "11070",
 "detalhe_b3": true,
@@ -25194,6 +26711,10 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"WLM PARTICIPAÇÕES E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A.",
+"WLM INDÚSTRIA E COMÉRCIO S.A."
+],
 "pregao": "WLM IND COM",
 "razao_social": "WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A.",
 "segmento": "B",
@@ -25213,6 +26734,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "10.240.186/0001-00",
 "codigo_cvm": "23671",
 "detalhe_b3": true,
@@ -25238,6 +26760,7 @@
 "segmento_cvm": null,
 "segmento_divergente": false
 },
+"nomes_anteriores": [],
 "pregao": "XINGU",
 "razao_social": "LINHAS DE XINGU TRANSMISSORA DE ENERGIA S.A.",
 "segmento": "BN",
@@ -25246,6 +26769,7 @@
 "tickers": []
 },
 {
+"apelidos": [],
 "cnpj": "08.807.432/0001-10",
 "codigo_cvm": "21016",
 "detalhe_b3": true,
@@ -25280,6 +26804,9 @@
 "segmento_cvm": "Novo Mercado",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"ESTACIO PARTICIPACOES S.A."
+],
 "pregao": "YDUQS PART",
 "razao_social": "YDUQS PARTICIPACOES S.A.",
 "segmento": "NM",
@@ -25294,6 +26821,7 @@
 ]
 },
 {
+"apelidos": [],
 "cnpj": "13.574.594/0001-96",
 "codigo_cvm": "24317",
 "detalhe_b3": true,
@@ -25328,6 +26856,9 @@
 "segmento_cvm": "Básico",
 "segmento_divergente": false
 },
+"nomes_anteriores": [
+"BK BRASIL OPERAÇÃO E ASSESSORIA A RESTAURANTES SA"
+],
 "pregao": "ZAMP S.A.",
 "razao_social": "ZAMP S.A.",
 "segmento": "BN",
@@ -25336,5 +26867,5 @@
 "tickers": []
 }
 ],
-"schema_version": "1.1"
+"schema_version": "1.2"
 }

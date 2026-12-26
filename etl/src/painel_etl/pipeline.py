@@ -35,6 +35,7 @@ from painel_etl.sources.b3_listed import B3Listed, CompanyDetail, EtfRow, Listed
 
 SCHEMA_VERSION = "1.1"
 SCHEMA_VERSION_NOVOS = "1.0"  # arquivos criados na Fase 8
+SCHEMA_VERSION_ACOES = "1.2"  # acoes.json: nomes_anteriores e apelidos
 SCHEMA_VERSION_INSTITUICOES = "1.2"  # 1.2: campo `aliases`, usado pela busca global
 SCHEMA_VERSION_SNAPSHOTS = "1.1"  # 1.1: `liquidez` nas ações; `perfil`, `ticket_quartis` e `min_negocios_mes` nos BDRs
 HEARTBEAT_DIAS = 2  # meta.json só é regravado sem mudança de dados a cada (HEARTBEAT_DIAS + 1) dias
@@ -164,7 +165,7 @@ def run_acoes(ctx: Contexto) -> Resultado:
         detalhes = {}
     valores = cvm_fca.carregar_valores_mobiliarios(pasta_vm)
     companhias, historico, nao_mapeados = ds_acoes.construir(
-        acoes_b3, detalhes, cvm_fca.carregar_historico(), cad, reg, previo, valores
+        acoes_b3, detalhes, cvm_fca.carregar_historico(), cad, reg, previo, valores, ds_acoes.ler_apelidos()
     )
     _classificar_liquidez(ctx, res, companhias, valores, previo)
     res.nao_mapeados = nao_mapeados
@@ -175,7 +176,7 @@ def run_acoes(ctx: Contexto) -> Resultado:
     res.relatorio, res.contagem = rel, len(companhias)
     if not rel.ok:
         return res
-    doc = {"companhias": companhias, "schema_version": SCHEMA_VERSION}
+    doc = {"companhias": companhias, "schema_version": SCHEMA_VERSION_ACOES}
     schema.validar("acoes", doc)
     eventos = diff.diff_acoes(previo, _indexar(companhias, "codigo_cvm"), ctx.hoje)
     if not ctx.dry_run:

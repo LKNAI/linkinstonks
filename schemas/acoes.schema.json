@@ -46,7 +46,9 @@
         "divergente_b3_cvm",
         "situacao_cvm",
         "listagem",
-        "liquidez"
+        "liquidez",
+        "nomes_anteriores",
+        "apelidos"
       ],
       "properties": {
         "codigo_cvm": {
@@ -297,6 +299,22 @@
               }
             }
           ]
+        },
+        "nomes_anteriores": {
+          "description": "Desde 1.2. Nomes empresariais anteriores segundo o FCA da CVM (desde 2010), do mais recente ao mais antigo",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "apelidos": {
+          "description": "Desde 1.2. Apelidos de marca da curadoria manual (config/overrides/apelidos.csv), cada um com fonte",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     }
