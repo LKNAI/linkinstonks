@@ -463,7 +463,9 @@ export const DOURADO: [string, Esperado][] = [
   ["quem é o presidente da petrobras", "nao_entendi"],
   ["quantos funcionários tem a vale", "nao_entendi"],
   ["quem escritura XPTO3", "nao_entendi"],
-  ["quem escritura a Eletrobras", "nao_entendi"],
+  // Eletrobras é nome anterior da AXIA ENERGIA no FCA da CVM (desde 26/12/2026 o assistente reconhece).
+  ["quem escritura a Eletrobras", { id: "escriturador_companhia", params: { cvm: "2437" } }],
+  ["quem escritura a Boticário", "nao_entendi"],
   ["escriturador do magalu", "nao_entendi"],
   ["o que significa CNPJ", { id: "glossario", params: { termo: "cnpj" } }],
   ["o que é um ticker", { id: "glossario", params: { termo: "ticker" } }],
@@ -552,10 +554,10 @@ describe("conjunto dourado: perguntas isoladas", () => {
   });
 
   it("«não entendi» sugere perguntas e oferece a busca pelo termo", () => {
-    const i = interpretar("quem escritura a Eletrobras", r, CONTEXTO_VAZIO, HOJE);
+    const i = interpretar("quem escritura a Boticário", r, CONTEXTO_VAZIO, HOJE);
     expect(i.tipo).toBe("nao_entendi");
     if (i.tipo === "nao_entendi") {
-      expect(i.termo).toBe("eletrobras");
+      expect(i.termo).toBe("boticario");
       expect(i.sugestoes.length).toBeGreaterThanOrEqual(3);
     }
   });

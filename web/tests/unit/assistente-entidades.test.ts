@@ -8,7 +8,13 @@ import {
   lerConversa,
   MAX_MENSAGENS,
 } from "@/lib/assistente/conversa";
-import { entidadeDaRota, extrair, extrairFiltros, mesDaTela } from "@/lib/assistente/entidades";
+import {
+  entidadeDaRota,
+  extrair,
+  extrairFiltros,
+  mesDaTela,
+  nomeAnteriorUsado,
+} from "@/lib/assistente/entidades";
 import { corrigirIntencoes } from "@/lib/assistente/intencoes";
 import { extrairTempo, normalizar } from "@/lib/assistente/texto";
 import { reconhecedor } from "../assistente-dados";
@@ -91,7 +97,8 @@ describe("entidades", () => {
     expect(ex("quem escritura XPTO3").tickerDesconhecido).toBe("XPTO3"));
 
   it("aproximação exige a mesma primeira letra: Eletrobras não é Petrobras", () => {
-    expect(ents("escriturador da eletrobras").companhia).toBeUndefined();
+    // Eletrobras é nome anterior da AXIA ENERGIA (FCA); nunca a Petrobras por aproximação.
+    expect(ents("escriturador da eletrobras").companhia).toEqual(["2437"]);
   });
   it("começo de palavra exige 4 letras: «bom dia» não é BOMBRIL", () => {
     expect(ents("bom dia").companhia).toBeUndefined();
@@ -211,4 +218,24 @@ describe("contexto da página", () => {
     ["?em=outubro", null],
     ["", null],
   ])("mês da tela em %s", (busca, esperado) => expect(mesDaTela(busca)).toBe(esperado));
+});
+
+describe("nomes anteriores (FCA) e apelidos", () => {
+  it("acha a companhia pelo nome anterior e diz qual foi", () => {
+    const e = ex("quem escritura a Eletrobras?");
+    expect(ents("quem escritura a Eletrobras?").companhia).toEqual(["2437"]);
+    expect(nomeAnteriorUsado(e.companhia!)).toMatch(/ELETROBRAS/);
+  });
+  it("pelo nome de hoje, sem aviso de nome anterior", () => {
+    expect(nomeAnteriorUsado(ex("quem escritura a Axia Energia?").companhia!)).toBeNull();
+  });
+  it("acha pelo apelido da lista curada, sem aviso", () => {
+    const e = ex("quem escritura a Panvel?");
+    expect(ents("quem escritura a Panvel?").companhia).toEqual(["9342"]);
+    expect(nomeAnteriorUsado(e.companhia!)).toBeNull();
+  });
+  it("palavra comum de nome anterior não traz a companhia: «via» não é a Casas Bahia (VIA VAREJO)", () => {
+    expect(ents("quais BDRs via Itaú?").companhia ?? []).not.toContain("6505");
+    expect(ents("quem escritura a Via Varejo?").companhia).toEqual(["6505"]);
+  });
 });

@@ -6,9 +6,11 @@ Saída: `acoes.json`, `acoes_historico_escrituradores.json` e `downloads/acoes.c
 
 from __future__ import annotations
 
+import csv
 import datetime as dt
 import re
 from collections.abc import Mapping, Sequence
+from pathlib import Path
 from typing import Any
 
 import yaml
@@ -20,6 +22,7 @@ from painel_etl.datasets.escrituradores import Historico, derivar
 from painel_etl.indicadores import carregar as carregar_indicadores
 from painel_etl.normalize import cnpj as cnpj_mod
 from painel_etl.normalize.instituicoes import Registro
+from painel_etl.normalize.text import fold
 from painel_etl.normalize.tickers import ticker_class
 from painel_etl.sources.b3_listed import CompanyDetail, ListedCompany
 from painel_etl.sources.cvm_fca import FcaRow, ValorMobiliarioRow
@@ -106,6 +109,45 @@ def _cvm(h: Historico | None) -> dict[str, Any] | None:
     }
 
 
+# Sufixos que não mudam o nome ("S.A.", "em recuperação judicial"): "VIA VAREJO SA" e "VIA VAREJO S.A." são o mesmo.
+_SUFIXOS_NOME = re.compile(
+    r"(\s+(s\s*a|ltda|em\s+recuperacao\s+judicial|em\s+rec\s+judicial|em\s+liquidacao(\s+extrajudicial)?))+$"
+)
+
+
+def _chave_nome(nome: str) -> str:
+    """Forma de comparação: sem acento, pontuação, espaços nem sufixo societário."""
+    return _SUFIXOS_NOME.sub("", fold(nome)).replace(" ", "")
+
+
+def nomes_anteriores(linhas: Sequence[FcaRow], atuais: Sequence[str]) -> list[str]:
+    """Nomes empresariais do FCA diferentes dos de hoje (razão social e pregão), do mais recente ao mais antigo.
+
+    Cada nome aparece uma vez, na grafia do último documento em que foi usado.
+    """
+    vistos = {_chave_nome(n) for n in atuais}
+    por_chave: dict[str, tuple[str, int, str]] = {}
+    for r in sorted(linhas, key=lambda r: (r.referencia, r.versao)):
+        nome = " ".join(r.empresa.split())
+        chave = _chave_nome(nome)
+        if chave and chave not in vistos:
+            por_chave[chave] = (r.referencia, r.versao, nome)
+    return [n for _, _, n in sorted(por_chave.values(), key=lambda x: (x[0], x[1]), reverse=True)]
+
+
+def ler_apelidos(caminho: Path | None = None) -> dict[str, list[str]]:
+    """Curadoria manual, sempre com fonte: `config/overrides/apelidos.csv` (código CVM -> apelidos de marca)."""
+    caminho = caminho or paths.config_dir() / "overrides" / "apelidos.csv"
+    if not caminho.exists():
+        return {}
+    saida: dict[str, list[str]] = {}
+    with caminho.open(encoding="utf-8-sig", newline="") as f:
+        for linha in csv.DictReader(f, delimiter=";"):
+            if linha["fonte"].strip() and linha["apelido"].strip():
+                saida.setdefault(linha["codigo_cvm"].strip(), []).append(linha["apelido"].strip())
+    return {k: sorted(set(v)) for k, v in saida.items()}
+
+
 def principal_b3(b3: Mapping[str, Any]) -> str:
     """Escriturador que a B3 informa para a companhia: ON, senão PN, senão "Não informado"."""
     return b3["on"] or b3["pn"] or NOME_NAO_INFORMADO
@@ -119,10 +161,12 @@ def construir(
     reg: Registro,
     previo: Mapping[str, Mapping[str, Any]] | None = None,
     valores: Mapping[str, Sequence[ValorMobiliarioRow]] | None = None,
+    apelidos: Mapping[str, Sequence[str]] | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, list[dict[str, Any]]], list[str]]:
     """Devolve (companhias, linha do tempo por companhia, nomes de escriturador não mapeados)."""
     previo = previo or {}
     valores = valores or {}
+    apelidos = apelidos or {}
     cfg_vm = carregar_indicadores().fca_valor_mobiliario
     seg_map = segmento_por_indicador()
     companhias, historico, nao_mapeados = [], {}, set()
@@ -164,6 +208,8 @@ def construir(
                 "situacao_cvm": cad.get(digitos, {}).get("situacao"),
                 "listagem": ds_valores.listagem(vm, b3["segmento"], c.data_listagem, cfg_vm),
                 "liquidez": None,
+                "nomes_anteriores": nomes_anteriores(fca.get(digitos, []), [c.razao_social, c.pregao]),
+                "apelidos": list(apelidos.get(c.codigo_cvm, [])),
             }
         )
         if h:

@@ -29,6 +29,14 @@ export interface Alvo {
   negociada: boolean;
   papeis: Papel[];
   cnpj?: string;
+  /** Companhia com nomes anteriores (FCA): os nomes de hoje (com apelidos) e os anteriores, separados. */
+  atuais?: Nomes;
+  anteriores?: (Nomes & { nome: string })[];
+}
+
+interface Nomes {
+  nomes: string[];
+  palavras: string[];
 }
 
 export interface Reconhecedor {
@@ -51,12 +59,15 @@ function limpar(nome: string): string {
   return n;
 }
 
-function alvo(ent: Entidade, nomes: string[], codigos: string[], extra: Partial<Alvo> = {}): Alvo {
+function nomesDe(nomes: string[]): Nomes {
   const ns = [...new Set(nomes.filter(Boolean).flatMap((n) => [limpar(n), normalizar(n)]))].filter(Boolean);
+  return { nomes: ns, palavras: [...new Set(ns.flatMap((n) => n.split(" ")))] };
+}
+
+function alvo(ent: Entidade, nomes: string[], codigos: string[], extra: Partial<Alvo> = {}): Alvo {
   return {
     ent,
-    nomes: ns,
-    palavras: [...new Set(ns.flatMap((n) => n.split(" ")))],
+    ...nomesDe(nomes),
     codigos: codigos.filter(Boolean).map((c) => normalizar(c)),
     negociada: false,
     papeis: [],
@@ -66,14 +77,34 @@ function alvo(ent: Entidade, nomes: string[], codigos: string[], extra: Partial<
 
 const RESERVADAS = new Set(["nao-informado", "nao-identificado", "propria-empresa"]);
 
+/** Nomes anteriores que são palavras comuns ("VIA S.A.", da Casas Bahia): casariam com "BDRs via Itaú". */
+const ANTERIORES_COMUNS = new Set(["via"]);
+
+const lista = (s?: string): string[] => (s ? s.split("|").filter(Boolean) : []);
+
 export function prepararReconhecedor(ind: IndiceBusca, instituicoes: readonly Instituicao[]): Reconhecedor {
   const alvos: Alvo[] = [
-    ...ind.c.map(([pregao, razao, , cnpj, cvm, tickers]) => {
+    ...ind.c.map(([pregao, razao, , cnpj, cvm, tickers, anteriores, apelidos]) => {
       const tk = tickers.split(" ").filter(Boolean);
-      return alvo({ tipo: "companhia", cvm, nome: pregao || razao }, [pregao, razao], tk, {
+      const atuais = [pregao, razao, ...lista(apelidos)];
+      const antigos = lista(anteriores).filter((n) => !ANTERIORES_COMUNS.has(limpar(n)));
+      const a = alvo({ tipo: "companhia", cvm, nome: pregao || razao }, [...atuais, ...antigos], tk, {
         negociada: tk.length > 0,
         cnpj,
       });
+      if (!antigos.length) return a;
+      // Palavra comum de um nome anterior ("via", de VIA VAREJO) não identifica a companhia sozinha.
+      const hoje = nomesDe(atuais);
+      const util = (p: string) => !ANTERIORES_COMUNS.has(p) || hoje.palavras.includes(p);
+      return {
+        ...a,
+        palavras: a.palavras.filter(util),
+        atuais: hoje,
+        anteriores: antigos.map((nome) => {
+          const n = nomesDe([nome]);
+          return { nome, nomes: n.nomes, palavras: n.palavras.filter(util) };
+        }),
+      };
     }),
     ...ind.b.map(([ticker, nome]) =>
       alvo({ tipo: "bdr", ticker, nome }, [nome], [ticker], { negociada: true }),
@@ -246,6 +277,10 @@ function melhores(r: Reconhecedor, trechos: string[][]): Partial<Record<Tipo, Ac
 /** Entre nomes igualmente parecidos, fica o que tem nome exato ou, nas companhias, a única negociada. */
 function desempatar(a: Achado): Achado {
   if (a.alvos.length < 2) return a;
+  // "pretobras": Petrobras pelo nome de hoje vence a Vibra pelo nome anterior (Petrobras Distribuidora).
+  const deHoje = a.alvos.filter((x) => nomeAnteriorUsado({ ...a, alvos: [x] }) === null);
+  if (deHoje.length && deHoje.length < a.alvos.length) a = { ...a, alvos: deHoje };
+  if (a.alvos.length < 2) return a;
   const exatos = a.alvos.filter((x) => x.nomes.includes(a.trecho));
   if (exatos.length === 1) return { ...a, alvos: exatos };
   const negociadas = a.alvos.filter((x) => x.negociada);
@@ -319,6 +354,20 @@ export function extrair(pergunta: string, r: Reconhecedor, hoje: string): Extrai
   }
   ex.termo = tokens.filter((t, i) => conteudo(t, i)).join(" ");
   return ex;
+}
+
+/** Nome anterior (FCA) pelo qual a companhia foi achada, quando o trecho da pergunta não casa com os nomes de hoje. */
+export function nomeAnteriorUsado(a: Achado): string | null {
+  const x = a.alvos.length === 1 ? a.alvos[0] : null;
+  if (!x?.atuais || !x.anteriores || a.nivel === 0) return null;
+  const trecho = a.trecho.split(" ");
+  const hoje = nivelDoTrecho({ ...x, ...x.atuais }, trecho);
+  if (hoje != null && hoje <= a.nivel) return null;
+  const casou = x.anteriores.find((v) => {
+    const n = nivelDoTrecho({ ...x, nomes: v.nomes, palavras: v.palavras }, trecho);
+    return n != null && n <= a.nivel;
+  });
+  return casou?.nome ?? null;
 }
 
 /** Instituições de um achado que exercem o papel pedido (Banco B3 não é escriturador). */

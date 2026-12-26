@@ -4,8 +4,8 @@ import { rotuloMes } from "@/lib/format";
 import { executar } from "./consultas";
 import { plural } from "./consultas/comum";
 import { contagemDoPapel } from "./consultas/ranking-instituicoes";
-import { interpretar, type ContextoConversa, type Interpretacao } from "./intencoes";
-import type { Reconhecedor } from "./entidades";
+import { corrigirIntencoes, interpretar, type ContextoConversa, type Interpretacao } from "./intencoes";
+import { extrair, nomeAnteriorUsado, type Reconhecedor } from "./entidades";
 import { nova } from "./resposta";
 import { extrairTempo } from "./texto";
 import {
@@ -166,6 +166,23 @@ export async function perguntar(c: Conversa, entrada: Entrada, amb: Ambiente): P
     else resposta = respostaDaInterpretacao(i.tipo === "escolha" ? await comContagens(i, amb.dados) : i);
   }
   if (pedido) resposta = await executarPedido(pedido, amb.dados, { hoje: amb.hoje });
+  const ent = resposta!.entidade;
+  if ("texto" in entrada && ent?.tipo === "companhia" && resposta!.tipo !== "erro") {
+    // Achada por um nome anterior ("Eletrobras"): a resposta diz o nome de hoje antes de tudo.
+    const achado = extrair(corrigirIntencoes(entrada.texto), amb.reconhecedor, amb.hoje).companhia;
+    const anterior =
+      achado?.alvos[0].ent.tipo === "companhia" && achado.alvos[0].ent.cvm === ent.cvm
+        ? nomeAnteriorUsado(achado)
+        : null;
+    if (anterior)
+      resposta = {
+        ...resposta!,
+        blocos: [
+          { tipo: "aviso", texto: `${anterior} é um nome anterior (FCA da CVM). Hoje: ${ent.nome}.` },
+          ...resposta!.blocos,
+        ],
+      };
+  }
   const mesEm = amb.pagina.mesEm;
   if (
     pedido?.params.mes === mesEm &&

@@ -17,6 +17,8 @@ export function montarIndice(companhias, bdrs, instituicoes) {
       (c.cnpj ?? "").replace(/\D/g, ""),
       c.codigo_cvm,
       c.tickers.map((t) => t.ticker).join(" "),
+      (c.nomes_anteriores ?? []).join("|"),
+      (c.apelidos ?? []).join("|"),
     ]),
     b: bdrs.map((b) => [b.ticker, b.nome, b.isin ?? ""]),
     i: instituicoes

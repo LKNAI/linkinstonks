@@ -71,6 +71,9 @@ Abre a Issue `[data-quality] nomes-nao-mapeados` com os textos. Inclua a institu
 ### BDR sem depositária
 Aparece em `/status`. Se você souber a depositária **e a fonte**, acrescente uma linha em `config/overrides/depositarias.csv` (`ticker;nome;depositaria;fonte;data;observacao`, com o id da instituição). O Itaú bloqueia coleta automática e a coleta do Bradesco foi retirada (ADR 0012): os programas dos dois são mantidos aqui à mão, sem aviso automático de mudança.
 
+### Nome popular que o assistente e a busca não acham
+Nomes anteriores vêm sozinhos do FCA da CVM (`nomes_anteriores` em `acoes.json`, desde 2010). Apelido de marca (Panvel, da Dimed) só entra por `config/overrides/apelidos.csv` (`codigo_cvm;apelido;fonte;data;observacao`), com a URL de uma página da própria companhia que use o apelido; linha sem fonte é ignorada. Vale a partir do próximo `etl-daily`.
+
 ### Relatório mensal e mês passado
 A rotina mensal grava o relatório em `data/public/relatorios/AAAA-MM.json` e a posição em `data/snapshots_site/AAAA-MM/`, depois da reconciliação. Para refazer um mês, sem rede:
 ```bash

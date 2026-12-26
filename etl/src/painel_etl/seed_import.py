@@ -69,6 +69,8 @@ def acoes_do_seed(seed: Path) -> dict[str, Any]:
                 "situacao_cvm": None,
                 "listagem": None,
                 "liquidez": None,
+                "nomes_anteriores": [],
+                "apelidos": [],
             }
         )
     return {"companhias": sorted(saida, key=lambda x: (x["pregao"], x["codigo_cvm"])), "schema_version": SCHEMA_VERSION}

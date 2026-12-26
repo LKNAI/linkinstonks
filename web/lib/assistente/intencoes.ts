@@ -653,7 +653,7 @@ export function interpretar(
     if (G.glossario.test(t)) return naoEntendi("Não há essa definição no linkinstonks.");
     if (ex.termo)
       return naoEntendi(
-        `Não encontrei «${ex.termo}» entre as companhias, os BDRs e as instituições do linkinstonks. Nomes antigos e apelidos não são reconhecidos.`,
+        `Não encontrei «${ex.termo}» entre as companhias, os BDRs e as instituições do linkinstonks. Procuro pelos nomes de hoje, pelos nomes anteriores registrados na CVM e por alguns apelidos de marca.`,
       );
     return naoEntendi("De qual companhia ou BDR? Por exemplo: «Quem escritura PETR4?».");
   }
