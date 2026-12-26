@@ -466,7 +466,7 @@ export const DOURADO: [string, Esperado][] = [
   // Eletrobras é nome anterior da AXIA ENERGIA no FCA da CVM (desde 26/12/2026 o assistente reconhece).
   ["quem escritura a Eletrobras", { id: "escriturador_companhia", params: { cvm: "2437" } }],
   ["quem escritura a Boticário", "nao_entendi"],
-  ["escriturador do magalu", "nao_entendi"],
+  ["escriturador do magalu", { id: "escriturador_companhia", params: { cvm: "22470" } }], // apelido curado
   ["o que significa CNPJ", { id: "glossario", params: { termo: "cnpj" } }],
   ["o que é um ticker", { id: "glossario", params: { termo: "ticker" } }],
   ["o que é código de negociação", { id: "glossario", params: { termo: "ticker" } }],
