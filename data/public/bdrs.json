@@ -668,8 +668,8 @@
 },
 {
 "categoria": "",
-"depositaria": "Banco B3",
-"fonte_depositaria": "Banco B3 (finservices)",
+"depositaria": "Não identificado",
+"fonte_depositaria": "",
 "isin": "BRA1ESBDR007",
 "meses_negocios_suspeitos": [],
 "negocios_24m": 1186,
@@ -699,7 +699,7 @@
 18,
 14
 ],
-"nome": "AES Corp",
+"nome": "Aes Corp",
 "perfil": {
 "faixa": "dados_insuficientes",
 "negocios_janela": 418,

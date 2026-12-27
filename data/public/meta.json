@@ -1,7 +1,7 @@
 {
   "datasets": {
     "acoes": {
-      "atualizado_em": "2026-12-25",
+      "atualizado_em": "2026-12-27",
       "contagem": 564
     },
     "acoes_liquidez": {
@@ -9,7 +9,7 @@
       "contagem": 319
     },
     "bdrs": {
-      "atualizado_em": "2026-12-24",
+      "atualizado_em": "2026-12-27",
       "contagem": 1155
     },
     "pregoes": {
@@ -21,35 +21,35 @@
     "b3_bdr_api": {
       "contagem": 325,
       "status": "ok",
-      "ultimo_sucesso": "2026-12-24"
+      "ultimo_sucesso": "2026-12-27"
     },
     "b3_cotahist": {
       "status": "ok",
       "ultimo_pregao": "2026-12-23",
-      "ultimo_sucesso": "2026-12-24"
+      "ultimo_sucesso": "2026-12-27"
     },
     "b3_cotahist_acoes": {
       "status": "ok",
       "ultimo_pregao": "2026-12-23",
-      "ultimo_sucesso": "2026-12-24"
+      "ultimo_sucesso": "2026-12-27"
     },
     "b3_finservices": {
-      "contagem": 1073,
+      "contagem": 1072,
       "status": "ok",
-      "ultimo_sucesso": "2026-12-20"
+      "ultimo_sucesso": "2026-12-27"
     },
     "b3_listed": {
       "contagem": 3603,
       "status": "ok",
-      "ultimo_sucesso": "2026-12-25"
+      "ultimo_sucesso": "2026-12-27"
     },
     "cvm_cad": {
       "status": "ok",
-      "ultimo_sucesso": "2026-12-25"
+      "ultimo_sucesso": "2026-12-27"
     },
     "cvm_fca": {
       "status": "ok",
-      "ultimo_sucesso": "2026-12-25"
+      "ultimo_sucesso": "2026-12-27"
     }
   },
   "schema_version": "1.1"

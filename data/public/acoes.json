@@ -2254,6 +2254,11 @@
 "situacao_cvm": "ATIVO",
 "tickers": [
 {
+"classe": "Outros",
+"negociacao_desde": null,
+"ticker": "ASAI1"
+},
+{
 "classe": "ON",
 "negociacao_desde": "2021-03-01",
 "ticker": "ASAI3"
@@ -2758,11 +2763,6 @@
 "classe": "PNC",
 "negociacao_desde": "2025-12-22",
 "ticker": "AXIA7"
-},
-{
-"classe": "Outros",
-"negociacao_desde": null,
-"ticker": "AXIA25"
 },
 {
 "classe": "Outros",

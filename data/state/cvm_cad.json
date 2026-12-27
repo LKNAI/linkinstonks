@@ -6817,8 +6817,8 @@
     },
     "30213493000109": {
       "codigo_cvm": "25844",
-      "data_cancelamento": "",
-      "situacao": "ATIVO"
+      "data_cancelamento": "2026-12-21",
+      "situacao": "CANCELADA"
     },
     "30219233000140": {
       "codigo_cvm": "24511",
@@ -8026,9 +8026,9 @@
       "situacao": "CANCELADA"
     },
     "40432544000147": {
-      "codigo_cvm": "18600",
-      "data_cancelamento": "2004-06-18",
-      "situacao": "CANCELADA"
+      "codigo_cvm": "28150",
+      "data_cancelamento": "",
+      "situacao": "ATIVO"
     },
     "40446476000175": {
       "codigo_cvm": "26042",
@@ -12676,5 +12676,5 @@
       "situacao": "CANCELADA"
     }
   },
-  "etag": "\"6b260575-16d6b1\""
+  "etag": "\"6b2f3ef7-16d8d8\""
 }
