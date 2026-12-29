@@ -77,3 +77,4 @@
 {"chave": "2437", "data": "2026-12-27", "dataset": "acoes", "de": "AXIA25", "fonte": "B3", "para": null, "tipo": "ticker_removido"}
 {"chave": "25372", "data": "2026-12-27", "dataset": "acoes", "de": null, "fonte": "B3", "para": "ASAI1", "tipo": "ticker_novo"}
 {"chave": "A1ES34", "data": "2026-12-27", "dataset": "bdrs", "de": "Banco B3", "fonte": "", "para": "Não identificado", "tipo": "troca_depositaria"}
+{"chave": "26190", "data": "2026-12-29", "dataset": "acoes", "de": null, "fonte": "B3", "para": "CARAMURU", "tipo": "nova_listagem"}

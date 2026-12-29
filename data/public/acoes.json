@@ -5452,6 +5452,41 @@
 },
 {
 "apelidos": [],
+"cnpj": "00.080.671/0001-00",
+"codigo_cvm": "26190",
+"detalhe_b3": true,
+"divergente_b3_cvm": false,
+"emissor": "CAMU",
+"escriturador_b3": {
+"bruto_on": "EMPRESA",
+"bruto_pn": "",
+"on": "Própria empresa",
+"pn": null
+},
+"escriturador_cvm": null,
+"indicador_mercado": "8",
+"liquidez": {
+"categoria": "sem_ticker",
+"criterio_texto": "A B3 não informa código de negociação."
+},
+"listagem": {
+"desde": "2026-12-28",
+"desde_incerto": true,
+"fonte_desde": "B3",
+"mercado": null,
+"segmento_cvm": null,
+"segmento_divergente": false
+},
+"nomes_anteriores": [],
+"pregao": "CARAMURU",
+"razao_social": "CARAMURU ALIMENTOS S.A.",
+"segmento": "BN",
+"setor": "Não Classificado",
+"situacao_cvm": "ATIVO",
+"tickers": []
+},
+{
+"apelidos": [],
 "cnpj": "82.508.433/0001-17",
 "codigo_cvm": "16861",
 "detalhe_b3": true,

@@ -1,6 +1,15 @@
 {
 "eventos": [
 {
+"chave": "26190",
+"data": "2026-12-29",
+"dataset": "acoes",
+"de": null,
+"fonte": "B3",
+"para": "CARAMURU",
+"tipo": "nova_listagem"
+},
+{
 "chave": "A1ES34",
 "data": "2026-12-27",
 "dataset": "bdrs",
