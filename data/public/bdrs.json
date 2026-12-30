@@ -43,8 +43,8 @@
 "qualificado": false,
 "ticker": "A1AP34",
 "tipo": "DRN",
-"ultimo_preco": 12.79,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 12.99,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7147959,
 "volume_mensal": [
 343964,
@@ -72,7 +72,7 @@
 227607,
 217546
 ],
-"volume_mes_parcial": 407549
+"volume_mes_parcial": 408393
 },
 {
 "categoria": "",
@@ -265,8 +265,8 @@
 "qualificado": false,
 "ticker": "A1DI34",
 "tipo": "DRN",
-"ultimo_preco": 51.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.08,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7578681,
 "volume_mensal": [
 74411,
@@ -294,7 +294,7 @@
 831862,
 1347822
 ],
-"volume_mes_parcial": 739448
+"volume_mes_parcial": 770420
 },
 {
 "categoria": "",
@@ -339,8 +339,8 @@
 "qualificado": false,
 "ticker": "A1DM34",
 "tipo": "DRN",
-"ultimo_preco": 43.44,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 44.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5950989,
 "volume_mensal": [
 51158,
@@ -368,7 +368,7 @@
 78110,
 295607
 ],
-"volume_mes_parcial": 88274
+"volume_mes_parcial": 157293
 },
 {
 "categoria": "",
@@ -487,8 +487,8 @@
 "qualificado": false,
 "ticker": "A1EG34",
 "tipo": "DRN",
-"ultimo_preco": 49.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 49.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1227705,
 "volume_mensal": [
 21192,
@@ -516,7 +516,7 @@
 280390,
 26833
 ],
-"volume_mes_parcial": 288617
+"volume_mes_parcial": 289456
 },
 {
 "categoria": "",
@@ -635,8 +635,8 @@
 "qualificado": false,
 "ticker": "A1EP34",
 "tipo": "DRN",
-"ultimo_preco": 70.49,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 71.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6961002,
 "volume_mensal": [
 1227549,
@@ -664,7 +664,7 @@
 631073,
 428266
 ],
-"volume_mes_parcial": 205347
+"volume_mes_parcial": 205777
 },
 {
 "categoria": "",
@@ -931,8 +931,8 @@
 "qualificado": false,
 "ticker": "A1GN34",
 "tipo": "DRN",
-"ultimo_preco": 515.21,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 520.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 84591,
 "volume_mensal": [
 0,
@@ -960,7 +960,7 @@
 36370,
 4331
 ],
-"volume_mes_parcial": 1030
+"volume_mes_parcial": 17676
 },
 {
 "categoria": "",
@@ -1079,8 +1079,8 @@
 "qualificado": false,
 "ticker": "A1IV34",
 "tipo": "DRN",
-"ultimo_preco": 7.22,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 7.29,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14318136,
 "volume_mensal": [
 8250,
@@ -1108,7 +1108,7 @@
 413553,
 62436
 ],
-"volume_mes_parcial": 162774
+"volume_mes_parcial": 163145
 },
 {
 "categoria": "",
@@ -1227,8 +1227,8 @@
 "qualificado": false,
 "ticker": "A1KA34",
 "tipo": "DRN",
-"ultimo_preco": 55.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 57.83,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 135163448,
 "volume_mensal": [
 9758,
@@ -1256,7 +1256,7 @@
 55833611,
 25998051
 ],
-"volume_mes_parcial": 8342511
+"volume_mes_parcial": 8792493
 },
 {
 "categoria": "",
@@ -1301,8 +1301,8 @@
 "qualificado": false,
 "ticker": "A1LB34",
 "tipo": "DRN",
-"ultimo_preco": 19.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 19.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32979938,
 "volume_mensal": [
 743778,
@@ -1330,7 +1330,7 @@
 1122047,
 395590
 ],
-"volume_mes_parcial": 246195
+"volume_mes_parcial": 246589
 },
 {
 "categoria": "",
@@ -1376,7 +1376,7 @@
 "ticker": "A1LG34",
 "tipo": "DRN",
 "ultimo_preco": 206.22,
-"ultimo_pregao": "2026-12-23",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1206513,
 "volume_mensal": [
 45994,
@@ -1404,7 +1404,7 @@
 36681,
 48197
 ],
-"volume_mes_parcial": 4387
+"volume_mes_parcial": 5006
 },
 {
 "categoria": "",
@@ -1597,8 +1597,8 @@
 "qualificado": false,
 "ticker": "A1LN34",
 "tipo": "DRN",
-"ultimo_preco": 48.85,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 49.05,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 28889189,
 "volume_mensal": [
 268898,
@@ -1626,7 +1626,7 @@
 1380085,
 5493182
 ],
-"volume_mes_parcial": 900584
+"volume_mes_parcial": 901074
 },
 {
 "categoria": "",
@@ -1671,8 +1671,8 @@
 "qualificado": false,
 "ticker": "A1MD34",
 "tipo": "DRN",
-"ultimo_preco": 341.25,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 335.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7703369664,
 "volume_mensal": [
 75760192,
@@ -1700,7 +1700,7 @@
 593800351,
 1174151993
 ],
-"volume_mes_parcial": 608742591
+"volume_mes_parcial": 622203932
 },
 {
 "categoria": "",
@@ -1893,8 +1893,8 @@
 "qualificado": false,
 "ticker": "A1MT34",
 "tipo": "DRN",
-"ultimo_preco": 172.32,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 168.82,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 565146381,
 "volume_mensal": [
 9129009,
@@ -1922,7 +1922,7 @@
 58333835,
 99422108
 ],
-"volume_mes_parcial": 31465987
+"volume_mes_parcial": 33140303
 },
 {
 "categoria": "",
@@ -1967,8 +1967,8 @@
 "qualificado": false,
 "ticker": "A1NE34",
 "tipo": "DRN",
-"ultimo_preco": 332.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 331.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 405969476,
 "volume_mensal": [
 9321025,
@@ -1996,7 +1996,7 @@
 32330565,
 81500716
 ],
-"volume_mes_parcial": 31958880
+"volume_mes_parcial": 33404796
 },
 {
 "categoria": "",
@@ -2337,8 +2337,8 @@
 "qualificado": false,
 "ticker": "A1PD34",
 "tipo": "DRN",
-"ultimo_preco": 69.79,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 69.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9130962,
 "volume_mensal": [
 455486,
@@ -2366,7 +2366,7 @@
 300420,
 438429
 ],
-"volume_mes_parcial": 106184
+"volume_mes_parcial": 107431
 },
 {
 "categoria": "",
@@ -2411,8 +2411,8 @@
 "qualificado": false,
 "ticker": "A1PH34",
 "tipo": "DRN",
-"ultimo_preco": 37.38,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 37.27,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 47275667,
 "volume_mensal": [
 124559,
@@ -2440,7 +2440,7 @@
 6478287,
 4156053
 ],
-"volume_mes_parcial": 6834279
+"volume_mes_parcial": 6866926
 },
 {
 "categoria": "",
@@ -2485,8 +2485,8 @@
 "qualificado": false,
 "ticker": "A1PL34",
 "tipo": "DRN",
-"ultimo_preco": 66.9,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 66.78,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 140770302,
 "volume_mensal": [
 0,
@@ -2514,7 +2514,7 @@
 4044827,
 15659139
 ],
-"volume_mes_parcial": 5203890
+"volume_mes_parcial": 5281453
 },
 {
 "categoria": "",
@@ -2559,8 +2559,8 @@
 "qualificado": false,
 "ticker": "A1PO34",
 "tipo": "DRN",
-"ultimo_preco": 44.48,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 44.12,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 62481376,
 "volume_mensal": [
 0,
@@ -2588,7 +2588,7 @@
 2706756,
 900233
 ],
-"volume_mes_parcial": 261923
+"volume_mes_parcial": 265894
 },
 {
 "categoria": "",
@@ -2633,8 +2633,8 @@
 "qualificado": false,
 "ticker": "A1PP34",
 "tipo": "DRN",
-"ultimo_preco": 88.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 87.93,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 155330900,
 "volume_mensal": [
 0,
@@ -2662,7 +2662,7 @@
 1648989,
 10697074
 ],
-"volume_mes_parcial": 6410684
+"volume_mes_parcial": 6446100
 },
 {
 "categoria": "",
@@ -2855,8 +2855,8 @@
 "qualificado": false,
 "ticker": "A1RG34",
 "tipo": "DRN",
-"ultimo_preco": 261.98,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 262.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7234720,
 "volume_mensal": [
 275821,
@@ -2884,7 +2884,7 @@
 151304,
 237692
 ],
-"volume_mes_parcial": 270148
+"volume_mes_parcial": 272774
 },
 {
 "categoria": "",
@@ -3077,8 +3077,8 @@
 "qualificado": false,
 "ticker": "A1TH34",
 "tipo": "DRN",
-"ultimo_preco": 13.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 13.38,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 626726,
 "volume_mensal": [
 26975,
@@ -3106,7 +3106,7 @@
 10707,
 34539
 ],
-"volume_mes_parcial": 12821
+"volume_mes_parcial": 14342
 },
 {
 "categoria": "",
@@ -3225,8 +3225,8 @@
 "qualificado": false,
 "ticker": "A1TT34",
 "tipo": "DRN",
-"ultimo_preco": 60.78,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 62.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3626285,
 "volume_mensal": [
 141733,
@@ -3254,7 +3254,7 @@
 294135,
 122046
 ],
-"volume_mes_parcial": 92498
+"volume_mes_parcial": 92560
 },
 {
 "categoria": "",
@@ -3595,8 +3595,8 @@
 "qualificado": false,
 "ticker": "A1ZN34",
 "tipo": "DRN",
-"ultimo_preco": 168.51,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 167.03,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 55703769,
 "volume_mensal": [
 3186443,
@@ -3624,7 +3624,7 @@
 4685172,
 2013963
 ],
-"volume_mes_parcial": 1198740
+"volume_mes_parcial": 1208483
 },
 {
 "categoria": "",
@@ -3817,8 +3817,8 @@
 "qualificado": false,
 "ticker": "A2MB34",
 "tipo": "DRN",
-"ultimo_preco": 7.4,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 7.19,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4961574,
 "volume_mensal": [
 7547,
@@ -3846,7 +3846,7 @@
 433147,
 738518
 ],
-"volume_mes_parcial": 396944
+"volume_mes_parcial": 407206
 },
 {
 "categoria": "",
@@ -4187,8 +4187,8 @@
 "qualificado": false,
 "ticker": "A2XO34",
 "tipo": "DRN",
-"ultimo_preco": 136.11,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 134.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 47006130,
 "volume_mensal": [
 3462741,
@@ -4216,7 +4216,7 @@
 300441,
 894442
 ],
-"volume_mes_parcial": 583864
+"volume_mes_parcial": 586443
 },
 {
 "categoria": "",
@@ -4335,8 +4335,8 @@
 "qualificado": false,
 "ticker": "AADA39",
 "tipo": "DRE",
-"ultimo_preco": 12.41,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 12.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 256347,
 "volume_mensal": [
 0,
@@ -4364,7 +4364,7 @@
 60447,
 4673
 ],
-"volume_mes_parcial": 5104
+"volume_mes_parcial": 5228
 },
 {
 "categoria": "",
@@ -4409,8 +4409,8 @@
 "qualificado": false,
 "ticker": "AALL34",
 "tipo": "DRN",
-"ultimo_preco": 69.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 69.16,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 118874580,
 "volume_mensal": [
 2468402,
@@ -4438,7 +4438,7 @@
 16078331,
 2599531
 ],
-"volume_mes_parcial": 807657
+"volume_mes_parcial": 820526
 },
 {
 "categoria": "",
@@ -4483,8 +4483,8 @@
 "qualificado": false,
 "ticker": "AAPL34",
 "tipo": "DRN",
-"ultimo_preco": 97.83,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 97.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10794115903,
 "volume_mensal": [
 331076677,
@@ -4512,7 +4512,7 @@
 767414673,
 884650009
 ],
-"volume_mes_parcial": 587594723
+"volume_mes_parcial": 608400300
 },
 {
 "categoria": "",
@@ -4557,8 +4557,8 @@
 "qualificado": false,
 "ticker": "ABBV34",
 "tipo": "DRN",
-"ultimo_preco": 104.01,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 104.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 87016265,
 "volume_mensal": [
 3068142,
@@ -4586,7 +4586,7 @@
 2477685,
 3043976
 ],
-"volume_mes_parcial": 1244755
+"volume_mes_parcial": 1389373
 },
 {
 "categoria": "Commodities",
@@ -4705,8 +4705,8 @@
 "qualificado": false,
 "ticker": "ABTT34",
 "tipo": "DRN",
-"ultimo_preco": 51.14,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 50.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 17221327,
 "volume_mensal": [
 336062,
@@ -4734,7 +4734,7 @@
 538085,
 740105
 ],
-"volume_mes_parcial": 96144
+"volume_mes_parcial": 107069
 },
 {
 "categoria": "",
@@ -4779,8 +4779,8 @@
 "qualificado": false,
 "ticker": "ABUD34",
 "tipo": "DRN",
-"ultimo_preco": 70.91,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 70.07,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 13156033,
 "volume_mensal": [
 223052,
@@ -4808,7 +4808,7 @@
 625123,
 339499
 ],
-"volume_mes_parcial": 180725
+"volume_mes_parcial": 181145
 },
 {
 "categoria": "",
@@ -4927,8 +4927,8 @@
 "qualificado": false,
 "ticker": "ACWX39",
 "tipo": "DRE",
-"ultimo_preco": 66.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 66.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3075714,
 "volume_mensal": [
 0,
@@ -4956,7 +4956,7 @@
 56066,
 56671
 ],
-"volume_mes_parcial": 62607
+"volume_mes_parcial": 62873
 },
 {
 "categoria": "",
@@ -5001,8 +5001,8 @@
 "qualificado": false,
 "ticker": "ADBE34",
 "tipo": "DRN",
-"ultimo_preco": 23.85,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 24.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 381032275,
 "volume_mensal": [
 13208005,
@@ -5030,7 +5030,7 @@
 12433554,
 11707682
 ],
-"volume_mes_parcial": 6751536
+"volume_mes_parcial": 7117815
 },
 {
 "categoria": "",
@@ -5075,8 +5075,8 @@
 "qualificado": false,
 "ticker": "ADPR34",
 "tipo": "DRN",
-"ultimo_preco": 75.74,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5262703,
 "volume_mensal": [
 116280,
@@ -5104,7 +5104,7 @@
 53087,
 190527
 ],
-"volume_mes_parcial": 137719
+"volume_mes_parcial": 137871
 },
 {
 "categoria": "Commodities",
@@ -5297,8 +5297,8 @@
 "qualificado": false,
 "ticker": "AIRB34",
 "tipo": "DRN",
-"ultimo_preco": 51.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.79,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 320433893,
 "volume_mensal": [
 7181407,
@@ -5326,7 +5326,7 @@
 9644510,
 6337525
 ],
-"volume_mes_parcial": 7012023
+"volume_mes_parcial": 7078844
 },
 {
 "categoria": "",
@@ -5371,8 +5371,8 @@
 "qualificado": false,
 "ticker": "AMGN34",
 "tipo": "DRN",
-"ultimo_preco": 93.79,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 96.05,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 19457693,
 "volume_mensal": [
 1135053,
@@ -5400,7 +5400,7 @@
 603634,
 1185687
 ],
-"volume_mes_parcial": 925580
+"volume_mes_parcial": 925772
 },
 {
 "categoria": "",
@@ -5445,8 +5445,8 @@
 "qualificado": false,
 "ticker": "AMZO34",
 "tipo": "DRN",
-"ultimo_preco": 77.72,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 77.83,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 18033624833,
 "volume_mensal": [
 463276670,
@@ -5474,7 +5474,7 @@
 1197861957,
 1319401352
 ],
-"volume_mes_parcial": 647860704
+"volume_mes_parcial": 665161756
 },
 {
 "categoria": "Renda Fixa",
@@ -5593,8 +5593,8 @@
 "qualificado": false,
 "ticker": "ANTH34",
 "tipo": "DRN",
-"ultimo_preco": 109.18,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 106.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 905953706,
 "volume_mensal": [
 0,
@@ -5622,7 +5622,7 @@
 0,
 905953706
 ],
-"volume_mes_parcial": 1578116340
+"volume_mes_parcial": 1641012675
 },
 {
 "categoria": "",
@@ -5741,8 +5741,8 @@
 "qualificado": false,
 "ticker": "ARGT39",
 "tipo": "DRE",
-"ultimo_preco": 41.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 113338440,
 "volume_mensal": [
 0,
@@ -5770,7 +5770,7 @@
 1852185,
 6734724
 ],
-"volume_mes_parcial": 968003
+"volume_mes_parcial": 1034700
 },
 {
 "categoria": "",
@@ -5815,8 +5815,8 @@
 "qualificado": false,
 "ticker": "ARMT34",
 "tipo": "DRN",
-"ultimo_preco": 173.74,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 174.76,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 38610781,
 "volume_mensal": [
 862833,
@@ -5844,7 +5844,7 @@
 1834822,
 1731727
 ],
-"volume_mes_parcial": 848077
+"volume_mes_parcial": 851040
 },
 {
 "categoria": "",
@@ -5889,8 +5889,8 @@
 "qualificado": false,
 "ticker": "ARNC34",
 "tipo": "DRN",
-"ultimo_preco": 56.88,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 56.76,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 34994936,
 "volume_mensal": [
 461293,
@@ -5918,7 +5918,7 @@
 990669,
 5879276
 ],
-"volume_mes_parcial": 4227810
+"volume_mes_parcial": 4233944
 },
 {
 "categoria": "",
@@ -5963,8 +5963,8 @@
 "qualificado": false,
 "ticker": "ASML34",
 "tipo": "DRN",
-"ultimo_preco": 143.9,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 142.86,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1338518937,
 "volume_mensal": [
 26406848,
@@ -5992,7 +5992,7 @@
 205794072,
 169583122
 ],
-"volume_mes_parcial": 218110262
+"volume_mes_parcial": 221793382
 },
 {
 "categoria": "",
@@ -6037,8 +6037,8 @@
 "qualificado": false,
 "ticker": "ATTB34",
 "tipo": "DRN",
-"ultimo_preco": 46.57,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 46.47,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 97020237,
 "volume_mensal": [
 4995678,
@@ -6066,7 +6066,7 @@
 2791457,
 3316096
 ],
-"volume_mes_parcial": 2915809
+"volume_mes_parcial": 2969749
 },
 {
 "categoria": "",
@@ -6113,8 +6113,8 @@
 "qualificado": false,
 "ticker": "AURA33",
 "tipo": "DR3",
-"ultimo_preco": 124.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 122.64,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32916270303,
 "volume_mensal": [
 119153573,
@@ -6142,7 +6142,7 @@
 2282753763,
 2556381853
 ],
-"volume_mes_parcial": 2099835572
+"volume_mes_parcial": 2146757029
 },
 {
 "categoria": "",
@@ -6187,8 +6187,8 @@
 "qualificado": false,
 "ticker": "AVGO34",
 "tipo": "DRN",
-"ultimo_preco": 32.61,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 32.43,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3628601327,
 "volume_mensal": [
 251928404,
@@ -6216,7 +6216,7 @@
 256882510,
 406572013
 ],
-"volume_mes_parcial": 182609846
+"volume_mes_parcial": 190175913
 },
 {
 "categoria": "",
@@ -6335,8 +6335,8 @@
 "qualificado": false,
 "ticker": "AXPB34",
 "tipo": "DRN",
-"ultimo_preco": 174.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 174.25,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 176071033,
 "volume_mensal": [
 2172871,
@@ -6364,7 +6364,7 @@
 6567800,
 6337952
 ],
-"volume_mes_parcial": 3671983
+"volume_mes_parcial": 3675126
 },
 {
 "categoria": "Commodities",
@@ -6557,8 +6557,8 @@
 "qualificado": false,
 "ticker": "B1AM34",
 "tipo": "DRN",
-"ultimo_preco": 60.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 60.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 51465997,
 "volume_mensal": [
 4250530,
@@ -6586,7 +6586,7 @@
 3080976,
 2427940
 ],
-"volume_mes_parcial": 658889
+"volume_mes_parcial": 675826
 },
 {
 "categoria": "",
@@ -6853,8 +6853,8 @@
 "qualificado": false,
 "ticker": "B1CS34",
 "tipo": "DRN",
-"ultimo_preco": 116.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 119.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5404325,
 "volume_mensal": [
 197994,
@@ -6882,7 +6882,7 @@
 177346,
 62583
 ],
-"volume_mes_parcial": 162863
+"volume_mes_parcial": 163101
 },
 {
 "categoria": "",
@@ -7149,8 +7149,8 @@
 "qualificado": false,
 "ticker": "B1IL34",
 "tipo": "DRN",
-"ultimo_preco": 13.95,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 13.36,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 38148511,
 "volume_mensal": [
 1818432,
@@ -7178,7 +7178,7 @@
 94614,
 106694
 ],
-"volume_mes_parcial": 227435
+"volume_mes_parcial": 257160
 },
 {
 "categoria": "",
@@ -7224,7 +7224,7 @@
 "ticker": "B1KR34",
 "tipo": "DRN",
 "ultimo_preco": 279.53,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1105645,
 "volume_mensal": [
 248,
@@ -7252,7 +7252,7 @@
 8930,
 21287
 ],
-"volume_mes_parcial": 7845
+"volume_mes_parcial": 8125
 },
 {
 "categoria": "",
@@ -7519,8 +7519,8 @@
 "qualificado": false,
 "ticker": "B1NT34",
 "tipo": "DRN",
-"ultimo_preco": 28.93,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 29.22,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 16516112,
 "volume_mensal": [
 489078,
@@ -7548,7 +7548,7 @@
 750156,
 971808
 ],
-"volume_mes_parcial": 322870
+"volume_mes_parcial": 323423
 },
 {
 "categoria": "",
@@ -7593,8 +7593,8 @@
 "qualificado": false,
 "ticker": "B1PP34",
 "tipo": "DRN",
-"ultimo_preco": 62.01,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 37962976,
 "volume_mensal": [
 1616820,
@@ -7622,7 +7622,7 @@
 578420,
 1018352
 ],
-"volume_mes_parcial": 580874
+"volume_mes_parcial": 803015
 },
 {
 "categoria": "",
@@ -7741,8 +7741,8 @@
 "qualificado": false,
 "ticker": "B1SA34",
 "tipo": "DRN",
-"ultimo_preco": 86.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 88.29,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5128130,
 "volume_mensal": [
 477524,
@@ -7770,7 +7770,7 @@
 168751,
 96940
 ],
-"volume_mes_parcial": 249240
+"volume_mes_parcial": 249505
 },
 {
 "categoria": "",
@@ -7815,8 +7815,8 @@
 "qualificado": false,
 "ticker": "B1SX34",
 "tipo": "DRN",
-"ultimo_preco": 66.78,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 65.17,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 106755406,
 "volume_mensal": [
 231987,
@@ -7844,7 +7844,7 @@
 1012964,
 1457894
 ],
-"volume_mes_parcial": 1114202
+"volume_mes_parcial": 1115785
 },
 {
 "categoria": "",
@@ -7889,8 +7889,8 @@
 "qualificado": false,
 "ticker": "B1TI34",
 "tipo": "DRN",
-"ultimo_preco": 66.66,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 65.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 53232749,
 "volume_mensal": [
 3535020,
@@ -7918,7 +7918,7 @@
 3587132,
 2092997
 ],
-"volume_mes_parcial": 1959792
+"volume_mes_parcial": 2102764
 },
 {
 "categoria": "",
@@ -7963,8 +7963,8 @@
 "qualificado": false,
 "ticker": "B1WA34",
 "tipo": "DRN",
-"ultimo_preco": 285.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 280.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2398291,
 "volume_mensal": [
 18448,
@@ -7992,7 +7992,7 @@
 2123,
 628806
 ],
-"volume_mes_parcial": 225778
+"volume_mes_parcial": 479493
 },
 {
 "categoria": "",
@@ -8111,8 +8111,8 @@
 "qualificado": false,
 "ticker": "B2AH34",
 "tipo": "DRN",
-"ultimo_preco": 60.66,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 61.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1476275,
 "volume_mensal": [
 0,
@@ -8140,7 +8140,7 @@
 1021603,
 314783
 ],
-"volume_mes_parcial": 603851
+"volume_mes_parcial": 884689
 },
 {
 "categoria": "",
@@ -8185,8 +8185,8 @@
 "qualificado": false,
 "ticker": "B2AP34",
 "tipo": "DRN",
-"ultimo_preco": 161.12,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 162.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11699444,
 "volume_mensal": [
 475,
@@ -8214,7 +8214,7 @@
 324014,
 101707
 ],
-"volume_mes_parcial": 562599
+"volume_mes_parcial": 578880
 },
 {
 "categoria": "",
@@ -8259,8 +8259,8 @@
 "qualificado": false,
 "ticker": "B2HI34",
 "tipo": "DRN",
-"ultimo_preco": 1.95,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9802194,
 "volume_mensal": [
 161615,
@@ -8288,7 +8288,7 @@
 134016,
 1198022
 ],
-"volume_mes_parcial": 477785
+"volume_mes_parcial": 478506
 },
 {
 "categoria": "",
@@ -8408,7 +8408,7 @@
 "ticker": "B2MB34",
 "tipo": "DRN",
 "ultimo_preco": 6.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 583288,
 "volume_mensal": [
 4546,
@@ -8436,7 +8436,7 @@
 54962,
 127573
 ],
-"volume_mes_parcial": 344142
+"volume_mes_parcial": 344149
 },
 {
 "categoria": "",
@@ -8629,8 +8629,8 @@
 "qualificado": false,
 "ticker": "B2YN34",
 "tipo": "DRN",
-"ultimo_preco": 33.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 35.68,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32977691,
 "volume_mensal": [
 299720,
@@ -8658,7 +8658,7 @@
 551154,
 189878
 ],
-"volume_mes_parcial": 1829234
+"volume_mes_parcial": 1994558
 },
 {
 "categoria": "Renda Variável",
@@ -8703,8 +8703,8 @@
 "qualificado": false,
 "ticker": "BAAX39",
 "tipo": "DRE",
-"ultimo_preco": 55.62,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 55.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 348293493,
 "volume_mensal": [
 12628967,
@@ -8732,7 +8732,7 @@
 23323848,
 30139961
 ],
-"volume_mes_parcial": 5079545
+"volume_mes_parcial": 5659943
 },
 {
 "categoria": "",
@@ -8777,8 +8777,8 @@
 "qualificado": false,
 "ticker": "BABA34",
 "tipo": "DRN",
-"ultimo_preco": 17.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 16.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4523879390,
 "volume_mensal": [
 77721240,
@@ -8806,7 +8806,7 @@
 163498938,
 293661286
 ],
-"volume_mes_parcial": 74263027
+"volume_mes_parcial": 76106217
 },
 {
 "categoria": "Renda Variável",
@@ -8851,8 +8851,8 @@
 "qualificado": false,
 "ticker": "BACW39",
 "tipo": "DRE",
-"ultimo_preco": 86.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 85.87,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1865714954,
 "volume_mensal": [
 73241202,
@@ -8880,7 +8880,7 @@
 100857794,
 210682137
 ],
-"volume_mes_parcial": 116727002
+"volume_mes_parcial": 117635004
 },
 {
 "categoria": "Renda Variável",
@@ -8925,8 +8925,8 @@
 "qualificado": false,
 "ticker": "BAER39",
 "tipo": "DRE",
-"ultimo_preco": 21.38,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 21.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 92399782,
 "volume_mensal": [
 1721410,
@@ -8954,7 +8954,7 @@
 1462731,
 3303895
 ],
-"volume_mes_parcial": 756409
+"volume_mes_parcial": 840610
 },
 {
 "categoria": "Renda Fixa",
@@ -9000,7 +9000,7 @@
 "ticker": "BAGG39",
 "tipo": "DRE",
 "ultimo_preco": 54.12,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 23712367,
 "volume_mensal": [
 2456081,
@@ -9028,7 +9028,7 @@
 455038,
 5292515
 ],
-"volume_mes_parcial": 1018234
+"volume_mes_parcial": 1022618
 },
 {
 "categoria": "Renda Fixa",
@@ -9147,8 +9147,8 @@
 "qualificado": false,
 "ticker": "BAIQ39",
 "tipo": "DRE",
-"ultimo_preco": 55.98,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 55.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 117663520,
 "volume_mensal": [
 4351803,
@@ -9176,7 +9176,7 @@
 3857042,
 3961748
 ],
-"volume_mes_parcial": 2308237
+"volume_mes_parcial": 2339957
 },
 {
 "categoria": "Renda Variável",
@@ -9517,8 +9517,8 @@
 "qualificado": false,
 "ticker": "BARY39",
 "tipo": "DRE",
-"ultimo_preco": 157.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 157.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5661908,
 "volume_mensal": [
 33500,
@@ -9546,7 +9546,7 @@
 141811,
 183903
 ],
-"volume_mes_parcial": 121988
+"volume_mes_parcial": 122461
 },
 {
 "categoria": "Commodities",
@@ -10183,8 +10183,8 @@
 "qualificado": false,
 "ticker": "BBIL39",
 "tipo": "DRE",
-"ultimo_preco": 83.3,
-"ultimo_pregao": "2026-10-29",
+"ultimo_preco": 85.14,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7129,
 "volume_mensal": [
 0,
@@ -10212,7 +10212,7 @@
 5101,
 0
 ],
-"volume_mes_parcial": 0
+"volume_mes_parcial": 1110
 },
 {
 "categoria": "Renda Variável",
@@ -10479,8 +10479,8 @@
 "qualificado": false,
 "ticker": "BBUG39",
 "tipo": "DRE",
-"ultimo_preco": 116.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 119.44,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 23167868,
 "volume_mensal": [
 459761,
@@ -10508,7 +10508,7 @@
 6678090,
 3790736
 ],
-"volume_mes_parcial": 12811856
+"volume_mes_parcial": 14313598
 },
 {
 "categoria": "Renda Variável",
@@ -10627,8 +10627,8 @@
 "qualificado": false,
 "ticker": "BBYY34",
 "tipo": "DRN",
-"ultimo_preco": 94.75,
-"ultimo_pregao": "2026-12-10",
+"ultimo_preco": 90.81,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1645286,
 "volume_mensal": [
 6331,
@@ -10656,7 +10656,7 @@
 35991,
 15750
 ],
-"volume_mes_parcial": 672
+"volume_mes_parcial": 854
 },
 {
 "categoria": "Renda Variável",
@@ -10701,8 +10701,8 @@
 "qualificado": false,
 "ticker": "BCAT39",
 "tipo": "DRE",
-"ultimo_preco": 48.55,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 50.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 237614,
 "volume_mensal": [
 3888,
@@ -10730,7 +10730,7 @@
 6402,
 14790
 ],
-"volume_mes_parcial": 2078
+"volume_mes_parcial": 2178
 },
 {
 "categoria": "Renda Variável",
@@ -10775,8 +10775,8 @@
 "qualificado": false,
 "ticker": "BCHI39",
 "tipo": "DRE",
-"ultimo_preco": 33.32,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 33.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 301953551,
 "volume_mensal": [
 43021232,
@@ -10804,7 +10804,7 @@
 1641990,
 2665154
 ],
-"volume_mes_parcial": 2664158
+"volume_mes_parcial": 2671629
 },
 {
 "categoria": "Renda Variável",
@@ -10923,8 +10923,8 @@
 "qualificado": false,
 "ticker": "BCIR39",
 "tipo": "DRE",
-"ultimo_preco": 134.69,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 137.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 15073152,
 "volume_mensal": [
 5849,
@@ -10952,7 +10952,7 @@
 1075334,
 1483502
 ],
-"volume_mes_parcial": 8781165
+"volume_mes_parcial": 8839302
 },
 {
 "categoria": "Renda Variável",
@@ -11145,8 +11145,8 @@
 "qualificado": false,
 "ticker": "BCOM39",
 "tipo": "DRE",
-"ultimo_preco": 40.24,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 39.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 105368100,
 "volume_mensal": [
 1043990,
@@ -11174,7 +11174,7 @@
 14345547,
 1414030
 ],
-"volume_mes_parcial": 3080658
+"volume_mes_parcial": 3104497
 },
 {
 "categoria": "Renda Variável",
@@ -11219,8 +11219,8 @@
 "qualificado": false,
 "ticker": "BCPX39",
 "tipo": "DRE",
-"ultimo_preco": 34.41,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 33.98,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 542511346,
 "volume_mensal": [
 808364,
@@ -11248,7 +11248,7 @@
 29737911,
 29955910
 ],
-"volume_mes_parcial": 23008218
+"volume_mes_parcial": 23327359
 },
 {
 "categoria": "Renda Variável",
@@ -11811,8 +11811,8 @@
 "qualificado": false,
 "ticker": "BDVD39",
 "tipo": "DRE",
-"ultimo_preco": 53.45,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 53.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5497177,
 "volume_mensal": [
 34208,
@@ -11840,7 +11840,7 @@
 457713,
 451397
 ],
-"volume_mes_parcial": 66756
+"volume_mes_parcial": 92870
 },
 {
 "categoria": "Renda Variável",
@@ -11959,8 +11959,8 @@
 "qualificado": false,
 "ticker": "BDVY39",
 "tipo": "DRE",
-"ultimo_preco": 87.84,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 87.93,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 103023680,
 "volume_mensal": [
 15048942,
@@ -11988,7 +11988,7 @@
 3711363,
 695098
 ],
-"volume_mes_parcial": 273680
+"volume_mes_parcial": 274997
 },
 {
 "categoria": "Renda Fixa",
@@ -12256,7 +12256,7 @@
 "ticker": "BEEM39",
 "tipo": "DRE",
 "ultimo_preco": 53.66,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 980595718,
 "volume_mensal": [
 1940479,
@@ -12284,7 +12284,7 @@
 18665114,
 37365716
 ],
-"volume_mes_parcial": 4472613
+"volume_mes_parcial": 4474179
 },
 {
 "categoria": "Renda Variável",
@@ -12329,8 +12329,8 @@
 "qualificado": false,
 "ticker": "BEFA39",
 "tipo": "DRE",
-"ultimo_preco": 70.99,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 71.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 17975181,
 "volume_mensal": [
 388239,
@@ -12358,7 +12358,7 @@
 655256,
 1680972
 ],
-"volume_mes_parcial": 534113
+"volume_mes_parcial": 586029
 },
 {
 "categoria": "Renda Variável",
@@ -12478,7 +12478,7 @@
 "ticker": "BEFV39",
 "tipo": "DRE",
 "ultimo_preco": 36.08,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 75574516,
 "volume_mensal": [
 1481765,
@@ -12506,7 +12506,7 @@
 313802,
 829810
 ],
-"volume_mes_parcial": 167571
+"volume_mes_parcial": 170130
 },
 {
 "categoria": "Renda Variável",
@@ -12699,8 +12699,8 @@
 "qualificado": false,
 "ticker": "BEGU39",
 "tipo": "DRE",
-"ultimo_preco": 88.18,
-"ultimo_pregao": "2026-12-14",
+"ultimo_preco": 91.44,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1834032445,
 "volume_mensal": [
 36420036,
@@ -12728,7 +12728,7 @@
 30264,
 11631
 ],
-"volume_mes_parcial": 8360
+"volume_mes_parcial": 8543
 },
 {
 "categoria": "Renda Variável",
@@ -12847,8 +12847,8 @@
 "qualificado": false,
 "ticker": "BEMC39",
 "tipo": "DRE",
-"ultimo_preco": 93.39,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 94.41,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 113774503,
 "volume_mensal": [
 2481740,
@@ -12876,7 +12876,7 @@
 4056523,
 5091318
 ],
-"volume_mes_parcial": 772729
+"volume_mes_parcial": 774051
 },
 {
 "categoria": "Renda Variável",
@@ -13143,8 +13143,8 @@
 "qualificado": false,
 "ticker": "BERK34",
 "tipo": "DRN",
-"ultimo_preco": 167.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 168.24,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2912678376,
 "volume_mensal": [
 164044096,
@@ -13172,7 +13172,7 @@
 224495730,
 229946199
 ],
-"volume_mes_parcial": 106537020
+"volume_mes_parcial": 108401402
 },
 {
 "categoria": "Renda Variável",
@@ -13365,8 +13365,8 @@
 "qualificado": false,
 "ticker": "BEWA39",
 "tipo": "DRE",
-"ultimo_preco": 52.09,
-"ultimo_pregao": "2026-12-11",
+"ultimo_preco": 51.64,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2302752,
 "volume_mensal": [
 183699,
@@ -13394,7 +13394,7 @@
 80886,
 7225
 ],
-"volume_mes_parcial": 4354
+"volume_mes_parcial": 4406
 },
 {
 "categoria": "Renda Variável",
@@ -13439,8 +13439,8 @@
 "qualificado": false,
 "ticker": "BEWC39",
 "tipo": "DRE",
-"ultimo_preco": 81.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 82.56,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 65928699,
 "volume_mensal": [
 2269431,
@@ -13468,7 +13468,7 @@
 4382322,
 2908587
 ],
-"volume_mes_parcial": 925055
+"volume_mes_parcial": 925715
 },
 {
 "categoria": "Renda Variável",
@@ -13587,8 +13587,8 @@
 "qualificado": false,
 "ticker": "BEWG39",
 "tipo": "DRE",
-"ultimo_preco": 77.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 77.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 87346061,
 "volume_mensal": [
 103465,
@@ -13616,7 +13616,7 @@
 1255043,
 7662526
 ],
-"volume_mes_parcial": 1081574
+"volume_mes_parcial": 1131561
 },
 {
 "categoria": "Renda Variável",
@@ -13809,8 +13809,8 @@
 "qualificado": false,
 "ticker": "BEWJ39",
 "tipo": "DRE",
-"ultimo_preco": 63.7,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 63.92,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 278321701,
 "volume_mensal": [
 5577693,
@@ -13838,7 +13838,7 @@
 7499551,
 9882585
 ],
-"volume_mes_parcial": 2285650
+"volume_mes_parcial": 2291071
 },
 {
 "categoria": "Renda Variável",
@@ -13883,8 +13883,8 @@
 "qualificado": false,
 "ticker": "BEWL39",
 "tipo": "DRE",
-"ultimo_preco": 71.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 71.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10852473,
 "volume_mensal": [
 33849,
@@ -13912,7 +13912,7 @@
 1729085,
 1121334
 ],
-"volume_mes_parcial": 73454
+"volume_mes_parcial": 81587
 },
 {
 "categoria": "Renda Variável",
@@ -14475,8 +14475,8 @@
 "qualificado": false,
 "ticker": "BEWU39",
 "tipo": "DRE",
-"ultimo_preco": 87.66,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 87.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 40352368,
 "volume_mensal": [
 1201479,
@@ -14504,7 +14504,7 @@
 751944,
 3557796
 ],
-"volume_mes_parcial": 34120
+"volume_mes_parcial": 35168
 },
 {
 "categoria": "Renda Variável",
@@ -14549,8 +14549,8 @@
 "qualificado": false,
 "ticker": "BEWW39",
 "tipo": "DRE",
-"ultimo_preco": 100.69,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 101.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8970185,
 "volume_mensal": [
 43596,
@@ -14578,7 +14578,7 @@
 52314,
 16763
 ],
-"volume_mes_parcial": 36414
+"volume_mes_parcial": 44143
 },
 {
 "categoria": "Renda Variável",
@@ -14623,8 +14623,8 @@
 "qualificado": false,
 "ticker": "BEWY39",
 "tipo": "DRE",
-"ultimo_preco": 88.11,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 88.89,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 662770927,
 "volume_mensal": [
 3524991,
@@ -14652,7 +14652,7 @@
 72175027,
 61167010
 ],
-"volume_mes_parcial": 40252726
+"volume_mes_parcial": 41492448
 },
 {
 "categoria": "Renda Variável",
@@ -14845,8 +14845,8 @@
 "qualificado": false,
 "ticker": "BEZU39",
 "tipo": "DRE",
-"ultimo_preco": 90.24,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 91.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 96713221,
 "volume_mensal": [
 2027526,
@@ -14874,7 +14874,7 @@
 3311491,
 101049
 ],
-"volume_mes_parcial": 46845
+"volume_mes_parcial": 47849
 },
 {
 "categoria": "Renda Fixa",
@@ -16547,8 +16547,8 @@
 "qualificado": false,
 "ticker": "BGOV39",
 "tipo": "DRE",
-"ultimo_preco": 41.91,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.88,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 65956981,
 "volume_mensal": [
 731495,
@@ -16576,7 +16576,7 @@
 5213612,
 4540718
 ],
-"volume_mes_parcial": 2878482
+"volume_mes_parcial": 2896526
 },
 {
 "categoria": "Renda Fixa",
@@ -16769,8 +16769,8 @@
 "qualificado": false,
 "ticker": "BGRT39",
 "tipo": "DRE",
-"ultimo_preco": 51.7,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.55,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4219452,
 "volume_mensal": [
 284255,
@@ -16798,7 +16798,7 @@
 202847,
 118630
 ],
-"volume_mes_parcial": 119370
+"volume_mes_parcial": 136307
 },
 {
 "categoria": "Renda Variável",
@@ -16917,8 +16917,8 @@
 "qualificado": false,
 "ticker": "BHDV39",
 "tipo": "DRE",
-"ultimo_preco": 17.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 17.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2780872,
 "volume_mensal": [
 4551,
@@ -16946,7 +16946,7 @@
 103840,
 1636791
 ],
-"volume_mes_parcial": 234603
+"volume_mes_parcial": 234794
 },
 {
 "categoria": "Renda Variável",
@@ -17065,8 +17065,8 @@
 "qualificado": false,
 "ticker": "BHER39",
 "tipo": "DRE",
-"ultimo_preco": 42.07,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 42.57,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 44045745,
 "volume_mensal": [
 1147107,
@@ -17094,7 +17094,7 @@
 6112885,
 2142569
 ],
-"volume_mes_parcial": 1788209
+"volume_mes_parcial": 1794765
 },
 {
 "categoria": "Renda Variável",
@@ -17361,8 +17361,8 @@
 "qualificado": false,
 "ticker": "BHYG39",
 "tipo": "DRE",
-"ultimo_preco": 54.29,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 54.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 52750930,
 "volume_mensal": [
 227019,
@@ -17390,7 +17390,7 @@
 1154893,
 3848419
 ],
-"volume_mes_parcial": 866735
+"volume_mes_parcial": 878056
 },
 {
 "categoria": "Renda Fixa",
@@ -17805,8 +17805,8 @@
 "qualificado": false,
 "ticker": "BIAU39",
 "tipo": "DRE",
-"ultimo_preco": 95.69,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 95.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6586619260,
 "volume_mensal": [
 104209471,
@@ -17834,7 +17834,7 @@
 198383541,
 498271648
 ],
-"volume_mes_parcial": 170795030
+"volume_mes_parcial": 171981244
 },
 {
 "categoria": "Renda Variável",
@@ -17879,8 +17879,8 @@
 "qualificado": false,
 "ticker": "BIBB39",
 "tipo": "DRE",
-"ultimo_preco": 83.78,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 83.36,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 84324339,
 "volume_mensal": [
 1776010,
@@ -17908,7 +17908,7 @@
 11878236,
 10073015
 ],
-"volume_mes_parcial": 8783190
+"volume_mes_parcial": 8838413
 },
 {
 "categoria": "Renda Variável",
@@ -17953,8 +17953,8 @@
 "qualificado": false,
 "ticker": "BICL39",
 "tipo": "DRE",
-"ultimo_preco": 42.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 42.36,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1538234,
 "volume_mensal": [
 5368,
@@ -17982,7 +17982,7 @@
 49210,
 45976
 ],
-"volume_mes_parcial": 47823
+"volume_mes_parcial": 47865
 },
 {
 "categoria": "Renda Fixa",
@@ -18249,8 +18249,8 @@
 "qualificado": false,
 "ticker": "BIDU34",
 "tipo": "DRN",
-"ultimo_preco": 24.74,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 23.92,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 280972939,
 "volume_mensal": [
 2974924,
@@ -18278,7 +18278,7 @@
 4453971,
 4065882
 ],
-"volume_mes_parcial": 7283659
+"volume_mes_parcial": 7320725
 },
 {
 "categoria": "Renda Variável",
@@ -18323,8 +18323,8 @@
 "qualificado": false,
 "ticker": "BIDV39",
 "tipo": "DRE",
-"ultimo_preco": 74.96,
-"ultimo_pregao": "2026-12-16",
+"ultimo_preco": 77.76,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1051465,
 "volume_mensal": [
 0,
@@ -18352,7 +18352,7 @@
 174286,
 27794
 ],
-"volume_mes_parcial": 2384
+"volume_mes_parcial": 2928
 },
 {
 "categoria": "Renda Variável",
@@ -18397,8 +18397,8 @@
 "qualificado": false,
 "ticker": "BIEF39",
 "tipo": "DRE",
-"ultimo_preco": 66.34,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 66.01,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 15392570,
 "volume_mensal": [
 419230,
@@ -18426,7 +18426,7 @@
 1322342,
 2383225
 ],
-"volume_mes_parcial": 505724
+"volume_mes_parcial": 531028
 },
 {
 "categoria": "Renda Fixa",
@@ -18471,8 +18471,8 @@
 "qualificado": false,
 "ticker": "BIEI39",
 "tipo": "DRE",
-"ultimo_preco": 53.96,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 54.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 36472755,
 "volume_mensal": [
 410617,
@@ -18500,7 +18500,7 @@
 3410339,
 4136567
 ],
-"volume_mes_parcial": 1987774
+"volume_mes_parcial": 2010701
 },
 {
 "categoria": "Renda Variável",
@@ -18545,8 +18545,8 @@
 "qualificado": false,
 "ticker": "BIEM39",
 "tipo": "DRE",
-"ultimo_preco": 65.59,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 65.24,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 189478438,
 "volume_mensal": [
 1035710,
@@ -18574,7 +18574,7 @@
 12692788,
 12400409
 ],
-"volume_mes_parcial": 12604240
+"volume_mes_parcial": 12662204
 },
 {
 "categoria": "Renda Variável",
@@ -18767,8 +18767,8 @@
 "qualificado": false,
 "ticker": "BIEU39",
 "tipo": "DRE",
-"ultimo_preco": 68.85,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 68.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 655939255,
 "volume_mensal": [
 16081938,
@@ -18796,7 +18796,7 @@
 35746753,
 32048063
 ],
-"volume_mes_parcial": 15480550
+"volume_mes_parcial": 15490304
 },
 {
 "categoria": "Renda Variável",
@@ -19137,8 +19137,8 @@
 "qualificado": false,
 "ticker": "BIGF39",
 "tipo": "DRE",
-"ultimo_preco": 95.64,
-"ultimo_pregao": "2026-12-08",
+"ultimo_preco": 93.15,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3792955,
 "volume_mensal": [
 228361,
@@ -19166,7 +19166,7 @@
 12456,
 21853
 ],
-"volume_mes_parcial": 26706
+"volume_mes_parcial": 34829
 },
 {
 "categoria": "Renda Fixa",
@@ -19360,7 +19360,7 @@
 "ticker": "BIGS39",
 "tipo": "DRE",
 "ultimo_preco": 57.9,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 49683916,
 "volume_mensal": [
 712775,
@@ -19388,7 +19388,7 @@
 2589669,
 4377614
 ],
-"volume_mes_parcial": 1963388
+"volume_mes_parcial": 1967673
 },
 {
 "categoria": "Renda Variável",
@@ -19433,8 +19433,8 @@
 "qualificado": false,
 "ticker": "BIHA39",
 "tipo": "DRE",
-"ultimo_preco": 158.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 161.12,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 198463,
 "volume_mensal": [
 0,
@@ -19462,7 +19462,7 @@
 64839,
 34773
 ],
-"volume_mes_parcial": 252283
+"volume_mes_parcial": 298875
 },
 {
 "categoria": "Renda Variável",
@@ -19581,8 +19581,8 @@
 "qualificado": false,
 "ticker": "BIHF39",
 "tipo": "DRE",
-"ultimo_preco": 11.45,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 11.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 39771,
 "volume_mensal": [
 0,
@@ -19610,7 +19610,7 @@
 10944,
 1605
 ],
-"volume_mes_parcial": 1307
+"volume_mes_parcial": 1330
 },
 {
 "categoria": "Renda Variável",
@@ -19655,8 +19655,8 @@
 "qualificado": false,
 "ticker": "BIHI39",
 "tipo": "DRE",
-"ultimo_preco": 9.37,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 9.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10959937,
 "volume_mensal": [
 12444,
@@ -19684,7 +19684,7 @@
 204474,
 94241
 ],
-"volume_mes_parcial": 60149
+"volume_mes_parcial": 63271
 },
 {
 "categoria": "",
@@ -19730,7 +19730,7 @@
 "ticker": "BIIB34",
 "tipo": "DRN",
 "ultimo_preco": 284.2,
-"ultimo_pregao": "2026-12-23",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1607151,
 "volume_mensal": [
 23468,
@@ -19758,7 +19758,7 @@
 39682,
 17649
 ],
-"volume_mes_parcial": 110531
+"volume_mes_parcial": 110815
 },
 {
 "categoria": "Renda Variável",
@@ -19877,8 +19877,8 @@
 "qualificado": false,
 "ticker": "BIJR39",
 "tipo": "DRE",
-"ultimo_preco": 95.31,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 95.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11120690,
 "volume_mensal": [
 1362663,
@@ -19906,7 +19906,7 @@
 182772,
 1031527
 ],
-"volume_mes_parcial": 180498
+"volume_mes_parcial": 180688
 },
 {
 "categoria": "Renda Variável",
@@ -20099,8 +20099,8 @@
 "qualificado": false,
 "ticker": "BILB34",
 "tipo": "DRN",
-"ultimo_preco": 131.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 131.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7419770,
 "volume_mensal": [
 708029,
@@ -20128,7 +20128,7 @@
 124539,
 25167
 ],
-"volume_mes_parcial": 37549
+"volume_mes_parcial": 38473
 },
 {
 "categoria": "Renda Variável",
@@ -20321,8 +20321,8 @@
 "qualificado": false,
 "ticker": "BIPZ39",
 "tipo": "DRE",
-"ultimo_preco": 42.43,
-"ultimo_pregao": "2026-09-30",
+"ultimo_preco": 46.47,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 229959,
 "volume_mensal": [
 0,
@@ -20350,7 +20350,7 @@
 0,
 0
 ],
-"volume_mes_parcial": 0
+"volume_mes_parcial": 65302
 },
 {
 "categoria": "Renda Variável",
@@ -20469,8 +20469,8 @@
 "qualificado": false,
 "ticker": "BITO39",
 "tipo": "DRE",
-"ultimo_preco": 91.45,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 91.69,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 114026885,
 "volume_mensal": [
 10602183,
@@ -20498,7 +20498,7 @@
 1007269,
 4952491
 ],
-"volume_mes_parcial": 3460628
+"volume_mes_parcial": 3474806
 },
 {
 "categoria": "Renda Fixa",
@@ -20617,8 +20617,8 @@
 "qualificado": false,
 "ticker": "BIVB39",
 "tipo": "DRE",
-"ultimo_preco": 105.39,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 109.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1431720458,
 "volume_mensal": [
 48015222,
@@ -20646,7 +20646,7 @@
 54123231,
 67736590
 ],
-"volume_mes_parcial": 26301998
+"volume_mes_parcial": 73820970
 },
 {
 "categoria": "Renda Variável",
@@ -20691,8 +20691,8 @@
 "qualificado": false,
 "ticker": "BIVE39",
 "tipo": "DRE",
-"ultimo_preco": 89.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 89.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 331942559,
 "volume_mensal": [
 44078013,
@@ -20720,7 +20720,7 @@
 3591491,
 7990298
 ],
-"volume_mes_parcial": 2795490
+"volume_mes_parcial": 2941570
 },
 {
 "categoria": "Renda Variável",
@@ -21135,8 +21135,8 @@
 "qualificado": false,
 "ticker": "BIXG39",
 "tipo": "DRE",
-"ultimo_preco": 88.29,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 87.66,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4479244,
 "volume_mensal": [
 0,
@@ -21164,7 +21164,7 @@
 17481,
 0
 ],
-"volume_mes_parcial": 903177
+"volume_mes_parcial": 903265
 },
 {
 "categoria": "Renda Variável",
@@ -21209,8 +21209,8 @@
 "qualificado": false,
 "ticker": "BIXJ39",
 "tipo": "DRE",
-"ultimo_preco": 78.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 78.96,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14780227,
 "volume_mensal": [
 824278,
@@ -21238,7 +21238,7 @@
 1011243,
 979887
 ],
-"volume_mes_parcial": 809101
+"volume_mes_parcial": 823457
 },
 {
 "categoria": "Renda Variável",
@@ -21284,7 +21284,7 @@
 "ticker": "BIXN39",
 "tipo": "DRE",
 "ultimo_preco": 22.9,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 44145117,
 "volume_mensal": [
 4260288,
@@ -21312,7 +21312,7 @@
 1005906,
 915681
 ],
-"volume_mes_parcial": 562043
+"volume_mes_parcial": 562642
 },
 {
 "categoria": "Renda Variável",
@@ -21357,8 +21357,8 @@
 "qualificado": false,
 "ticker": "BIXU39",
 "tipo": "DRE",
-"ultimo_preco": 83.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 83.68,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 92053184,
 "volume_mensal": [
 67583,
@@ -21386,7 +21386,7 @@
 1984506,
 384593
 ],
-"volume_mes_parcial": 654988
+"volume_mes_parcial": 669949
 },
 {
 "categoria": "Renda Variável",
@@ -21432,7 +21432,7 @@
 "ticker": "BIYC39",
 "tipo": "DRE",
 "ultimo_preco": 114.66,
-"ultimo_pregao": "2026-12-17",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 22016016,
 "volume_mensal": [
 238,
@@ -21460,7 +21460,7 @@
 18904,
 20873
 ],
-"volume_mes_parcial": 8216
+"volume_mes_parcial": 8331
 },
 {
 "categoria": "Renda Variável",
@@ -21505,8 +21505,8 @@
 "qualificado": false,
 "ticker": "BIYE39",
 "tipo": "DRE",
-"ultimo_preco": 123.73,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 125.64,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 260120126,
 "volume_mensal": [
 39246088,
@@ -21534,7 +21534,7 @@
 3100725,
 12708014
 ],
-"volume_mes_parcial": 15631651
+"volume_mes_parcial": 15645689
 },
 {
 "categoria": "Renda Variável",
@@ -21579,8 +21579,8 @@
 "qualificado": false,
 "ticker": "BIYF39",
 "tipo": "DRE",
-"ultimo_preco": 48.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 48.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 668744892,
 "volume_mensal": [
 42891626,
@@ -21608,7 +21608,7 @@
 12192611,
 3882711
 ],
-"volume_mes_parcial": 120368
+"volume_mes_parcial": 121335
 },
 {
 "categoria": "Renda Variável",
@@ -22023,8 +22023,8 @@
 "qualificado": false,
 "ticker": "BIYT39",
 "tipo": "DRE",
-"ultimo_preco": 51.53,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.65,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 322413463,
 "volume_mensal": [
 4037175,
@@ -22052,7 +22052,7 @@
 44380495,
 21516663
 ],
-"volume_mes_parcial": 5299882
+"volume_mes_parcial": 5324159
 },
 {
 "categoria": "Renda Variável",
@@ -22097,8 +22097,8 @@
 "qualificado": false,
 "ticker": "BIYW39",
 "tipo": "DRE",
-"ultimo_preco": 36.75,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 36.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 131688241,
 "volume_mensal": [
 2441974,
@@ -22126,7 +22126,7 @@
 1759530,
 2338763
 ],
-"volume_mes_parcial": 382899
+"volume_mes_parcial": 382972
 },
 {
 "categoria": "Renda Variável",
@@ -22467,8 +22467,8 @@
 "qualificado": false,
 "ticker": "BKNG34",
 "tipo": "DRN",
-"ultimo_preco": 4.97,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 413208114,
 "volume_mensal": [
 17731159,
@@ -22496,7 +22496,7 @@
 50183972,
 32452761
 ],
-"volume_mes_parcial": 16939042
+"volume_mes_parcial": 17227266
 },
 {
 "categoria": "Renda Variável",
@@ -22541,8 +22541,8 @@
 "qualificado": false,
 "ticker": "BKSA39",
 "tipo": "DRE",
-"ultimo_preco": 47.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 47.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2781343,
 "volume_mensal": [
 9006,
@@ -22570,7 +22570,7 @@
 273272,
 1194462
 ],
-"volume_mes_parcial": 204809
+"volume_mes_parcial": 205334
 },
 {
 "categoria": "Renda Variável",
@@ -22837,8 +22837,8 @@
 "qualificado": false,
 "ticker": "BLAK34",
 "tipo": "DRN",
-"ultimo_preco": 99.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 98.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 162366241,
 "volume_mensal": [
 7370686,
@@ -22866,7 +22866,7 @@
 5618538,
 12513025
 ],
-"volume_mes_parcial": 1761192
+"volume_mes_parcial": 1837400
 },
 {
 "categoria": "Renda Variável",
@@ -22911,8 +22911,8 @@
 "qualificado": false,
 "ticker": "BLBT39",
 "tipo": "DRE",
-"ultimo_preco": 39.05,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 39.23,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 13701323,
 "volume_mensal": [
 92568,
@@ -22940,7 +22940,7 @@
 378215,
 720123
 ],
-"volume_mes_parcial": 257424
+"volume_mes_parcial": 261735
 },
 {
 "categoria": "Renda Variável",
@@ -22986,7 +22986,7 @@
 "ticker": "BLPA39",
 "tipo": "DRE",
 "ultimo_preco": 37.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 427486,
 "volume_mensal": [
 6428,
@@ -23014,7 +23014,7 @@
 10501,
 16875
 ],
-"volume_mes_parcial": 5389
+"volume_mes_parcial": 5426
 },
 {
 "categoria": "Renda Variável",
@@ -23133,8 +23133,8 @@
 "qualificado": false,
 "ticker": "BLQD39",
 "tipo": "DRE",
-"ultimo_preco": 58.34,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 58.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 49866994,
 "volume_mensal": [
 1430807,
@@ -23162,7 +23162,7 @@
 347212,
 4413380
 ],
-"volume_mes_parcial": 1399509
+"volume_mes_parcial": 1433764
 },
 {
 "categoria": "Renda Fixa",
@@ -23651,8 +23651,8 @@
 "qualificado": false,
 "ticker": "BMRE39",
 "tipo": "DRE",
-"ultimo_preco": 46.15,
-"ultimo_pregao": "2026-12-10",
+"ultimo_preco": 45.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 63735,
 "volume_mensal": [
 0,
@@ -23680,7 +23680,7 @@
 0,
 3721
 ],
-"volume_mes_parcial": 3738
+"volume_mes_parcial": 3828
 },
 {
 "categoria": "Renda Variável",
@@ -23725,8 +23725,8 @@
 "qualificado": false,
 "ticker": "BMTU39",
 "tipo": "DRE",
-"ultimo_preco": 19.12,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 19.16,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 50480914,
 "volume_mensal": [
 1191311,
@@ -23754,7 +23754,7 @@
 2645792,
 1931612
 ],
-"volume_mes_parcial": 249979
+"volume_mes_parcial": 252700
 },
 {
 "categoria": "",
@@ -23799,8 +23799,8 @@
 "qualificado": false,
 "ticker": "BMYB34",
 "tipo": "DRN",
-"ultimo_preco": 315.84,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 326.33,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9887080,
 "volume_mensal": [
 1176983,
@@ -23828,7 +23828,7 @@
 77171,
 140974
 ],
-"volume_mes_parcial": 353646
+"volume_mes_parcial": 389119
 },
 {
 "categoria": "Renda Variável",
@@ -23873,8 +23873,8 @@
 "qualificado": false,
 "ticker": "BNDA39",
 "tipo": "DRE",
-"ultimo_preco": 73.43,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 73.01,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 75382010,
 "volume_mensal": [
 2117288,
@@ -23902,7 +23902,7 @@
 1356186,
 2612617
 ],
-"volume_mes_parcial": 1564723
+"volume_mes_parcial": 1733914
 },
 {
 "categoria": "",
@@ -24021,8 +24021,8 @@
 "qualificado": false,
 "ticker": "BOAC34",
 "tipo": "DRN",
-"ultimo_preco": 67.25,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 67.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 883805792,
 "volume_mensal": [
 29045326,
@@ -24050,7 +24050,7 @@
 119236407,
 46983481
 ],
-"volume_mes_parcial": 20375758
+"volume_mes_parcial": 20783117
 },
 {
 "categoria": "Renda Variável",
@@ -24169,8 +24169,8 @@
 "qualificado": false,
 "ticker": "BOEI34",
 "tipo": "DRN",
-"ultimo_preco": 916.64,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 915.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 42427643,
 "volume_mensal": [
 4539545,
@@ -24198,7 +24198,7 @@
 5393643,
 2397689
 ],
-"volume_mes_parcial": 1416439
+"volume_mes_parcial": 1418270
 },
 {
 "categoria": "",
@@ -24317,8 +24317,8 @@
 "qualificado": false,
 "ticker": "BOTZ39",
 "tipo": "DRE",
-"ultimo_preco": 44.72,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 44.55,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 34440250,
 "volume_mensal": [
 382860,
@@ -24346,7 +24346,7 @@
 2849027,
 2919823
 ],
-"volume_mes_parcial": 2064144
+"volume_mes_parcial": 2067048
 },
 {
 "categoria": "",
@@ -24539,8 +24539,8 @@
 "qualificado": false,
 "ticker": "BPFR39",
 "tipo": "DRE",
-"ultimo_preco": 49.5,
-"ultimo_pregao": "2026-11-23",
+"ultimo_preco": 49.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 26750,
 "volume_mensal": [
 30,
@@ -24568,7 +24568,7 @@
 0,
 99
 ],
-"volume_mes_parcial": 0
+"volume_mes_parcial": 49
 },
 {
 "categoria": "Renda Fixa",
@@ -24613,8 +24613,8 @@
 "qualificado": false,
 "ticker": "BPFV39",
 "tipo": "DRE",
-"ultimo_preco": 57.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 58.18,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1245701,
 "volume_mensal": [
 0,
@@ -24642,7 +24642,7 @@
 0,
 1244486
 ],
-"volume_mes_parcial": 174095
+"volume_mes_parcial": 175786
 },
 {
 "categoria": "Renda Variável",
@@ -24835,8 +24835,8 @@
 "qualificado": false,
 "ticker": "BPVE39",
 "tipo": "DRE",
-"ultimo_preco": 50.71,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 50.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4099432,
 "volume_mensal": [
 0,
@@ -24864,7 +24864,7 @@
 132624,
 243692
 ],
-"volume_mes_parcial": 118162
+"volume_mes_parcial": 129699
 },
 {
 "categoria": "Renda Variável",
@@ -24983,8 +24983,8 @@
 "qualificado": false,
 "ticker": "BQLT39",
 "tipo": "DRE",
-"ultimo_preco": 51.75,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 26993,
 "volume_mensal": [
 0,
@@ -25012,7 +25012,7 @@
 1834,
 100
 ],
-"volume_mes_parcial": 362
+"volume_mes_parcial": 465
 },
 {
 "categoria": "Renda Variável",
@@ -25205,8 +25205,8 @@
 "qualificado": false,
 "ticker": "BQUA39",
 "tipo": "DRE",
-"ultimo_preco": 20.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 20.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 148239769,
 "volume_mensal": [
 7476245,
@@ -25234,7 +25234,7 @@
 875059,
 430628
 ],
-"volume_mes_parcial": 139862
+"volume_mes_parcial": 155249
 },
 {
 "categoria": "Renda Variável",
@@ -25279,8 +25279,8 @@
 "qualificado": false,
 "ticker": "BQYL39",
 "tipo": "DRE",
-"ultimo_preco": 32.41,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 32.25,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4305102,
 "volume_mensal": [
 87152,
@@ -25308,7 +25308,7 @@
 153735,
 255902
 ],
-"volume_mes_parcial": 82851
+"volume_mes_parcial": 95550
 },
 {
 "categoria": "Renda Variável",
@@ -25427,8 +25427,8 @@
 "qualificado": false,
 "ticker": "BROB39",
 "tipo": "DRE",
-"ultimo_preco": 73.55,
-"ultimo_pregao": "2026-12-14",
+"ultimo_preco": 75.76,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 415586,
 "volume_mensal": [
 0,
@@ -25456,7 +25456,7 @@
 197795,
 217
 ],
-"volume_mes_parcial": 222
+"volume_mes_parcial": 828
 },
 {
 "categoria": "Renda Variável",
@@ -25649,8 +25649,8 @@
 "qualificado": false,
 "ticker": "BSDV39",
 "tipo": "DRE",
-"ultimo_preco": 59.37,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 59.46,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11422989,
 "volume_mensal": [
 68165,
@@ -25678,7 +25678,7 @@
 646176,
 224780
 ],
-"volume_mes_parcial": 154259
+"volume_mes_parcial": 155688
 },
 {
 "categoria": "Renda Variável",
@@ -25871,8 +25871,8 @@
 "qualificado": false,
 "ticker": "BSHV39",
 "tipo": "DRE",
-"ultimo_preco": 62.69,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.65,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 315263397,
 "volume_mensal": [
 18502170,
@@ -25900,7 +25900,7 @@
 19867001,
 13802890
 ],
-"volume_mes_parcial": 13869225
+"volume_mes_parcial": 14193512
 },
 {
 "categoria": "Renda Fixa",
@@ -25945,8 +25945,8 @@
 "qualificado": false,
 "ticker": "BSHY39",
 "tipo": "DRE",
-"ultimo_preco": 57.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 57.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 479347398,
 "volume_mensal": [
 3849635,
@@ -25974,7 +25974,7 @@
 13973482,
 5771059
 ],
-"volume_mes_parcial": 6041037
+"volume_mes_parcial": 6212899
 },
 {
 "categoria": "Renda Variável",
@@ -26019,8 +26019,8 @@
 "qualificado": false,
 "ticker": "BSIL39",
 "tipo": "DRE",
-"ultimo_preco": 39.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 38.01,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 626959493,
 "volume_mensal": [
 1651860,
@@ -26048,7 +26048,7 @@
 18054802,
 25775757
 ],
-"volume_mes_parcial": 22925174
+"volume_mes_parcial": 23138335
 },
 {
 "categoria": "Renda Variável",
@@ -26167,8 +26167,8 @@
 "qualificado": false,
 "ticker": "BSLV39",
 "tipo": "DRE",
-"ultimo_preco": 71.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 69.88,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3777644506,
 "volume_mensal": [
 6971174,
@@ -26196,7 +26196,7 @@
 127947378,
 82442889
 ],
-"volume_mes_parcial": 61577377
+"volume_mes_parcial": 62401414
 },
 {
 "categoria": "Renda Variável",
@@ -26389,8 +26389,8 @@
 "qualificado": false,
 "ticker": "BSOX39",
 "tipo": "DRE",
-"ultimo_preco": 20.28,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 19.85,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 337427939,
 "volume_mensal": [
 665479,
@@ -26418,7 +26418,7 @@
 63768027,
 70519174
 ],
-"volume_mes_parcial": 50492908
+"volume_mes_parcial": 50681641
 },
 {
 "categoria": "Renda Variável",
@@ -26463,8 +26463,8 @@
 "qualificado": false,
 "ticker": "BSRE39",
 "tipo": "DRE",
-"ultimo_preco": 37.63,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 37.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 855062,
 "volume_mensal": [
 6768,
@@ -26492,7 +26492,7 @@
 22661,
 5465
 ],
-"volume_mes_parcial": 30306
+"volume_mes_parcial": 30382
 },
 {
 "categoria": "Renda Fixa",
@@ -26833,8 +26833,8 @@
 "qualificado": false,
 "ticker": "BTFL39",
 "tipo": "DRE",
-"ultimo_preco": 57.54,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 57.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 16536612,
 "volume_mensal": [
 410581,
@@ -26862,7 +26862,7 @@
 386795,
 1154401
 ],
-"volume_mes_parcial": 310518
+"volume_mes_parcial": 362336
 },
 {
 "categoria": "Renda Variável",
@@ -26982,7 +26982,7 @@
 "ticker": "BTIP39",
 "tipo": "DRE",
 "ultimo_preco": 59.17,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 72899584,
 "volume_mensal": [
 1880923,
@@ -27010,7 +27010,7 @@
 1756447,
 3222970
 ],
-"volume_mes_parcial": 3745692
+"volume_mes_parcial": 3936279
 },
 {
 "categoria": "Renda Fixa",
@@ -27129,8 +27129,8 @@
 "qualificado": false,
 "ticker": "BTLT39",
 "tipo": "DRE",
-"ultimo_preco": 31.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 30.17,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 283789209,
 "volume_mensal": [
 21815987,
@@ -27158,7 +27158,7 @@
 57439185,
 30977148
 ],
-"volume_mes_parcial": 22841407
+"volume_mes_parcial": 22983310
 },
 {
 "categoria": "Renda Variável",
@@ -27277,8 +27277,8 @@
 "qualificado": false,
 "ticker": "BURA39",
 "tipo": "DRE",
-"ultimo_preco": 28.72,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 28.97,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 533283931,
 "volume_mensal": [
 1589074,
@@ -27306,7 +27306,7 @@
 22183204,
 28547051
 ],
-"volume_mes_parcial": 30321826
+"volume_mes_parcial": 30519413
 },
 {
 "categoria": "Renda Variável",
@@ -27351,8 +27351,8 @@
 "qualificado": false,
 "ticker": "BURT39",
 "tipo": "DRE",
-"ultimo_preco": 75.58,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 75.41,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 274556991,
 "volume_mensal": [
 8349080,
@@ -27380,7 +27380,7 @@
 8241727,
 16648569
 ],
-"volume_mes_parcial": 6066610
+"volume_mes_parcial": 6069479
 },
 {
 "categoria": "Renda Variável",
@@ -27573,8 +27573,8 @@
 "qualificado": false,
 "ticker": "BUSR39",
 "tipo": "DRE",
-"ultimo_preco": 61.56,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 62.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3328329,
 "volume_mensal": [
 140349,
@@ -27602,7 +27602,7 @@
 64324,
 160831
 ],
-"volume_mes_parcial": 118033
+"volume_mes_parcial": 124806
 },
 {
 "categoria": "Renda Variável",
@@ -27869,8 +27869,8 @@
 "qualificado": false,
 "ticker": "BVLU39",
 "tipo": "DRE",
-"ultimo_preco": 103.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 102.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 16927929,
 "volume_mensal": [
 14840,
@@ -27898,7 +27898,7 @@
 53284,
 851910
 ],
-"volume_mes_parcial": 162138
+"volume_mes_parcial": 168320
 },
 {
 "categoria": "Renda Variável",
@@ -28018,7 +28018,7 @@
 "ticker": "BXTC39",
 "tipo": "DRE",
 "ultimo_preco": 67.83,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1270726,
 "volume_mensal": [
 17756,
@@ -28046,7 +28046,7 @@
 40035,
 21744
 ],
-"volume_mes_parcial": 128067
+"volume_mes_parcial": 136083
 },
 {
 "categoria": "Renda Fixa",
@@ -28313,8 +28313,8 @@
 "qualificado": false,
 "ticker": "C1AH34",
 "tipo": "DRN",
-"ultimo_preco": 1584.74,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1597.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3285043,
 "volume_mensal": [
 0,
@@ -28342,7 +28342,7 @@
 277499,
 500127
 ],
-"volume_mes_parcial": 182125
+"volume_mes_parcial": 210802
 },
 {
 "categoria": "",
@@ -28387,8 +28387,8 @@
 "qualificado": false,
 "ticker": "C1BL34",
 "tipo": "DRN",
-"ultimo_preco": 85.95,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 86.49,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32247108,
 "volume_mensal": [
 2374812,
@@ -28416,7 +28416,7 @@
 785838,
 381355
 ],
-"volume_mes_parcial": 328348
+"volume_mes_parcial": 340800
 },
 {
 "categoria": "",
@@ -28831,8 +28831,8 @@
 "qualificado": false,
 "ticker": "C1CL34",
 "tipo": "DRN",
-"ultimo_preco": 169.22,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 169.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 27821154,
 "volume_mensal": [
 2775494,
@@ -28860,7 +28860,7 @@
 846382,
 291645
 ],
-"volume_mes_parcial": 1120255
+"volume_mes_parcial": 1151186
 },
 {
 "categoria": "",
@@ -28979,8 +28979,8 @@
 "qualificado": false,
 "ticker": "C1DN34",
 "tipo": "DRN",
-"ultimo_preco": 46.65,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 46.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 208642908,
 "volume_mensal": [
 1691244,
@@ -29008,7 +29008,7 @@
 29189065,
 51283675
 ],
-"volume_mes_parcial": 8127097
+"volume_mes_parcial": 8202159
 },
 {
 "categoria": "",
@@ -29275,8 +29275,8 @@
 "qualificado": false,
 "ticker": "C1FI34",
 "tipo": "DRN",
-"ultimo_preco": 677.28,
-"ultimo_pregao": "2026-12-03",
+"ultimo_preco": 641.97,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14032159,
 "volume_mensal": [
 16251,
@@ -29304,7 +29304,7 @@
 2837564,
 2728388
 ],
-"volume_mes_parcial": 37264
+"volume_mes_parcial": 114942
 },
 {
 "categoria": "",
@@ -29349,8 +29349,8 @@
 "qualificado": false,
 "ticker": "C1GP34",
 "tipo": "DRN",
-"ultimo_preco": 1.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1.79,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4384066,
 "volume_mensal": [
 7084,
@@ -29378,7 +29378,7 @@
 383664,
 26818
 ],
-"volume_mes_parcial": 567828
+"volume_mes_parcial": 567968
 },
 {
 "categoria": "",
@@ -29423,8 +29423,8 @@
 "qualificado": false,
 "ticker": "C1HK34",
 "tipo": "DRN",
-"ultimo_preco": 88.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 89.91,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 57006128,
 "volume_mensal": [
 7421,
@@ -29452,7 +29452,7 @@
 20999321,
 15866309
 ],
-"volume_mes_parcial": 8032090
+"volume_mes_parcial": 9063013
 },
 {
 "categoria": "",
@@ -29793,8 +29793,8 @@
 "qualificado": false,
 "ticker": "C1MG34",
 "tipo": "DRN",
-"ultimo_preco": 10.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 9.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 39269707,
 "volume_mensal": [
 317700,
@@ -29822,7 +29822,7 @@
 1314823,
 1401884
 ],
-"volume_mes_parcial": 1852460
+"volume_mes_parcial": 1852633
 },
 {
 "categoria": "",
@@ -30533,8 +30533,8 @@
 "qualificado": false,
 "ticker": "C1RB34",
 "tipo": "DRN",
-"ultimo_preco": 28.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 27.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1721635,
 "volume_mensal": [
 0,
@@ -30562,7 +30562,7 @@
 231209,
 1184674
 ],
-"volume_mes_parcial": 5460785
+"volume_mes_parcial": 5475208
 },
 {
 "categoria": "",
@@ -30607,8 +30607,8 @@
 "qualificado": false,
 "ticker": "C1RH34",
 "tipo": "DRN",
-"ultimo_preco": 84.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 83.92,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6709698,
 "volume_mensal": [
 404263,
@@ -30636,7 +30636,7 @@
 347678,
 95605
 ],
-"volume_mes_parcial": 1309916
+"volume_mes_parcial": 1313011
 },
 {
 "categoria": "",
@@ -30829,8 +30829,8 @@
 "qualificado": false,
 "ticker": "C1TV34",
 "tipo": "DRN",
-"ultimo_preco": 11.11,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 10.91,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8836061,
 "volume_mensal": [
 104289,
@@ -30858,7 +30858,7 @@
 872118,
 1349024
 ],
-"volume_mes_parcial": 889325
+"volume_mes_parcial": 894942
 },
 {
 "categoria": "",
@@ -30903,8 +30903,8 @@
 "qualificado": false,
 "ticker": "C2AC34",
 "tipo": "DRN",
-"ultimo_preco": 5.09,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 940461,
 "volume_mensal": [
 34869,
@@ -30932,7 +30932,7 @@
 111783,
 4528
 ],
-"volume_mes_parcial": 10591
+"volume_mes_parcial": 10653
 },
 {
 "categoria": "",
@@ -31051,8 +31051,8 @@
 "qualificado": false,
 "ticker": "C2EM34",
 "tipo": "DRN",
-"ultimo_preco": 51.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9380968,
 "volume_mensal": [
 36977,
@@ -31080,7 +31080,7 @@
 3541804,
 1305097
 ],
-"volume_mes_parcial": 1392659
+"volume_mes_parcial": 1592995
 },
 {
 "categoria": "",
@@ -31347,8 +31347,8 @@
 "qualificado": false,
 "ticker": "C2OI34",
 "tipo": "DRN",
-"ultimo_preco": 22.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 21.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2984344834,
 "volume_mensal": [
 370887393,
@@ -31376,7 +31376,7 @@
 95765762,
 59218556
 ],
-"volume_mes_parcial": 56276391
+"volume_mes_parcial": 58535331
 },
 {
 "categoria": "",
@@ -31421,8 +31421,8 @@
 "qualificado": false,
 "ticker": "C2OL34",
 "tipo": "DRN",
-"ultimo_preco": 113.95,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 116.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 20657765,
 "volume_mensal": [
 220682,
@@ -31450,7 +31450,7 @@
 524153,
 282534
 ],
-"volume_mes_parcial": 474252
+"volume_mes_parcial": 515519
 },
 {
 "categoria": "",
@@ -31495,8 +31495,8 @@
 "qualificado": false,
 "ticker": "C2OU34",
 "tipo": "DRN",
-"ultimo_preco": 10.64,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 10.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2556227,
 "volume_mensal": [
 75010,
@@ -31524,7 +31524,7 @@
 40171,
 101720
 ],
-"volume_mes_parcial": 542
+"volume_mes_parcial": 552
 },
 {
 "categoria": "",
@@ -31791,8 +31791,8 @@
 "qualificado": false,
 "ticker": "C2RS34",
 "tipo": "DRN",
-"ultimo_preco": 27.93,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 28.25,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4937097,
 "volume_mensal": [
 23214,
@@ -31820,7 +31820,7 @@
 27286,
 152990
 ],
-"volume_mes_parcial": 9663
+"volume_mes_parcial": 19524
 },
 {
 "categoria": "",
@@ -31865,8 +31865,8 @@
 "qualificado": false,
 "ticker": "C2RW34",
 "tipo": "DRN",
-"ultimo_preco": 67.49,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 68.18,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 858101797,
 "volume_mensal": [
 21613609,
@@ -31894,7 +31894,7 @@
 269110690,
 101104362
 ],
-"volume_mes_parcial": 54920989
+"volume_mes_parcial": 59874036
 },
 {
 "categoria": "",
@@ -32309,8 +32309,8 @@
 "qualificado": false,
 "ticker": "CATP34",
 "tipo": "DRN",
-"ultimo_preco": 209.99,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 208.19,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 335341622,
 "volume_mensal": [
 11568459,
@@ -32338,7 +32338,7 @@
 33765889,
 45791638
 ],
-"volume_mes_parcial": 33066056
+"volume_mes_parcial": 34403811
 },
 {
 "categoria": "Commodities",
@@ -32531,8 +32531,8 @@
 "qualificado": false,
 "ticker": "CHCM34",
 "tipo": "DRN",
-"ultimo_preco": 17.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 17.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 36848070,
 "volume_mensal": [
 3932872,
@@ -32560,7 +32560,7 @@
 3751518,
 2115337
 ],
-"volume_mes_parcial": 1795384
+"volume_mes_parcial": 1831307
 },
 {
 "categoria": "",
@@ -32679,8 +32679,8 @@
 "qualificado": false,
 "ticker": "CHME34",
 "tipo": "DRN",
-"ultimo_preco": 88.56,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 91.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8834497,
 "volume_mensal": [
 66266,
@@ -32708,7 +32708,7 @@
 1038618,
 88446
 ],
-"volume_mes_parcial": 37404
+"volume_mes_parcial": 40427
 },
 {
 "categoria": "Renda Variável",
@@ -32753,8 +32753,8 @@
 "qualificado": false,
 "ticker": "CHPX39",
 "tipo": "DRE",
-"ultimo_preco": 44.78,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 44.21,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1147371,
 "volume_mensal": [
 0,
@@ -32782,7 +32782,7 @@
 152741,
 539950
 ],
-"volume_mes_parcial": 36071
+"volume_mes_parcial": 36240
 },
 {
 "categoria": "",
@@ -32827,8 +32827,8 @@
 "qualificado": false,
 "ticker": "CHVX34",
 "tipo": "DRN",
-"ultimo_preco": 121.31,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 122.61,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 656050318,
 "volume_mensal": [
 11677196,
@@ -32856,7 +32856,7 @@
 32338406,
 54426870
 ],
-"volume_mes_parcial": 10682431
+"volume_mes_parcial": 11272665
 },
 {
 "categoria": "",
@@ -33124,7 +33124,7 @@
 "ticker": "CMCS34",
 "tipo": "DRN",
 "ultimo_preco": 31.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 88608791,
 "volume_mensal": [
 3724837,
@@ -33152,7 +33152,7 @@
 1815346,
 2819062
 ],
-"volume_mes_parcial": 1716096
+"volume_mes_parcial": 1726963
 },
 {
 "categoria": "",
@@ -33197,8 +33197,8 @@
 "qualificado": false,
 "ticker": "CNIC34",
 "tipo": "DRN",
-"ultimo_preco": 29.58,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 29.49,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4529456,
 "volume_mensal": [
 63097,
@@ -33226,7 +33226,7 @@
 142618,
 539104
 ],
-"volume_mes_parcial": 157551
+"volume_mes_parcial": 158524
 },
 {
 "categoria": "",
@@ -33271,8 +33271,8 @@
 "qualificado": false,
 "ticker": "COCA34",
 "tipo": "DRN",
-"ultimo_preco": 89.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 89.45,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1359311315,
 "volume_mensal": [
 83713613,
@@ -33300,7 +33300,7 @@
 96634630,
 88083351
 ],
-"volume_mes_parcial": 62782477
+"volume_mes_parcial": 64173457
 },
 {
 "categoria": "",
@@ -33419,8 +33419,8 @@
 "qualificado": false,
 "ticker": "COLG34",
 "tipo": "DRN",
-"ultimo_preco": 78.37,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 77.76,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 49627923,
 "volume_mensal": [
 1564468,
@@ -33448,7 +33448,7 @@
 1560029,
 928665
 ],
-"volume_mes_parcial": 1145912
+"volume_mes_parcial": 1171265
 },
 {
 "categoria": "Renda Variável",
@@ -33567,8 +33567,8 @@
 "qualificado": false,
 "ticker": "COPH34",
 "tipo": "DRN",
-"ultimo_preco": 64.87,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 65.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 97185927,
 "volume_mensal": [
 6030098,
@@ -33596,7 +33596,7 @@
 2567497,
 2177261
 ],
-"volume_mes_parcial": 1197125
+"volume_mes_parcial": 1310744
 },
 {
 "categoria": "",
@@ -33641,8 +33641,8 @@
 "qualificado": false,
 "ticker": "COTY34",
 "tipo": "DRN",
-"ultimo_preco": 10.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 10.34,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2889395,
 "volume_mensal": [
 24562,
@@ -33670,7 +33670,7 @@
 77961,
 211395
 ],
-"volume_mes_parcial": 422050
+"volume_mes_parcial": 422353
 },
 {
 "categoria": "",
@@ -33715,8 +33715,8 @@
 "qualificado": false,
 "ticker": "COWC34",
 "tipo": "DRN",
-"ultimo_preco": 149.92,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 149.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 312787370,
 "volume_mensal": [
 18833937,
@@ -33744,7 +33744,7 @@
 4049730,
 9575039
 ],
-"volume_mes_parcial": 12615949
+"volume_mes_parcial": 12617747
 },
 {
 "categoria": "",
@@ -34159,8 +34159,8 @@
 "qualificado": false,
 "ticker": "CSCO34",
 "tipo": "DRN",
-"ultimo_preco": 151.61,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 168.97,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 131193338,
 "volume_mensal": [
 13410392,
@@ -34188,7 +34188,7 @@
 6449081,
 4842258
 ],
-"volume_mes_parcial": 12579274
+"volume_mes_parcial": 12677541
 },
 {
 "categoria": "",
@@ -34307,8 +34307,8 @@
 "qualificado": false,
 "ticker": "CTGP34",
 "tipo": "DRN",
-"ultimo_preco": 106.3,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 106.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 600428918,
 "volume_mensal": [
 15848150,
@@ -34336,7 +34336,7 @@
 62858607,
 51464531
 ],
-"volume_mes_parcial": 7950936
+"volume_mes_parcial": 8129194
 },
 {
 "categoria": "",
@@ -34455,8 +34455,8 @@
 "qualificado": false,
 "ticker": "CVSH34",
 "tipo": "DRN",
-"ultimo_preco": 45.43,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 45.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 41275123,
 "volume_mensal": [
 188431,
@@ -34484,7 +34484,7 @@
 210521,
 626158
 ],
-"volume_mes_parcial": 600024
+"volume_mes_parcial": 611943
 },
 {
 "categoria": "",
@@ -34529,8 +34529,8 @@
 "qualificado": false,
 "ticker": "D1DG34",
 "tipo": "DRN",
-"ultimo_preco": 110.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 110.57,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 546247130,
 "volume_mensal": [
 368375,
@@ -34558,7 +34558,7 @@
 89176062,
 129915451
 ],
-"volume_mes_parcial": 35449771
+"volume_mes_parcial": 35707101
 },
 {
 "categoria": "",
@@ -34603,8 +34603,8 @@
 "qualificado": false,
 "ticker": "D1EL34",
 "tipo": "DRN",
-"ultimo_preco": 80.61,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 81.19,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 882687719,
 "volume_mensal": [
 6509507,
@@ -34632,7 +34632,7 @@
 97500546,
 134389831
 ],
-"volume_mes_parcial": 123140877
+"volume_mes_parcial": 126103910
 },
 {
 "categoria": "",
@@ -34677,8 +34677,8 @@
 "qualificado": false,
 "ticker": "D1EX34",
 "tipo": "DRN",
-"ultimo_preco": 9.25,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 9.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3645391,
 "volume_mensal": [
 247934,
@@ -34706,7 +34706,7 @@
 40552,
 22132
 ],
-"volume_mes_parcial": 26723
+"volume_mes_parcial": 26825
 },
 {
 "categoria": "",
@@ -34899,8 +34899,8 @@
 "qualificado": false,
 "ticker": "D1LR34",
 "tipo": "DRN",
-"ultimo_preco": 61.62,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 61.38,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5143649,
 "volume_mensal": [
 122645,
@@ -34928,7 +34928,7 @@
 189186,
 269000
 ],
-"volume_mes_parcial": 90956
+"volume_mes_parcial": 100995
 },
 {
 "categoria": "",
@@ -35195,8 +35195,8 @@
 "qualificado": false,
 "ticker": "D1OW34",
 "tipo": "DRN",
-"ultimo_preco": 37.84,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 37.96,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 13041635,
 "volume_mensal": [
 497023,
@@ -35224,7 +35224,7 @@
 321119,
 178288
 ],
-"volume_mes_parcial": 17516
+"volume_mes_parcial": 37721
 },
 {
 "categoria": "",
@@ -36157,8 +36157,8 @@
 "qualificado": false,
 "ticker": "D2TC34",
 "tipo": "DRN",
-"ultimo_preco": 37.52,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 37.44,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4287722,
 "volume_mensal": [
 8952,
@@ -36186,7 +36186,7 @@
 166053,
 131927
 ],
-"volume_mes_parcial": 92161
+"volume_mes_parcial": 94520
 },
 {
 "categoria": "",
@@ -36379,8 +36379,8 @@
 "qualificado": false,
 "ticker": "DEAI34",
 "tipo": "DRN",
-"ultimo_preco": 77.92,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 78.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6360809,
 "volume_mensal": [
 207725,
@@ -36408,7 +36408,7 @@
 46084,
 692776
 ],
-"volume_mes_parcial": 37048
+"volume_mes_parcial": 37519
 },
 {
 "categoria": "",
@@ -36453,8 +36453,8 @@
 "qualificado": false,
 "ticker": "DEEC34",
 "tipo": "DRN",
-"ultimo_preco": 120.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 120.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 106747632,
 "volume_mensal": [
 4576933,
@@ -36482,7 +36482,7 @@
 5142978,
 6190144
 ],
-"volume_mes_parcial": 1523763
+"volume_mes_parcial": 1567521
 },
 {
 "categoria": "",
@@ -36675,8 +36675,8 @@
 "qualificado": false,
 "ticker": "DGCO34",
 "tipo": "DRN",
-"ultimo_preco": 33.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 33.75,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11100526,
 "volume_mensal": [
 920995,
@@ -36704,7 +36704,7 @@
 149803,
 93375
 ],
-"volume_mes_parcial": 9187
+"volume_mes_parcial": 9288
 },
 {
 "categoria": "",
@@ -36749,8 +36749,8 @@
 "qualificado": false,
 "ticker": "DHER34",
 "tipo": "DRN",
-"ultimo_preco": 48.48,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 48.55,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 96052683,
 "volume_mensal": [
 2044725,
@@ -36778,7 +36778,7 @@
 2255558,
 1256282
 ],
-"volume_mes_parcial": 526604
+"volume_mes_parcial": 527629
 },
 {
 "categoria": "",
@@ -36823,8 +36823,8 @@
 "qualificado": false,
 "ticker": "DISB34",
 "tipo": "DRN",
-"ultimo_preco": 50.84,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.01,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 925543286,
 "volume_mensal": [
 90428805,
@@ -36852,7 +36852,7 @@
 46069371,
 43086348
 ],
-"volume_mes_parcial": 28498712
+"volume_mes_parcial": 30042118
 },
 {
 "categoria": "",
@@ -36971,8 +36971,8 @@
 "qualificado": false,
 "ticker": "DOLL39",
 "tipo": "DRE",
-"ultimo_preco": 57.19,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 57.02,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 71211527,
 "volume_mensal": [
 0,
@@ -37000,7 +37000,7 @@
 12178000,
 10153457
 ],
-"volume_mes_parcial": 29793576
+"volume_mes_parcial": 29920047
 },
 {
 "categoria": "Renda Variável",
@@ -37045,8 +37045,8 @@
 "qualificado": false,
 "ticker": "DTCR39",
 "tipo": "DRE",
-"ultimo_preco": 71.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 70.93,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10235162,
 "volume_mensal": [
 0,
@@ -37074,7 +37074,7 @@
 709785,
 309418
 ],
-"volume_mes_parcial": 465628
+"volume_mes_parcial": 496118
 },
 {
 "categoria": "",
@@ -37193,8 +37193,8 @@
 "qualificado": false,
 "ticker": "DUOL34",
 "tipo": "DRN",
-"ultimo_preco": 29.61,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 29.85,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 38026858,
 "volume_mensal": [
 0,
@@ -37222,7 +37222,7 @@
 2362062,
 4456469
 ],
-"volume_mes_parcial": 97861
+"volume_mes_parcial": 97981
 },
 {
 "categoria": "",
@@ -37267,8 +37267,8 @@
 "qualificado": false,
 "ticker": "DVAI34",
 "tipo": "DRN",
-"ultimo_preco": 945.81,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 925.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10097848,
 "volume_mensal": [
 248533,
@@ -37296,7 +37296,7 @@
 229961,
 181189
 ],
-"volume_mes_parcial": 128824
+"volume_mes_parcial": 129750
 },
 {
 "categoria": "",
@@ -37415,8 +37415,8 @@
 "qualificado": false,
 "ticker": "E1CO34",
 "tipo": "DRN",
-"ultimo_preco": 35.63,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 34.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 67491491,
 "volume_mensal": [
 7366595,
@@ -37444,7 +37444,7 @@
 1914922,
 458593
 ],
-"volume_mes_parcial": 784445
+"volume_mes_parcial": 799090
 },
 {
 "categoria": "",
@@ -37563,8 +37563,8 @@
 "qualificado": false,
 "ticker": "E1DU34",
 "tipo": "DRN",
-"ultimo_preco": 17.16,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 17.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3256039,
 "volume_mensal": [
 255647,
@@ -37592,7 +37592,7 @@
 257001,
 103618
 ],
-"volume_mes_parcial": 223084
+"volume_mes_parcial": 308384
 },
 {
 "categoria": "",
@@ -37785,8 +37785,8 @@
 "qualificado": false,
 "ticker": "E1MN34",
 "tipo": "DRN",
-"ultimo_preco": 160.64,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 160.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1608524,
 "volume_mensal": [
 0,
@@ -37814,7 +37814,7 @@
 633,
 4849
 ],
-"volume_mes_parcial": 2272
+"volume_mes_parcial": 2432
 },
 {
 "categoria": "",
@@ -38007,8 +38007,8 @@
 "qualificado": false,
 "ticker": "E1QN34",
 "tipo": "DRN",
-"ultimo_preco": 111.36,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 114.99,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 70538262,
 "volume_mensal": [
 2498952,
@@ -38036,7 +38036,7 @@
 1265943,
 366184
 ],
-"volume_mes_parcial": 207579
+"volume_mes_parcial": 287760
 },
 {
 "categoria": "",
@@ -38378,7 +38378,7 @@
 "ticker": "E1TN34",
 "tipo": "DRN",
 "ultimo_preco": 136.08,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 102596549,
 "volume_mensal": [
 668287,
@@ -38406,7 +38406,7 @@
 7711582,
 5983879
 ],
-"volume_mes_parcial": 8409315
+"volume_mes_parcial": 8412830
 },
 {
 "categoria": "",
@@ -38895,8 +38895,8 @@
 "qualificado": false,
 "ticker": "E1XR34",
 "tipo": "DRN",
-"ultimo_preco": 74.69,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 74.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1040873,
 "volume_mensal": [
 22348,
@@ -38924,7 +38924,7 @@
 145793,
 349
 ],
-"volume_mes_parcial": 3304
+"volume_mes_parcial": 4052
 },
 {
 "categoria": "",
@@ -39043,8 +39043,8 @@
 "qualificado": false,
 "ticker": "E2EF34",
 "tipo": "DRN",
-"ultimo_preco": 2.71,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 2.64,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 683150,
 "volume_mensal": [
 14265,
@@ -39072,7 +39072,7 @@
 37545,
 109412
 ],
-"volume_mes_parcial": 2599
+"volume_mes_parcial": 2724
 },
 {
 "categoria": "",
@@ -39265,8 +39265,8 @@
 "qualificado": false,
 "ticker": "E2NP34",
 "tipo": "DRN",
-"ultimo_preco": 5.09,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 4.98,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 19499382,
 "volume_mensal": [
 157621,
@@ -39294,7 +39294,7 @@
 944888,
 652086
 ],
-"volume_mes_parcial": 71942
+"volume_mes_parcial": 77991
 },
 {
 "categoria": "",
@@ -39931,8 +39931,8 @@
 "qualificado": false,
 "ticker": "EART39",
 "tipo": "DRE",
-"ultimo_preco": 31.97,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 31.73,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2142544,
 "volume_mensal": [
 0,
@@ -39960,7 +39960,7 @@
 454446,
 463708
 ],
-"volume_mes_parcial": 920093
+"volume_mes_parcial": 930834
 },
 {
 "categoria": "",
@@ -40153,8 +40153,8 @@
 "qualificado": false,
 "ticker": "EIDO39",
 "tipo": "DRE",
-"ultimo_preco": 28.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 28.71,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11559481,
 "volume_mensal": [
 0,
@@ -40182,7 +40182,7 @@
 11187444,
 53168
 ],
-"volume_mes_parcial": 79485
+"volume_mes_parcial": 88098
 },
 {
 "categoria": "",
@@ -40227,8 +40227,8 @@
 "qualificado": false,
 "ticker": "ELCI34",
 "tipo": "DRN",
-"ultimo_preco": 24.14,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 24.07,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5680318,
 "volume_mensal": [
 236464,
@@ -40256,7 +40256,7 @@
 176702,
 132422
 ],
-"volume_mes_parcial": 44083
+"volume_mes_parcial": 44277
 },
 {
 "categoria": "Renda Variável",
@@ -40449,8 +40449,8 @@
 "qualificado": false,
 "ticker": "EQIX34",
 "tipo": "DRN",
-"ultimo_preco": 76.64,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.08,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 69651620,
 "volume_mensal": [
 2713384,
@@ -40478,7 +40478,7 @@
 2906112,
 2085776
 ],
-"volume_mes_parcial": 850774
+"volume_mes_parcial": 864748
 },
 {
 "categoria": "Commodities",
@@ -40523,8 +40523,8 @@
 "qualificado": false,
 "ticker": "ETHA39",
 "tipo": "DRE",
-"ultimo_preco": 66.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 64.91,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 107908152,
 "volume_mensal": [
 5503419,
@@ -40552,7 +40552,7 @@
 3831810,
 880089
 ],
-"volume_mes_parcial": 958526
+"volume_mes_parcial": 959838
 },
 {
 "categoria": "Commodities",
@@ -40671,8 +40671,8 @@
 "qualificado": false,
 "ticker": "EVEB31",
 "tipo": "DR1",
-"ultimo_preco": 7.05,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 7.01,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 62790405,
 "volume_mensal": [
 0,
@@ -40700,7 +40700,7 @@
 4638567,
 3753650
 ],
-"volume_mes_parcial": 2389338
+"volume_mes_parcial": 2527796
 },
 {
 "categoria": "",
@@ -40745,8 +40745,8 @@
 "qualificado": false,
 "ticker": "EVTC31",
 "tipo": "DR1",
-"ultimo_preco": 171.02,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 169.83,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 12144928,
 "volume_mensal": [
 2727449,
@@ -40774,7 +40774,7 @@
 320542,
 1557438
 ],
-"volume_mes_parcial": 115887
+"volume_mes_parcial": 120807
 },
 {
 "categoria": "Renda Variável",
@@ -41042,7 +41042,7 @@
 "ticker": "EXPB31",
 "tipo": "DR1",
 "ultimo_preco": 235.88,
-"ultimo_pregao": "2026-11-17",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 36459009,
 "volume_mensal": [
 0,
@@ -41070,7 +41070,7 @@
 0,
 708
 ],
-"volume_mes_parcial": 0
+"volume_mes_parcial": 472
 },
 {
 "categoria": "",
@@ -41115,8 +41115,8 @@
 "qualificado": false,
 "ticker": "EXXO34",
 "tipo": "DRN",
-"ultimo_preco": 114.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 116.08,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 997565203,
 "volume_mensal": [
 34010735,
@@ -41144,7 +41144,7 @@
 40932019,
 132389518
 ],
-"volume_mes_parcial": 24593873
+"volume_mes_parcial": 25974238
 },
 {
 "categoria": "",
@@ -41411,8 +41411,8 @@
 "qualificado": false,
 "ticker": "F1FI34",
 "tipo": "DRN",
-"ultimo_preco": 638.72,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 654.71,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 58121292,
 "volume_mensal": [
 0,
@@ -41440,7 +41440,7 @@
 4843,
 57929637
 ],
-"volume_mes_parcial": 14933774
+"volume_mes_parcial": 15992250
 },
 {
 "categoria": "",
@@ -41633,8 +41633,8 @@
 "qualificado": false,
 "ticker": "F1MC34",
 "tipo": "DRN",
-"ultimo_preco": 9.64,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 9.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 62326445,
 "volume_mensal": [
 99966,
@@ -41662,7 +41662,7 @@
 8769359,
 151209
 ],
-"volume_mes_parcial": 118238
+"volume_mes_parcial": 122142
 },
 {
 "categoria": "",
@@ -41707,8 +41707,8 @@
 "qualificado": false,
 "ticker": "F1NI34",
 "tipo": "DRN",
-"ultimo_preco": 8.91,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 8.86,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1200935,
 "volume_mensal": [
 3382,
@@ -41736,7 +41736,7 @@
 139397,
 408549
 ],
-"volume_mes_parcial": 365463
+"volume_mes_parcial": 365764
 },
 {
 "categoria": "",
@@ -41855,8 +41855,8 @@
 "qualificado": false,
 "ticker": "F1SL34",
 "tipo": "DRN",
-"ultimo_preco": 11.47,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 11.75,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 23969395,
 "volume_mensal": [
 91453,
@@ -41884,7 +41884,7 @@
 995670,
 1564824
 ],
-"volume_mes_parcial": 944149
+"volume_mes_parcial": 944161
 },
 {
 "categoria": "",
@@ -41929,8 +41929,8 @@
 "qualificado": false,
 "ticker": "F1TN34",
 "tipo": "DRN",
-"ultimo_preco": 96.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 99.98,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 249662598,
 "volume_mensal": [
 1301832,
@@ -41958,7 +41958,7 @@
 78765961,
 58146269
 ],
-"volume_mes_parcial": 50076809
+"volume_mes_parcial": 53738647
 },
 {
 "categoria": "",
@@ -42151,8 +42151,8 @@
 "qualificado": false,
 "ticker": "F2IC34",
 "tipo": "DRN",
-"ultimo_preco": 83.05,
-"ultimo_pregao": "2026-12-17",
+"ultimo_preco": 79.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 75295132,
 "volume_mensal": [
 685529,
@@ -42180,7 +42180,7 @@
 4075104,
 2016667
 ],
-"volume_mes_parcial": 1011394
+"volume_mes_parcial": 1024512
 },
 {
 "categoria": "",
@@ -42225,8 +42225,8 @@
 "qualificado": false,
 "ticker": "F2IV34",
 "tipo": "DRN",
-"ultimo_preco": 10.02,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 10.11,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1476952,
 "volume_mensal": [
 2988,
@@ -42254,7 +42254,7 @@
 59340,
 32156
 ],
-"volume_mes_parcial": 92750
+"volume_mes_parcial": 92770
 },
 {
 "categoria": "",
@@ -42299,8 +42299,8 @@
 "qualificado": false,
 "ticker": "F2NV34",
 "tipo": "DRN",
-"ultimo_preco": 8.04,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 8.02,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 12671636,
 "volume_mensal": [
 371669,
@@ -42328,7 +42328,7 @@
 425984,
 175557
 ],
-"volume_mes_parcial": 96980
+"volume_mes_parcial": 100204
 },
 {
 "categoria": "",
@@ -42521,8 +42521,8 @@
 "qualificado": false,
 "ticker": "F2VR34",
 "tipo": "DRN",
-"ultimo_preco": 2.05,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 2.31,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2383111,
 "volume_mensal": [
 59279,
@@ -42550,7 +42550,7 @@
 11436,
 94617
 ],
-"volume_mes_parcial": 41776
+"volume_mes_parcial": 48107
 },
 {
 "categoria": "",
@@ -42669,8 +42669,8 @@
 "qualificado": false,
 "ticker": "FCXO34",
 "tipo": "DRN",
-"ultimo_preco": 97.05,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 96.59,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 715142378,
 "volume_mensal": [
 2315705,
@@ -42698,7 +42698,7 @@
 56498180,
 68373450
 ],
-"volume_mes_parcial": 22684422
+"volume_mes_parcial": 22765163
 },
 {
 "categoria": "",
@@ -42743,8 +42743,8 @@
 "qualificado": false,
 "ticker": "FDMO34",
 "tipo": "DRN",
-"ultimo_preco": 71.31,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 70.91,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 35810518,
 "volume_mensal": [
 1276713,
@@ -42772,7 +42772,7 @@
 809987,
 803406
 ],
-"volume_mes_parcial": 607894
+"volume_mes_parcial": 671785
 },
 {
 "categoria": "",
@@ -43113,8 +43113,8 @@
 "qualificado": false,
 "ticker": "FOXC34",
 "tipo": "DRN",
-"ultimo_preco": 418.32,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 420.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 614963,
 "volume_mensal": [
 4053,
@@ -43142,7 +43142,7 @@
 0,
 77179
 ],
-"volume_mes_parcial": 50104
+"volume_mes_parcial": 58932
 },
 {
 "categoria": "",
@@ -43187,8 +43187,8 @@
 "qualificado": false,
 "ticker": "FSLR34",
 "tipo": "DRN",
-"ultimo_preco": 42.62,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 42.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 59906655,
 "volume_mensal": [
 2594101,
@@ -43216,7 +43216,7 @@
 4865652,
 5434094
 ],
-"volume_mes_parcial": 1668040
+"volume_mes_parcial": 1692050
 },
 {
 "categoria": "",
@@ -43483,8 +43483,8 @@
 "qualificado": false,
 "ticker": "G1FI34",
 "tipo": "DRN",
-"ultimo_preco": 104.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 101.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 65442480,
 "volume_mensal": [
 280635,
@@ -43512,7 +43512,7 @@
 2469297,
 2380917
 ],
-"volume_mes_parcial": 2286694
+"volume_mes_parcial": 2322854
 },
 {
 "categoria": "",
@@ -43631,8 +43631,8 @@
 "qualificado": false,
 "ticker": "G1LO34",
 "tipo": "DRN",
-"ultimo_preco": 12.62,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 11.58,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 36813857,
 "volume_mensal": [
 2910109,
@@ -43660,7 +43660,7 @@
 10026,
 375996
 ],
-"volume_mes_parcial": 88
+"volume_mes_parcial": 8679
 },
 {
 "categoria": "",
@@ -43779,8 +43779,8 @@
 "qualificado": false,
 "ticker": "G1LW34",
 "tipo": "DRN",
-"ultimo_preco": 151.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 150.39,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 291034076,
 "volume_mensal": [
 619624,
@@ -43808,7 +43808,7 @@
 38542202,
 47758204
 ],
-"volume_mes_parcial": 28017908
+"volume_mes_parcial": 28280580
 },
 {
 "categoria": "",
@@ -44001,8 +44001,8 @@
 "qualificado": false,
 "ticker": "G1PI34",
 "tipo": "DRN",
-"ultimo_preco": 128.87,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 128.43,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2528193,
 "volume_mensal": [
 692,
@@ -44030,7 +44030,7 @@
 33793,
 80043
 ],
-"volume_mes_parcial": 638125
+"volume_mes_parcial": 846182
 },
 {
 "categoria": "",
@@ -44075,8 +44075,8 @@
 "qualificado": false,
 "ticker": "G1RM34",
 "tipo": "DRN",
-"ultimo_preco": 101.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 101.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2805543,
 "volume_mensal": [
 32533,
@@ -44104,7 +44104,7 @@
 239384,
 114206
 ],
-"volume_mes_parcial": 243818
+"volume_mes_parcial": 246350
 },
 {
 "categoria": "",
@@ -44149,8 +44149,8 @@
 "qualificado": false,
 "ticker": "G1SK34",
 "tipo": "DRN",
-"ultimo_preco": 55.5,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 56.1,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5893543,
 "volume_mensal": [
 107949,
@@ -44178,7 +44178,7 @@
 530332,
 23307
 ],
-"volume_mes_parcial": 276100
+"volume_mes_parcial": 277332
 },
 {
 "categoria": "Commodities",
@@ -44371,8 +44371,8 @@
 "qualificado": false,
 "ticker": "G2DD34",
 "tipo": "DRN",
-"ultimo_preco": 59.02,
-"ultimo_pregao": "2026-12-14",
+"ultimo_preco": 60.27,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3634979,
 "volume_mensal": [
 86651,
@@ -44400,7 +44400,7 @@
 2629,
 7331
 ],
-"volume_mes_parcial": 10854
+"volume_mes_parcial": 19894
 },
 {
 "categoria": "",
@@ -44445,8 +44445,8 @@
 "qualificado": false,
 "ticker": "G2DI33",
 "tipo": "DR3",
-"ultimo_preco": 1.05,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32205017,
 "volume_mensal": [
 1959354,
@@ -44474,7 +44474,7 @@
 4159501,
 848876
 ],
-"volume_mes_parcial": 1132902
+"volume_mes_parcial": 1136433
 },
 {
 "categoria": "",
@@ -44519,8 +44519,8 @@
 "qualificado": false,
 "ticker": "G2EV34",
 "tipo": "DRN",
-"ultimo_preco": 231.54,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 231.38,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 92663810,
 "volume_mensal": [
 134906,
@@ -44548,7 +44548,7 @@
 5156522,
 11793609
 ],
-"volume_mes_parcial": 3466556
+"volume_mes_parcial": 3476493
 },
 {
 "categoria": "",
@@ -44815,8 +44815,8 @@
 "qualificado": false,
 "ticker": "GDBR34",
 "tipo": "DRN",
-"ultimo_preco": 2154.18,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 2172.96,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5685902,
 "volume_mensal": [
 1285973,
@@ -44844,7 +44844,7 @@
 118360,
 281007
 ],
-"volume_mes_parcial": 140381
+"volume_mes_parcial": 249029
 },
 {
 "categoria": "Renda Variável",
@@ -44889,8 +44889,8 @@
 "qualificado": false,
 "ticker": "GDXB39",
 "tipo": "DRE",
-"ultimo_preco": 144.98,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 143.03,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 609866437,
 "volume_mensal": [
 10011194,
@@ -44918,7 +44918,7 @@
 48402669,
 40238727
 ],
-"volume_mes_parcial": 22338712
+"volume_mes_parcial": 22623764
 },
 {
 "categoria": "",
@@ -45037,8 +45037,8 @@
 "qualificado": false,
 "ticker": "GEOO34",
 "tipo": "DRN",
-"ultimo_preco": 101.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 100.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 147243106,
 "volume_mensal": [
 16773718,
@@ -45066,7 +45066,7 @@
 3637050,
 2352134
 ],
-"volume_mes_parcial": 1320818
+"volume_mes_parcial": 1490711
 },
 {
 "categoria": "",
@@ -45111,8 +45111,8 @@
 "qualificado": false,
 "ticker": "GILD34",
 "tipo": "DRN",
-"ultimo_preco": 78.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 78.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 15317335,
 "volume_mensal": [
 511435,
@@ -45140,7 +45140,7 @@
 348421,
 1137788
 ],
-"volume_mes_parcial": 1348263
+"volume_mes_parcial": 1381887
 },
 {
 "categoria": "",
@@ -45185,8 +45185,8 @@
 "qualificado": false,
 "ticker": "GMCO34",
 "tipo": "DRN",
-"ultimo_preco": 128.7,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 128.75,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 132074136,
 "volume_mensal": [
 9341094,
@@ -45214,7 +45214,7 @@
 3379507,
 1619009
 ],
-"volume_mes_parcial": 1332531
+"volume_mes_parcial": 1450166
 },
 {
 "categoria": "Renda Variável",
@@ -45259,8 +45259,8 @@
 "qualificado": false,
 "ticker": "GOEX39",
 "tipo": "DRE",
-"ultimo_preco": 39.62,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 39.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 121983,
 "volume_mensal": [
 0,
@@ -45288,7 +45288,7 @@
 2135,
 88257
 ],
-"volume_mes_parcial": 18179
+"volume_mes_parcial": 22129
 },
 {
 "categoria": "",
@@ -45333,8 +45333,8 @@
 "qualificado": false,
 "ticker": "GOGL34",
 "tipo": "DRN",
-"ultimo_preco": 137.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 136.08,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 15696994582,
 "volume_mensal": [
 503115247,
@@ -45362,7 +45362,7 @@
 1299195539,
 1278621971
 ],
-"volume_mes_parcial": 925494185
+"volume_mes_parcial": 971453271
 },
 {
 "categoria": "",
@@ -45407,8 +45407,8 @@
 "qualificado": false,
 "ticker": "GOGL35",
 "tipo": "DRN",
-"ultimo_preco": 135.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 132.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 420216517,
 "volume_mensal": [
 50626839,
@@ -45436,7 +45436,7 @@
 5585720,
 9200047
 ],
-"volume_mes_parcial": 3275602
+"volume_mes_parcial": 3324275
 },
 {
 "categoria": "",
@@ -45629,8 +45629,8 @@
 "qualificado": false,
 "ticker": "GPRO34",
 "tipo": "DRN",
-"ultimo_preco": 5.19,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 4.39,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 16574899,
 "volume_mensal": [
 91614,
@@ -45658,7 +45658,7 @@
 286688,
 331801
 ],
-"volume_mes_parcial": 1112095
+"volume_mes_parcial": 1200549
 },
 {
 "categoria": "",
@@ -45777,8 +45777,8 @@
 "qualificado": false,
 "ticker": "GROP31",
 "tipo": "DR1",
-"ultimo_preco": 8.1,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 7.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 23353750,
 "volume_mensal": [
 0,
@@ -45806,7 +45806,7 @@
 853211,
 377641
 ],
-"volume_mes_parcial": 129700
+"volume_mes_parcial": 131756
 },
 {
 "categoria": "",
@@ -45851,8 +45851,8 @@
 "qualificado": false,
 "ticker": "GSGI34",
 "tipo": "DRN",
-"ultimo_preco": 154.17,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 153.02,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1032016140,
 "volume_mensal": [
 8432076,
@@ -45880,7 +45880,7 @@
 56160384,
 51273532
 ],
-"volume_mes_parcial": 40267277
+"volume_mes_parcial": 40705789
 },
 {
 "categoria": "",
@@ -45925,8 +45925,8 @@
 "qualificado": false,
 "ticker": "H1AS34",
 "tipo": "DRN",
-"ultimo_preco": 303.6,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 303.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 614182,
 "volume_mensal": [
 1175,
@@ -45954,7 +45954,7 @@
 93383,
 45135
 ],
-"volume_mes_parcial": 24123
+"volume_mes_parcial": 24427
 },
 {
 "categoria": "",
@@ -46221,8 +46221,8 @@
 "qualificado": false,
 "ticker": "H1DB34",
 "tipo": "DRN",
-"ultimo_preco": 33.1,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 31.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1340025,
 "volume_mensal": [
 18008,
@@ -46250,7 +46250,7 @@
 86902,
 74702
 ],
-"volume_mes_parcial": 35217
+"volume_mes_parcial": 38359
 },
 {
 "categoria": "",
@@ -46295,8 +46295,8 @@
 "qualificado": false,
 "ticker": "H1EI34",
 "tipo": "DRN",
-"ultimo_preco": 198.48,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 200.23,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3272786,
 "volume_mensal": [
 410422,
@@ -46324,7 +46324,7 @@
 60412,
 85902
 ],
-"volume_mes_parcial": 17049
+"volume_mes_parcial": 17249
 },
 {
 "categoria": "",
@@ -46517,8 +46517,8 @@
 "qualificado": false,
 "ticker": "H1HH34",
 "tipo": "DRN",
-"ultimo_preco": 50.9,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 51.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1815797,
 "volume_mensal": [
 0,
@@ -46546,7 +46546,7 @@
 516210,
 116571
 ],
-"volume_mes_parcial": 4180
+"volume_mes_parcial": 4232
 },
 {
 "categoria": "",
@@ -46591,8 +46591,8 @@
 "qualificado": false,
 "ticker": "H1IG34",
 "tipo": "DRN",
-"ultimo_preco": 62.46,
-"ultimo_pregao": "2026-12-03",
+"ultimo_preco": 61.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 62510,
 "volume_mensal": [
 0,
@@ -46620,7 +46620,7 @@
 49140,
 1246
 ],
-"volume_mes_parcial": 188
+"volume_mes_parcial": 1106
 },
 {
 "categoria": "",
@@ -46813,8 +46813,8 @@
 "qualificado": false,
 "ticker": "H1OG34",
 "tipo": "DRN",
-"ultimo_preco": 160.0,
-"ultimo_pregao": "2026-12-16",
+"ultimo_preco": 170.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2268902,
 "volume_mensal": [
 6879,
@@ -46842,7 +46842,7 @@
 15426,
 188124
 ],
-"volume_mes_parcial": 176231
+"volume_mes_parcial": 176401
 },
 {
 "categoria": "",
@@ -46961,8 +46961,8 @@
 "qualificado": false,
 "ticker": "H1PE34",
 "tipo": "DRN",
-"ultimo_preco": 282.86,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 279.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 25252988,
 "volume_mensal": [
 322590,
@@ -46990,7 +46990,7 @@
 4330754,
 2420013
 ],
-"volume_mes_parcial": 2141620
+"volume_mes_parcial": 2169279
 },
 {
 "categoria": "",
@@ -47183,8 +47183,8 @@
 "qualificado": false,
 "ticker": "H1SB34",
 "tipo": "DRN",
-"ultimo_preco": 110.77,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 110.89,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 67616778,
 "volume_mensal": [
 2235041,
@@ -47212,7 +47212,7 @@
 1784263,
 1494103
 ],
-"volume_mes_parcial": 2440848
+"volume_mes_parcial": 2505206
 },
 {
 "categoria": "",
@@ -47331,8 +47331,8 @@
 "qualificado": false,
 "ticker": "H1ST34",
 "tipo": "DRN",
-"ultimo_preco": 143.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 147.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1041866,
 "volume_mensal": [
 2362,
@@ -47360,7 +47360,7 @@
 79553,
 222499
 ],
-"volume_mes_parcial": 82875
+"volume_mes_parcial": 84933
 },
 {
 "categoria": "",
@@ -47479,8 +47479,8 @@
 "qualificado": false,
 "ticker": "H1UM34",
 "tipo": "DRN",
-"ultimo_preco": 55.35,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 56.04,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3957732,
 "volume_mensal": [
 95740,
@@ -47508,7 +47508,7 @@
 198039,
 719130
 ],
-"volume_mes_parcial": 203574
+"volume_mes_parcial": 210186
 },
 {
 "categoria": "",
@@ -47553,8 +47553,8 @@
 "qualificado": false,
 "ticker": "H2TA34",
 "tipo": "DRN",
-"ultimo_preco": 29.1,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 31.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 85324,
 "volume_mensal": [
 4077,
@@ -47582,7 +47582,7 @@
 125,
 495
 ],
-"volume_mes_parcial": 407
+"volume_mes_parcial": 438
 },
 {
 "categoria": "",
@@ -47627,8 +47627,8 @@
 "qualificado": false,
 "ticker": "H2UB34",
 "tipo": "DRN",
-"ultimo_preco": 18.28,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 18.47,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9186309,
 "volume_mensal": [
 203766,
@@ -47656,7 +47656,7 @@
 212705,
 279645
 ],
-"volume_mes_parcial": 96024
+"volume_mes_parcial": 96042
 },
 {
 "categoria": "",
@@ -47701,8 +47701,8 @@
 "qualificado": false,
 "ticker": "HALI34",
 "tipo": "DRN",
-"ultimo_preco": 166.8,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 179.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8283316,
 "volume_mensal": [
 1577,
@@ -47730,7 +47730,7 @@
 315628,
 727928
 ],
-"volume_mes_parcial": 1177119
+"volume_mes_parcial": 1440308
 },
 {
 "categoria": "",
@@ -47923,8 +47923,8 @@
 "qualificado": false,
 "ticker": "HOME34",
 "tipo": "DRN",
-"ultimo_preco": 67.13,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 66.92,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 169579743,
 "volume_mensal": [
 7054936,
@@ -47952,7 +47952,7 @@
 2651986,
 5905805
 ],
-"volume_mes_parcial": 1340706
+"volume_mes_parcial": 1362398
 },
 {
 "categoria": "",
@@ -47997,8 +47997,8 @@
 "qualificado": false,
 "ticker": "HONB34",
 "tipo": "DRN",
-"ultimo_preco": 1340.64,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1345.96,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 29260108,
 "volume_mensal": [
 370250,
@@ -48026,7 +48026,7 @@
 3143810,
 1460130
 ],
-"volume_mes_parcial": 560576
+"volume_mes_parcial": 578011
 },
 {
 "categoria": "",
@@ -48071,8 +48071,8 @@
 "qualificado": false,
 "ticker": "HOND34",
 "tipo": "DRN",
-"ultimo_preco": 199.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 201.59,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6570645,
 "volume_mensal": [
 740967,
@@ -48100,7 +48100,7 @@
 83331,
 572213
 ],
-"volume_mes_parcial": 168605
+"volume_mes_parcial": 348577
 },
 {
 "categoria": "",
@@ -48145,8 +48145,8 @@
 "qualificado": false,
 "ticker": "HPQB34",
 "tipo": "DRN",
-"ultimo_preco": 186.01,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 185.82,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 46748424,
 "volume_mensal": [
 867410,
@@ -48174,7 +48174,7 @@
 1000920,
 4168411
 ],
-"volume_mes_parcial": 2860255
+"volume_mes_parcial": 2874199
 },
 {
 "categoria": "",
@@ -48219,8 +48219,8 @@
 "qualificado": false,
 "ticker": "HSHY34",
 "tipo": "DRN",
-"ultimo_preco": 68.53,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 67.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11753988,
 "volume_mensal": [
 924909,
@@ -48248,7 +48248,7 @@
 597953,
 381713
 ],
-"volume_mes_parcial": 1000550
+"volume_mes_parcial": 1001229
 },
 {
 "categoria": "Renda Fixa",
@@ -48589,8 +48589,8 @@
 "qualificado": false,
 "ticker": "I1DX34",
 "tipo": "DRN",
-"ultimo_preco": 814.05,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 830.83,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6996360,
 "volume_mensal": [
 14100,
@@ -48618,7 +48618,7 @@
 43822,
 22587
 ],
-"volume_mes_parcial": 100438
+"volume_mes_parcial": 102100
 },
 {
 "categoria": "",
@@ -48959,8 +48959,8 @@
 "qualificado": false,
 "ticker": "I1LM34",
 "tipo": "DRN",
-"ultimo_preco": 260.37,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 267.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6835657,
 "volume_mensal": [
 69659,
@@ -48988,7 +48988,7 @@
 551840,
 908940
 ],
-"volume_mes_parcial": 665964
+"volume_mes_parcial": 666232
 },
 {
 "categoria": "",
@@ -49033,8 +49033,8 @@
 "qualificado": false,
 "ticker": "I1NC34",
 "tipo": "DRN",
-"ultimo_preco": 325.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 324.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5634456,
 "volume_mensal": [
 0,
@@ -49062,7 +49062,7 @@
 1299743,
 241332
 ],
-"volume_mes_parcial": 311460
+"volume_mes_parcial": 312434
 },
 {
 "categoria": "",
@@ -49403,8 +49403,8 @@
 "qualificado": false,
 "ticker": "I1QY34",
 "tipo": "DRN",
-"ultimo_preco": 1.28,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1.27,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5797941,
 "volume_mensal": [
 44079,
@@ -49432,7 +49432,7 @@
 20621,
 35754
 ],
-"volume_mes_parcial": 18564
+"volume_mes_parcial": 19338
 },
 {
 "categoria": "",
@@ -49551,8 +49551,8 @@
 "qualificado": false,
 "ticker": "I1RP34",
 "tipo": "DRN",
-"ultimo_preco": 55.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 55.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 17718988,
 "volume_mensal": [
 96022,
@@ -49580,7 +49580,7 @@
 1578106,
 133319
 ],
-"volume_mes_parcial": 196333
+"volume_mes_parcial": 197898
 },
 {
 "categoria": "",
@@ -50069,8 +50069,8 @@
 "qualificado": false,
 "ticker": "I2NV34",
 "tipo": "DRN",
-"ultimo_preco": 29.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 31.05,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2690893,
 "volume_mensal": [
 19035,
@@ -50098,7 +50098,7 @@
 287936,
 417533
 ],
-"volume_mes_parcial": 169536
+"volume_mes_parcial": 186970
 },
 {
 "categoria": "",
@@ -50291,8 +50291,8 @@
 "qualificado": false,
 "ticker": "IBIT39",
 "tipo": "DRE",
-"ultimo_preco": 51.51,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 51.81,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1743326702,
 "volume_mensal": [
 94724846,
@@ -50320,7 +50320,7 @@
 70131502,
 68249302
 ],
-"volume_mes_parcial": 78648276
+"volume_mes_parcial": 80186065
 },
 {
 "categoria": "",
@@ -50365,8 +50365,8 @@
 "qualificado": false,
 "ticker": "IBKR34",
 "tipo": "DRN",
-"ultimo_preco": 29.04,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 29.19,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2743270,
 "volume_mensal": [
 0,
@@ -50394,7 +50394,7 @@
 179790,
 278350
 ],
-"volume_mes_parcial": 32943
+"volume_mes_parcial": 33001
 },
 {
 "categoria": "",
@@ -50439,8 +50439,8 @@
 "qualificado": false,
 "ticker": "IBMB34",
 "tipo": "DRN",
-"ultimo_preco": 1602.19,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1616.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 121720987,
 "volume_mensal": [
 3512203,
@@ -50468,7 +50468,7 @@
 8547186,
 4214293
 ],
-"volume_mes_parcial": 6601950
+"volume_mes_parcial": 6661550
 },
 {
 "categoria": "",
@@ -50668,8 +50668,8 @@
 "qualificado": false,
 "ticker": "INBR34",
 "tipo": "DRN",
-"ultimo_preco": 22.69,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 22.45,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1894887833,
 "volume_mensal": [
 0,
@@ -50697,7 +50697,7 @@
 1049470184,
 845417649
 ],
-"volume_mes_parcial": 596966136
+"volume_mes_parcial": 613643290
 },
 {
 "categoria": "",
@@ -50816,8 +50816,8 @@
 "qualificado": false,
 "ticker": "INTU34",
 "tipo": "DRN",
-"ultimo_preco": 36.19,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 35.88,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 85302395,
 "volume_mensal": [
 464342,
@@ -50845,7 +50845,7 @@
 3643832,
 2241345
 ],
-"volume_mes_parcial": 1000476
+"volume_mes_parcial": 1034826
 },
 {
 "categoria": "",
@@ -50890,8 +50890,8 @@
 "qualificado": false,
 "ticker": "ITLC34",
 "tipo": "DRN",
-"ultimo_preco": 55.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 54.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8262503356,
 "volume_mensal": [
 54260476,
@@ -50919,7 +50919,7 @@
 901644883,
 638681785
 ],
-"volume_mes_parcial": 355057420
+"volume_mes_parcial": 361998097
 },
 {
 "categoria": "",
@@ -51112,8 +51112,8 @@
 "qualificado": false,
 "ticker": "J1EF34",
 "tipo": "DRN",
-"ultimo_preco": 45.06,
-"ultimo_pregao": "2026-12-15",
+"ultimo_preco": 46.05,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5170450,
 "volume_mensal": [
 1433357,
@@ -51141,7 +51141,7 @@
 10480,
 47279
 ],
-"volume_mes_parcial": 218484
+"volume_mes_parcial": 218576
 },
 {
 "categoria": "",
@@ -51482,8 +51482,8 @@
 "qualificado": false,
 "ticker": "J2AZ34",
 "tipo": "DRN",
-"ultimo_preco": 89.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 90.36,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2030997,
 "volume_mensal": [
 0,
@@ -51511,7 +51511,7 @@
 182891,
 123150
 ],
-"volume_mes_parcial": 225474
+"volume_mes_parcial": 225564
 },
 {
 "categoria": "",
@@ -51556,8 +51556,8 @@
 "qualificado": false,
 "ticker": "J2BL34",
 "tipo": "DRN",
-"ultimo_preco": 211.68,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 210.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6923609,
 "volume_mensal": [
 0,
@@ -51585,7 +51585,7 @@
 543811,
 218124
 ],
-"volume_mes_parcial": 256533
+"volume_mes_parcial": 262400
 },
 {
 "categoria": "",
@@ -51630,8 +51630,8 @@
 "qualificado": false,
 "ticker": "J2WA34",
 "tipo": "DRN",
-"ultimo_preco": 52.2,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 52.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 525914,
 "volume_mensal": [
 3117,
@@ -51659,7 +51659,7 @@
 277226,
 107697
 ],
-"volume_mes_parcial": 225960
+"volume_mes_parcial": 242695
 },
 {
 "categoria": "",
@@ -51710,8 +51710,8 @@
 "qualificado": false,
 "ticker": "JBSS32",
 "tipo": "DR2",
-"ultimo_preco": 76.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 77.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 47684066166,
 "volume_mensal": [
 0,
@@ -51739,7 +51739,7 @@
 3178182775,
 3470974837
 ],
-"volume_mes_parcial": 3404743866
+"volume_mes_parcial": 3476638675
 },
 {
 "categoria": "",
@@ -51784,8 +51784,8 @@
 "qualificado": false,
 "ticker": "JDCO34",
 "tipo": "DRN",
-"ultimo_preco": 25.92,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 25.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 97309301,
 "volume_mensal": [
 12047421,
@@ -51813,7 +51813,7 @@
 1772918,
 2445227
 ],
-"volume_mes_parcial": 1770642
+"volume_mes_parcial": 1834006
 },
 {
 "categoria": "Renda Variável",
@@ -51932,8 +51932,8 @@
 "qualificado": false,
 "ticker": "JEPI39",
 "tipo": "DRE",
-"ultimo_preco": 54.26,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 54.21,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 13455395,
 "volume_mensal": [
 0,
@@ -51961,7 +51961,7 @@
 2917445,
 2673576
 ],
-"volume_mes_parcial": 946570
+"volume_mes_parcial": 992833
 },
 {
 "categoria": "Renda Variável",
@@ -52154,8 +52154,8 @@
 "qualificado": false,
 "ticker": "JNJB34",
 "tipo": "DRN",
-"ultimo_preco": 98.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 98.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 274714209,
 "volume_mensal": [
 13936533,
@@ -52183,7 +52183,7 @@
 20507379,
 17114021
 ],
-"volume_mes_parcial": 14787718
+"volume_mes_parcial": 14965473
 },
 {
 "categoria": "Renda Variável",
@@ -52228,8 +52228,8 @@
 "qualificado": false,
 "ticker": "JPEM39",
 "tipo": "DRE",
-"ultimo_preco": 67.84,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 68.68,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 149373,
 "volume_mensal": [
 0,
@@ -52257,7 +52257,7 @@
 3893,
 333
 ],
-"volume_mes_parcial": 341
+"volume_mes_parcial": 478
 },
 {
 "categoria": "Renda Fixa",
@@ -52376,8 +52376,8 @@
 "qualificado": false,
 "ticker": "JPIE39",
 "tipo": "DRE",
-"ultimo_preco": 50.81,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 50.77,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 99779,
 "volume_mensal": [
 0,
@@ -52405,7 +52405,7 @@
 0,
 99779
 ],
-"volume_mes_parcial": 1868
+"volume_mes_parcial": 2123
 },
 {
 "categoria": "Renda Variável",
@@ -52450,8 +52450,8 @@
 "qualificado": false,
 "ticker": "JPIN39",
 "tipo": "DRE",
-"ultimo_preco": 79.37,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 82.19,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11538746,
 "volume_mensal": [
 0,
@@ -52479,7 +52479,7 @@
 3126,
 11533948
 ],
-"volume_mes_parcial": 564
+"volume_mes_parcial": 728
 },
 {
 "categoria": "",
@@ -52524,8 +52524,8 @@
 "qualificado": false,
 "ticker": "JPMC34",
 "tipo": "DRN",
-"ultimo_preco": 176.49,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 176.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2812807435,
 "volume_mensal": [
 66748224,
@@ -52553,7 +52553,7 @@
 176585672,
 169500387
 ],
-"volume_mes_parcial": 94372257
+"volume_mes_parcial": 96166079
 },
 {
 "categoria": "Renda Variável",
@@ -52672,8 +52672,8 @@
 "qualificado": false,
 "ticker": "JQUA39",
 "tipo": "DRE",
-"ultimo_preco": 106.23,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 106.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 30372,
 "volume_mensal": [
 0,
@@ -52701,7 +52701,7 @@
 0,
 22633
 ],
-"volume_mes_parcial": 2207601
+"volume_mes_parcial": 2207814
 },
 {
 "categoria": "Renda Variável",
@@ -53116,8 +53116,8 @@
 "qualificado": false,
 "ticker": "K1LA34",
 "tipo": "DRN",
-"ultimo_preco": 39.9,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 39.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 339278057,
 "volume_mensal": [
 1787551,
@@ -53145,7 +53145,7 @@
 28638927,
 48342170
 ],
-"volume_mes_parcial": 23026722
+"volume_mes_parcial": 24968087
 },
 {
 "categoria": "",
@@ -53412,8 +53412,8 @@
 "qualificado": false,
 "ticker": "K1SG34",
 "tipo": "DRN",
-"ultimo_preco": 876.96,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 861.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2801175,
 "volume_mensal": [
 0,
@@ -53441,7 +53441,7 @@
 258817,
 131044
 ],
-"volume_mes_parcial": 85750
+"volume_mes_parcial": 88330
 },
 {
 "categoria": "",
@@ -53708,8 +53708,8 @@
 "qualificado": false,
 "ticker": "K2CG34",
 "tipo": "DRN",
-"ultimo_preco": 6.63,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 6.57,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 76194863,
 "volume_mensal": [
 6733765,
@@ -53737,7 +53737,7 @@
 333876,
 75394
 ],
-"volume_mes_parcial": 142132
+"volume_mes_parcial": 166599
 },
 {
 "categoria": "",
@@ -53856,8 +53856,8 @@
 "qualificado": false,
 "ticker": "KHCB34",
 "tipo": "DRN",
-"ultimo_preco": 34.98,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 34.71,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 23378006,
 "volume_mensal": [
 259754,
@@ -53885,7 +53885,7 @@
 1038516,
 522142
 ],
-"volume_mes_parcial": 133013
+"volume_mes_parcial": 133602
 },
 {
 "categoria": "",
@@ -53930,8 +53930,8 @@
 "qualificado": false,
 "ticker": "KMBB34",
 "tipo": "DRN",
-"ultimo_preco": 573.99,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 577.1,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14735728,
 "volume_mensal": [
 1036008,
@@ -53959,7 +53959,7 @@
 391093,
 210210
 ],
-"volume_mes_parcial": 222333
+"volume_mes_parcial": 222910
 },
 {
 "categoria": "",
@@ -54300,8 +54300,8 @@
 "qualificado": false,
 "ticker": "L1DO34",
 "tipo": "DRN",
-"ultimo_preco": 78.8,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 78.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1011285,
 "volume_mensal": [
 162401,
@@ -54329,7 +54329,7 @@
 30584,
 37906
 ],
-"volume_mes_parcial": 9391
+"volume_mes_parcial": 10099
 },
 {
 "categoria": "",
@@ -54670,8 +54670,8 @@
 "qualificado": false,
 "ticker": "L1MN34",
 "tipo": "DRN",
-"ultimo_preco": 28.74,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 28.77,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 64432836,
 "volume_mensal": [
 5696926,
@@ -54699,7 +54699,7 @@
 942490,
 311239
 ],
-"volume_mes_parcial": 141642
+"volume_mes_parcial": 141728
 },
 {
 "categoria": "",
@@ -54966,8 +54966,8 @@
 "qualificado": false,
 "ticker": "L1RC34",
 "tipo": "DRN",
-"ultimo_preco": 24.35,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 23.45,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 380192276,
 "volume_mensal": [
 2236819,
@@ -54995,7 +54995,7 @@
 44836241,
 70897328
 ],
-"volume_mes_parcial": 29525952
+"volume_mes_parcial": 30889781
 },
 {
 "categoria": "",
@@ -55040,8 +55040,8 @@
 "qualificado": false,
 "ticker": "L1TM34",
 "tipo": "DRN",
-"ultimo_preco": 55.24,
-"ultimo_pregao": "2026-12-08",
+"ultimo_preco": 57.24,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 64722,
 "volume_mensal": [
 0,
@@ -55069,7 +55069,7 @@
 13438,
 51284
 ],
-"volume_mes_parcial": 6520
+"volume_mes_parcial": 7035
 },
 {
 "categoria": "",
@@ -55336,8 +55336,8 @@
 "qualificado": false,
 "ticker": "L1YB34",
 "tipo": "DRN",
-"ultimo_preco": 131.96,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 137.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6574565,
 "volume_mensal": [
 12082,
@@ -55365,7 +55365,7 @@
 1114011,
 201988
 ],
-"volume_mes_parcial": 466838
+"volume_mes_parcial": 467667
 },
 {
 "categoria": "",
@@ -55410,8 +55410,8 @@
 "qualificado": false,
 "ticker": "L1YG34",
 "tipo": "DRN",
-"ultimo_preco": 27.21,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 27.39,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 13204372,
 "volume_mensal": [
 514195,
@@ -55439,7 +55439,7 @@
 276813,
 392644
 ],
-"volume_mes_parcial": 162047
+"volume_mes_parcial": 162943
 },
 {
 "categoria": "",
@@ -56002,8 +56002,8 @@
 "qualificado": false,
 "ticker": "LILY34",
 "tipo": "DRN",
-"ultimo_preco": 255.38,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 257.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2180967222,
 "volume_mensal": [
 62284642,
@@ -56031,7 +56031,7 @@
 260257319,
 213506857
 ],
-"volume_mes_parcial": 145831954
+"volume_mes_parcial": 148814424
 },
 {
 "categoria": "",
@@ -56076,8 +56076,8 @@
 "qualificado": false,
 "ticker": "LKFT34",
 "tipo": "DRN",
-"ultimo_preco": 9.67,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 9.66,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 358005,
 "volume_mensal": [
 0,
@@ -56105,7 +56105,7 @@
 42155,
 284425
 ],
-"volume_mes_parcial": 2828
+"volume_mes_parcial": 2876
 },
 {
 "categoria": "",
@@ -56150,8 +56150,8 @@
 "qualificado": false,
 "ticker": "LMTB34",
 "tipo": "DRN",
-"ultimo_preco": 3564.58,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 3564.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 48510314,
 "volume_mensal": [
 1737023,
@@ -56179,7 +56179,7 @@
 4212810,
 2170086
 ],
-"volume_mes_parcial": 825343
+"volume_mes_parcial": 853836
 },
 {
 "categoria": "",
@@ -56520,8 +56520,8 @@
 "qualificado": false,
 "ticker": "M1CH34",
 "tipo": "DRN",
-"ultimo_preco": 192.66,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 190.57,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11664138,
 "volume_mensal": [
 212668,
@@ -56549,7 +56549,7 @@
 694034,
 1450416
 ],
-"volume_mes_parcial": 600419
+"volume_mes_parcial": 604607
 },
 {
 "categoria": "",
@@ -56594,8 +56594,8 @@
 "qualificado": false,
 "ticker": "M1CK34",
 "tipo": "DRN",
-"ultimo_preco": 97.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 98.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 18356696,
 "volume_mensal": [
 783460,
@@ -56623,7 +56623,7 @@
 419749,
 687530
 ],
-"volume_mes_parcial": 322835
+"volume_mes_parcial": 354806
 },
 {
 "categoria": "",
@@ -56669,7 +56669,7 @@
 "ticker": "M1DB34",
 "tipo": "DRN",
 "ultimo_preco": 79.76,
-"ultimo_pregao": "2026-12-23",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 21882966,
 "volume_mensal": [
 1251086,
@@ -56697,7 +56697,7 @@
 1010338,
 469169
 ],
-"volume_mes_parcial": 997864
+"volume_mes_parcial": 1002008
 },
 {
 "categoria": "",
@@ -56890,8 +56890,8 @@
 "qualificado": false,
 "ticker": "M1KC34",
 "tipo": "DRN",
-"ultimo_preco": 67.7,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 67.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1471288,
 "volume_mensal": [
 1223,
@@ -56919,7 +56919,7 @@
 41654,
 5016
 ],
-"volume_mes_parcial": 11318
+"volume_mes_parcial": 11386
 },
 {
 "categoria": "",
@@ -57186,8 +57186,8 @@
 "qualificado": false,
 "ticker": "M1MC34",
 "tipo": "DRN",
-"ultimo_preco": 76.16,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 45313119,
 "volume_mensal": [
 854943,
@@ -57215,7 +57215,7 @@
 50088,
 2645196
 ],
-"volume_mes_parcial": 52358
+"volume_mes_parcial": 59700
 },
 {
 "categoria": "",
@@ -57260,8 +57260,8 @@
 "qualificado": false,
 "ticker": "M1NS34",
 "tipo": "DRN",
-"ultimo_preco": 31.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 31.53,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 84298082,
 "volume_mensal": [
 1807355,
@@ -57289,7 +57289,7 @@
 1624065,
 2179529
 ],
-"volume_mes_parcial": 1688557
+"volume_mes_parcial": 1689490
 },
 {
 "categoria": "",
@@ -57408,8 +57408,8 @@
 "qualificado": false,
 "ticker": "M1RN34",
 "tipo": "DRN",
-"ultimo_preco": 66.11,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 71.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 819045025,
 "volume_mensal": [
 12584433,
@@ -57437,7 +57437,7 @@
 191520765,
 174019912
 ],
-"volume_mes_parcial": 145160441
+"volume_mes_parcial": 153289992
 },
 {
 "categoria": "",
@@ -57482,8 +57482,8 @@
 "qualificado": false,
 "ticker": "M1SC34",
 "tipo": "DRN",
-"ultimo_preco": 84.08,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 83.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5493504,
 "volume_mensal": [
 184355,
@@ -57511,7 +57511,7 @@
 126720,
 438832
 ],
-"volume_mes_parcial": 11867
+"volume_mes_parcial": 16897
 },
 {
 "categoria": "",
@@ -57630,8 +57630,8 @@
 "qualificado": false,
 "ticker": "M1TA34",
 "tipo": "DRN",
-"ultimo_preco": 147.61,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 146.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 12587230122,
 "volume_mensal": [
 245947338,
@@ -57659,7 +57659,7 @@
 957384866,
 1031797426
 ],
-"volume_mes_parcial": 895365046
+"volume_mes_parcial": 930858594
 },
 {
 "categoria": "",
@@ -57778,8 +57778,8 @@
 "qualificado": false,
 "ticker": "M1TC34",
 "tipo": "DRN",
-"ultimo_preco": 12.01,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 12.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1360604,
 "volume_mensal": [
 121494,
@@ -57807,7 +57807,7 @@
 2810,
 44401
 ],
-"volume_mes_parcial": 112769
+"volume_mes_parcial": 112793
 },
 {
 "categoria": "",
@@ -57926,8 +57926,8 @@
 "qualificado": false,
 "ticker": "M1TT34",
 "tipo": "DRN",
-"ultimo_preco": 577.98,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 584.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1673196,
 "volume_mensal": [
 87397,
@@ -57955,7 +57955,7 @@
 24647,
 43083
 ],
-"volume_mes_parcial": 24421
+"volume_mes_parcial": 25005
 },
 {
 "categoria": "",
@@ -58222,8 +58222,8 @@
 "qualificado": false,
 "ticker": "M2PM34",
 "tipo": "DRN",
-"ultimo_preco": 48.65,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 48.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 130179759,
 "volume_mensal": [
 7880,
@@ -58251,7 +58251,7 @@
 6606663,
 2516464
 ],
-"volume_mes_parcial": 16574070
+"volume_mes_parcial": 17492966
 },
 {
 "categoria": "",
@@ -58296,8 +58296,8 @@
 "qualificado": false,
 "ticker": "M2PR34",
 "tipo": "DRN",
-"ultimo_preco": 134.96,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 136.07,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11482165,
 "volume_mensal": [
 252497,
@@ -58325,7 +58325,7 @@
 1140802,
 1156254
 ],
-"volume_mes_parcial": 1859750
+"volume_mes_parcial": 1864720
 },
 {
 "categoria": "",
@@ -58370,8 +58370,8 @@
 "qualificado": false,
 "ticker": "M2PT34",
 "tipo": "DRN",
-"ultimo_preco": 5.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 748614,
 "volume_mensal": [
 0,
@@ -58399,7 +58399,7 @@
 97622,
 119572
 ],
-"volume_mes_parcial": 46245
+"volume_mes_parcial": 48163
 },
 {
 "categoria": "",
@@ -58518,8 +58518,8 @@
 "qualificado": false,
 "ticker": "M2RV34",
 "tipo": "DRN",
-"ultimo_preco": 92.56,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 90.46,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1360039849,
 "volume_mensal": [
 3363634,
@@ -58547,7 +58547,7 @@
 151583214,
 295028596
 ],
-"volume_mes_parcial": 144580942
+"volume_mes_parcial": 151100088
 },
 {
 "categoria": "",
@@ -58592,8 +58592,8 @@
 "qualificado": false,
 "ticker": "M2ST34",
 "tipo": "DRN",
-"ultimo_preco": 5.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.05,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 16822628381,
 "volume_mensal": [
 682769376,
@@ -58621,7 +58621,7 @@
 509061393,
 931779016
 ],
-"volume_mes_parcial": 834058016
+"volume_mes_parcial": 860342966
 },
 {
 "categoria": "",
@@ -58666,8 +58666,8 @@
 "qualificado": false,
 "ticker": "MACY34",
 "tipo": "DRN",
-"ultimo_preco": 101.52,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 101.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10356554,
 "volume_mensal": [
 264738,
@@ -58695,7 +58695,7 @@
 23315,
 345362
 ],
-"volume_mes_parcial": 241836
+"volume_mes_parcial": 241938
 },
 {
 "categoria": "",
@@ -58740,8 +58740,8 @@
 "qualificado": false,
 "ticker": "MCDC34",
 "tipo": "DRN",
-"ultimo_preco": 82.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 82.49,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 401220684,
 "volume_mensal": [
 10141768,
@@ -58769,7 +58769,7 @@
 27345442,
 14307653
 ],
-"volume_mes_parcial": 13831173
+"volume_mes_parcial": 13996848
 },
 {
 "categoria": "",
@@ -58814,8 +58814,8 @@
 "qualificado": false,
 "ticker": "MCOR34",
 "tipo": "DRN",
-"ultimo_preco": 86.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 85.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 15403463,
 "volume_mensal": [
 1755251,
@@ -58843,7 +58843,7 @@
 331004,
 737702
 ],
-"volume_mes_parcial": 196926
+"volume_mes_parcial": 200011
 },
 {
 "categoria": "",
@@ -58888,8 +58888,8 @@
 "qualificado": false,
 "ticker": "MDLZ34",
 "tipo": "DRN",
-"ultimo_preco": 61.99,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 15709599,
 "volume_mensal": [
 388653,
@@ -58917,7 +58917,7 @@
 1177412,
 312552
 ],
-"volume_mes_parcial": 381696
+"volume_mes_parcial": 397194
 },
 {
 "categoria": "",
@@ -59036,8 +59036,8 @@
 "qualificado": false,
 "ticker": "MELI34",
 "tipo": "DRN",
-"ultimo_preco": 71.52,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 70.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32797155578,
 "volume_mensal": [
 795157880,
@@ -59065,7 +59065,7 @@
 3734581025,
 2527806262
 ],
-"volume_mes_parcial": 1571392328
+"volume_mes_parcial": 1612355803
 },
 {
 "categoria": "",
@@ -59184,8 +59184,8 @@
 "qualificado": false,
 "ticker": "MKLC34",
 "tipo": "DRN",
-"ultimo_preco": 522.8,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 534.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4039048,
 "volume_mensal": [
 31361,
@@ -59213,7 +59213,7 @@
 175286,
 120503
 ],
-"volume_mes_parcial": 100354
+"volume_mes_parcial": 100888
 },
 {
 "categoria": "",
@@ -59258,8 +59258,8 @@
 "qualificado": false,
 "ticker": "MMMC34",
 "tipo": "DRN",
-"ultimo_preco": 268.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 269.73,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 68325004,
 "volume_mensal": [
 2657703,
@@ -59287,7 +59287,7 @@
 1520606,
 1363024
 ],
-"volume_mes_parcial": 1115382
+"volume_mes_parcial": 1122674
 },
 {
 "categoria": "",
@@ -59406,8 +59406,8 @@
 "qualificado": false,
 "ticker": "MOSC34",
 "tipo": "DRN",
-"ultimo_preco": 21.21,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 20.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 50562514,
 "volume_mensal": [
 147739,
@@ -59435,7 +59435,7 @@
 2883758,
 4041933
 ],
-"volume_mes_parcial": 2159472
+"volume_mes_parcial": 2159703
 },
 {
 "categoria": "Renda Variável",
@@ -59554,8 +59554,8 @@
 "qualificado": false,
 "ticker": "MRCK34",
 "tipo": "DRN",
-"ultimo_preco": 98.27,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 97.91,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 178621191,
 "volume_mensal": [
 5550776,
@@ -59583,7 +59583,7 @@
 7799545,
 11336118
 ],
-"volume_mes_parcial": 5587504
+"volume_mes_parcial": 5623320
 },
 {
 "categoria": "",
@@ -59628,8 +59628,8 @@
 "qualificado": false,
 "ticker": "MSBR34",
 "tipo": "DRN",
-"ultimo_preco": 190.57,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 189.43,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 244323766,
 "volume_mensal": [
 4062563,
@@ -59657,7 +59657,7 @@
 6345305,
 8831875
 ],
-"volume_mes_parcial": 1817321
+"volume_mes_parcial": 1849466
 },
 {
 "categoria": "",
@@ -59702,8 +59702,8 @@
 "qualificado": false,
 "ticker": "MSCD34",
 "tipo": "DRN",
-"ultimo_preco": 125.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 127.21,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 705517017,
 "volume_mensal": [
 19388501,
@@ -59731,7 +59731,7 @@
 37088268,
 49026963
 ],
-"volume_mes_parcial": 24838414
+"volume_mes_parcial": 25140602
 },
 {
 "categoria": "",
@@ -59776,8 +59776,8 @@
 "qualificado": false,
 "ticker": "MSFT34",
 "tipo": "DRN",
-"ultimo_preco": 109.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 109.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14528039309,
 "volume_mensal": [
 297365137,
@@ -59805,7 +59805,7 @@
 1129222672,
 1076243068
 ],
-"volume_mes_parcial": 865080044
+"volume_mes_parcial": 880068033
 },
 {
 "categoria": "",
@@ -59850,8 +59850,8 @@
 "qualificado": false,
 "ticker": "MUTC34",
 "tipo": "DRN",
-"ultimo_preco": 705.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 670.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 18011482182,
 "volume_mensal": [
 23333874,
@@ -59879,7 +59879,7 @@
 2132658753,
 1906252984
 ],
-"volume_mes_parcial": 1752640080
+"volume_mes_parcial": 1821278361
 },
 {
 "categoria": "",
@@ -59924,8 +59924,8 @@
 "qualificado": false,
 "ticker": "N1BI34",
 "tipo": "DRN",
-"ultimo_preco": 46.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 46.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8204250,
 "volume_mensal": [
 333245,
@@ -59953,7 +59953,7 @@
 1784799,
 1055541
 ],
-"volume_mes_parcial": 569532
+"volume_mes_parcial": 569809
 },
 {
 "categoria": "",
@@ -60072,8 +60072,8 @@
 "qualificado": false,
 "ticker": "N1DA34",
 "tipo": "DRN",
-"ultimo_preco": 326.37,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 326.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 51179606,
 "volume_mensal": [
 4393161,
@@ -60101,7 +60101,7 @@
 2259297,
 1613273
 ],
-"volume_mes_parcial": 619029
+"volume_mes_parcial": 715905
 },
 {
 "categoria": "",
@@ -60146,8 +60146,8 @@
 "qualificado": false,
 "ticker": "N1EM34",
 "tipo": "DRN",
-"ultimo_preco": 613.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 603.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 265807696,
 "volume_mensal": [
 3889769,
@@ -60175,7 +60175,7 @@
 14494213,
 18644566
 ],
-"volume_mes_parcial": 16995951
+"volume_mes_parcial": 17761996
 },
 {
 "categoria": "",
@@ -60220,8 +60220,8 @@
 "qualificado": false,
 "ticker": "N1GG34",
 "tipo": "DRN",
-"ultimo_preco": 77.28,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.96,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1375860,
 "volume_mensal": [
 45240,
@@ -60249,7 +60249,7 @@
 49840,
 773825
 ],
-"volume_mes_parcial": 1836930
+"volume_mes_parcial": 1837007
 },
 {
 "categoria": "",
@@ -60590,8 +60590,8 @@
 "qualificado": false,
 "ticker": "N1OW34",
 "tipo": "DRN",
-"ultimo_preco": 9.27,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 9.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 307734940,
 "volume_mensal": [
 8299355,
@@ -60619,7 +60619,7 @@
 20395955,
 13965019
 ],
-"volume_mes_parcial": 7229983
+"volume_mes_parcial": 7318611
 },
 {
 "categoria": "",
@@ -60664,8 +60664,8 @@
 "qualificado": false,
 "ticker": "N1RG34",
 "tipo": "DRN",
-"ultimo_preco": 61.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 60.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14341501,
 "volume_mensal": [
 161566,
@@ -60693,7 +60693,7 @@
 469863,
 304106
 ],
-"volume_mes_parcial": 1167903
+"volume_mes_parcial": 1168390
 },
 {
 "categoria": "",
@@ -60812,8 +60812,8 @@
 "qualificado": false,
 "ticker": "N1TA34",
 "tipo": "DRN",
-"ultimo_preco": 81.76,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 81.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 245787343,
 "volume_mensal": [
 1367057,
@@ -60841,7 +60841,7 @@
 39776244,
 51306701
 ],
-"volume_mes_parcial": 17482521
+"volume_mes_parcial": 17818670
 },
 {
 "categoria": "",
@@ -61034,8 +61034,8 @@
 "qualificado": false,
 "ticker": "N1VO34",
 "tipo": "DRN",
-"ultimo_preco": 28.73,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 28.56,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 629148190,
 "volume_mensal": [
 16095403,
@@ -61063,7 +61063,7 @@
 15020176,
 13863461
 ],
-"volume_mes_parcial": 5994529
+"volume_mes_parcial": 6036208
 },
 {
 "categoria": "",
@@ -61182,8 +61182,8 @@
 "qualificado": false,
 "ticker": "N1VS34",
 "tipo": "DRN",
-"ultimo_preco": 86.67,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 85.77,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5008911,
 "volume_mensal": [
 178428,
@@ -61211,7 +61211,7 @@
 903090,
 363422
 ],
-"volume_mes_parcial": 90903
+"volume_mes_parcial": 91246
 },
 {
 "categoria": "",
@@ -61256,8 +61256,8 @@
 "qualificado": false,
 "ticker": "N1WG34",
 "tipo": "DRN",
-"ultimo_preco": 86.94,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 86.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8395819,
 "volume_mensal": [
 284586,
@@ -61285,7 +61285,7 @@
 945301,
 349782
 ],
-"volume_mes_parcial": 130997
+"volume_mes_parcial": 145253
 },
 {
 "categoria": "",
@@ -61552,8 +61552,8 @@
 "qualificado": false,
 "ticker": "N1XP34",
 "tipo": "DRN",
-"ultimo_preco": 76.88,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3212778,
 "volume_mensal": [
 63207,
@@ -61581,7 +61581,7 @@
 97491,
 66508
 ],
-"volume_mes_parcial": 534450
+"volume_mes_parcial": 540818
 },
 {
 "categoria": "",
@@ -61626,8 +61626,8 @@
 "qualificado": false,
 "ticker": "N2ET34",
 "tipo": "DRN",
-"ultimo_preco": 126.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 128.67,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 546345424,
 "volume_mensal": [
 206942,
@@ -61655,7 +61655,7 @@
 150016070,
 149336677
 ],
-"volume_mes_parcial": 131726229
+"volume_mes_parcial": 137533847
 },
 {
 "categoria": "",
@@ -61700,8 +61700,8 @@
 "qualificado": false,
 "ticker": "N2LY34",
 "tipo": "DRN",
-"ultimo_preco": 104.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 105.21,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5564806,
 "volume_mensal": [
 359617,
@@ -61729,7 +61729,7 @@
 747375,
 501402
 ],
-"volume_mes_parcial": 98977
+"volume_mes_parcial": 101390
 },
 {
 "categoria": "",
@@ -61922,8 +61922,8 @@
 "qualificado": false,
 "ticker": "NETE34",
 "tipo": "DRN",
-"ultimo_preco": 63.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 32099569,
 "volume_mensal": [
 1083823,
@@ -61951,7 +61951,7 @@
 541195,
 497699
 ],
-"volume_mes_parcial": 525883
+"volume_mes_parcial": 652696
 },
 {
 "categoria": "",
@@ -61996,8 +61996,8 @@
 "qualificado": false,
 "ticker": "NEXT34",
 "tipo": "DRN",
-"ultimo_preco": 120.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 117.61,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 139792623,
 "volume_mensal": [
 6456992,
@@ -62025,7 +62025,7 @@
 4901208,
 5844965
 ],
-"volume_mes_parcial": 4271921
+"volume_mes_parcial": 4272875
 },
 {
 "categoria": "",
@@ -62070,8 +62070,8 @@
 "qualificado": false,
 "ticker": "NFLX34",
 "tipo": "DRN",
-"ultimo_preco": 7.37,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 7.13,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4578299313,
 "volume_mensal": [
 107229732,
@@ -62099,7 +62099,7 @@
 178643618,
 187056344
 ],
-"volume_mes_parcial": 144795021
+"volume_mes_parcial": 148426712
 },
 {
 "categoria": "",
@@ -62144,8 +62144,8 @@
 "qualificado": false,
 "ticker": "NIKE34",
 "tipo": "DRN",
-"ultimo_preco": 96.81,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 95.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 698807769,
 "volume_mensal": [
 11312971,
@@ -62173,7 +62173,7 @@
 68078105,
 30534542
 ],
-"volume_mes_parcial": 19627184
+"volume_mes_parcial": 21366651
 },
 {
 "categoria": "",
@@ -62292,8 +62292,8 @@
 "qualificado": false,
 "ticker": "NOCG34",
 "tipo": "DRN",
-"ultimo_preco": 66.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 66.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 17570963,
 "volume_mensal": [
 701511,
@@ -62321,7 +62321,7 @@
 1399113,
 216130
 ],
-"volume_mes_parcial": 321734
+"volume_mes_parcial": 337465
 },
 {
 "categoria": "",
@@ -62366,8 +62366,8 @@
 "qualificado": false,
 "ticker": "NOKI34",
 "tipo": "DRN",
-"ultimo_preco": 46.7,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 46.85,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 49770321,
 "volume_mensal": [
 25047,
@@ -62395,7 +62395,7 @@
 4949612,
 5769155
 ],
-"volume_mes_parcial": 1143099
+"volume_mes_parcial": 1171645
 },
 {
 "categoria": "",
@@ -62590,8 +62590,8 @@
 "qualificado": false,
 "ticker": "NVDC34",
 "tipo": "DRN",
-"ultimo_preco": 16.71,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 16.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 60711642260,
 "volume_mensal": [
 2312592111,
@@ -62619,7 +62619,7 @@
 2364938096,
 9403764313
 ],
-"volume_mes_parcial": 5110820510
+"volume_mes_parcial": 5236775672
 },
 {
 "categoria": "",
@@ -62812,8 +62812,8 @@
 "qualificado": false,
 "ticker": "O1KT34",
 "tipo": "DRN",
-"ultimo_preco": 65.32,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 69.02,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 168933817,
 "volume_mensal": [
 1549743,
@@ -62841,7 +62841,7 @@
 55021393,
 36479096
 ],
-"volume_mes_parcial": 18334020
+"volume_mes_parcial": 19025565
 },
 {
 "categoria": "",
@@ -63330,8 +63330,8 @@
 "qualificado": false,
 "ticker": "ORBX39",
 "tipo": "DRE",
-"ultimo_preco": 25.74,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 25.09,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9505846,
 "volume_mensal": [
 0,
@@ -63359,7 +63359,7 @@
 3665154,
 2344818
 ],
-"volume_mes_parcial": 749936
+"volume_mes_parcial": 762907
 },
 {
 "categoria": "",
@@ -63404,8 +63404,8 @@
 "qualificado": false,
 "ticker": "ORCL34",
 "tipo": "DRN",
-"ultimo_preco": 111.09,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 109.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4510694240,
 "volume_mensal": [
 35782935,
@@ -63433,7 +63433,7 @@
 380462576,
 293325626
 ],
-"volume_mes_parcial": 356120271
+"volume_mes_parcial": 363644700
 },
 {
 "categoria": "",
@@ -63478,8 +63478,8 @@
 "qualificado": false,
 "ticker": "ORLY34",
 "tipo": "DRN",
-"ultimo_preco": 1.65,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1.67,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9667379,
 "volume_mensal": [
 109901,
@@ -63507,7 +63507,7 @@
 101738,
 218432
 ],
-"volume_mes_parcial": 135246
+"volume_mes_parcial": 153980
 },
 {
 "categoria": "",
@@ -63552,8 +63552,8 @@
 "qualificado": false,
 "ticker": "OXYP34",
 "tipo": "DRN",
-"ultimo_preco": 50.05,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 50.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 158777271,
 "volume_mensal": [
 5476012,
@@ -63581,7 +63581,7 @@
 2682480,
 1560290
 ],
-"volume_mes_parcial": 3233440
+"volume_mes_parcial": 3240807
 },
 {
 "categoria": "",
@@ -63700,8 +63700,8 @@
 "qualificado": false,
 "ticker": "P1AY34",
 "tipo": "DRN",
-"ultimo_preco": 305.97,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 323.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 468606,
 "volume_mensal": [
 430,
@@ -63729,7 +63729,7 @@
 63499,
 4981
 ],
-"volume_mes_parcial": 3785
+"volume_mes_parcial": 19977
 },
 {
 "categoria": "",
@@ -63775,7 +63775,7 @@
 "ticker": "P1DD34",
 "tipo": "DRN",
 "ultimo_preco": 51.49,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 440704014,
 "volume_mensal": [
 17958654,
@@ -63803,7 +63803,7 @@
 4212462,
 2304394
 ],
-"volume_mes_parcial": 2244627
+"volume_mes_parcial": 2249160
 },
 {
 "categoria": "",
@@ -63848,8 +63848,8 @@
 "qualificado": false,
 "ticker": "P1DT34",
 "tipo": "DRN",
-"ultimo_preco": 319.3,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 320.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 18670544,
 "volume_mensal": [
 87408,
@@ -63877,7 +63877,7 @@
 44992,
 137308
 ],
-"volume_mes_parcial": 95231
+"volume_mes_parcial": 95868
 },
 {
 "categoria": "",
@@ -63922,8 +63922,8 @@
 "qualificado": false,
 "ticker": "P1EA34",
 "tipo": "DRN",
-"ultimo_preco": 119.64,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 118.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2685337,
 "volume_mensal": [
 3726,
@@ -63951,7 +63951,7 @@
 433920,
 443825
 ],
-"volume_mes_parcial": 98254
+"volume_mes_parcial": 114641
 },
 {
 "categoria": "",
@@ -64070,8 +64070,8 @@
 "qualificado": false,
 "ticker": "P1GR34",
 "tipo": "DRN",
-"ultimo_preco": 65.86,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 65.87,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 27693141,
 "volume_mensal": [
 2595220,
@@ -64099,7 +64099,7 @@
 250249,
 214784
 ],
-"volume_mes_parcial": 1256401
+"volume_mes_parcial": 1276362
 },
 {
 "categoria": "",
@@ -64144,8 +64144,8 @@
 "qualificado": false,
 "ticker": "P1HC34",
 "tipo": "DRN",
-"ultimo_preco": 66.79,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 68.25,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 42551883,
 "volume_mensal": [
 68770,
@@ -64173,7 +64173,7 @@
 326877,
 294559
 ],
-"volume_mes_parcial": 130514
+"volume_mes_parcial": 141766
 },
 {
 "categoria": "",
@@ -64218,8 +64218,8 @@
 "qualificado": false,
 "ticker": "P1HM34",
 "tipo": "DRN",
-"ultimo_preco": 647.03,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 646.74,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5066003,
 "volume_mensal": [
 52719,
@@ -64247,7 +64247,7 @@
 30126,
 7274
 ],
-"volume_mes_parcial": 272509
+"volume_mes_parcial": 358525
 },
 {
 "categoria": "",
@@ -64440,8 +64440,8 @@
 "qualificado": false,
 "ticker": "P1LD34",
 "tipo": "DRN",
-"ultimo_preco": 62.95,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 31303578,
 "volume_mensal": [
 1012113,
@@ -64469,7 +64469,7 @@
 886518,
 1019609
 ],
-"volume_mes_parcial": 848344
+"volume_mes_parcial": 852235
 },
 {
 "categoria": "",
@@ -64884,8 +64884,8 @@
 "qualificado": false,
 "ticker": "P1SA34",
 "tipo": "DRN",
-"ultimo_preco": 73.5,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 74.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2890950,
 "volume_mensal": [
 32965,
@@ -64913,7 +64913,7 @@
 32395,
 3362
 ],
-"volume_mes_parcial": 91873
+"volume_mes_parcial": 92318
 },
 {
 "categoria": "",
@@ -65254,8 +65254,8 @@
 "qualificado": false,
 "ticker": "P2AN34",
 "tipo": "DRN",
-"ultimo_preco": 46.93,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 48.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 535790495,
 "volume_mensal": [
 9138874,
@@ -65283,7 +65283,7 @@
 193938319,
 73869358
 ],
-"volume_mes_parcial": 70477242
+"volume_mes_parcial": 75851318
 },
 {
 "categoria": "",
@@ -65328,8 +65328,8 @@
 "qualificado": false,
 "ticker": "P2AT34",
 "tipo": "DRN",
-"ultimo_preco": 6.51,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 6.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 30742680,
 "volume_mensal": [
 363240,
@@ -65357,7 +65357,7 @@
 367407,
 657945
 ],
-"volume_mes_parcial": 307113
+"volume_mes_parcial": 309507
 },
 {
 "categoria": "",
@@ -65846,8 +65846,8 @@
 "qualificado": false,
 "ticker": "P2IN34",
 "tipo": "DRN",
-"ultimo_preco": 19.18,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 18.98,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8124975,
 "volume_mensal": [
 69875,
@@ -65875,7 +65875,7 @@
 86799,
 143
 ],
-"volume_mes_parcial": 233
+"volume_mes_parcial": 252
 },
 {
 "categoria": "",
@@ -65994,8 +65994,8 @@
 "qualificado": false,
 "ticker": "P2LT34",
 "tipo": "DRN",
-"ultimo_preco": 392.53,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 391.02,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4331215541,
 "volume_mensal": [
 87269490,
@@ -66023,7 +66023,7 @@
 164809573,
 415568506
 ],
-"volume_mes_parcial": 121323885
+"volume_mes_parcial": 122988559
 },
 {
 "categoria": "",
@@ -66438,8 +66438,8 @@
 "qualificado": false,
 "ticker": "PAGS34",
 "tipo": "DRN",
-"ultimo_preco": 8.73,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 8.69,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 794444595,
 "volume_mensal": [
 13665729,
@@ -66467,7 +66467,7 @@
 134317434,
 48114559
 ],
-"volume_mes_parcial": 41942856
+"volume_mes_parcial": 42461324
 },
 {
 "categoria": "",
@@ -66512,8 +66512,8 @@
 "qualificado": false,
 "ticker": "PEPB34",
 "tipo": "DRN",
-"ultimo_preco": 53.51,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 53.66,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 234280969,
 "volume_mensal": [
 5512817,
@@ -66541,7 +66541,7 @@
 13868861,
 9355384
 ],
-"volume_mes_parcial": 3638843
+"volume_mes_parcial": 3793834
 },
 {
 "categoria": "",
@@ -66586,8 +66586,8 @@
 "qualificado": false,
 "ticker": "PFIZ34",
 "tipo": "DRN",
-"ultimo_preco": 38.04,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 38.03,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 167698393,
 "volume_mensal": [
 11686748,
@@ -66615,7 +66615,7 @@
 6553740,
 5597477
 ],
-"volume_mes_parcial": 7331515
+"volume_mes_parcial": 7380671
 },
 {
 "categoria": "",
@@ -66660,8 +66660,8 @@
 "qualificado": false,
 "ticker": "PGCO34",
 "tipo": "DRN",
-"ultimo_preco": 71.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 71.34,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 172371361,
 "volume_mensal": [
 19839887,
@@ -66689,7 +66689,7 @@
 4925409,
 4856417
 ],
-"volume_mes_parcial": 9194068
+"volume_mes_parcial": 9258018
 },
 {
 "categoria": "",
@@ -66808,8 +66808,8 @@
 "qualificado": false,
 "ticker": "PHMO34",
 "tipo": "DRN",
-"ultimo_preco": 66.35,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 66.01,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11975886,
 "volume_mensal": [
 563474,
@@ -66837,7 +66837,7 @@
 366020,
 862065
 ],
-"volume_mes_parcial": 1468315
+"volume_mes_parcial": 1534414
 },
 {
 "categoria": "",
@@ -66882,8 +66882,8 @@
 "qualificado": false,
 "ticker": "PNCS34",
 "tipo": "DRN",
-"ultimo_preco": 55.55,
-"ultimo_pregao": "2026-12-15",
+"ultimo_preco": 57.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 7430963,
 "volume_mensal": [
 116876,
@@ -66911,7 +66911,7 @@
 61737,
 12966
 ],
-"volume_mes_parcial": 1443
+"volume_mes_parcial": 2593
 },
 {
 "categoria": "",
@@ -67030,8 +67030,8 @@
 "qualificado": false,
 "ticker": "PRXB31",
 "tipo": "DR1",
-"ultimo_preco": 20.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 21.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8626371,
 "volume_mensal": [
 0,
@@ -67059,7 +67059,7 @@
 780665,
 1100862
 ],
-"volume_mes_parcial": 822403
+"volume_mes_parcial": 823119
 },
 {
 "categoria": "",
@@ -67178,8 +67178,8 @@
 "qualificado": false,
 "ticker": "PYPL34",
 "tipo": "DRN",
-"ultimo_preco": 16.17,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 16.1,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 293561464,
 "volume_mensal": [
 15003377,
@@ -67207,7 +67207,7 @@
 18311238,
 11934456
 ],
-"volume_mes_parcial": 5751618
+"volume_mes_parcial": 5793997
 },
 {
 "categoria": "",
@@ -67326,8 +67326,8 @@
 "qualificado": false,
 "ticker": "Q1UA34",
 "tipo": "DRN",
-"ultimo_preco": 318.75,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 315.84,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 33228844,
 "volume_mensal": [
 987817,
@@ -67355,7 +67355,7 @@
 2136939,
 1024718
 ],
-"volume_mes_parcial": 2382426
+"volume_mes_parcial": 2389393
 },
 {
 "categoria": "",
@@ -67474,8 +67474,8 @@
 "qualificado": false,
 "ticker": "Q2SC34",
 "tipo": "DRN",
-"ultimo_preco": 4.99,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 4.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 137086541,
 "volume_mensal": [
 12760,
@@ -67503,7 +67503,7 @@
 1711191,
 99268
 ],
-"volume_mes_parcial": 586870
+"volume_mes_parcial": 586910
 },
 {
 "categoria": "",
@@ -67548,8 +67548,8 @@
 "qualificado": false,
 "ticker": "QCOM34",
 "tipo": "DRN",
-"ultimo_preco": 76.51,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.56,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 674272774,
 "volume_mensal": [
 27914355,
@@ -67577,7 +67577,7 @@
 54006391,
 79656198
 ],
-"volume_mes_parcial": 11308733
+"volume_mes_parcial": 11414620
 },
 {
 "categoria": "Renda Variável",
@@ -67622,8 +67622,8 @@
 "qualificado": false,
 "ticker": "QTOP39",
 "tipo": "DRE",
-"ultimo_preco": 65.1,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 66.99,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 916068,
 "volume_mensal": [
 0,
@@ -67651,7 +67651,7 @@
 66918,
 188911
 ],
-"volume_mes_parcial": 62688
+"volume_mes_parcial": 73004
 },
 {
 "categoria": "",
@@ -67696,8 +67696,8 @@
 "qualificado": false,
 "ticker": "QUBT34",
 "tipo": "DRN",
-"ultimo_preco": 33.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 31.99,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 93019015,
 "volume_mensal": [
 0,
@@ -67725,7 +67725,7 @@
 1754659,
 1233033
 ],
-"volume_mes_parcial": 2755665
+"volume_mes_parcial": 3043510
 },
 {
 "categoria": "",
@@ -67770,8 +67770,8 @@
 "qualificado": false,
 "ticker": "R1CL34",
 "tipo": "DRN",
-"ultimo_preco": 61.26,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 61.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 27761464,
 "volume_mensal": [
 1353901,
@@ -67799,7 +67799,7 @@
 648793,
 389688
 ],
-"volume_mes_parcial": 5691863
+"volume_mes_parcial": 5810505
 },
 {
 "categoria": "",
@@ -68288,8 +68288,8 @@
 "qualificado": false,
 "ticker": "R1IN34",
 "tipo": "DRN",
-"ultimo_preco": 58.66,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 59.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 30471785,
 "volume_mensal": [
 1161306,
@@ -68317,7 +68317,7 @@
 2244742,
 1242936
 ],
-"volume_mes_parcial": 629758
+"volume_mes_parcial": 646992
 },
 {
 "categoria": "",
@@ -68362,8 +68362,8 @@
 "qualificado": false,
 "ticker": "R1JF34",
 "tipo": "DRN",
-"ultimo_preco": 74.69,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 79.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1700282,
 "volume_mensal": [
 3471,
@@ -68391,7 +68391,7 @@
 292636,
 98044
 ],
-"volume_mes_parcial": 42766
+"volume_mes_parcial": 42845
 },
 {
 "categoria": "",
@@ -69028,8 +69028,8 @@
 "qualificado": false,
 "ticker": "R1YA34",
 "tipo": "DRN",
-"ultimo_preco": 42.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 491915,
 "volume_mensal": [
 19793,
@@ -69057,7 +69057,7 @@
 2118,
 107945
 ],
-"volume_mes_parcial": 2194
+"volume_mes_parcial": 2235
 },
 {
 "categoria": "",
@@ -69176,8 +69176,8 @@
 "qualificado": false,
 "ticker": "R2BL34",
 "tipo": "DRN",
-"ultimo_preco": 44.49,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 45.12,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 118013146,
 "volume_mensal": [
 2505260,
@@ -69205,7 +69205,7 @@
 3038806,
 1577594
 ],
-"volume_mes_parcial": 3217167
+"volume_mes_parcial": 3274739
 },
 {
 "categoria": "",
@@ -69546,8 +69546,8 @@
 "qualificado": false,
 "ticker": "R2PD34",
 "tipo": "DRN",
-"ultimo_preco": 10.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 10.71,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 30278506,
 "volume_mensal": [
 1652,
@@ -69575,7 +69575,7 @@
 12907333,
 6383660
 ],
-"volume_mes_parcial": 6734464
+"volume_mes_parcial": 7140515
 },
 {
 "categoria": "",
@@ -69694,8 +69694,8 @@
 "qualificado": false,
 "ticker": "REGN34",
 "tipo": "DRN",
-"ultimo_preco": 99.55,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 98.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 20800617,
 "volume_mensal": [
 735498,
@@ -69723,7 +69723,7 @@
 2177438,
 878344
 ],
-"volume_mes_parcial": 1546609
+"volume_mes_parcial": 1566369
 },
 {
 "categoria": "",
@@ -69768,8 +69768,8 @@
 "qualificado": false,
 "ticker": "RGTI34",
 "tipo": "DRN",
-"ultimo_preco": 57.42,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 60.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 456818783,
 "volume_mensal": [
 0,
@@ -69797,7 +69797,7 @@
 14517582,
 5618206
 ],
-"volume_mes_parcial": 7732476
+"volume_mes_parcial": 7853646
 },
 {
 "categoria": "",
@@ -69842,8 +69842,8 @@
 "qualificado": false,
 "ticker": "RIGG34",
 "tipo": "DRN",
-"ultimo_preco": 27.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 27.15,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 82327589,
 "volume_mensal": [
 1325296,
@@ -69871,7 +69871,7 @@
 2762799,
 3940157
 ],
-"volume_mes_parcial": 736604
+"volume_mes_parcial": 753042
 },
 {
 "categoria": "",
@@ -69916,8 +69916,8 @@
 "qualificado": false,
 "ticker": "RIOT34",
 "tipo": "DRN",
-"ultimo_preco": 447.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 449.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 368455228,
 "volume_mensal": [
 3448508,
@@ -69945,7 +69945,7 @@
 6383433,
 6952452
 ],
-"volume_mes_parcial": 10068465
+"volume_mes_parcial": 10185186
 },
 {
 "categoria": "",
@@ -70068,8 +70068,8 @@
 "qualificado": false,
 "ticker": "ROXO34",
 "tipo": "DRN",
-"ultimo_preco": 12.48,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 12.44,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 36076918470,
 "volume_mensal": [
 790789568,
@@ -70097,7 +70097,7 @@
 4337697067,
 4163616330
 ],
-"volume_mes_parcial": 2283282166
+"volume_mes_parcial": 2310548909
 },
 {
 "categoria": "Renda Variável",
@@ -70290,8 +70290,8 @@
 "qualificado": false,
 "ticker": "RYTT34",
 "tipo": "DRN",
-"ultimo_preco": 198.8,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 197.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 95890551,
 "volume_mensal": [
 3053105,
@@ -70319,7 +70319,7 @@
 3836461,
 12372486
 ],
-"volume_mes_parcial": 2257828
+"volume_mes_parcial": 2733129
 },
 {
 "categoria": "",
@@ -70364,8 +70364,8 @@
 "qualificado": false,
 "ticker": "S1AK34",
 "tipo": "DRN",
-"ultimo_preco": 36.08,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 36.04,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 648858,
 "volume_mensal": [
 0,
@@ -70393,7 +70393,7 @@
 466003,
 182855
 ],
-"volume_mes_parcial": 271604
+"volume_mes_parcial": 309789
 },
 {
 "categoria": "",
@@ -70512,8 +70512,8 @@
 "qualificado": false,
 "ticker": "S1BS34",
 "tipo": "DRN",
-"ultimo_preco": 22.25,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 22.1,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 97829620,
 "volume_mensal": [
 1769865,
@@ -70541,7 +70541,7 @@
 2748692,
 3183047
 ],
-"volume_mes_parcial": 2957714
+"volume_mes_parcial": 3285628
 },
 {
 "categoria": "",
@@ -71252,8 +71252,8 @@
 "qualificado": false,
 "ticker": "S1NP34",
 "tipo": "DRN",
-"ultimo_preco": 59.81,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 59.64,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 335060299,
 "volume_mensal": [
 4772452,
@@ -71281,7 +71281,7 @@
 32989136,
 64849462
 ],
-"volume_mes_parcial": 22254524
+"volume_mes_parcial": 22371562
 },
 {
 "categoria": "",
@@ -71400,8 +71400,8 @@
 "qualificado": false,
 "ticker": "S1PO34",
 "tipo": "DRN",
-"ultimo_preco": 879.18,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 891.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 346574053,
 "volume_mensal": [
 16615853,
@@ -71429,7 +71429,7 @@
 8293709,
 4494806
 ],
-"volume_mes_parcial": 2952794
+"volume_mes_parcial": 2987310
 },
 {
 "categoria": "",
@@ -71474,8 +71474,8 @@
 "qualificado": false,
 "ticker": "S1RE34",
 "tipo": "DRN",
-"ultimo_preco": 110.22,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 108.02,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1547385,
 "volume_mensal": [
 97515,
@@ -71503,7 +71503,7 @@
 0,
 459
 ],
-"volume_mes_parcial": 3382
+"volume_mes_parcial": 3598
 },
 {
 "categoria": "",
@@ -71549,7 +71549,7 @@
 "ticker": "S1RP34",
 "tipo": "DRN",
 "ultimo_preco": 3.94,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10538579,
 "volume_mensal": [
 155920,
@@ -71577,7 +71577,7 @@
 317026,
 126489
 ],
-"volume_mes_parcial": 97195
+"volume_mes_parcial": 97199
 },
 {
 "categoria": "",
@@ -71918,8 +71918,8 @@
 "qualificado": false,
 "ticker": "S1TX34",
 "tipo": "DRN",
-"ultimo_preco": 62.1,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.69,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 609282841,
 "volume_mensal": [
 246052,
@@ -71947,7 +71947,7 @@
 65678971,
 97333403
 ],
-"volume_mes_parcial": 43648076
+"volume_mes_parcial": 44593343
 },
 {
 "categoria": "",
@@ -72140,8 +72140,8 @@
 "qualificado": false,
 "ticker": "S1YK34",
 "tipo": "DRN",
-"ultimo_preco": 84.88,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 84.29,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 45951537,
 "volume_mensal": [
 1381641,
@@ -72169,7 +72169,7 @@
 1092462,
 1406274
 ],
-"volume_mes_parcial": 3552534
+"volume_mes_parcial": 3569309
 },
 {
 "categoria": "",
@@ -72214,8 +72214,8 @@
 "qualificado": false,
 "ticker": "S1YM34",
 "tipo": "DRN",
-"ultimo_preco": 184.67,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 189.53,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 77299284,
 "volume_mensal": [
 712,
@@ -72243,7 +72243,7 @@
 28919259,
 20534964
 ],
-"volume_mes_parcial": 14574388
+"volume_mes_parcial": 14997652
 },
 {
 "categoria": "",
@@ -72288,8 +72288,8 @@
 "qualificado": false,
 "ticker": "S1YY34",
 "tipo": "DRN",
-"ultimo_preco": 74.25,
-"ultimo_pregao": "2026-12-18",
+"ultimo_preco": 75.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6103159,
 "volume_mensal": [
 24272,
@@ -72317,7 +72317,7 @@
 246710,
 867717
 ],
-"volume_mes_parcial": 157446
+"volume_mes_parcial": 166480
 },
 {
 "categoria": "",
@@ -72362,8 +72362,8 @@
 "qualificado": false,
 "ticker": "S2CH34",
 "tipo": "DRN",
-"ultimo_preco": 45.35,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 45.65,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1754142,
 "volume_mensal": [
 25485,
@@ -72391,7 +72391,7 @@
 17337,
 4254
 ],
-"volume_mes_parcial": 319352
+"volume_mes_parcial": 319535
 },
 {
 "categoria": "",
@@ -72436,8 +72436,8 @@
 "qualificado": false,
 "ticker": "S2EA34",
 "tipo": "DRN",
-"ultimo_preco": 17.19,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 16.89,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 299560410,
 "volume_mensal": [
 9365599,
@@ -72465,7 +72465,7 @@
 7530597,
 4417058
 ],
-"volume_mes_parcial": 14153140
+"volume_mes_parcial": 14274014
 },
 {
 "categoria": "",
@@ -72510,8 +72510,8 @@
 "qualificado": false,
 "ticker": "S2ED34",
 "tipo": "DRN",
-"ultimo_preco": 3.39,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 3.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 38257996,
 "volume_mensal": [
 281012,
@@ -72539,7 +72539,7 @@
 1346600,
 1148546
 ],
-"volume_mes_parcial": 1179733
+"volume_mes_parcial": 1280711
 },
 {
 "categoria": "",
@@ -72658,8 +72658,8 @@
 "qualificado": false,
 "ticker": "S2FM34",
 "tipo": "DRN",
-"ultimo_preco": 89.54,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 91.98,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 23754166,
 "volume_mensal": [
 1279558,
@@ -72687,7 +72687,7 @@
 345965,
 755927
 ],
-"volume_mes_parcial": 2462465
+"volume_mes_parcial": 2462649
 },
 {
 "categoria": "",
@@ -72806,8 +72806,8 @@
 "qualificado": false,
 "ticker": "S2GM34",
 "tipo": "DRN",
-"ultimo_preco": 7.45,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 7.37,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 676487466,
 "volume_mensal": [
 22142435,
@@ -72835,7 +72835,7 @@
 22573284,
 14423750
 ],
-"volume_mes_parcial": 13605741
+"volume_mes_parcial": 14108941
 },
 {
 "categoria": "",
@@ -72880,8 +72880,8 @@
 "qualificado": false,
 "ticker": "S2HO34",
 "tipo": "DRN",
-"ultimo_preco": 8.34,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 8.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 113445442,
 "volume_mensal": [
 3820531,
@@ -72909,7 +72909,7 @@
 4534916,
 5209607
 ],
-"volume_mes_parcial": 35054064
+"volume_mes_parcial": 35188297
 },
 {
 "categoria": "",
@@ -73176,8 +73176,8 @@
 "qualificado": false,
 "ticker": "S2NA34",
 "tipo": "DRN",
-"ultimo_preco": 5.21,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8203870,
 "volume_mensal": [
 146232,
@@ -73205,7 +73205,7 @@
 21827,
 4464
 ],
-"volume_mes_parcial": 74337
+"volume_mes_parcial": 74348
 },
 {
 "categoria": "",
@@ -73250,8 +73250,8 @@
 "qualificado": false,
 "ticker": "S2NW34",
 "tipo": "DRN",
-"ultimo_preco": 42.93,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 43.04,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 399117809,
 "volume_mensal": [
 1432647,
@@ -73279,7 +73279,7 @@
 36550813,
 57234245
 ],
-"volume_mes_parcial": 37843046
+"volume_mes_parcial": 38038916
 },
 {
 "categoria": "",
@@ -73472,8 +73472,8 @@
 "qualificado": false,
 "ticker": "S2TA34",
 "tipo": "DRN",
-"ultimo_preco": 43.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 42.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3903040,
 "volume_mensal": [
 119291,
@@ -73501,7 +73501,7 @@
 104111,
 89777
 ],
-"volume_mes_parcial": 25141
+"volume_mes_parcial": 25563
 },
 {
 "categoria": "",
@@ -73546,8 +73546,8 @@
 "qualificado": false,
 "ticker": "S2TW34",
 "tipo": "DRN",
-"ultimo_preco": 21.1,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 22.36,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 687220,
 "volume_mensal": [
 10552,
@@ -73575,7 +73575,7 @@
 39364,
 144915
 ],
-"volume_mes_parcial": 18060
+"volume_mes_parcial": 22137
 },
 {
 "categoria": "",
@@ -73621,7 +73621,7 @@
 "ticker": "S2UI34",
 "tipo": "DRN",
 "ultimo_preco": 35.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5259679,
 "volume_mensal": [
 226069,
@@ -73649,7 +73649,7 @@
 43723,
 92416
 ],
-"volume_mes_parcial": 21720
+"volume_mes_parcial": 21826
 },
 {
 "categoria": "",
@@ -73768,8 +73768,8 @@
 "qualificado": false,
 "ticker": "SAPP34",
 "tipo": "DRN",
-"ultimo_preco": 83.15,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 83.68,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 67833033,
 "volume_mensal": [
 564881,
@@ -73797,7 +73797,7 @@
 1370101,
 761319
 ],
-"volume_mes_parcial": 397154
+"volume_mes_parcial": 402653
 },
 {
 "categoria": "",
@@ -73842,8 +73842,8 @@
 "qualificado": false,
 "ticker": "SBUB34",
 "tipo": "DRN",
-"ultimo_preco": 611.63,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 615.49,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 74374441,
 "volume_mensal": [
 1530273,
@@ -73871,7 +73871,7 @@
 5357517,
 1151786
 ],
-"volume_mes_parcial": 213529
+"volume_mes_parcial": 217823
 },
 {
 "categoria": "",
@@ -73990,8 +73990,8 @@
 "qualificado": false,
 "ticker": "SCHW34",
 "tipo": "DRN",
-"ultimo_preco": 67.65,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 67.34,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 97988030,
 "volume_mensal": [
 1226439,
@@ -74019,7 +74019,7 @@
 616016,
 1300672
 ],
-"volume_mes_parcial": 1092807
+"volume_mes_parcial": 1097990
 },
 {
 "categoria": "Renda Variável",
@@ -74065,7 +74065,7 @@
 "ticker": "SHLD39",
 "tipo": "DRE",
 "ultimo_preco": 54.94,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 1351473,
 "volume_mensal": [
 0,
@@ -74093,7 +74093,7 @@
 358225,
 238901
 ],
-"volume_mes_parcial": 239561
+"volume_mes_parcial": 254897
 },
 {
 "categoria": "",
@@ -74138,8 +74138,8 @@
 "qualificado": false,
 "ticker": "SIMN34",
 "tipo": "DRN",
-"ultimo_preco": 79.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 79.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 49849764,
 "volume_mensal": [
 1847003,
@@ -74167,7 +74167,7 @@
 905618,
 537380
 ],
-"volume_mes_parcial": 156206
+"volume_mes_parcial": 165612
 },
 {
 "categoria": "Commodities",
@@ -74286,8 +74286,8 @@
 "qualificado": false,
 "ticker": "SK1D34",
 "tipo": "DRN",
-"ultimo_preco": 50.01,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 49.12,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 385938,
 "volume_mensal": [
 0,
@@ -74315,7 +74315,7 @@
 242704,
 143234
 ],
-"volume_mes_parcial": 299956
+"volume_mes_parcial": 309864
 },
 {
 "categoria": "",
@@ -74360,8 +74360,8 @@
 "qualificado": false,
 "ticker": "SKHY34",
 "tipo": "DRN",
-"ultimo_preco": 42.81,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.38,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 380649927,
 "volume_mensal": [
 0,
@@ -74389,7 +74389,7 @@
 78097781,
 216918494
 ],
-"volume_mes_parcial": 85181824
+"volume_mes_parcial": 88020267
 },
 {
 "categoria": "",
@@ -74582,8 +74582,8 @@
 "qualificado": false,
 "ticker": "SMIN39",
 "tipo": "DRE",
-"ultimo_preco": 50.67,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 49.97,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 180188,
 "volume_mensal": [
 0,
@@ -74611,7 +74611,7 @@
 0,
 0
 ],
-"volume_mes_parcial": 1332
+"volume_mes_parcial": 1432
 },
 {
 "categoria": "",
@@ -74656,8 +74656,8 @@
 "qualificado": false,
 "ticker": "SNEC34",
 "tipo": "DRN",
-"ultimo_preco": 150.3,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 150.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 78165320,
 "volume_mensal": [
 2440735,
@@ -74685,7 +74685,7 @@
 748511,
 1370110
 ],
-"volume_mes_parcial": 907098
+"volume_mes_parcial": 1073444
 },
 {
 "categoria": "Commodities",
@@ -74804,8 +74804,8 @@
 "qualificado": false,
 "ticker": "SPCX34",
 "tipo": "DRN",
-"ultimo_preco": 58.29,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 58.4,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9715247699,
 "volume_mensal": [
 0,
@@ -74833,7 +74833,7 @@
 1628714402,
 1462122064
 ],
-"volume_mes_parcial": 715719911
+"volume_mes_parcial": 752219197
 },
 {
 "categoria": "",
@@ -74878,8 +74878,8 @@
 "qualificado": false,
 "ticker": "SPGI34",
 "tipo": "DRN",
-"ultimo_preco": 74.41,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 74.69,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 130596509,
 "volume_mensal": [
 2794826,
@@ -74907,7 +74907,7 @@
 16597147,
 31674603
 ],
-"volume_mes_parcial": 3621658
+"volume_mes_parcial": 3628414
 },
 {
 "categoria": "",
@@ -74952,8 +74952,8 @@
 "qualificado": false,
 "ticker": "SSFO34",
 "tipo": "DRN",
-"ultimo_preco": 40.36,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 40.41,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 568476702,
 "volume_mensal": [
 26270847,
@@ -74981,7 +74981,7 @@
 20276556,
 7435210
 ],
-"volume_mes_parcial": 9165226
+"volume_mes_parcial": 9378819
 },
 {
 "categoria": "",
@@ -75174,8 +75174,8 @@
 "qualificado": false,
 "ticker": "STOC34",
 "tipo": "DRN",
-"ultimo_preco": 41.75,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4792274073,
 "volume_mensal": [
 0,
@@ -75203,7 +75203,7 @@
 603516192,
 203150759
 ],
-"volume_mes_parcial": 225658841
+"volume_mes_parcial": 228943914
 },
 {
 "categoria": "",
@@ -75248,8 +75248,8 @@
 "qualificado": false,
 "ticker": "STZB34",
 "tipo": "DRN",
-"ultimo_preco": 61.98,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 62.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 11658443,
 "volume_mensal": [
 98700,
@@ -75277,7 +75277,7 @@
 2247270,
 1512097
 ],
-"volume_mes_parcial": 2004097
+"volume_mes_parcial": 2162592
 },
 {
 "categoria": "",
@@ -75322,8 +75322,8 @@
 "qualificado": false,
 "ticker": "T1AL34",
 "tipo": "DRN",
-"ultimo_preco": 5.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14656122,
 "volume_mensal": [
 2026895,
@@ -75351,7 +75351,7 @@
 454728,
 196568
 ],
-"volume_mes_parcial": 407271
+"volume_mes_parcial": 463326
 },
 {
 "categoria": "",
@@ -75396,8 +75396,8 @@
 "qualificado": false,
 "ticker": "T1AM34",
 "tipo": "DRN",
-"ultimo_preco": 36.24,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 36.56,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 16227018,
 "volume_mensal": [
 77552,
@@ -75425,7 +75425,7 @@
 1130594,
 1176891
 ],
-"volume_mes_parcial": 619536
+"volume_mes_parcial": 632809
 },
 {
 "categoria": "",
@@ -75544,8 +75544,8 @@
 "qualificado": false,
 "ticker": "T1DG34",
 "tipo": "DRN",
-"ultimo_preco": 148.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 148.05,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 98247957,
 "volume_mensal": [
 740021,
@@ -75573,7 +75573,7 @@
 3725029,
 20749296
 ],
-"volume_mes_parcial": 2518475
+"volume_mes_parcial": 2518771
 },
 {
 "categoria": "",
@@ -75692,8 +75692,8 @@
 "qualificado": false,
 "ticker": "T1EL34",
 "tipo": "DRN",
-"ultimo_preco": 78.96,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 78.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 2551176,
 "volume_mensal": [
 0,
@@ -75721,7 +75721,7 @@
 315962,
 147650
 ],
-"volume_mes_parcial": 86066
+"volume_mes_parcial": 98008
 },
 {
 "categoria": "",
@@ -76062,8 +76062,8 @@
 "qualificado": false,
 "ticker": "T1OW34",
 "tipo": "DRN",
-"ultimo_preco": 47.82,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 47.74,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 27126087,
 "volume_mensal": [
 757141,
@@ -76091,7 +76091,7 @@
 1166692,
 1821413
 ],
-"volume_mes_parcial": 429854
+"volume_mes_parcial": 435221
 },
 {
 "categoria": "",
@@ -76136,8 +76136,8 @@
 "qualificado": false,
 "ticker": "T1RI34",
 "tipo": "DRN",
-"ultimo_preco": 41.52,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.21,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4349425,
 "volume_mensal": [
 54022,
@@ -76165,7 +76165,7 @@
 1247955,
 2033042
 ],
-"volume_mes_parcial": 50697
+"volume_mes_parcial": 50738
 },
 {
 "categoria": "",
@@ -76506,8 +76506,8 @@
 "qualificado": false,
 "ticker": "T1TW34",
 "tipo": "DRN",
-"ultimo_preco": 298.12,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 296.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 251095604,
 "volume_mensal": [
 2742557,
@@ -76535,7 +76535,7 @@
 13482836,
 79469759
 ],
-"volume_mes_parcial": 44028436
+"volume_mes_parcial": 44566467
 },
 {
 "categoria": "",
@@ -76580,8 +76580,8 @@
 "qualificado": false,
 "ticker": "T1WL34",
 "tipo": "DRN",
-"ultimo_preco": 39.44,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 39.72,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 25556690,
 "volume_mensal": [
 2045847,
@@ -76609,7 +76609,7 @@
 1174150,
 1088676
 ],
-"volume_mes_parcial": 61192
+"volume_mes_parcial": 61748
 },
 {
 "categoria": "",
@@ -76802,8 +76802,8 @@
 "qualificado": false,
 "ticker": "T2ER34",
 "tipo": "DRN",
-"ultimo_preco": 71.43,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 69.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 33789234,
 "volume_mensal": [
 19993,
@@ -76831,7 +76831,7 @@
 3065147,
 4186680
 ],
-"volume_mes_parcial": 3615214
+"volume_mes_parcial": 3627828
 },
 {
 "categoria": "",
@@ -76876,8 +76876,8 @@
 "qualificado": false,
 "ticker": "T2ND34",
 "tipo": "DRN",
-"ultimo_preco": 6.13,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 6.35,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 4356098,
 "volume_mensal": [
 919,
@@ -76905,7 +76905,7 @@
 18665,
 9254
 ],
-"volume_mes_parcial": 80819
+"volume_mes_parcial": 80849
 },
 {
 "categoria": "",
@@ -77172,8 +77172,8 @@
 "qualificado": false,
 "ticker": "T2TD34",
 "tipo": "DRN",
-"ultimo_preco": 85.63,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 85.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 45820348,
 "volume_mensal": [
 2211740,
@@ -77201,7 +77201,7 @@
 167353,
 632332
 ],
-"volume_mes_parcial": 1949238
+"volume_mes_parcial": 1950777
 },
 {
 "categoria": "",
@@ -77394,8 +77394,8 @@
 "qualificado": false,
 "ticker": "TBIL39",
 "tipo": "DRE",
-"ultimo_preco": 56.96,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 57.1,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 83702276,
 "volume_mensal": [
 1198848,
@@ -77423,7 +77423,7 @@
 9884003,
 40600504
 ],
-"volume_mes_parcial": 7957257
+"volume_mes_parcial": 8082326
 },
 {
 "categoria": "",
@@ -77468,8 +77468,8 @@
 "qualificado": false,
 "ticker": "TEXA34",
 "tipo": "DRN",
-"ultimo_preco": 111.21,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 110.77,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 79412724,
 "volume_mensal": [
 11539399,
@@ -77497,7 +77497,7 @@
 5372098,
 2774732
 ],
-"volume_mes_parcial": 13325354
+"volume_mes_parcial": 13344466
 },
 {
 "categoria": "",
@@ -77616,8 +77616,8 @@
 "qualificado": false,
 "ticker": "THGI34",
 "tipo": "DRN",
-"ultimo_preco": 668.58,
-"ultimo_pregao": "2026-12-10",
+"ultimo_preco": 649.65,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 137403,
 "volume_mensal": [
 0,
@@ -77645,7 +77645,7 @@
 0,
 0
 ],
-"volume_mes_parcial": 669
+"volume_mes_parcial": 1319
 },
 {
 "categoria": "",
@@ -77690,8 +77690,8 @@
 "qualificado": false,
 "ticker": "TJXC34",
 "tipo": "DRN",
-"ultimo_preco": 53.6,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 53.8,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 20157681,
 "volume_mensal": [
 109201,
@@ -77719,7 +77719,7 @@
 145399,
 684590
 ],
-"volume_mes_parcial": 390331
+"volume_mes_parcial": 391246
 },
 {
 "categoria": "",
@@ -77838,8 +77838,8 @@
 "qualificado": false,
 "ticker": "TMCO34",
 "tipo": "DRN",
-"ultimo_preco": 77.91,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 78.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 76424683,
 "volume_mensal": [
 3465993,
@@ -77867,7 +77867,7 @@
 1426307,
 2229766
 ],
-"volume_mes_parcial": 601345
+"volume_mes_parcial": 682688
 },
 {
 "categoria": "",
@@ -77912,8 +77912,8 @@
 "qualificado": false,
 "ticker": "TMOS34",
 "tipo": "DRN",
-"ultimo_preco": 85.77,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 86.46,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 244748530,
 "volume_mensal": [
 9510977,
@@ -77941,7 +77941,7 @@
 2472605,
 2865852
 ],
-"volume_mes_parcial": 2303615
+"volume_mes_parcial": 2303960
 },
 {
 "categoria": "Renda Variável",
@@ -78282,8 +78282,8 @@
 "qualificado": false,
 "ticker": "TSLA34",
 "tipo": "DRN",
-"ultimo_preco": 68.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 68.39,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 53306302995,
 "volume_mensal": [
 4025310674,
@@ -78311,7 +78311,7 @@
 1835614169,
 1434578280
 ],
-"volume_mes_parcial": 815495925
+"volume_mes_parcial": 852421573
 },
 {
 "categoria": "",
@@ -78356,8 +78356,8 @@
 "qualificado": false,
 "ticker": "TSMC34",
 "tipo": "DRN",
-"ultimo_preco": 245.57,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 243.3,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8902658060,
 "volume_mensal": [
 147319405,
@@ -78385,7 +78385,7 @@
 955765098,
 1316830964
 ],
-"volume_mes_parcial": 925472677
+"volume_mes_parcial": 947022769
 },
 {
 "categoria": "",
@@ -78430,8 +78430,8 @@
 "qualificado": false,
 "ticker": "TSNF34",
 "tipo": "DRN",
-"ultimo_preco": 72.73,
-"ultimo_pregao": "2026-12-14",
+"ultimo_preco": 73.22,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9259858,
 "volume_mensal": [
 121718,
@@ -78459,7 +78459,7 @@
 132928,
 308241
 ],
-"volume_mes_parcial": 1812
+"volume_mes_parcial": 1958
 },
 {
 "categoria": "Renda Variável",
@@ -78578,8 +78578,8 @@
 "qualificado": false,
 "ticker": "TXSA34",
 "tipo": "DRN",
-"ultimo_preco": 298.69,
-"ultimo_pregao": "2026-12-22",
+"ultimo_preco": 301.5,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 84873851,
 "volume_mensal": [
 420270,
@@ -78607,7 +78607,7 @@
 7023290,
 4237289
 ],
-"volume_mes_parcial": 3295016
+"volume_mes_parcial": 3304887
 },
 {
 "categoria": "",
@@ -78800,8 +78800,8 @@
 "qualificado": false,
 "ticker": "U1BE34",
 "tipo": "DRN",
-"ultimo_preco": 86.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 86.6,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 710615240,
 "volume_mensal": [
 58681686,
@@ -78829,7 +78829,7 @@
 65999228,
 45035983
 ],
-"volume_mes_parcial": 45054624
+"volume_mes_parcial": 46985784
 },
 {
 "categoria": "",
@@ -79244,8 +79244,8 @@
 "qualificado": false,
 "ticker": "U1RI34",
 "tipo": "DRN",
-"ultimo_preco": 229.31,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 230.23,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 33369753,
 "volume_mensal": [
 2491947,
@@ -79273,7 +79273,7 @@
 470867,
 182819
 ],
-"volume_mes_parcial": 962186
+"volume_mes_parcial": 962416
 },
 {
 "categoria": "",
@@ -79392,8 +79392,8 @@
 "qualificado": false,
 "ticker": "U2PS34",
 "tipo": "DRN",
-"ultimo_preco": 5.09,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 5.2,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 87957272,
 "volume_mensal": [
 1152841,
@@ -79421,7 +79421,7 @@
 357070,
 618074
 ],
-"volume_mes_parcial": 242977
+"volume_mes_parcial": 243122
 },
 {
 "categoria": "",
@@ -79540,8 +79540,8 @@
 "qualificado": false,
 "ticker": "U2ST34",
 "tipo": "DRN",
-"ultimo_preco": 15.1,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 15.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 78330135,
 "volume_mensal": [
 3965004,
@@ -79569,7 +79569,7 @@
 905036,
 1809234
 ],
-"volume_mes_parcial": 2032586
+"volume_mes_parcial": 2065391
 },
 {
 "categoria": "",
@@ -79689,7 +79689,7 @@
 "ticker": "UBSG34",
 "tipo": "DRN",
 "ultimo_preco": 63.06,
-"ultimo_pregao": "2026-12-28",
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9118361,
 "volume_mensal": [
 107418,
@@ -79717,7 +79717,7 @@
 116421,
 161830
 ],
-"volume_mes_parcial": 1052120
+"volume_mes_parcial": 1052499
 },
 {
 "categoria": "",
@@ -79762,8 +79762,8 @@
 "qualificado": false,
 "ticker": "ULEV34",
 "tipo": "DRN",
-"ultimo_preco": 75.11,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 74.27,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 44809514,
 "volume_mensal": [
 1727880,
@@ -79791,7 +79791,7 @@
 1540335,
 1118416
 ],
-"volume_mes_parcial": 1796055
+"volume_mes_parcial": 1805052
 },
 {
 "categoria": "",
@@ -79836,8 +79836,8 @@
 "qualificado": false,
 "ticker": "UNHH34",
 "tipo": "DRN",
-"ultimo_preco": 28.89,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 28.83,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 604667000,
 "volume_mensal": [
 24269197,
@@ -79865,7 +79865,7 @@
 13096161,
 18088177
 ],
-"volume_mes_parcial": 9812352
+"volume_mes_parcial": 9964664
 },
 {
 "categoria": "",
@@ -79910,8 +79910,8 @@
 "qualificado": false,
 "ticker": "UPAC34",
 "tipo": "DRN",
-"ultimo_preco": 69.09,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 69.58,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 36436534,
 "volume_mensal": [
 447824,
@@ -79939,7 +79939,7 @@
 650104,
 1782122
 ],
-"volume_mes_parcial": 1060712
+"volume_mes_parcial": 1060921
 },
 {
 "categoria": "",
@@ -79984,8 +79984,8 @@
 "qualificado": false,
 "ticker": "UPSS34",
 "tipo": "DRN",
-"ultimo_preco": 40.84,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 41.32,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 55274717,
 "volume_mensal": [
 1234753,
@@ -80013,7 +80013,7 @@
 1738671,
 2114958
 ],
-"volume_mes_parcial": 344374
+"volume_mes_parcial": 374774
 },
 {
 "categoria": "",
@@ -80058,8 +80058,8 @@
 "qualificado": false,
 "ticker": "USBC34",
 "tipo": "DRN",
-"ultimo_preco": 76.75,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 76.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9463309,
 "volume_mensal": [
 513982,
@@ -80087,7 +80087,7 @@
 408737,
 331861
 ],
-"volume_mes_parcial": 224024
+"volume_mes_parcial": 240618
 },
 {
 "categoria": "Renda Fixa",
@@ -80502,8 +80502,8 @@
 "qualificado": false,
 "ticker": "V1OD34",
 "tipo": "DRN",
-"ultimo_preco": 46.4,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 45.69,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 10658973,
 "volume_mensal": [
 642153,
@@ -80531,7 +80531,7 @@
 273148,
 97224
 ],
-"volume_mes_parcial": 77773
+"volume_mes_parcial": 178174
 },
 {
 "categoria": "",
@@ -80576,8 +80576,8 @@
 "qualificado": false,
 "ticker": "V1RS34",
 "tipo": "DRN",
-"ultimo_preco": 15.76,
-"ultimo_pregao": "2026-12-23",
+"ultimo_preco": 15.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 576751,
 "volume_mensal": [
 1865,
@@ -80605,7 +80605,7 @@
 55758,
 26273
 ],
-"volume_mes_parcial": 17042
+"volume_mes_parcial": 18632
 },
 {
 "categoria": "",
@@ -80650,8 +80650,8 @@
 "qualificado": false,
 "ticker": "V1RT34",
 "tipo": "DRN",
-"ultimo_preco": 106.46,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 104.54,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 87325617,
 "volume_mensal": [
 0,
@@ -80679,7 +80679,7 @@
 11145783,
 7250397
 ],
-"volume_mes_parcial": 8908829
+"volume_mes_parcial": 9022227
 },
 {
 "categoria": "",
@@ -80724,8 +80724,8 @@
 "qualificado": false,
 "ticker": "V1ST34",
 "tipo": "DRN",
-"ultimo_preco": 58.73,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 59.56,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 98779772,
 "volume_mensal": [
 0,
@@ -80753,7 +80753,7 @@
 16719730,
 14516249
 ],
-"volume_mes_parcial": 8018833
+"volume_mes_parcial": 8113857
 },
 {
 "categoria": "",
@@ -81094,8 +81094,8 @@
 "qualificado": false,
 "ticker": "V2TX34",
 "tipo": "DRN",
-"ultimo_preco": 17.28,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 17.26,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 99074494,
 "volume_mensal": [
 78583,
@@ -81123,7 +81123,7 @@
 2219511,
 872919
 ],
-"volume_mes_parcial": 880791
+"volume_mes_parcial": 1626282
 },
 {
 "categoria": "",
@@ -81168,8 +81168,8 @@
 "qualificado": false,
 "ticker": "VERZ34",
 "tipo": "DRN",
-"ultimo_preco": 48.75,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 48.9,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 244592335,
 "volume_mensal": [
 15313217,
@@ -81197,7 +81197,7 @@
 54081532,
 4075529
 ],
-"volume_mes_parcial": 1625408
+"volume_mes_parcial": 1743933
 },
 {
 "categoria": "",
@@ -81316,8 +81316,8 @@
 "qualificado": false,
 "ticker": "VISA34",
 "tipo": "DRN",
-"ultimo_preco": 125.77,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 128.58,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 898242430,
 "volume_mensal": [
 29183388,
@@ -81345,7 +81345,7 @@
 67379214,
 63062516
 ],
-"volume_mes_parcial": 38266355
+"volume_mes_parcial": 38673794
 },
 {
 "categoria": "",
@@ -81390,8 +81390,8 @@
 "qualificado": false,
 "ticker": "VLOE34",
 "tipo": "DRN",
-"ultimo_preco": 129.09,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 133.51,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9888250,
 "volume_mensal": [
 19868,
@@ -81419,7 +81419,7 @@
 949976,
 497027
 ],
-"volume_mes_parcial": 1549145
+"volume_mes_parcial": 1549410
 },
 {
 "categoria": "",
@@ -81686,8 +81686,8 @@
 "qualificado": false,
 "ticker": "VRTX34",
 "tipo": "DRN",
-"ultimo_preco": 92.7,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 92.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 82745206,
 "volume_mensal": [
 6692062,
@@ -81715,7 +81715,7 @@
 499678,
 1331556
 ],
-"volume_mes_parcial": 6359105
+"volume_mes_parcial": 6362254
 },
 {
 "categoria": "Commodities",
@@ -82056,8 +82056,8 @@
 "qualificado": false,
 "ticker": "W1BO34",
 "tipo": "DRN",
-"ultimo_preco": 7.29,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 7.18,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8004065,
 "volume_mensal": [
 212685,
@@ -82085,7 +82085,7 @@
 215559,
 138169
 ],
-"volume_mes_parcial": 54305
+"volume_mes_parcial": 56471
 },
 {
 "categoria": "",
@@ -82204,8 +82204,8 @@
 "qualificado": false,
 "ticker": "W1DC34",
 "tipo": "DRN",
-"ultimo_preco": 2040.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1995.95,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 981911217,
 "volume_mensal": [
 78238,
@@ -82233,7 +82233,7 @@
 88707911,
 113688303
 ],
-"volume_mes_parcial": 55427935
+"volume_mes_parcial": 56375170
 },
 {
 "categoria": "",
@@ -82278,8 +82278,8 @@
 "qualificado": false,
 "ticker": "W1EC34",
 "tipo": "DRN",
-"ultimo_preco": 324.85,
-"ultimo_pregao": "2026-12-21",
+"ultimo_preco": 334.62,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 274791,
 "volume_mensal": [
 12625,
@@ -82307,7 +82307,7 @@
 0,
 646
 ],
-"volume_mes_parcial": 1280
+"volume_mes_parcial": 2953
 },
 {
 "categoria": "",
@@ -82352,8 +82352,8 @@
 "qualificado": false,
 "ticker": "W1EL34",
 "tipo": "DRN",
-"ultimo_preco": 94.58,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 94.14,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9063791,
 "volume_mensal": [
 222958,
@@ -82381,7 +82381,7 @@
 324444,
 164551
 ],
-"volume_mes_parcial": 45529
+"volume_mes_parcial": 47702
 },
 {
 "categoria": "",
@@ -82426,8 +82426,8 @@
 "qualificado": false,
 "ticker": "W1HR34",
 "tipo": "DRN",
-"ultimo_preco": 30.34,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 29.52,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5134134,
 "volume_mensal": [
 18266,
@@ -82455,7 +82455,7 @@
 165045,
 484368
 ],
-"volume_mes_parcial": 374903
+"volume_mes_parcial": 427722
 },
 {
 "categoria": "",
@@ -82500,8 +82500,8 @@
 "qualificado": false,
 "ticker": "W1IX34",
 "tipo": "DRN",
-"ultimo_preco": 10.95,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 10.94,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 5825647,
 "volume_mensal": [
 263279,
@@ -82529,7 +82529,7 @@
 350445,
 394303
 ],
-"volume_mes_parcial": 140105
+"volume_mes_parcial": 150443
 },
 {
 "categoria": "",
@@ -82648,8 +82648,8 @@
 "qualificado": false,
 "ticker": "W1MB34",
 "tipo": "DRN",
-"ultimo_preco": 422.5,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 420.42,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 9535587,
 "volume_mensal": [
 23217,
@@ -82677,7 +82677,7 @@
 188059,
 120326
 ],
-"volume_mes_parcial": 45440
+"volume_mes_parcial": 46696
 },
 {
 "categoria": "",
@@ -82722,8 +82722,8 @@
 "qualificado": false,
 "ticker": "W1MC34",
 "tipo": "DRN",
-"ultimo_preco": 86.22,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 86.67,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 14443174,
 "volume_mensal": [
 1517933,
@@ -82751,7 +82751,7 @@
 363161,
 401434
 ],
-"volume_mes_parcial": 56138
+"volume_mes_parcial": 56225
 },
 {
 "categoria": "",
@@ -83388,8 +83388,8 @@
 "qualificado": false,
 "ticker": "W2ST34",
 "tipo": "DRN",
-"ultimo_preco": 61.68,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 61.75,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 529001,
 "volume_mensal": [
 1430,
@@ -83417,7 +83417,7 @@
 0,
 36314
 ],
-"volume_mes_parcial": 56362
+"volume_mes_parcial": 56486
 },
 {
 "categoria": "",
@@ -83610,8 +83610,8 @@
 "qualificado": false,
 "ticker": "WALM34",
 "tipo": "DRN",
-"ultimo_preco": 44.28,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 44.36,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 801893155,
 "volume_mensal": [
 30418519,
@@ -83639,7 +83639,7 @@
 38173959,
 33369056
 ],
-"volume_mes_parcial": 20626696
+"volume_mes_parcial": 20934356
 },
 {
 "categoria": "",
@@ -83758,8 +83758,8 @@
 "qualificado": false,
 "ticker": "WFCO34",
 "tipo": "DRN",
-"ultimo_preco": 113.32,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 113.06,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 295726048,
 "volume_mensal": [
 18849007,
@@ -83787,7 +83787,7 @@
 31187039,
 4822244
 ],
-"volume_mes_parcial": 2876375
+"volume_mes_parcial": 2923705
 },
 {
 "categoria": "",
@@ -83906,8 +83906,8 @@
 "qualificado": false,
 "ticker": "WUNI34",
 "tipo": "DRN",
-"ultimo_preco": 34.12,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 33.63,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 6618878,
 "volume_mensal": [
 57561,
@@ -83935,7 +83935,7 @@
 445646,
 1332801
 ],
-"volume_mes_parcial": 801389
+"volume_mes_parcial": 805449
 },
 {
 "categoria": "",
@@ -84204,8 +84204,8 @@
 "qualificado": false,
 "ticker": "XPBR31",
 "tipo": "DR1",
-"ultimo_preco": 93.2,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 94.0,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 37899082344,
 "volume_mensal": [
 996472529,
@@ -84233,7 +84233,7 @@
 6174025776,
 2924970435
 ],
-"volume_mes_parcial": 1945864928
+"volume_mes_parcial": 2015815491
 },
 {
 "categoria": "",
@@ -84426,8 +84426,8 @@
 "qualificado": false,
 "ticker": "XRXB34",
 "tipo": "DRN",
-"ultimo_preco": 9.77,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 8.7,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 8133991,
 "volume_mensal": [
 23461,
@@ -84455,7 +84455,7 @@
 345605,
 677670
 ],
-"volume_mes_parcial": 1239518
+"volume_mes_parcial": 2066916
 },
 {
 "categoria": "",
@@ -84500,8 +84500,8 @@
 "qualificado": false,
 "ticker": "Y2PF34",
 "tipo": "DRN",
-"ultimo_preco": 212.52,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 216.48,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 25740387,
 "volume_mensal": [
 5745103,
@@ -84529,7 +84529,7 @@
 251572,
 90302
 ],
-"volume_mes_parcial": 204189
+"volume_mes_parcial": 208767
 },
 {
 "categoria": "",
@@ -84870,8 +84870,8 @@
 "qualificado": false,
 "ticker": "Z1OM34",
 "tipo": "DRN",
-"ultimo_preco": 20.0,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 20.1,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 17946247,
 "volume_mensal": [
 1387499,
@@ -84899,7 +84899,7 @@
 500188,
 1415756
 ],
-"volume_mes_parcial": 171702
+"volume_mes_parcial": 172767
 },
 {
 "categoria": "",
@@ -85092,8 +85092,8 @@
 "qualificado": false,
 "ticker": "Z1TS34",
 "tipo": "DRN",
-"ultimo_preco": 29.94,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 29.28,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 64828583,
 "volume_mensal": [
 1970449,
@@ -85121,7 +85121,7 @@
 1709153,
 1196108
 ],
-"volume_mes_parcial": 428392
+"volume_mes_parcial": 441820
 },
 {
 "categoria": "",
@@ -85240,8 +85240,8 @@
 "qualificado": false,
 "ticker": "Z2IT34",
 "tipo": "DRN",
-"ultimo_preco": 1.59,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 1.75,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 3148493,
 "volume_mensal": [
 10392,
@@ -85269,7 +85269,7 @@
 113254,
 102396
 ],
-"volume_mes_parcial": 114887
+"volume_mes_parcial": 115006
 },
 {
 "categoria": "",
@@ -85462,8 +85462,8 @@
 "qualificado": false,
 "ticker": "Z2SC34",
 "tipo": "DRN",
-"ultimo_preco": 54.57,
-"ultimo_pregao": "2026-12-28",
+"ultimo_preco": 55.74,
+"ultimo_pregao": "2026-12-29",
 "volume_24m": 130402126,
 "volume_mensal": [
 87399,
@@ -85491,7 +85491,7 @@
 50812500,
 29955992
 ],
-"volume_mes_parcial": 11839922
+"volume_mes_parcial": 14222182
 }
 ],
 "fontes_volume": {
@@ -85658,7 +85658,8 @@
 "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D21122026.ZIP",
 "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D22122026.ZIP",
 "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
-"https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D28122026.ZIP"
+"https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D28122026.ZIP",
+"https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D29122026.ZIP"
 ],
 "tipo": "diario"
 }
