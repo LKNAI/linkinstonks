@@ -240,11 +240,6 @@
       "nome": "FIRST TRUST GROWTH STRENGTH ETF",
       "ticker": "BFTG39"
     },
-    "50062": {
-      "dep": "BANCO B3 S.A.",
-      "nome": "ABRDN PHYSICAL PRECIOUS METALS BASKET SHARES ETF",
-      "ticker": "G1TR39"
-    },
     "50063": {
       "dep": "BANCO B3 S.A.",
       "nome": "ISHARES TOP 20 US STOCKS ETF",
@@ -649,16 +644,6 @@
       "dep": "BANCO B3 S.A.",
       "nome": "ISHARES 20 YEAR TREASURY BOND ETF",
       "ticker": "BTLT39"
-    },
-    "50327": {
-      "dep": "BANCO B3 S.A.",
-      "nome": "ABRDN PHYSICAL SILVER SHARES ETF",
-      "ticker": "SIVR39"
-    },
-    "50335": {
-      "dep": "BANCO B3 S.A.",
-      "nome": "ABRDN PHYSICAL GOLD SHARES ETF",
-      "ticker": "ABGD39"
     },
     "50343": {
       "dep": "BANCO B3 S.A.",
