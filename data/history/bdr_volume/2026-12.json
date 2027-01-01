@@ -1,5 +1,5 @@
 {
-"fonte": "diario",
+"fonte": "mensal",
 "mes": "2026-12",
 "pregoes": [
 "2026-12-01",
@@ -33,7 +33,7 @@
 "tipo": "DRN",
 "ultimo_preco": 12.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 408574
+"volume": 408572
 },
 "A1CR34": {
 "isin": "BRA1CRBDR003",
@@ -43,7 +43,7 @@
 "tipo": "DRN",
 "ultimo_preco": 234.83,
 "ultimo_pregao": "2026-12-30",
-"volume": 1683
+"volume": 1684
 },
 "A1DC34": {
 "isin": "BRA1DCBDR003",
@@ -53,7 +53,7 @@
 "tipo": "DRN",
 "ultimo_preco": 51.67,
 "ultimo_pregao": "2026-12-23",
-"volume": 7697
+"volume": 7698
 },
 "A1DI34": {
 "isin": "BRA1DIBDR000",
@@ -63,7 +63,7 @@
 "tipo": "DRN",
 "ultimo_preco": 50.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 782969
+"volume": 782970
 },
 "A1DM34": {
 "isin": "BRA1DMBDR002",
@@ -83,7 +83,7 @@
 "tipo": "DRN",
 "ultimo_preco": 49.35,
 "ultimo_pregao": "2026-12-29",
-"volume": 289456
+"volume": 289454
 },
 "A1EN34": {
 "isin": "BRA1ENBDR008",
@@ -103,7 +103,7 @@
 "tipo": "DRN",
 "ultimo_preco": 70.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 314628
+"volume": 314627
 },
 "A1FL34": {
 "isin": "BRA1FLBDR009",
@@ -153,7 +153,7 @@
 "tipo": "DRN",
 "ultimo_preco": 7.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 165276
+"volume": 165275
 },
 "A1KA34": {
 "isin": "BRA1KABDR002",
@@ -163,7 +163,7 @@
 "tipo": "DRN",
 "ultimo_preco": 59.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 9292676
+"volume": 9292674
 },
 "A1LB34": {
 "isin": "BRA1LBBDR008",
@@ -173,7 +173,7 @@
 "tipo": "DRN",
 "ultimo_preco": 19.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 247132
+"volume": 247133
 },
 "A1LG34": {
 "isin": "BRA1LGBDR007",
@@ -203,7 +203,7 @@
 "tipo": "DRN",
 "ultimo_preco": 49.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 923668
+"volume": 923669
 },
 "A1MD34": {
 "isin": "BRA1MDBDR002",
@@ -213,7 +213,7 @@
 "tipo": "DRN",
 "ultimo_preco": 335.51,
 "ultimo_pregao": "2026-12-30",
-"volume": 632807945
+"volume": 632807946
 },
 "A1ME34": {
 "isin": "BRA1MEBDR000",
@@ -223,7 +223,7 @@
 "tipo": "DRN",
 "ultimo_preco": 56.51,
 "ultimo_pregao": "2026-12-23",
-"volume": 58154
+"volume": 58153
 },
 "A1MP34": {
 "isin": "BRA1MPBDR006",
@@ -233,7 +233,7 @@
 "tipo": "DRN",
 "ultimo_preco": 67.96,
 "ultimo_pregao": "2026-12-30",
-"volume": 1075843
+"volume": 1075841
 },
 "A1MT34": {
 "isin": "BRA1MTBDR008",
@@ -243,7 +243,7 @@
 "tipo": "DRN",
 "ultimo_preco": 167.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 34416765
+"volume": 34416767
 },
 "A1NE34": {
 "isin": "BRA1NEBDR008",
@@ -253,7 +253,7 @@
 "tipo": "DRN",
 "ultimo_preco": 333.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 33978319
+"volume": 33978317
 },
 "A1ON34": {
 "isin": "BRA1ONBDR007",
@@ -293,7 +293,7 @@
 "tipo": "DRN",
 "ultimo_preco": 69.3,
 "ultimo_pregao": "2026-12-29",
-"volume": 107431
+"volume": 107432
 },
 "A1PH34": {
 "isin": "BRA1PHBDR006",
@@ -313,7 +313,7 @@
 "tipo": "DRN",
 "ultimo_preco": 62.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 6152684
+"volume": 6152683
 },
 "A1PO34": {
 "isin": "BRA1POBDR002",
@@ -323,7 +323,7 @@
 "tipo": "DRN",
 "ultimo_preco": 43.66,
 "ultimo_pregao": "2026-12-30",
-"volume": 267334
+"volume": 267333
 },
 "A1PP34": {
 "isin": "BRA1PPBDR009",
@@ -353,7 +353,7 @@
 "tipo": "DRN",
 "ultimo_preco": 56.5,
 "ultimo_pregao": "2026-12-28",
-"volume": 89234
+"volume": 89236
 },
 "A1RG34": {
 "isin": "BRA1RGBDR004",
@@ -363,7 +363,7 @@
 "tipo": "DRN",
 "ultimo_preco": 262.6,
 "ultimo_pregao": "2026-12-29",
-"volume": 272774
+"volume": 272773
 },
 "A1SN34": {
 "isin": "BRA1SNBDR008",
@@ -383,7 +383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 434.73,
 "ultimo_pregao": "2026-12-30",
-"volume": 179402
+"volume": 179403
 },
 "A1TH34": {
 "isin": "BRA1THBDR008",
@@ -393,7 +393,7 @@
 "tipo": "DRN",
 "ultimo_preco": 13.43,
 "ultimo_pregao": "2026-12-30",
-"volume": 17761
+"volume": 17760
 },
 "A1TM34": {
 "isin": "BRA1TMBDR008",
@@ -413,7 +413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 63.12,
 "ultimo_pregao": "2026-12-30",
-"volume": 92686
+"volume": 92687
 },
 "A1UT34": {
 "isin": "BRA1UTBDR001",
@@ -433,7 +433,7 @@
 "tipo": "DRN",
 "ultimo_preco": 72.24,
 "ultimo_pregao": "2026-12-30",
-"volume": 154432
+"volume": 154433
 },
 "A1ZN34": {
 "isin": "BRA1ZNBDR003",
@@ -443,7 +443,7 @@
 "tipo": "DRN",
 "ultimo_preco": 167.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 1214034
+"volume": 1214035
 },
 "A2FY34": {
 "isin": "BRA2FYBDR000",
@@ -493,7 +493,7 @@
 "tipo": "DRN",
 "ultimo_preco": 30.84,
 "ultimo_pregao": "2026-12-30",
-"volume": 25303
+"volume": 25304
 },
 "A2RW34": {
 "isin": "BRA2RWBDR009",
@@ -523,7 +523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 135.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 590231
+"volume": 590230
 },
 "A2ZT34": {
 "isin": "BRA2ZTBDR008",
@@ -533,7 +533,7 @@
 "tipo": "DRN",
 "ultimo_preco": 23.62,
 "ultimo_pregao": "2026-12-30",
-"volume": 12953
+"volume": 12954
 },
 "AADA39": {
 "isin": "BRAADABDR003",
@@ -543,7 +543,7 @@
 "tipo": "DRE",
 "ultimo_preco": 12.4,
 "ultimo_pregao": "2026-12-29",
-"volume": 5228
+"volume": 5229
 },
 "AALL34": {
 "isin": "BRAALLBDR003",
@@ -553,7 +553,7 @@
 "tipo": "DRN",
 "ultimo_preco": 71.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 920107
+"volume": 920108
 },
 "AAPL34": {
 "isin": "BRAAPLBDR004",
@@ -603,7 +603,7 @@
 "tipo": "DRN",
 "ultimo_preco": 70.07,
 "ultimo_pregao": "2026-12-29",
-"volume": 181145
+"volume": 181146
 },
 "ACNB34": {
 "isin": "BRACNBBDR006",
@@ -633,7 +633,7 @@
 "tipo": "DRN",
 "ultimo_preco": 23.12,
 "ultimo_pregao": "2026-12-30",
-"volume": 7989813
+"volume": 7989812
 },
 "ADPR34": {
 "isin": "BRADPRBDR005",
@@ -643,7 +643,7 @@
 "tipo": "DRN",
 "ultimo_preco": 77.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 138024
+"volume": 138025
 },
 "AETH39": {
 "isin": "BRAETHBDR006",
@@ -663,7 +663,7 @@
 "tipo": "DRN",
 "ultimo_preco": 441.32,
 "ultimo_pregao": "2026-12-28",
-"volume": 703903
+"volume": 703904
 },
 "AIRB34": {
 "isin": "BRAIRBBDR004",
@@ -673,7 +673,7 @@
 "tipo": "DRN",
 "ultimo_preco": 52.02,
 "ultimo_pregao": "2026-12-30",
-"volume": 7113745
+"volume": 7113746
 },
 "AMGN34": {
 "isin": "BRAMGNBDR004",
@@ -693,7 +693,7 @@
 "tipo": "DRN",
 "ultimo_preco": 77.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 685355319
+"volume": 685355320
 },
 "ANGV39": {
 "isin": "BRANGVBDR005",
@@ -713,7 +713,7 @@
 "tipo": "DRN",
 "ultimo_preco": 109.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 1713136159
+"volume": 1713136158
 },
 "APTV34": {
 "isin": "BRAPTVBDR003",
@@ -723,7 +723,7 @@
 "tipo": "DRN",
 "ultimo_preco": 104.5,
 "ultimo_pregao": "2026-12-22",
-"volume": 77280
+"volume": 77278
 },
 "ARGT39": {
 "isin": "BRARGTBDR000",
@@ -743,7 +743,7 @@
 "tipo": "DRN",
 "ultimo_preco": 174.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 851562
+"volume": 851561
 },
 "ARNC34": {
 "isin": "BRARNCBDR002",
@@ -753,7 +753,7 @@
 "tipo": "DRN",
 "ultimo_preco": 56.28,
 "ultimo_pregao": "2026-12-30",
-"volume": 4316781
+"volume": 4316779
 },
 "ASML34": {
 "isin": "BRASMLBDR003",
@@ -773,7 +773,7 @@
 "tipo": "DRN",
 "ultimo_preco": 46.34,
 "ultimo_pregao": "2026-12-30",
-"volume": 3464049
+"volume": 3464048
 },
 "AURA33": {
 "isin": "BRAURABDR001",
@@ -783,7 +783,7 @@
 "tipo": "DR3",
 "ultimo_preco": 122.35,
 "ultimo_pregao": "2026-12-30",
-"volume": 2182525815
+"volume": 2182525813
 },
 "AVGO34": {
 "isin": "BRAVGOBDR003",
@@ -793,7 +793,7 @@
 "tipo": "DRN",
 "ultimo_preco": 32.45,
 "ultimo_pregao": "2026-12-30",
-"volume": 194307107
+"volume": 194307106
 },
 "AWII34": {
 "isin": "BRAWIIBDR009",
@@ -803,7 +803,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1018.09,
 "ultimo_pregao": "2026-12-28",
-"volume": 86119
+"volume": 86118
 },
 "AXPB34": {
 "isin": "BRAXPBBDR007",
@@ -813,7 +813,7 @@
 "tipo": "DRN",
 "ultimo_preco": 172.96,
 "ultimo_pregao": "2026-12-30",
-"volume": 3710926
+"volume": 3710928
 },
 "AZOI34": {
 "isin": "BRAZOIBDR000",
@@ -823,7 +823,7 @@
 "tipo": "DRN",
 "ultimo_preco": 79.59,
 "ultimo_pregao": "2026-12-28",
-"volume": 343933
+"volume": 343931
 },
 "B1AM34": {
 "isin": "BRB1AMBDR007",
@@ -853,7 +853,7 @@
 "tipo": "DRN",
 "ultimo_preco": 61.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 1145
+"volume": 1146
 },
 "B1BW34": {
 "isin": "BRB1BWBDR012",
@@ -873,7 +873,7 @@
 "tipo": "DRN",
 "ultimo_preco": 119.28,
 "ultimo_pregao": "2026-12-30",
-"volume": 163340
+"volume": 163341
 },
 "B1DX34": {
 "isin": "BRB1DXBDR008",
@@ -903,7 +903,7 @@
 "tipo": "DRN",
 "ultimo_preco": 13.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 265080
+"volume": 265078
 },
 "B1KR34": {
 "isin": "BRB1KRBDR005",
@@ -963,7 +963,7 @@
 "tipo": "DRN",
 "ultimo_preco": 63.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 836724
+"volume": 836723
 },
 "B1RF34": {
 "isin": "BRB1RFBDR005",
@@ -973,7 +973,7 @@
 "tipo": "DRN",
 "ultimo_preco": 284.0,
 "ultimo_pregao": "2026-12-28",
-"volume": 1068318
+"volume": 1068319
 },
 "B1SA34": {
 "isin": "BRB1SABDR004",
@@ -983,7 +983,7 @@
 "tipo": "DRN",
 "ultimo_preco": 88.29,
 "ultimo_pregao": "2026-12-30",
-"volume": 253920
+"volume": 253919
 },
 "B1SX34": {
 "isin": "BRB1SXBDR006",
@@ -993,7 +993,7 @@
 "tipo": "DRN",
 "ultimo_preco": 65.15,
 "ultimo_pregao": "2026-12-30",
-"volume": 1131600
+"volume": 1131599
 },
 "B1TI34": {
 "isin": "BRB1TIBDR005",
@@ -1033,7 +1033,7 @@
 "tipo": "DRN",
 "ultimo_preco": 63.78,
 "ultimo_pregao": "2026-12-30",
-"volume": 1098307
+"volume": 1098308
 },
 "B2AP34": {
 "isin": "BRB2APBDR008",
@@ -1043,7 +1043,7 @@
 "tipo": "DRN",
 "ultimo_preco": 162.72,
 "ultimo_pregao": "2026-12-29",
-"volume": 578880
+"volume": 578881
 },
 "B2HI34": {
 "isin": "BRB2HIBDR008",
@@ -1053,7 +1053,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1.97,
 "ultimo_pregao": "2026-12-30",
-"volume": 478659
+"volume": 478661
 },
 "B2LN34": {
 "isin": "BRB2LNBDR000",
@@ -1063,7 +1063,7 @@
 "tipo": "DRN",
 "ultimo_preco": 12.12,
 "ultimo_pregao": "2026-12-18",
-"volume": 27638
+"volume": 27637
 },
 "B2MB34": {
 "isin": "BRB2MBBDR003",
@@ -1093,7 +1093,7 @@
 "tipo": "DRN",
 "ultimo_preco": 30.87,
 "ultimo_pregao": "2026-12-30",
-"volume": 2051930
+"volume": 2051932
 },
 "BAAX39": {
 "isin": "BRBAAXBDR009",
@@ -1103,7 +1103,7 @@
 "tipo": "DRE",
 "ultimo_preco": 55.78,
 "ultimo_pregao": "2026-12-30",
-"volume": 5722974
+"volume": 5722975
 },
 "BABA34": {
 "isin": "BRBABABDR005",
@@ -1113,7 +1113,7 @@
 "tipo": "DRN",
 "ultimo_preco": 16.81,
 "ultimo_pregao": "2026-12-30",
-"volume": 79141395
+"volume": 79141396
 },
 "BACW39": {
 "isin": "BRBACWBDR007",
@@ -1133,7 +1133,7 @@
 "tipo": "DRE",
 "ultimo_preco": 21.32,
 "ultimo_pregao": "2026-12-30",
-"volume": 849685
+"volume": 849684
 },
 "BAGG39": {
 "isin": "BRBAGGBDR001",
@@ -1143,7 +1143,7 @@
 "tipo": "DRE",
 "ultimo_preco": 54.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 1022727
+"volume": 1022725
 },
 "BAIQ39": {
 "isin": "BRBAIQBDR006",
@@ -1153,7 +1153,7 @@
 "tipo": "DRE",
 "ultimo_preco": 59.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 2697372
+"volume": 2697371
 },
 "BAOA39": {
 "isin": "BRBAOABDR008",
@@ -1183,7 +1183,7 @@
 "tipo": "DRE",
 "ultimo_preco": 154.58,
 "ultimo_pregao": "2026-12-30",
-"volume": 130520
+"volume": 130521
 },
 "BBAX39": {
 "isin": "BRBBAXBDR007",
@@ -1203,7 +1203,7 @@
 "tipo": "DRE",
 "ultimo_preco": 82.51,
 "ultimo_pregao": "2026-12-18",
-"volume": 14621
+"volume": 14622
 },
 "BBIL39": {
 "isin": "BRBBILBDR005",
@@ -1213,7 +1213,7 @@
 "tipo": "DRE",
 "ultimo_preco": 85.37,
 "ultimo_pregao": "2026-12-30",
-"volume": 1195
+"volume": 1196
 },
 "BBJP39": {
 "isin": "BRBBJPBDR004",
@@ -1243,7 +1243,7 @@
 "tipo": "DRE",
 "ultimo_preco": 126.06,
 "ultimo_pregao": "2026-12-30",
-"volume": 14755944
+"volume": 14755943
 },
 "BBUS39": {
 "isin": "BRBBUSBDR005",
@@ -1253,7 +1253,7 @@
 "tipo": "DRE",
 "ultimo_preco": 93.04,
 "ultimo_pregao": "2026-12-18",
-"volume": 5202
+"volume": 5201
 },
 "BBYY34": {
 "isin": "BRBBYYBDR005",
@@ -1263,7 +1263,7 @@
 "tipo": "DRN",
 "ultimo_preco": 90.81,
 "ultimo_pregao": "2026-12-29",
-"volume": 854
+"volume": 853
 },
 "BCAT39": {
 "isin": "BRBCATBDR003",
@@ -1293,7 +1293,7 @@
 "tipo": "DRE",
 "ultimo_preco": 22.3,
 "ultimo_pregao": "2026-12-28",
-"volume": 654006
+"volume": 654007
 },
 "BCIR39": {
 "isin": "BRBCIRBDR000",
@@ -1343,7 +1343,7 @@
 "tipo": "DRE",
 "ultimo_preco": 35.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 23381775
+"volume": 23381776
 },
 "BCRB39": {
 "isin": "BRBCRBBDR005",
@@ -1373,7 +1373,7 @@
 "tipo": "DRE",
 "ultimo_preco": 33.22,
 "ultimo_pregao": "2026-12-28",
-"volume": 2220011
+"volume": 2220010
 },
 "BCWV39": {
 "isin": "BRBCWVBDR003",
@@ -1403,7 +1403,7 @@
 "tipo": "DRE",
 "ultimo_preco": 51.67,
 "ultimo_pregao": "2026-12-28",
-"volume": 10116
+"volume": 10117
 },
 "BDVD39": {
 "isin": "BRBDVDBDR001",
@@ -1413,7 +1413,7 @@
 "tipo": "DRE",
 "ultimo_preco": 53.77,
 "ultimo_pregao": "2026-12-30",
-"volume": 106422
+"volume": 106421
 },
 "BDVE39": {
 "isin": "BRBDVEBDR009",
@@ -1433,7 +1433,7 @@
 "tipo": "DRE",
 "ultimo_preco": 87.28,
 "ultimo_pregao": "2026-12-30",
-"volume": 298742
+"volume": 298743
 },
 "BECH39": {
 "isin": "BRBECHBDR000",
@@ -1443,7 +1443,7 @@
 "tipo": "DRE",
 "ultimo_preco": 64.65,
 "ultimo_pregao": "2026-12-23",
-"volume": 36203
+"volume": 36202
 },
 "BEEM39": {
 "isin": "BRBEEMBDR006",
@@ -1483,7 +1483,7 @@
 "tipo": "DRE",
 "ultimo_preco": 36.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 190171
+"volume": 190173
 },
 "BEGD39": {
 "isin": "BRBEGDBDR000",
@@ -1503,7 +1503,7 @@
 "tipo": "DRE",
 "ultimo_preco": 64.05,
 "ultimo_pregao": "2026-12-23",
-"volume": 1175
+"volume": 1174
 },
 "BEGU39": {
 "isin": "BRBEGUBDR004",
@@ -1513,7 +1513,7 @@
 "tipo": "DRE",
 "ultimo_preco": 91.44,
 "ultimo_pregao": "2026-12-29",
-"volume": 8543
+"volume": 8542
 },
 "BEIS39": {
 "isin": "BRBEISBDR004",
@@ -1523,7 +1523,7 @@
 "tipo": "DRE",
 "ultimo_preco": 64.92,
 "ultimo_pregao": "2026-12-30",
-"volume": 4180
+"volume": 4181
 },
 "BEMC39": {
 "isin": "BRBEMCBDR000",
@@ -1583,7 +1583,7 @@
 "tipo": "DRE",
 "ultimo_preco": 80.81,
 "ultimo_pregao": "2026-12-30",
-"volume": 2984824
+"volume": 2984825
 },
 "BEWA39": {
 "isin": "BRBEWABDR003",
@@ -1593,7 +1593,7 @@
 "tipo": "DRE",
 "ultimo_preco": 51.64,
 "ultimo_pregao": "2026-12-29",
-"volume": 4406
+"volume": 4405
 },
 "BEWC39": {
 "isin": "BRBEWCBDR009",
@@ -1603,7 +1603,7 @@
 "tipo": "DRE",
 "ultimo_preco": 82.72,
 "ultimo_pregao": "2026-12-30",
-"volume": 992842
+"volume": 992843
 },
 "BEWD39": {
 "isin": "BRBEWDBDR007",
@@ -1613,7 +1613,7 @@
 "tipo": "DRE",
 "ultimo_preco": 57.48,
 "ultimo_pregao": "2026-12-30",
-"volume": 5613
+"volume": 5614
 },
 "BEWG39": {
 "isin": "BRBEWGBDR000",
@@ -1623,7 +1623,7 @@
 "tipo": "DRE",
 "ultimo_preco": 77.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 1147720
+"volume": 1147719
 },
 "BEWH39": {
 "isin": "BRBEWHBDR008",
@@ -1633,7 +1633,7 @@
 "tipo": "DRE",
 "ultimo_preco": 41.63,
 "ultimo_pregao": "2026-12-28",
-"volume": 271513
+"volume": 271512
 },
 "BEWI39": {
 "isin": "BRBEWIBDR006",
@@ -1653,7 +1653,7 @@
 "tipo": "DRE",
 "ultimo_preco": 64.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 2705735
+"volume": 2705734
 },
 "BEWL39": {
 "isin": "BRBEWLBDR000",
@@ -1723,7 +1723,7 @@
 "tipo": "DRE",
 "ultimo_preco": 52.37,
 "ultimo_pregao": "2026-12-14",
-"volume": 476
+"volume": 475
 },
 "BEWT39": {
 "isin": "BRBEWTBDR003",
@@ -1733,7 +1733,7 @@
 "tipo": "DRE",
 "ultimo_preco": 71.97,
 "ultimo_pregao": "2026-12-30",
-"volume": 2187004
+"volume": 2187005
 },
 "BEWU39": {
 "isin": "BRBEWUBDR001",
@@ -1743,7 +1743,7 @@
 "tipo": "DRE",
 "ultimo_preco": 87.39,
 "ultimo_pregao": "2026-12-30",
-"volume": 35605
+"volume": 35604
 },
 "BEWW39": {
 "isin": "BRBEWWBDR007",
@@ -1763,7 +1763,7 @@
 "tipo": "DRE",
 "ultimo_preco": 90.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 41567102
+"volume": 41567103
 },
 "BEWZ39": {
 "isin": "BRBEWZBDR000",
@@ -1773,7 +1773,7 @@
 "tipo": "DRE",
 "ultimo_preco": 57.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 410989
+"volume": 410988
 },
 "BEZA39": {
 "isin": "BRBEZABDR006",
@@ -1783,7 +1783,7 @@
 "tipo": "DRE",
 "ultimo_preco": 56.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 22162
+"volume": 22161
 },
 "BEZU39": {
 "isin": "BRBEZUBDR004",
@@ -1833,7 +1833,7 @@
 "tipo": "DRE",
 "ultimo_preco": 58.98,
 "ultimo_pregao": "2026-12-15",
-"volume": 829302
+"volume": 829303
 },
 "BFNX39": {
 "isin": "BRBFNXBDR001",
@@ -1883,7 +1883,7 @@
 "tipo": "DRE",
 "ultimo_preco": 35.96,
 "ultimo_pregao": "2026-12-30",
-"volume": 25925
+"volume": 25926
 },
 "BGAR39": {
 "isin": "BRBGARBDR008",
@@ -1893,7 +1893,7 @@
 "tipo": "DRE",
 "ultimo_preco": 71.61,
 "ultimo_pregao": "2026-12-17",
-"volume": 252403
+"volume": 252404
 },
 "BGLC39": {
 "isin": "BRBGLCBDR007",
@@ -1913,7 +1913,7 @@
 "tipo": "DRE",
 "ultimo_preco": 58.65,
 "ultimo_pregao": "2026-12-23",
-"volume": 132320
+"volume": 132321
 },
 "BGOV39": {
 "isin": "BRBGOVBDR001",
@@ -1953,7 +1953,7 @@
 "tipo": "DRE",
 "ultimo_preco": 50.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 136561
+"volume": 136564
 },
 "BGWH39": {
 "isin": "BRBGWHBDR003",
@@ -1963,7 +1963,7 @@
 "tipo": "DRE",
 "ultimo_preco": 90.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 499299
+"volume": 499301
 },
 "BHDV39": {
 "isin": "BRBHDVBDR002",
@@ -1983,7 +1983,7 @@
 "tipo": "DRE",
 "ultimo_preco": 65.03,
 "ultimo_pregao": "2026-12-17",
-"volume": 734
+"volume": 733
 },
 "BHER39": {
 "isin": "BRBHERBDR008",
@@ -1993,7 +1993,7 @@
 "tipo": "DRE",
 "ultimo_preco": 42.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 1799112
+"volume": 1799110
 },
 "BHVN34": {
 "isin": "BRBHVNBDR001",
@@ -2013,7 +2013,7 @@
 "tipo": "DRE",
 "ultimo_preco": 54.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 909696
+"volume": 909695
 },
 "BHYS39": {
 "isin": "BRBHYSBDR004",
@@ -2043,7 +2043,7 @@
 "tipo": "DRE",
 "ultimo_preco": 64.26,
 "ultimo_pregao": "2026-12-22",
-"volume": 6574
+"volume": 6573
 },
 "BIAK39": {
 "isin": "BRBIAKBDR009",
@@ -2063,7 +2063,7 @@
 "tipo": "DRE",
 "ultimo_preco": 96.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 185118302
+"volume": 185118303
 },
 "BIBB39": {
 "isin": "BRBIBBBDR006",
@@ -2103,7 +2103,7 @@
 "tipo": "DRE",
 "ultimo_preco": 109.78,
 "ultimo_pregao": "2026-12-30",
-"volume": 2740
+"volume": 2739
 },
 "BIDR39": {
 "isin": "BRBIDRBDR008",
@@ -2113,7 +2113,7 @@
 "tipo": "DRE",
 "ultimo_preco": 53.95,
 "ultimo_pregao": "2026-12-21",
-"volume": 706
+"volume": 705
 },
 "BIDU34": {
 "isin": "BRBIDUBDR002",
@@ -2133,7 +2133,7 @@
 "tipo": "DRE",
 "ultimo_preco": 77.92,
 "ultimo_pregao": "2026-12-30",
-"volume": 3318
+"volume": 3317
 },
 "BIEF39": {
 "isin": "BRBIEFBDR001",
@@ -2153,7 +2153,7 @@
 "tipo": "DRE",
 "ultimo_preco": 54.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 2091317
+"volume": 2091318
 },
 "BIEM39": {
 "isin": "BRBIEMBDR007",
@@ -2163,7 +2163,7 @@
 "tipo": "DRE",
 "ultimo_preco": 65.66,
 "ultimo_pregao": "2026-12-30",
-"volume": 13579096
+"volume": 13579098
 },
 "BIEO39": {
 "isin": "BRBIEOBDR003",
@@ -2193,7 +2193,7 @@
 "tipo": "DRE",
 "ultimo_preco": 68.66,
 "ultimo_pregao": "2026-12-30",
-"volume": 16105017
+"volume": 16105018
 },
 "BIEV39": {
 "isin": "BRBIEVBDR008",
@@ -2203,7 +2203,7 @@
 "tipo": "DRE",
 "ultimo_preco": 79.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 909302
+"volume": 909301
 },
 "BIFR39": {
 "isin": "BRBIFRBDR003",
@@ -2213,7 +2213,7 @@
 "tipo": "DRE",
 "ultimo_preco": 108.06,
 "ultimo_pregao": "2026-12-23",
-"volume": 11529
+"volume": 11528
 },
 "BIGF39": {
 "isin": "BRBIGFBDR006",
@@ -2223,7 +2223,7 @@
 "tipo": "DRE",
 "ultimo_preco": 92.97,
 "ultimo_pregao": "2026-12-30",
-"volume": 34922
+"volume": 34921
 },
 "BIGO39": {
 "isin": "BRBIGOBDR008",
@@ -2233,7 +2233,7 @@
 "tipo": "DRE",
 "ultimo_preco": 54.0,
 "ultimo_pregao": "2026-12-21",
-"volume": 51778
+"volume": 51776
 },
 "BIGS39": {
 "isin": "BRBIGSBDR009",
@@ -2243,7 +2243,7 @@
 "tipo": "DRE",
 "ultimo_preco": 58.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 2027830
+"volume": 2027831
 },
 "BIHA39": {
 "isin": "BRBIHABDR005",
@@ -2253,7 +2253,7 @@
 "tipo": "DRE",
 "ultimo_preco": 171.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 330930
+"volume": 330933
 },
 "BIHE39": {
 "isin": "BRBIHEBDR007",
@@ -2263,7 +2263,7 @@
 "tipo": "DRE",
 "ultimo_preco": 32.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 115605
+"volume": 115604
 },
 "BIHF39": {
 "isin": "BRBIHFBDR004",
@@ -2273,7 +2273,7 @@
 "tipo": "DRE",
 "ultimo_preco": 11.5,
 "ultimo_pregao": "2026-12-29",
-"volume": 1330
+"volume": 1329
 },
 "BIHI39": {
 "isin": "BRBIHIBDR008",
@@ -2283,7 +2283,7 @@
 "tipo": "DRE",
 "ultimo_preco": 9.35,
 "ultimo_pregao": "2026-12-30",
-"volume": 74694
+"volume": 74696
 },
 "BIIB34": {
 "isin": "BRBIIBBDR001",
@@ -2313,7 +2313,7 @@
 "tipo": "DRE",
 "ultimo_preco": 94.32,
 "ultimo_pregao": "2026-12-30",
-"volume": 184293
+"volume": 184292
 },
 "BIJS39": {
 "isin": "BRBIJSBDR003",
@@ -2333,7 +2333,7 @@
 "tipo": "DRE",
 "ultimo_preco": 64.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 1058
+"volume": 1059
 },
 "BILB34": {
 "isin": "BRBILBBDR005",
@@ -2353,7 +2353,7 @@
 "tipo": "DRE",
 "ultimo_preco": 56.58,
 "ultimo_pregao": "2026-12-30",
-"volume": 207556
+"volume": 207553
 },
 "BIPC39": {
 "isin": "BRBIPCBDR004",
@@ -2393,7 +2393,7 @@
 "tipo": "DRE",
 "ultimo_preco": 90.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 3474988
+"volume": 3474989
 },
 "BIVB39": {
 "isin": "BRBIVBBDR004",
@@ -2403,7 +2403,7 @@
 "tipo": "DRE",
 "ultimo_preco": 104.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 74010879
+"volume": 74010876
 },
 "BIVE39": {
 "isin": "BRBIVEBDR008",
@@ -2413,7 +2413,7 @@
 "tipo": "DRE",
 "ultimo_preco": 90.55,
 "ultimo_pregao": "2026-12-30",
-"volume": 3116714
+"volume": 3116713
 },
 "BIVW39": {
 "isin": "BRBIVWBDR000",
@@ -2423,7 +2423,7 @@
 "tipo": "DRE",
 "ultimo_preco": 91.53,
 "ultimo_pregao": "2026-12-30",
-"volume": 29765813
+"volume": 29765814
 },
 "BIWF39": {
 "isin": "BRBIWFBDR003",
@@ -2443,7 +2443,7 @@
 "tipo": "DRE",
 "ultimo_preco": 75.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 2500551
+"volume": 2500552
 },
 "BIXC39": {
 "isin": "BRBIXCBDR008",
@@ -2463,7 +2463,7 @@
 "tipo": "DRE",
 "ultimo_preco": 89.73,
 "ultimo_pregao": "2026-12-30",
-"volume": 912010
+"volume": 912008
 },
 "BIXJ39": {
 "isin": "BRBIXJBDR003",
@@ -2473,7 +2473,7 @@
 "tipo": "DRE",
 "ultimo_preco": 79.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 843084
+"volume": 843086
 },
 "BIXN39": {
 "isin": "BRBIXNBDR005",
@@ -2483,7 +2483,7 @@
 "tipo": "DRE",
 "ultimo_preco": 22.92,
 "ultimo_pregao": "2026-12-30",
-"volume": 566242
+"volume": 566243
 },
 "BIXU39": {
 "isin": "BRBIXUBDR000",
@@ -2493,7 +2493,7 @@
 "tipo": "DRE",
 "ultimo_preco": 83.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 696775
+"volume": 696776
 },
 "BIYC39": {
 "isin": "BRBIYCBDR006",
@@ -2503,7 +2503,7 @@
 "tipo": "DRE",
 "ultimo_preco": 117.72,
 "ultimo_pregao": "2026-12-30",
-"volume": 9390
+"volume": 9389
 },
 "BIYE39": {
 "isin": "BRBIYEBDR002",
@@ -2523,7 +2523,7 @@
 "tipo": "DRE",
 "ultimo_preco": 48.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 131886
+"volume": 131887
 },
 "BIYG39": {
 "isin": "BRBIYGBDR007",
@@ -2533,7 +2533,7 @@
 "tipo": "DRE",
 "ultimo_preco": 26.19,
 "ultimo_pregao": "2026-12-30",
-"volume": 21777
+"volume": 21776
 },
 "BIYJ39": {
 "isin": "BRBIYJBDR001",
@@ -2573,7 +2573,7 @@
 "tipo": "DRE",
 "ultimo_preco": 22.1,
 "ultimo_pregao": "2026-12-21",
-"volume": 7439
+"volume": 7438
 },
 "BIYT39": {
 "isin": "BRBIYTBDR000",
@@ -2583,7 +2583,7 @@
 "tipo": "DRE",
 "ultimo_preco": 51.96,
 "ultimo_pregao": "2026-12-30",
-"volume": 5324835
+"volume": 5324833
 },
 "BIYW39": {
 "isin": "BRBIYWBDR004",
@@ -2613,7 +2613,7 @@
 "tipo": "DRE",
 "ultimo_preco": 15.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 14258
+"volume": 14259
 },
 "BKNG34": {
 "isin": "BRBKNGBDR006",
@@ -2623,7 +2623,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.04,
 "ultimo_pregao": "2026-12-30",
-"volume": 17429299
+"volume": 17429296
 },
 "BKSA39": {
 "isin": "BRBKSABDR008",
@@ -2633,7 +2633,7 @@
 "tipo": "DRE",
 "ultimo_preco": 47.5,
 "ultimo_pregao": "2026-12-29",
-"volume": 205334
+"volume": 205332
 },
 "BKWB39": {
 "isin": "BRBKWBBDR008",
@@ -2643,7 +2643,7 @@
 "tipo": "DRE",
 "ultimo_preco": 123.76,
 "ultimo_pregao": "2026-12-28",
-"volume": 397951
+"volume": 397952
 },
 "BKXI39": {
 "isin": "BRBKXIBDR001",
@@ -2673,7 +2673,7 @@
 "tipo": "DRN",
 "ultimo_preco": 97.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 2107277
+"volume": 2107279
 },
 "BLBT39": {
 "isin": "BRBLBTBDR002",
@@ -2683,7 +2683,7 @@
 "tipo": "DRE",
 "ultimo_preco": 39.21,
 "ultimo_pregao": "2026-12-30",
-"volume": 266127
+"volume": 266128
 },
 "BLPA39": {
 "isin": "BRBLPABDR002",
@@ -2693,7 +2693,7 @@
 "tipo": "DRE",
 "ultimo_preco": 37.46,
 "ultimo_pregao": "2026-12-29",
-"volume": 5426
+"volume": 5427
 },
 "BLPX39": {
 "isin": "BRBLPXBDR004",
@@ -2703,7 +2703,7 @@
 "tipo": "DRE",
 "ultimo_preco": 52.12,
 "ultimo_pregao": "2026-12-21",
-"volume": 33633
+"volume": 33632
 },
 "BLQD39": {
 "isin": "BRBLQDBDR004",
@@ -2713,7 +2713,7 @@
 "tipo": "DRE",
 "ultimo_preco": 58.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 1676012
+"volume": 1676010
 },
 "BMBB39": {
 "isin": "BRBMBBBDR008",
@@ -2723,7 +2723,7 @@
 "tipo": "DRE",
 "ultimo_preco": 51.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 6390
+"volume": 6391
 },
 "BMIL39": {
 "isin": "BRBMILBDR002",
@@ -2753,7 +2753,7 @@
 "tipo": "DRE",
 "ultimo_preco": 19.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 252834
+"volume": 252835
 },
 "BMYB34": {
 "isin": "BRBMYBBDR000",
@@ -2773,7 +2773,7 @@
 "tipo": "DRE",
 "ultimo_preco": 73.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 1740187
+"volume": 1740188
 },
 "BOAC34": {
 "isin": "BRBOACBDR004",
@@ -2793,7 +2793,7 @@
 "tipo": "DRE",
 "ultimo_preco": 101.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 5355662
+"volume": 5355663
 },
 "BOEI34": {
 "isin": "BRBOEIBDR003",
@@ -2823,7 +2823,7 @@
 "tipo": "DRE",
 "ultimo_preco": 44.55,
 "ultimo_pregao": "2026-12-29",
-"volume": 2067048
+"volume": 2067046
 },
 "BOXP34": {
 "isin": "BRBOXPBDR008",
@@ -2833,7 +2833,7 @@
 "tipo": "DRN",
 "ultimo_preco": 36.0,
 "ultimo_pregao": "2026-12-28",
-"volume": 12341
+"volume": 12339
 },
 "BPFR39": {
 "isin": "BRBPFRBDR008",
@@ -2853,7 +2853,7 @@
 "tipo": "DRE",
 "ultimo_preco": 58.18,
 "ultimo_pregao": "2026-12-29",
-"volume": 175786
+"volume": 175788
 },
 "BPIC39": {
 "isin": "BRBPICBDR004",
@@ -2873,7 +2873,7 @@
 "tipo": "DRE",
 "ultimo_preco": 50.51,
 "ultimo_pregao": "2026-12-29",
-"volume": 129699
+"volume": 129701
 },
 "BQCL39": {
 "isin": "BRBQCLBDR006",
@@ -2893,7 +2893,7 @@
 "tipo": "DRE",
 "ultimo_preco": 51.35,
 "ultimo_pregao": "2026-12-29",
-"volume": 465
+"volume": 464
 },
 "BQQW39": {
 "isin": "BRBQQWBDR003",
@@ -2943,7 +2943,7 @@
 "tipo": "DRE",
 "ultimo_preco": 75.76,
 "ultimo_pregao": "2026-12-29",
-"volume": 828
+"volume": 827
 },
 "BSCZ39": {
 "isin": "BRBSCZBDR002",
@@ -3013,7 +3013,7 @@
 "tipo": "DRE",
 "ultimo_preco": 38.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 23632873
+"volume": 23632872
 },
 "BSIZ39": {
 "isin": "BRBSIZBDR009",
@@ -3027,13 +3027,13 @@
 },
 "BSLV39": {
 "isin": "BRBSLVBDR002",
-"negocios": 6750,
+"negocios": 6751,
 "nome": "SILVER TRUST",
 "primeiro_pregao": "2026-12-01",
 "tipo": "DRE",
 "ultimo_preco": 70.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 63931702
+"volume": 63931780
 },
 "BSNS39": {
 "isin": "BRBSNSBDR004",
@@ -3053,7 +3053,7 @@
 "tipo": "DRE",
 "ultimo_preco": 19.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 50747160
+"volume": 50747161
 },
 "BSRE39": {
 "isin": "BRBSREBDR005",
@@ -3063,7 +3063,7 @@
 "tipo": "DRE",
 "ultimo_preco": 37.9,
 "ultimo_pregao": "2026-12-29",
-"volume": 30382
+"volume": 30381
 },
 "BSTI39": {
 "isin": "BRBSTIBDR002",
@@ -3103,7 +3103,7 @@
 "tipo": "DRE",
 "ultimo_preco": 59.41,
 "ultimo_pregao": "2026-12-30",
-"volume": 3936457
+"volume": 3936456
 },
 "BTLT39": {
 "isin": "BRBTLTBDR004",
@@ -3143,7 +3143,7 @@
 "tipo": "DRE",
 "ultimo_preco": 75.06,
 "ultimo_pregao": "2026-12-30",
-"volume": 6345475
+"volume": 6345477
 },
 "BUSM39": {
 "isin": "BRBUSMBDR002",
@@ -3153,7 +3153,7 @@
 "tipo": "DRE",
 "ultimo_preco": 73.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 40856678
+"volume": 40856679
 },
 "BUSR39": {
 "isin": "BRBUSRBDR001",
@@ -3193,7 +3193,7 @@
 "tipo": "DRE",
 "ultimo_preco": 103.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 168526
+"volume": 168525
 },
 "BXTC39": {
 "isin": "BRBXTCBDR005",
@@ -3223,7 +3223,7 @@
 "tipo": "DRN",
 "ultimo_preco": 14.12,
 "ultimo_pregao": "2026-12-23",
-"volume": 2262969
+"volume": 2262970
 },
 "C1AG34": {
 "isin": "BRC1AGBDR008",
@@ -3243,7 +3243,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1540.31,
 "ultimo_pregao": "2026-12-30",
-"volume": 317461
+"volume": 317463
 },
 "C1BL34": {
 "isin": "BRC1BLBDR006",
@@ -3263,7 +3263,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1047.9,
 "ultimo_pregao": "2026-12-21",
-"volume": 809113
+"volume": 809112
 },
 "C1BR34": {
 "isin": "BRC1BRBDR003",
@@ -3273,7 +3273,7 @@
 "tipo": "DRN",
 "ultimo_preco": 768.36,
 "ultimo_pregao": "2026-12-22",
-"volume": 1533456
+"volume": 1533455
 },
 "C1CJ34": {
 "isin": "BRC1CJBDR008",
@@ -3313,7 +3313,7 @@
 "tipo": "DRN",
 "ultimo_preco": 45.95,
 "ultimo_pregao": "2026-12-30",
-"volume": 8925933
+"volume": 8925934
 },
 "C1DP34": {
 "isin": "BRC1DPBDR003",
@@ -3333,7 +3333,7 @@
 "tipo": "DRN",
 "ultimo_preco": 51.95,
 "ultimo_pregao": "2026-12-22",
-"volume": 5722
+"volume": 5723
 },
 "C1FI34": {
 "isin": "BRC1FIBDR003",
@@ -3353,7 +3353,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 567973
+"volume": 567972
 },
 "C1HK34": {
 "isin": "BRC1HKBDR005",
@@ -3363,7 +3363,7 @@
 "tipo": "DRN",
 "ultimo_preco": 93.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 9767083
+"volume": 9767082
 },
 "C1HR34": {
 "isin": "BRC1HRBDR000",
@@ -3383,7 +3383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 75.36,
 "ultimo_pregao": "2026-12-17",
-"volume": 149
+"volume": 150
 },
 "C1IC34": {
 "isin": "BRC1ICBDR000",
@@ -3403,7 +3403,7 @@
 "tipo": "DRN",
 "ultimo_preco": 10.67,
 "ultimo_pregao": "2026-12-30",
-"volume": 1855555
+"volume": 1855554
 },
 "C1MI34": {
 "isin": "BRC1MIBDR009",
@@ -3413,7 +3413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 45.52,
 "ultimo_pregao": "2026-12-23",
-"volume": 141147
+"volume": 141148
 },
 "C1NC34": {
 "isin": "BRC1NCBDR000",
@@ -3423,7 +3423,7 @@
 "tipo": "DRN",
 "ultimo_preco": 365.0,
 "ultimo_pregao": "2026-12-28",
-"volume": 16754
+"volume": 16755
 },
 "C1NS34": {
 "isin": "BRC1NSBDR006",
@@ -3443,7 +3443,7 @@
 "tipo": "DRN",
 "ultimo_preco": 34.03,
 "ultimo_pregao": "2026-12-04",
-"volume": 1624
+"volume": 1625
 },
 "C1PB34": {
 "isin": "BRC1PBBDR007",
@@ -3463,7 +3463,7 @@
 "tipo": "DRN",
 "ultimo_preco": 96.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 538743
+"volume": 538741
 },
 "C1RB34": {
 "isin": "BRC1RBBDR003",
@@ -3473,7 +3473,7 @@
 "tipo": "DRN",
 "ultimo_preco": 26.51,
 "ultimo_pregao": "2026-12-30",
-"volume": 5485559
+"volume": 5485560
 },
 "C1RH34": {
 "isin": "BRC1RHBDR000",
@@ -3483,7 +3483,7 @@
 "tipo": "DRN",
 "ultimo_preco": 82.55,
 "ultimo_pregao": "2026-12-30",
-"volume": 1322458
+"volume": 1322459
 },
 "C1RR34": {
 "isin": "BRC1RRBDR009",
@@ -3513,7 +3513,7 @@
 "tipo": "DRN",
 "ultimo_preco": 10.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 914572
+"volume": 914573
 },
 "C2AC34": {
 "isin": "BRC2ACBDR005",
@@ -3523,7 +3523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.23,
 "ultimo_pregao": "2026-12-30",
-"volume": 10758
+"volume": 10757
 },
 "C2CA34": {
 "isin": "BRC2CABDR005",
@@ -3543,7 +3543,7 @@
 "tipo": "DRN",
 "ultimo_preco": 51.6,
 "ultimo_pregao": "2026-12-29",
-"volume": 1592995
+"volume": 1592994
 },
 "C2GN34": {
 "isin": "BRC2GNBDR009",
@@ -3553,7 +3553,7 @@
 "tipo": "DRN",
 "ultimo_preco": 34.56,
 "ultimo_pregao": "2026-12-18",
-"volume": 85822
+"volume": 85823
 },
 "C2HD34": {
 "isin": "BRC2HDBDR008",
@@ -3573,7 +3573,7 @@
 "tipo": "DRN",
 "ultimo_preco": 24.13,
 "ultimo_pregao": "2026-12-28",
-"volume": 78038
+"volume": 78037
 },
 "C2OI34": {
 "isin": "BRC2OIBDR003",
@@ -3583,7 +3583,7 @@
 "tipo": "DRN",
 "ultimo_preco": 21.33,
 "ultimo_pregao": "2026-12-30",
-"volume": 61774436
+"volume": 61774437
 },
 "C2OL34": {
 "isin": "BRC2OLBDR007",
@@ -3593,7 +3593,7 @@
 "tipo": "DRN",
 "ultimo_preco": 117.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 527513
+"volume": 527512
 },
 "C2OU34": {
 "isin": "BRC2OUBDR008",
@@ -3633,7 +3633,7 @@
 "tipo": "DRN",
 "ultimo_preco": 28.11,
 "ultimo_pregao": "2026-12-30",
-"volume": 20210
+"volume": 20209
 },
 "C2RW34": {
 "isin": "BRC2RWBDR007",
@@ -3643,7 +3643,7 @@
 "tipo": "DRN",
 "ultimo_preco": 70.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 67625929
+"volume": 67625930
 },
 "CAON34": {
 "isin": "BRCAONBDR009",
@@ -3653,7 +3653,7 @@
 "tipo": "DRN",
 "ultimo_preco": 61.07,
 "ultimo_pregao": "2026-12-28",
-"volume": 657542
+"volume": 657541
 },
 "CATP34": {
 "isin": "BRCATPBDR003",
@@ -3683,7 +3683,7 @@
 "tipo": "DRN",
 "ultimo_preco": 17.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 1848055
+"volume": 1848056
 },
 "CHDC34": {
 "isin": "BRCHDCBDR000",
@@ -3723,7 +3723,7 @@
 "tipo": "DRN",
 "ultimo_preco": 122.29,
 "ultimo_pregao": "2026-12-30",
-"volume": 11515016
+"volume": 11515017
 },
 "CINF34": {
 "isin": "BRCINFBDR000",
@@ -3733,7 +3733,7 @@
 "tipo": "DRN",
 "ultimo_preco": 499.29,
 "ultimo_pregao": "2026-12-18",
-"volume": 21145
+"volume": 21144
 },
 "CLOV34": {
 "isin": "BRCLOVBDR009",
@@ -3753,7 +3753,7 @@
 "tipo": "DRN",
 "ultimo_preco": 147.9,
 "ultimo_pregao": "2026-12-28",
-"volume": 34577
+"volume": 34579
 },
 "CMCS34": {
 "isin": "BRCMCSBDR008",
@@ -3763,7 +3763,7 @@
 "tipo": "DRN",
 "ultimo_preco": 31.41,
 "ultimo_pregao": "2026-12-30",
-"volume": 1734047
+"volume": 1734046
 },
 "CNIC34": {
 "isin": "BRCNICBDR007",
@@ -3773,7 +3773,7 @@
 "tipo": "DRN",
 "ultimo_preco": 29.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 159207
+"volume": 159206
 },
 "COCA34": {
 "isin": "BRCOCABDR002",
@@ -3793,7 +3793,7 @@
 "tipo": "DRN",
 "ultimo_preco": 28.53,
 "ultimo_pregao": "2026-12-22",
-"volume": 4495
+"volume": 4494
 },
 "COLG34": {
 "isin": "BRCOLGBDR000",
@@ -3803,7 +3803,7 @@
 "tipo": "DRN",
 "ultimo_preco": 78.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 1183525
+"volume": 1183527
 },
 "COLO39": {
 "isin": "BRCOLOBDR004",
@@ -3813,7 +3813,7 @@
 "tipo": "DRE",
 "ultimo_preco": 48.61,
 "ultimo_pregao": "2026-12-28",
-"volume": 24610
+"volume": 24611
 },
 "COPH34": {
 "isin": "BRCOPHBDR009",
@@ -3833,7 +3833,7 @@
 "tipo": "DRN",
 "ultimo_preco": 10.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 423961
+"volume": 423960
 },
 "COWC34": {
 "isin": "BRCOWCBDR006",
@@ -3843,7 +3843,7 @@
 "tipo": "DRN",
 "ultimo_preco": 149.64,
 "ultimo_pregao": "2026-12-30",
-"volume": 12669817
+"volume": 12669816
 },
 "CPRL34": {
 "isin": "BRCPRLBDR004",
@@ -3853,7 +3853,7 @@
 "tipo": "DRN",
 "ultimo_preco": 128.05,
 "ultimo_pregao": "2026-12-22",
-"volume": 332166
+"volume": 332165
 },
 "CRIN34": {
 "isin": "BRCRINBDR005",
@@ -3883,7 +3883,7 @@
 "tipo": "DRN",
 "ultimo_preco": 156.65,
 "ultimo_pregao": "2026-12-30",
-"volume": 13213194
+"volume": 13213195
 },
 "CSXC34": {
 "isin": "BRCSXCBDR005",
@@ -3893,7 +3893,7 @@
 "tipo": "DRN",
 "ultimo_preco": 140.64,
 "ultimo_pregao": "2026-12-28",
-"volume": 1280351
+"volume": 1280350
 },
 "CTGP34": {
 "isin": "BRCTGPBDR000",
@@ -3903,7 +3903,7 @@
 "tipo": "DRN",
 "ultimo_preco": 105.92,
 "ultimo_pregao": "2026-12-30",
-"volume": 8195380
+"volume": 8195381
 },
 "CTSH34": {
 "isin": "BRCTSHBDR002",
@@ -3933,7 +3933,7 @@
 "tipo": "DRN",
 "ultimo_preco": 115.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 37947099
+"volume": 37947096
 },
 "D1EL34": {
 "isin": "BRD1ELBDR009",
@@ -3943,7 +3943,7 @@
 "tipo": "DRN",
 "ultimo_preco": 81.21,
 "ultimo_pregao": "2026-12-30",
-"volume": 128875421
+"volume": 128875423
 },
 "D1EX34": {
 "isin": "BRD1EXBDR004",
@@ -3953,7 +3953,7 @@
 "tipo": "DRN",
 "ultimo_preco": 9.32,
 "ultimo_pregao": "2026-12-30",
-"volume": 28689
+"volume": 28688
 },
 "D1LR34": {
 "isin": "BRD1LRBDR001",
@@ -3973,7 +3973,7 @@
 "tipo": "DRN",
 "ultimo_preco": 22.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 144738
+"volume": 144739
 },
 "D1OM34": {
 "isin": "BRD1OMBDR006",
@@ -3993,7 +3993,7 @@
 "tipo": "DRN",
 "ultimo_preco": 37.72,
 "ultimo_pregao": "2026-12-30",
-"volume": 37796
+"volume": 37797
 },
 "D1RI34": {
 "isin": "BRD1RIBDR007",
@@ -4013,7 +4013,7 @@
 "tipo": "DRN",
 "ultimo_preco": 189.5,
 "ultimo_pregao": "2026-12-16",
-"volume": 388
+"volume": 387
 },
 "D1VN34": {
 "isin": "BRD1VNBDR009",
@@ -4023,7 +4023,7 @@
 "tipo": "DRN",
 "ultimo_preco": 247.75,
 "ultimo_pregao": "2026-12-07",
-"volume": 2234
+"volume": 2233
 },
 "D1XC34": {
 "isin": "BRD1XCBDR008",
@@ -4053,7 +4053,7 @@
 "tipo": "DRN",
 "ultimo_preco": 65.73,
 "ultimo_pregao": "2026-12-30",
-"volume": 60752
+"volume": 60751
 },
 "D2KN34": {
 "isin": "BRD2KNBDR000",
@@ -4063,7 +4063,7 @@
 "tipo": "DRN",
 "ultimo_preco": 16.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 42417
+"volume": 42416
 },
 "D2OC34": {
 "isin": "BRD2OCBDR005",
@@ -4093,7 +4093,7 @@
 "tipo": "DRN",
 "ultimo_preco": 43.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 269926
+"volume": 269925
 },
 "D2TC34": {
 "isin": "BRD2TCBDR004",
@@ -4133,7 +4133,7 @@
 "tipo": "DRN",
 "ultimo_preco": 80.32,
 "ultimo_pregao": "2026-12-30",
-"volume": 37921
+"volume": 37920
 },
 "DEEC34": {
 "isin": "BRDEECBDR003",
@@ -4163,7 +4163,7 @@
 "tipo": "DRN",
 "ultimo_preco": 30.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 372274
+"volume": 372273
 },
 "DGCO34": {
 "isin": "BRDGCOBDR007",
@@ -4173,7 +4173,7 @@
 "tipo": "DRN",
 "ultimo_preco": 33.75,
 "ultimo_pregao": "2026-12-29",
-"volume": 9288
+"volume": 9287
 },
 "DHER34": {
 "isin": "BRDHERBDR004",
@@ -4183,7 +4183,7 @@
 "tipo": "DRN",
 "ultimo_preco": 48.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 527969
+"volume": 527968
 },
 "DISB34": {
 "isin": "BRDISBBDR006",
@@ -4213,7 +4213,7 @@
 "tipo": "DRE",
 "ultimo_preco": 57.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 30474664
+"volume": 30474667
 },
 "DTCR39": {
 "isin": "BRDTCRBDR003",
@@ -4223,7 +4223,7 @@
 "tipo": "DRE",
 "ultimo_preco": 71.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 503356
+"volume": 503355
 },
 "DUKB34": {
 "isin": "BRDUKBBDR008",
@@ -4233,7 +4233,7 @@
 "tipo": "DRN",
 "ultimo_preco": 736.12,
 "ultimo_pregao": "2026-12-28",
-"volume": 772335
+"volume": 772334
 },
 "DUOL34": {
 "isin": "BRDUOLBDR009",
@@ -4253,7 +4253,7 @@
 "tipo": "DRN",
 "ultimo_preco": 925.9,
 "ultimo_pregao": "2026-12-29",
-"volume": 129750
+"volume": 129749
 },
 "E1CL34": {
 "isin": "BRE1CLBDR002",
@@ -4263,7 +4263,7 @@
 "tipo": "DRN",
 "ultimo_preco": 87.39,
 "ultimo_pregao": "2026-12-30",
-"volume": 2770
+"volume": 2769
 },
 "E1CO34": {
 "isin": "BRE1COBDR006",
@@ -4293,7 +4293,7 @@
 "tipo": "DRN",
 "ultimo_preco": 181.08,
 "ultimo_pregao": "2026-12-23",
-"volume": 9423
+"volume": 9424
 },
 "E1LV34": {
 "isin": "BRE1LVBDR002",
@@ -4313,7 +4313,7 @@
 "tipo": "DRN",
 "ultimo_preco": 160.32,
 "ultimo_pregao": "2026-12-29",
-"volume": 2432
+"volume": 2433
 },
 "E1MR34": {
 "isin": "BRE1MRBDR008",
@@ -4323,7 +4323,7 @@
 "tipo": "DRN",
 "ultimo_preco": 77.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 19151
+"volume": 19152
 },
 "E1OG34": {
 "isin": "BRE1OGBDR007",
@@ -4343,7 +4343,7 @@
 "tipo": "DRN",
 "ultimo_preco": 111.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 292013
+"volume": 292012
 },
 "E1RI34": {
 "isin": "BRE1RIBDR006",
@@ -4353,7 +4353,7 @@
 "tipo": "DRN",
 "ultimo_preco": 30.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 6642
+"volume": 6641
 },
 "E1SS34": {
 "isin": "BRE1SSBDR003",
@@ -4373,7 +4373,7 @@
 "tipo": "DRN",
 "ultimo_preco": 135.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 8414722
+"volume": 8414723
 },
 "E1XC34": {
 "isin": "BRE1XCBDR007",
@@ -4383,7 +4383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 61.2,
 "ultimo_pregao": "2026-12-28",
-"volume": 39649
+"volume": 39650
 },
 "E1XR34": {
 "isin": "BRE1XRBDR005",
@@ -4393,7 +4393,7 @@
 "tipo": "DRN",
 "ultimo_preco": 74.8,
 "ultimo_pregao": "2026-12-29",
-"volume": 4052
+"volume": 4053
 },
 "E2AG34": {
 "isin": "BRE2AGBDR004",
@@ -4403,7 +4403,7 @@
 "tipo": "DRN",
 "ultimo_preco": 59.75,
 "ultimo_pregao": "2026-12-30",
-"volume": 369998
+"volume": 369997
 },
 "E2EF34": {
 "isin": "BRE2EFBDR008",
@@ -4413,7 +4413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 2.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 2735
+"volume": 2734
 },
 "E2NO34": {
 "isin": "BRE2NOBDR001",
@@ -4443,7 +4443,7 @@
 "tipo": "DRN",
 "ultimo_preco": 45.15,
 "ultimo_pregao": "2026-12-28",
-"volume": 2375
+"volume": 2376
 },
 "E2PA34": {
 "isin": "BRE2PABDR005",
@@ -4483,7 +4483,7 @@
 "tipo": "DRE",
 "ultimo_preco": 31.49,
 "ultimo_pregao": "2026-12-30",
-"volume": 932728
+"volume": 932727
 },
 "EBAY34": {
 "isin": "BREBAYBDR009",
@@ -4493,7 +4493,7 @@
 "tipo": "DRN",
 "ultimo_preco": 275.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 695059
+"volume": 695060
 },
 "EDEN39": {
 "isin": "BREDENBDR000",
@@ -4503,7 +4503,7 @@
 "tipo": "DRE",
 "ultimo_preco": 42.84,
 "ultimo_pregao": "2026-12-23",
-"volume": 1588
+"volume": 1589
 },
 "EIDO39": {
 "isin": "BREIDOBDR009",
@@ -4513,7 +4513,7 @@
 "tipo": "DRE",
 "ultimo_preco": 29.07,
 "ultimo_pregao": "2026-12-30",
-"volume": 88156
+"volume": 88155
 },
 "ELCI34": {
 "isin": "BRELCIBDR007",
@@ -4523,7 +4523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 24.07,
 "ultimo_pregao": "2026-12-29",
-"volume": 44277
+"volume": 44276
 },
 "EPHE39": {
 "isin": "BREPHEBDR006",
@@ -4563,7 +4563,7 @@
 "tipo": "DRE",
 "ultimo_preco": 66.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 1073092
+"volume": 1073093
 },
 "EVEB31": {
 "isin": "BREVEBBDR007",
@@ -4653,7 +4653,7 @@
 "tipo": "DRN",
 "ultimo_preco": 668.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 16081778
+"volume": 16081776
 },
 "F1IS34": {
 "isin": "BRF1ISBDR003",
@@ -4683,7 +4683,7 @@
 "tipo": "DRN",
 "ultimo_preco": 8.71,
 "ultimo_pregao": "2026-12-30",
-"volume": 365980
+"volume": 365981
 },
 "F1RA34": {
 "isin": "BRF1RABDR002",
@@ -4703,7 +4703,7 @@
 "tipo": "DRN",
 "ultimo_preco": 12.43,
 "ultimo_pregao": "2026-12-30",
-"volume": 952647
+"volume": 952646
 },
 "F1TN34": {
 "isin": "BRF1TNBDR001",
@@ -4713,7 +4713,7 @@
 "tipo": "DRN",
 "ultimo_preco": 103.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 55433510
+"volume": 55433509
 },
 "F2IC34": {
 "isin": "BRF2ICBDR005",
@@ -4723,7 +4723,7 @@
 "tipo": "DRN",
 "ultimo_preco": 79.5,
 "ultimo_pregao": "2026-12-29",
-"volume": 1024512
+"volume": 1024511
 },
 "F2IV34": {
 "isin": "BRF2IVBDR005",
@@ -4733,7 +4733,7 @@
 "tipo": "DRN",
 "ultimo_preco": 10.11,
 "ultimo_pregao": "2026-12-29",
-"volume": 92770
+"volume": 92771
 },
 "F2NV34": {
 "isin": "BRF2NVBDR005",
@@ -4743,7 +4743,7 @@
 "tipo": "DRN",
 "ultimo_preco": 8.03,
 "ultimo_pregao": "2026-12-30",
-"volume": 100292
+"volume": 100294
 },
 "F2RS34": {
 "isin": "BRF2RSBDR002",
@@ -4753,7 +4753,7 @@
 "tipo": "DRN",
 "ultimo_preco": 20.43,
 "ultimo_pregao": "2026-12-18",
-"volume": 298903
+"volume": 298902
 },
 "F2VR34": {
 "isin": "BRF2VRBDR006",
@@ -4763,7 +4763,7 @@
 "tipo": "DRN",
 "ultimo_preco": 2.31,
 "ultimo_pregao": "2026-12-30",
-"volume": 50760
+"volume": 50758
 },
 "FASL34": {
 "isin": "BRFASLBDR007",
@@ -4783,7 +4783,7 @@
 "tipo": "DRN",
 "ultimo_preco": 95.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 22799182
+"volume": 22799180
 },
 "FDMO34": {
 "isin": "BRFDMOBDR008",
@@ -4793,7 +4793,7 @@
 "tipo": "DRN",
 "ultimo_preco": 70.84,
 "ultimo_pregao": "2026-12-30",
-"volume": 671856
+"volume": 671855
 },
 "FDXB34": {
 "isin": "BRFDXBBDR002",
@@ -4873,7 +4873,7 @@
 "tipo": "DRN",
 "ultimo_preco": 7.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 2375263
+"volume": 2375262
 },
 "G1FI34": {
 "isin": "BRG1FIBDR009",
@@ -4913,7 +4913,7 @@
 "tipo": "DRN",
 "ultimo_preco": 149.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 28949849
+"volume": 28949848
 },
 "G1MI34": {
 "isin": "BRG1MIBDR005",
@@ -4923,7 +4923,7 @@
 "tipo": "DRN",
 "ultimo_preco": 58.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 236647
+"volume": 236649
 },
 "G1PC34": {
 "isin": "BRG1PCBDR001",
@@ -4943,7 +4943,7 @@
 "tipo": "DRN",
 "ultimo_preco": 128.43,
 "ultimo_pregao": "2026-12-29",
-"volume": 846182
+"volume": 846181
 },
 "G1RM34": {
 "isin": "BRG1RMBDR006",
@@ -4953,7 +4953,7 @@
 "tipo": "DRN",
 "ultimo_preco": 101.3,
 "ultimo_pregao": "2026-12-29",
-"volume": 246350
+"volume": 246352
 },
 "G1SK34": {
 "isin": "BRG1SKBDR008",
@@ -4963,7 +4963,7 @@
 "tipo": "DRN",
 "ultimo_preco": 55.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 283024
+"volume": 283025
 },
 "G1TR39": {
 "isin": "BRG1TRBDR001",
@@ -5043,7 +5043,7 @@
 "tipo": "DRN",
 "ultimo_preco": 2172.96,
 "ultimo_pregao": "2026-12-29",
-"volume": 249029
+"volume": 249030
 },
 "GDXB39": {
 "isin": "BRGDXBBDR000",
@@ -5053,7 +5053,7 @@
 "tipo": "DRE",
 "ultimo_preco": 142.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 22697654
+"volume": 22697655
 },
 "GEHC34": {
 "isin": "BRGEHCBDR009",
@@ -5063,7 +5063,7 @@
 "tipo": "DRN",
 "ultimo_preco": 56.34,
 "ultimo_pregao": "2026-12-10",
-"volume": 342
+"volume": 341
 },
 "GEOO34": {
 "isin": "BRGEOOBDR000",
@@ -5073,7 +5073,7 @@
 "tipo": "DRN",
 "ultimo_preco": 100.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 1525949
+"volume": 1525948
 },
 "GILD34": {
 "isin": "BRGILDBDR000",
@@ -5083,7 +5083,7 @@
 "tipo": "DRN",
 "ultimo_preco": 78.48,
 "ultimo_pregao": "2026-12-30",
-"volume": 1399545
+"volume": 1399542
 },
 "GMCO34": {
 "isin": "BRGMCOBDR008",
@@ -5093,7 +5093,7 @@
 "tipo": "DRN",
 "ultimo_preco": 129.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 1481716
+"volume": 1481718
 },
 "GOEX39": {
 "isin": "BRGOEXBDR001",
@@ -5113,7 +5113,7 @@
 "tipo": "DRN",
 "ultimo_preco": 134.67,
 "ultimo_pregao": "2026-12-30",
-"volume": 1042398216
+"volume": 1042398218
 },
 "GOGL35": {
 "isin": "BRGOGLBDR019",
@@ -5123,7 +5123,7 @@
 "tipo": "DRN",
 "ultimo_preco": 132.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 3401835
+"volume": 3401833
 },
 "GPRK34": {
 "isin": "BRGPRKBDR007",
@@ -5143,7 +5143,7 @@
 "tipo": "DRN",
 "ultimo_preco": 4.24,
 "ultimo_pregao": "2026-12-30",
-"volume": 1282445
+"volume": 1282446
 },
 "GPSI34": {
 "isin": "BRGPSIBDR009",
@@ -5163,7 +5163,7 @@
 "tipo": "DR1",
 "ultimo_preco": 7.45,
 "ultimo_pregao": "2026-12-30",
-"volume": 157482
+"volume": 157484
 },
 "GSGI34": {
 "isin": "BRGSGIBDR008",
@@ -5173,7 +5173,7 @@
 "tipo": "DRN",
 "ultimo_preco": 154.16,
 "ultimo_pregao": "2026-12-30",
-"volume": 40878178
+"volume": 40878177
 },
 "H1AS34": {
 "isin": "BRH1ASBDR008",
@@ -5183,7 +5183,7 @@
 "tipo": "DRN",
 "ultimo_preco": 298.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 24725
+"volume": 24726
 },
 "H1BA34": {
 "isin": "BRH1BABDR004",
@@ -5193,7 +5193,7 @@
 "tipo": "DRN",
 "ultimo_preco": 75.92,
 "ultimo_pregao": "2026-12-21",
-"volume": 122767
+"volume": 122768
 },
 "H1CA34": {
 "isin": "BRH1CABDR002",
@@ -5213,7 +5213,7 @@
 "tipo": "DRN",
 "ultimo_preco": 30.77,
 "ultimo_pregao": "2026-12-30",
-"volume": 38891
+"volume": 38890
 },
 "H1EI34": {
 "isin": "BRH1EIBDR001",
@@ -5223,7 +5223,7 @@
 "tipo": "DRN",
 "ultimo_preco": 199.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 17448
+"volume": 17449
 },
 "H1FC34": {
 "isin": "BRH1FCBDR001",
@@ -5263,7 +5263,7 @@
 "tipo": "DRN",
 "ultimo_preco": 22.3,
 "ultimo_pregao": "2026-12-21",
-"volume": 2356
+"volume": 2357
 },
 "H1LT34": {
 "isin": "BRH1LTBDR003",
@@ -5273,7 +5273,7 @@
 "tipo": "DRN",
 "ultimo_preco": 87.66,
 "ultimo_pregao": "2026-12-15",
-"volume": 9295
+"volume": 9294
 },
 "H1OG34": {
 "isin": "BRH1OGBDR004",
@@ -5293,7 +5293,7 @@
 "tipo": "DRN",
 "ultimo_preco": 281.82,
 "ultimo_pregao": "2026-12-30",
-"volume": 2184813
+"volume": 2184812
 },
 "H1RL34": {
 "isin": "BRH1RLBDR007",
@@ -5303,7 +5303,7 @@
 "tipo": "DRN",
 "ultimo_preco": 107.0,
 "ultimo_pregao": "2026-12-28",
-"volume": 328193
+"volume": 328192
 },
 "H1SB34": {
 "isin": "BRH1SBBDR006",
@@ -5313,7 +5313,7 @@
 "tipo": "DRN",
 "ultimo_preco": 111.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 2535429
+"volume": 2535428
 },
 "H1ST34": {
 "isin": "BRH1STBDR008",
@@ -5323,7 +5323,7 @@
 "tipo": "DRN",
 "ultimo_preco": 146.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 201494
+"volume": 201493
 },
 "H1TH34": {
 "isin": "BRH1THBDR001",
@@ -5343,7 +5343,7 @@
 "tipo": "DRN",
 "ultimo_preco": 56.04,
 "ultimo_pregao": "2026-12-29",
-"volume": 210186
+"volume": 210185
 },
 "H2TA34": {
 "isin": "BRH2TABDR004",
@@ -5363,7 +5363,7 @@
 "tipo": "DRN",
 "ultimo_preco": 18.16,
 "ultimo_pregao": "2026-12-30",
-"volume": 96115
+"volume": 96117
 },
 "HALI34": {
 "isin": "BRHALIBDR004",
@@ -5373,7 +5373,7 @@
 "tipo": "DRN",
 "ultimo_preco": 177.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 1529058
+"volume": 1529059
 },
 "HIWP34": {
 "isin": "BRHIWPBDR009",
@@ -5403,7 +5403,7 @@
 "tipo": "DRN",
 "ultimo_preco": 68.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 1363289
+"volume": 1363287
 },
 "HONB34": {
 "isin": "BRHONBBDR006",
@@ -5413,7 +5413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1335.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 580684
+"volume": 580683
 },
 "HOND34": {
 "isin": "BRHONDBDR002",
@@ -5423,7 +5423,7 @@
 "tipo": "DRN",
 "ultimo_preco": 202.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 381504
+"volume": 381502
 },
 "HPQB34": {
 "isin": "BRHPQBBDR006",
@@ -5433,7 +5433,7 @@
 "tipo": "DRN",
 "ultimo_preco": 183.16,
 "ultimo_pregao": "2026-12-30",
-"volume": 2910460
+"volume": 2910459
 },
 "HSHY34": {
 "isin": "BRHSHYBDR001",
@@ -5443,7 +5443,7 @@
 "tipo": "DRN",
 "ultimo_preco": 66.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 1003596
+"volume": 1003595
 },
 "HYEM39": {
 "isin": "BRHYEMBDR001",
@@ -5453,7 +5453,7 @@
 "tipo": "DRE",
 "ultimo_preco": 36.09,
 "ultimo_pregao": "2026-12-14",
-"volume": 247369
+"volume": 247368
 },
 "I1BN34": {
 "isin": "BRI1BNBDR006",
@@ -5473,7 +5473,7 @@
 "tipo": "DRN",
 "ultimo_preco": 86.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 129604
+"volume": 129603
 },
 "I1DX34": {
 "isin": "BRI1DXBDR001",
@@ -5493,7 +5493,7 @@
 "tipo": "DRN",
 "ultimo_preco": 65.64,
 "ultimo_pregao": "2026-12-18",
-"volume": 28153
+"volume": 28154
 },
 "I1FO34": {
 "isin": "BRI1FOBDR005",
@@ -5523,7 +5523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 266.22,
 "ultimo_pregao": "2026-12-30",
-"volume": 666766
+"volume": 666765
 },
 "I1NC34": {
 "isin": "BRI1NCBDR004",
@@ -5533,7 +5533,7 @@
 "tipo": "DRN",
 "ultimo_preco": 322.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 313725
+"volume": 313726
 },
 "I1PC34": {
 "isin": "BRI1PCBDR009",
@@ -5583,7 +5583,7 @@
 "tipo": "DRN",
 "ultimo_preco": 55.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 197954
+"volume": 197953
 },
 "I1SR34": {
 "isin": "BRI1SRBDR001",
@@ -5613,7 +5613,7 @@
 "tipo": "DRN",
 "ultimo_preco": 24.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 264
+"volume": 265
 },
 "I2ND34": {
 "isin": "BRI2NDBDR000",
@@ -5623,7 +5623,7 @@
 "tipo": "DRN",
 "ultimo_preco": 8.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 19301
+"volume": 19302
 },
 "I2NG34": {
 "isin": "BRI2NGBDR003",
@@ -5633,7 +5633,7 @@
 "tipo": "DRN",
 "ultimo_preco": 61.14,
 "ultimo_pregao": "2026-12-22",
-"volume": 1025
+"volume": 1026
 },
 "I2NV34": {
 "isin": "BRI2NVBDR002",
@@ -5663,7 +5663,7 @@
 "tipo": "DRE",
 "ultimo_preco": 52.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 81036362
+"volume": 81036364
 },
 "IBKR34": {
 "isin": "BRIBKRBDR003",
@@ -5673,7 +5673,7 @@
 "tipo": "DRN",
 "ultimo_preco": 29.19,
 "ultimo_pregao": "2026-12-29",
-"volume": 33001
+"volume": 33002
 },
 "IBMB34": {
 "isin": "BRIBMBBDR003",
@@ -5683,7 +5683,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1630.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 6687645
+"volume": 6687648
 },
 "ICLR34": {
 "isin": "BRICLRBDR009",
@@ -5703,7 +5703,7 @@
 "tipo": "DRN",
 "ultimo_preco": 22.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 634027732
+"volume": 634027731
 },
 "INGG34": {
 "isin": "BRINGGBDR009",
@@ -5713,7 +5713,7 @@
 "tipo": "DRN",
 "ultimo_preco": 168.93,
 "ultimo_pregao": "2026-12-30",
-"volume": 243568
+"volume": 243565
 },
 "INTU34": {
 "isin": "BRINTUBDR003",
@@ -5723,7 +5723,7 @@
 "tipo": "DRN",
 "ultimo_preco": 35.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 1053605
+"volume": 1053606
 },
 "ITLC34": {
 "isin": "BRITLCBDR005",
@@ -5763,7 +5763,7 @@
 "tipo": "DRN",
 "ultimo_preco": 228.8,
 "ultimo_pregao": "2026-12-28",
-"volume": 147104
+"volume": 147103
 },
 "J2AZ34": {
 "isin": "BRJ2AZBDR009",
@@ -5773,7 +5773,7 @@
 "tipo": "DRN",
 "ultimo_preco": 88.38,
 "ultimo_pregao": "2026-12-30",
-"volume": 228410
+"volume": 228411
 },
 "J2BL34": {
 "isin": "BRJ2BLBDR007",
@@ -5783,7 +5783,7 @@
 "tipo": "DRN",
 "ultimo_preco": 208.95,
 "ultimo_pregao": "2026-12-30",
-"volume": 273634
+"volume": 273633
 },
 "J2WA34": {
 "isin": "BRJ2WABDR006",
@@ -5793,7 +5793,7 @@
 "tipo": "DRN",
 "ultimo_preco": 52.42,
 "ultimo_pregao": "2026-12-29",
-"volume": 242695
+"volume": 242696
 },
 "JBSS32": {
 "isin": "BRJBSSBDR002",
@@ -5803,7 +5803,7 @@
 "tipo": "DR2",
 "ultimo_preco": 81.65,
 "ultimo_pregao": "2026-12-30",
-"volume": 3658720403
+"volume": 3658720405
 },
 "JDCO34": {
 "isin": "BRJDCOBDR001",
@@ -5833,7 +5833,7 @@
 "tipo": "DRE",
 "ultimo_preco": 54.23,
 "ultimo_pregao": "2026-12-30",
-"volume": 1036701
+"volume": 1036700
 },
 "JNJB34": {
 "isin": "BRJNJBBDR002",
@@ -5843,7 +5843,7 @@
 "tipo": "DRN",
 "ultimo_preco": 98.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 15478197
+"volume": 15478199
 },
 "JPEM39": {
 "isin": "BRJPEMBDR005",
@@ -5853,7 +5853,7 @@
 "tipo": "DRE",
 "ultimo_preco": 68.68,
 "ultimo_pregao": "2026-12-29",
-"volume": 478
+"volume": 479
 },
 "JPHY39": {
 "isin": "BRJPHYBDR003",
@@ -5893,7 +5893,7 @@
 "tipo": "DRN",
 "ultimo_preco": 176.81,
 "ultimo_pregao": "2026-12-30",
-"volume": 101261129
+"volume": 101261130
 },
 "JQUA39": {
 "isin": "BRJQUABDR004",
@@ -5903,7 +5903,7 @@
 "tipo": "DRE",
 "ultimo_preco": 106.51,
 "ultimo_pregao": "2026-12-29",
-"volume": 2207814
+"volume": 2207813
 },
 "JTEK39": {
 "isin": "BRJTEKBDR001",
@@ -5913,7 +5913,7 @@
 "tipo": "DRE",
 "ultimo_preco": 52.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 438550
+"volume": 438549
 },
 "K1BF34": {
 "isin": "BRK1BFBDR008",
@@ -5963,7 +5963,7 @@
 "tipo": "DRN",
 "ultimo_preco": 64.62,
 "ultimo_pregao": "2026-12-10",
-"volume": 13958
+"volume": 13959
 },
 "K1SG34": {
 "isin": "BRK1SGBDR000",
@@ -5973,7 +5973,7 @@
 "tipo": "DRN",
 "ultimo_preco": 856.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 92620
+"volume": 92619
 },
 "K1SS34": {
 "isin": "BRK1SSBDR005",
@@ -5983,7 +5983,7 @@
 "tipo": "DRN",
 "ultimo_preco": 129.24,
 "ultimo_pregao": "2026-12-28",
-"volume": 38382
+"volume": 38381
 },
 "K1TC34": {
 "isin": "BRK1TCBDR007",
@@ -6013,7 +6013,7 @@
 "tipo": "DRN",
 "ultimo_preco": 6.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 194747
+"volume": 194748
 },
 "KHCB34": {
 "isin": "BRKHCBBDR007",
@@ -6023,7 +6023,7 @@
 "tipo": "DRN",
 "ultimo_preco": 34.65,
 "ultimo_pregao": "2026-12-30",
-"volume": 134088
+"volume": 134089
 },
 "KMBB34": {
 "isin": "BRKMBBBDR009",
@@ -6033,7 +6033,7 @@
 "tipo": "DRN",
 "ultimo_preco": 577.1,
 "ultimo_pregao": "2026-12-29",
-"volume": 222910
+"volume": 222912
 },
 "KMIC34": {
 "isin": "BRKMICBDR002",
@@ -6043,7 +6043,7 @@
 "tipo": "DRN",
 "ultimo_preco": 62.52,
 "ultimo_pregao": "2026-12-22",
-"volume": 130146
+"volume": 130147
 },
 "L1AM34": {
 "isin": "BRL1AMBDR005",
@@ -6063,7 +6063,7 @@
 "tipo": "DRN",
 "ultimo_preco": 78.72,
 "ultimo_pregao": "2026-12-29",
-"volume": 10099
+"volume": 10100
 },
 "L1EN34": {
 "isin": "BRL1ENBDR005",
@@ -6073,7 +6073,7 @@
 "tipo": "DRN",
 "ultimo_preco": 44.32,
 "ultimo_pregao": "2026-12-23",
-"volume": 227032
+"volume": 227033
 },
 "L1HX34": {
 "isin": "BRL1HXBDR007",
@@ -6083,7 +6083,7 @@
 "tipo": "DRN",
 "ultimo_preco": 391.95,
 "ultimo_pregao": "2026-12-30",
-"volume": 80046
+"volume": 80045
 },
 "L1MN34": {
 "isin": "BRL1MNBDR008",
@@ -6103,7 +6103,7 @@
 "tipo": "DRN",
 "ultimo_preco": 602.4,
 "ultimo_pregao": "2026-12-28",
-"volume": 40699
+"volume": 40698
 },
 "L1RC34": {
 "isin": "BRL1RCBDR000",
@@ -6113,7 +6113,7 @@
 "tipo": "DRN",
 "ultimo_preco": 24.58,
 "ultimo_pregao": "2026-12-30",
-"volume": 31247505
+"volume": 31247503
 },
 "L1TM34": {
 "isin": "BRL1TMBDR005",
@@ -6133,7 +6133,7 @@
 "tipo": "DRN",
 "ultimo_preco": 140.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 872751
+"volume": 872752
 },
 "L1VS34": {
 "isin": "BRL1VSBDR008",
@@ -6163,7 +6163,7 @@
 "tipo": "DRN",
 "ultimo_preco": 136.08,
 "ultimo_pregao": "2026-12-30",
-"volume": 488079
+"volume": 488078
 },
 "L1YG34": {
 "isin": "BRL1YGBDR007",
@@ -6173,7 +6173,7 @@
 "tipo": "DRN",
 "ultimo_preco": 27.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 163161
+"volume": 163162
 },
 "L1YV34": {
 "isin": "BRL1YVBDR006",
@@ -6223,7 +6223,7 @@
 "tipo": "DRN",
 "ultimo_preco": 131.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 1441076
+"volume": 1441077
 },
 "LILY34": {
 "isin": "BRLILYBDR006",
@@ -6233,7 +6233,7 @@
 "tipo": "DRN",
 "ultimo_preco": 256.08,
 "ultimo_pregao": "2026-12-30",
-"volume": 152130696
+"volume": 152130695
 },
 "LKFT34": {
 "isin": "BRLKFTBDR004",
@@ -6243,7 +6243,7 @@
 "tipo": "DRN",
 "ultimo_preco": 9.66,
 "ultimo_pregao": "2026-12-30",
-"volume": 3262
+"volume": 3265
 },
 "LMTB34": {
 "isin": "BRLMTBBDR009",
@@ -6253,7 +6253,7 @@
 "tipo": "DRN",
 "ultimo_preco": 3604.41,
 "ultimo_pregao": "2026-12-30",
-"volume": 875462
+"volume": 875464
 },
 "LOWC34": {
 "isin": "BRLOWCBDR007",
@@ -6263,7 +6263,7 @@
 "tipo": "DRN",
 "ultimo_preco": 62.7,
 "ultimo_pregao": "2026-12-28",
-"volume": 15987
+"volume": 15988
 },
 "M1CB34": {
 "isin": "BRM1CBBDR003",
@@ -6273,7 +6273,7 @@
 "tipo": "DRN",
 "ultimo_preco": 203.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 50283
+"volume": 50282
 },
 "M1CH34": {
 "isin": "BRM1CHBDR000",
@@ -6343,7 +6343,7 @@
 "tipo": "DRN",
 "ultimo_preco": 604.5,
 "ultimo_pregao": "2026-12-17",
-"volume": 81337
+"volume": 81336
 },
 "M1MC34": {
 "isin": "BRM1MCBDR000",
@@ -6353,7 +6353,7 @@
 "tipo": "DRN",
 "ultimo_preco": 76.48,
 "ultimo_pregao": "2026-12-29",
-"volume": 59700
+"volume": 59699
 },
 "M1NS34": {
 "isin": "BRM1NSBDR004",
@@ -6373,7 +6373,7 @@
 "tipo": "DRN",
 "ultimo_preco": 134.08,
 "ultimo_pregao": "2026-12-30",
-"volume": 384802
+"volume": 384803
 },
 "M1RN34": {
 "isin": "BRM1RNBDR006",
@@ -6383,7 +6383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 74.15,
 "ultimo_pregao": "2026-12-30",
-"volume": 157668763
+"volume": 157668762
 },
 "M1SC34": {
 "isin": "BRM1SCBDR007",
@@ -6403,7 +6403,7 @@
 "tipo": "DRN",
 "ultimo_preco": 102.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 307407
+"volume": 307409
 },
 "M1TA34": {
 "isin": "BRM1TABDR009",
@@ -6463,7 +6463,7 @@
 "tipo": "DRN",
 "ultimo_preco": 108.02,
 "ultimo_pregao": "2026-12-30",
-"volume": 30531
+"volume": 30533
 },
 "M2KS34": {
 "isin": "BRM2KSBDR008",
@@ -6493,7 +6493,7 @@
 "tipo": "DRN",
 "ultimo_preco": 148.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 1886342
+"volume": 1886341
 },
 "M2PT34": {
 "isin": "BRM2PTBDR005",
@@ -6503,7 +6503,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 49133
+"volume": 49134
 },
 "M2RV34": {
 "isin": "BRM2RVBDR007",
@@ -6513,7 +6513,7 @@
 "tipo": "DRN",
 "ultimo_preco": 90.25,
 "ultimo_pregao": "2026-12-30",
-"volume": 153131403
+"volume": 153131405
 },
 "M2ST34": {
 "isin": "BRM2STBDR009",
@@ -6523,7 +6523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.07,
 "ultimo_pregao": "2026-12-30",
-"volume": 883541609
+"volume": 883541608
 },
 "MACY34": {
 "isin": "BRMACYBDR000",
@@ -6543,7 +6543,7 @@
 "tipo": "DRN",
 "ultimo_preco": 82.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 14062228
+"volume": 14062226
 },
 "MCOR34": {
 "isin": "BRMCORBDR005",
@@ -6563,7 +6563,7 @@
 "tipo": "DRN",
 "ultimo_preco": 66.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 439666
+"volume": 439665
 },
 "MDTC34": {
 "isin": "BRMDTCBDR004",
@@ -6573,7 +6573,7 @@
 "tipo": "DRN",
 "ultimo_preco": 66.78,
 "ultimo_pregao": "2026-12-30",
-"volume": 235520
+"volume": 235519
 },
 "MELI34": {
 "isin": "BRMELIBDR006",
@@ -6583,7 +6583,7 @@
 "tipo": "DRN",
 "ultimo_preco": 69.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 1652474887
+"volume": 1652474884
 },
 "MKLC34": {
 "isin": "BRMKLCBDR006",
@@ -6593,7 +6593,7 @@
 "tipo": "DRN",
 "ultimo_preco": 536.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 101424
+"volume": 101425
 },
 "MMMC34": {
 "isin": "BRMMMCBDR000",
@@ -6603,7 +6603,7 @@
 "tipo": "DRN",
 "ultimo_preco": 270.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 1130497
+"volume": 1130500
 },
 "MOOO34": {
 "isin": "BRMOOOBDR007",
@@ -6613,7 +6613,7 @@
 "tipo": "DRN",
 "ultimo_preco": 88.65,
 "ultimo_pregao": "2026-12-30",
-"volume": 67236
+"volume": 67238
 },
 "MOSC34": {
 "isin": "BRMOSCBDR003",
@@ -6643,7 +6643,7 @@
 "tipo": "DRN",
 "ultimo_preco": 96.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 5679366
+"volume": 5679367
 },
 "MSBR34": {
 "isin": "BRMSBRBDR008",
@@ -6653,7 +6653,7 @@
 "tipo": "DRN",
 "ultimo_preco": 189.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 1883850
+"volume": 1883848
 },
 "MSCD34": {
 "isin": "BRMSCDBDR006",
@@ -6663,7 +6663,7 @@
 "tipo": "DRN",
 "ultimo_preco": 125.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 27215103
+"volume": 27215104
 },
 "MSFT34": {
 "isin": "BRMSFTBDR005",
@@ -6673,7 +6673,7 @@
 "tipo": "DRN",
 "ultimo_preco": 110.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 903074437
+"volume": 903074438
 },
 "MUTC34": {
 "isin": "BRMUTCBDR008",
@@ -6683,7 +6683,7 @@
 "tipo": "DRN",
 "ultimo_preco": 664.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 1879873612
+"volume": 1879873614
 },
 "N1BI34": {
 "isin": "BRN1BIBDR009",
@@ -6723,7 +6723,7 @@
 "tipo": "DRN",
 "ultimo_preco": 602.86,
 "ultimo_pregao": "2026-12-30",
-"volume": 17907293
+"volume": 17907292
 },
 "N1GG34": {
 "isin": "BRN1GGBDR002",
@@ -6743,7 +6743,7 @@
 "tipo": "DRN",
 "ultimo_preco": 20.25,
 "ultimo_pregao": "2026-12-21",
-"volume": 45477
+"volume": 45478
 },
 "N1IS34": {
 "isin": "BRN1ISBDR003",
@@ -6753,7 +6753,7 @@
 "tipo": "DRN",
 "ultimo_preco": 247.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 98812
+"volume": 98813
 },
 "N1OW34": {
 "isin": "BRN1OWBDR003",
@@ -6763,7 +6763,7 @@
 "tipo": "DRN",
 "ultimo_preco": 9.38,
 "ultimo_pregao": "2026-12-30",
-"volume": 7744020
+"volume": 7744021
 },
 "N1RG34": {
 "isin": "BRN1RGBDR009",
@@ -6773,7 +6773,7 @@
 "tipo": "DRN",
 "ultimo_preco": 61.38,
 "ultimo_pregao": "2026-12-30",
-"volume": 1200274
+"volume": 1200275
 },
 "N1TA34": {
 "isin": "BRN1TABDR008",
@@ -6783,7 +6783,7 @@
 "tipo": "DRN",
 "ultimo_preco": 83.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 18764622
+"volume": 18764623
 },
 "N1UE34": {
 "isin": "BRN1UEBDR008",
@@ -6793,7 +6793,7 @@
 "tipo": "DRN",
 "ultimo_preco": 133.58,
 "ultimo_pregao": "2026-12-30",
-"volume": 635773
+"volume": 635772
 },
 "N1VO34": {
 "isin": "BRN1VOBDR005",
@@ -6813,7 +6813,7 @@
 "tipo": "DRN",
 "ultimo_preco": 599.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 11599
+"volume": 11597
 },
 "N1VS34": {
 "isin": "BRN1VSBDR006",
@@ -6823,7 +6823,7 @@
 "tipo": "DRN",
 "ultimo_preco": 86.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 92455
+"volume": 92454
 },
 "N1WG34": {
 "isin": "BRN1WGBDR009",
@@ -6833,7 +6833,7 @@
 "tipo": "DRN",
 "ultimo_preco": 86.67,
 "ultimo_pregao": "2026-12-30",
-"volume": 229903
+"volume": 229905
 },
 "N1WL34": {
 "isin": "BRN1WLBDR009",
@@ -6853,7 +6853,7 @@
 "tipo": "DRN",
 "ultimo_preco": 75.84,
 "ultimo_pregao": "2026-12-30",
-"volume": 895996
+"volume": 895998
 },
 "N2ET34": {
 "isin": "BRN2ETBDR008",
@@ -6863,7 +6863,7 @@
 "tipo": "DRN",
 "ultimo_preco": 132.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 147018061
+"volume": 147018062
 },
 "N2LY34": {
 "isin": "BRN2LYBDR003",
@@ -6903,7 +6903,7 @@
 "tipo": "DRN",
 "ultimo_preco": 120.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 4295147
+"volume": 4295148
 },
 "NFLX34": {
 "isin": "BRNFLXBDR000",
@@ -6913,7 +6913,7 @@
 "tipo": "DRN",
 "ultimo_preco": 7.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 153438271
+"volume": 153438272
 },
 "NIKE34": {
 "isin": "BRNIKEBDR006",
@@ -6923,7 +6923,7 @@
 "tipo": "DRN",
 "ultimo_preco": 94.41,
 "ultimo_pregao": "2026-12-30",
-"volume": 22382311
+"volume": 22382310
 },
 "NOCG34": {
 "isin": "BRNOCGBDR006",
@@ -6933,7 +6933,7 @@
 "tipo": "DRN",
 "ultimo_preco": 67.27,
 "ultimo_pregao": "2026-12-30",
-"volume": 345748
+"volume": 345750
 },
 "NOKI34": {
 "isin": "BRNOKIBDR005",
@@ -6943,7 +6943,7 @@
 "tipo": "DRN",
 "ultimo_preco": 47.34,
 "ultimo_pregao": "2026-12-30",
-"volume": 1182531
+"volume": 1182533
 },
 "NVDC34": {
 "isin": "BRNVDCBDR008",
@@ -6953,7 +6953,7 @@
 "tipo": "DRN",
 "ultimo_preco": 16.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 5413132015
+"volume": 5413132016
 },
 "O1DF34": {
 "isin": "BRO1DFBDR000",
@@ -6973,7 +6973,7 @@
 "tipo": "DRN",
 "ultimo_preco": 273.36,
 "ultimo_pregao": "2026-12-30",
-"volume": 7338
+"volume": 7339
 },
 "O1KT34": {
 "isin": "BRO1KTBDR006",
@@ -7013,7 +7013,7 @@
 "tipo": "DRN",
 "ultimo_preco": 23.44,
 "ultimo_pregao": "2026-12-30",
-"volume": 499
+"volume": 500
 },
 "O2NS34": {
 "isin": "BRO2NSBDR000",
@@ -7023,7 +7023,7 @@
 "tipo": "DRN",
 "ultimo_preco": 47.35,
 "ultimo_pregao": "2026-12-30",
-"volume": 76460
+"volume": 76458
 },
 "ORBX39": {
 "isin": "BRORBXBDR004",
@@ -7043,7 +7043,7 @@
 "tipo": "DRN",
 "ultimo_preco": 109.27,
 "ultimo_pregao": "2026-12-30",
-"volume": 378053343
+"volume": 378053344
 },
 "ORLY34": {
 "isin": "BRORLYBDR001",
@@ -7063,7 +7063,7 @@
 "tipo": "DRN",
 "ultimo_preco": 50.25,
 "ultimo_pregao": "2026-12-30",
-"volume": 3247478
+"volume": 3247477
 },
 "P1AY34": {
 "isin": "BRP1AYBDR006",
@@ -7083,7 +7083,7 @@
 "tipo": "DRN",
 "ultimo_preco": 50.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 2303251
+"volume": 2303250
 },
 "P1DT34": {
 "isin": "BRP1DTBDR000",
@@ -7103,7 +7103,7 @@
 "tipo": "DRN",
 "ultimo_preco": 118.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 128874
+"volume": 128876
 },
 "P1GR34": {
 "isin": "BRP1GRBDR007",
@@ -7123,7 +7123,7 @@
 "tipo": "DRN",
 "ultimo_preco": 68.04,
 "ultimo_pregao": "2026-12-30",
-"volume": 143198
+"volume": 143199
 },
 "P1HM34": {
 "isin": "BRP1HMBDR006",
@@ -7133,7 +7133,7 @@
 "tipo": "DRN",
 "ultimo_preco": 646.74,
 "ultimo_pregao": "2026-12-29",
-"volume": 358525
+"volume": 358526
 },
 "P1KX34": {
 "isin": "BRP1KXBDR007",
@@ -7183,7 +7183,7 @@
 "tipo": "DRN",
 "ultimo_preco": 74.2,
 "ultimo_pregao": "2026-12-29",
-"volume": 92318
+"volume": 92316
 },
 "P1SX34": {
 "isin": "BRP1SXBDR000",
@@ -7193,7 +7193,7 @@
 "tipo": "DRN",
 "ultimo_preco": 90.63,
 "ultimo_pregao": "2026-12-28",
-"volume": 7306
+"volume": 7307
 },
 "P1UK34": {
 "isin": "BRP1UKBDR003",
@@ -7223,7 +7223,7 @@
 "tipo": "DRN",
 "ultimo_preco": 50.33,
 "ultimo_pregao": "2026-12-30",
-"volume": 82800861
+"volume": 82800860
 },
 "P2AT34": {
 "isin": "BRP2ATBDR004",
@@ -7233,7 +7233,7 @@
 "tipo": "DRN",
 "ultimo_preco": 6.48,
 "ultimo_pregao": "2026-12-29",
-"volume": 309507
+"volume": 309506
 },
 "P2AX34": {
 "isin": "BRP2AXBDR006",
@@ -7243,7 +7243,7 @@
 "tipo": "DRN",
 "ultimo_preco": 25.83,
 "ultimo_pregao": "2026-12-28",
-"volume": 284058
+"volume": 284057
 },
 "P2CF34": {
 "isin": "BRP2CFBDR009",
@@ -7273,7 +7273,7 @@
 "tipo": "DRN",
 "ultimo_preco": 12.71,
 "ultimo_pregao": "2026-12-21",
-"volume": 20550
+"volume": 20551
 },
 "P2EN34": {
 "isin": "BRP2ENBDR009",
@@ -7323,7 +7323,7 @@
 "tipo": "DRN",
 "ultimo_preco": 195.0,
 "ultimo_pregao": "2026-12-28",
-"volume": 572424
+"volume": 572425
 },
 "P2TC34": {
 "isin": "BRP2TCBDR000",
@@ -7343,7 +7343,7 @@
 "tipo": "DRN",
 "ultimo_preco": 8.73,
 "ultimo_pregao": "2026-12-30",
-"volume": 42684492
+"volume": 42684490
 },
 "PEPB34": {
 "isin": "BRPEPBBDR005",
@@ -7363,7 +7363,7 @@
 "tipo": "DRN",
 "ultimo_preco": 38.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 7577387
+"volume": 7577384
 },
 "PGCO34": {
 "isin": "BRPGCOBDR001",
@@ -7373,7 +7373,7 @@
 "tipo": "DRN",
 "ultimo_preco": 71.36,
 "ultimo_pregao": "2026-12-30",
-"volume": 9376487
+"volume": 9376488
 },
 "PHGN34": {
 "isin": "BRPHGNBDR002",
@@ -7383,7 +7383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 163.36,
 "ultimo_pregao": "2026-12-30",
-"volume": 13013
+"volume": 13012
 },
 "PHMO34": {
 "isin": "BRPHMOBDR008",
@@ -7393,7 +7393,7 @@
 "tipo": "DRN",
 "ultimo_preco": 66.29,
 "ultimo_pregao": "2026-12-30",
-"volume": 1702671
+"volume": 1702668
 },
 "PNCS34": {
 "isin": "BRPNCSBDR008",
@@ -7413,7 +7413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 11.45,
 "ultimo_pregao": "2026-12-28",
-"volume": 95
+"volume": 96
 },
 "PRXB31": {
 "isin": "BRPRXBBDR001",
@@ -7423,7 +7423,7 @@
 "tipo": "DR1",
 "ultimo_preco": 20.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 852269
+"volume": 852270
 },
 "PYPL34": {
 "isin": "BRPYPLBDR002",
@@ -7443,7 +7443,7 @@
 "tipo": "DRN",
 "ultimo_preco": 315.84,
 "ultimo_pregao": "2026-12-29",
-"volume": 2389393
+"volume": 2389392
 },
 "Q2SC34": {
 "isin": "BRQ2SCBDR001",
@@ -7453,7 +7453,7 @@
 "tipo": "DRN",
 "ultimo_preco": 4.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 587565
+"volume": 587566
 },
 "QCOM34": {
 "isin": "BRQCOMBDR007",
@@ -7463,7 +7463,7 @@
 "tipo": "DRN",
 "ultimo_preco": 78.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 11721437
+"volume": 11721436
 },
 "QTOP39": {
 "isin": "BRQTOPBDR004",
@@ -7483,7 +7483,7 @@
 "tipo": "DRN",
 "ultimo_preco": 31.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 3157908
+"volume": 3157907
 },
 "R1CL34": {
 "isin": "BRR1CLBDR007",
@@ -7493,7 +7493,7 @@
 "tipo": "DRN",
 "ultimo_preco": 62.46,
 "ultimo_pregao": "2026-12-30",
-"volume": 6710507
+"volume": 6710509
 },
 "R1DY34": {
 "isin": "BRR1DYBDR008",
@@ -7503,7 +7503,7 @@
 "tipo": "DRN",
 "ultimo_preco": 13.74,
 "ultimo_pregao": "2026-12-28",
-"volume": 561
+"volume": 560
 },
 "R1EG34": {
 "isin": "BRR1EGBDR003",
@@ -7523,7 +7523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 60.5,
 "ultimo_pregao": "2026-12-23",
-"volume": 12140
+"volume": 12139
 },
 "R1HI34": {
 "isin": "BRR1HIBDR002",
@@ -7553,7 +7553,7 @@
 "tipo": "DRN",
 "ultimo_preco": 79.0,
 "ultimo_pregao": "2026-12-29",
-"volume": 42845
+"volume": 42844
 },
 "R1LC34": {
 "isin": "BRR1LCBDR007",
@@ -7603,7 +7603,7 @@
 "tipo": "DRN",
 "ultimo_preco": 252.98,
 "ultimo_pregao": "2026-12-23",
-"volume": 2816
+"volume": 2817
 },
 "R1SG34": {
 "isin": "BRR1SGBDR003",
@@ -7643,7 +7643,7 @@
 "tipo": "DRN",
 "ultimo_preco": 10.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 40329
+"volume": 40330
 },
 "R2BL34": {
 "isin": "BRR2BLBDR007",
@@ -7663,7 +7663,7 @@
 "tipo": "DRN",
 "ultimo_preco": 33.87,
 "ultimo_pregao": "2026-12-28",
-"volume": 22754
+"volume": 22755
 },
 "R2NG34": {
 "isin": "BRR2NGBDR002",
@@ -7673,7 +7673,7 @@
 "tipo": "DRN",
 "ultimo_preco": 16.42,
 "ultimo_pregao": "2026-12-30",
-"volume": 236292
+"volume": 236293
 },
 "R2PD34": {
 "isin": "BRR2PDBDR004",
@@ -7683,7 +7683,7 @@
 "tipo": "DRN",
 "ultimo_preco": 11.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 7458752
+"volume": 7458751
 },
 "REGN34": {
 "isin": "BRREGNBDR005",
@@ -7693,7 +7693,7 @@
 "tipo": "DRN",
 "ultimo_preco": 99.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 1568453
+"volume": 1568452
 },
 "RGTI34": {
 "isin": "BRRGTIBDR003",
@@ -7703,7 +7703,7 @@
 "tipo": "DRN",
 "ultimo_preco": 60.19,
 "ultimo_pregao": "2026-12-30",
-"volume": 8296818
+"volume": 8296819
 },
 "RIGG34": {
 "isin": "BRRIGGBDR000",
@@ -7733,7 +7733,7 @@
 "tipo": "DRN",
 "ultimo_preco": 70.1,
 "ultimo_pregao": "2026-12-28",
-"volume": 606208
+"volume": 606207
 },
 "ROXO34": {
 "isin": "BRROXOBDR007",
@@ -7743,7 +7743,7 @@
 "tipo": "DRN",
 "ultimo_preco": 12.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 2362131366
+"volume": 2362131365
 },
 "RSSL39": {
 "isin": "BRRSSLBDR004",
@@ -7783,7 +7783,7 @@
 "tipo": "DRN",
 "ultimo_preco": 21.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 3296534
+"volume": 3296533
 },
 "S1HW34": {
 "isin": "BRS1HWBDR002",
@@ -7793,7 +7793,7 @@
 "tipo": "DRN",
 "ultimo_preco": 196.4,
 "ultimo_pregao": "2026-12-28",
-"volume": 1035765
+"volume": 1035766
 },
 "S1JM34": {
 "isin": "BRS1JMBDR009",
@@ -7813,7 +7813,7 @@
 "tipo": "DRN",
 "ultimo_preco": 43.2,
 "ultimo_pregao": "2026-12-28",
-"volume": 20368
+"volume": 20367
 },
 "S1LG34": {
 "isin": "BRS1LGBDR007",
@@ -7823,7 +7823,7 @@
 "tipo": "DRN",
 "ultimo_preco": 72.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 16672
+"volume": 16673
 },
 "S1MF34": {
 "isin": "BRS1MFBDR007",
@@ -7833,7 +7833,7 @@
 "tipo": "DRN",
 "ultimo_preco": 123.66,
 "ultimo_pregao": "2026-12-18",
-"volume": 63951
+"volume": 63952
 },
 "S1NN34": {
 "isin": "BRS1NNBDR009",
@@ -7853,7 +7853,7 @@
 "tipo": "DRN",
 "ultimo_preco": 59.04,
 "ultimo_pregao": "2026-12-30",
-"volume": 23285382
+"volume": 23285379
 },
 "S1PO34": {
 "isin": "BRS1POBDR002",
@@ -7873,7 +7873,7 @@
 "tipo": "DRN",
 "ultimo_preco": 111.35,
 "ultimo_pregao": "2026-12-30",
-"volume": 3821
+"volume": 3820
 },
 "S1RP34": {
 "isin": "BRS1RPBDR005",
@@ -7883,7 +7883,7 @@
 "tipo": "DRN",
 "ultimo_preco": 3.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 97207
+"volume": 97206
 },
 "S1SL34": {
 "isin": "BRS1SLBDR002",
@@ -7943,7 +7943,7 @@
 "tipo": "DRN",
 "ultimo_preco": 84.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 3579791
+"volume": 3579790
 },
 "S1YM34": {
 "isin": "BRS1YMBDR008",
@@ -7953,7 +7953,7 @@
 "tipo": "DRN",
 "ultimo_preco": 199.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 16002284
+"volume": 16002283
 },
 "S1YY34": {
 "isin": "BRS1YYBDR003",
@@ -7963,7 +7963,7 @@
 "tipo": "DRN",
 "ultimo_preco": 75.28,
 "ultimo_pregao": "2026-12-29",
-"volume": 166480
+"volume": 166479
 },
 "S2CH34": {
 "isin": "BRS2CHBDR002",
@@ -7973,7 +7973,7 @@
 "tipo": "DRN",
 "ultimo_preco": 45.65,
 "ultimo_pregao": "2026-12-29",
-"volume": 319535
+"volume": 319534
 },
 "S2EA34": {
 "isin": "BRS2EABDR003",
@@ -7983,7 +7983,7 @@
 "tipo": "DRN",
 "ultimo_preco": 16.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 14346290
+"volume": 14346286
 },
 "S2ED34": {
 "isin": "BRS2EDBDR007",
@@ -8033,7 +8033,7 @@
 "tipo": "DRN",
 "ultimo_preco": 7.15,
 "ultimo_pregao": "2026-12-30",
-"volume": 14661382
+"volume": 14661383
 },
 "S2HO34": {
 "isin": "BRS2HOBDR007",
@@ -8043,7 +8043,7 @@
 "tipo": "DRN",
 "ultimo_preco": 8.37,
 "ultimo_pregao": "2026-12-30",
-"volume": 36318665
+"volume": 36318664
 },
 "S2MP34": {
 "isin": "BRS2MPBDR004",
@@ -8063,7 +8063,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.37,
 "ultimo_pregao": "2026-12-30",
-"volume": 74402
+"volume": 74403
 },
 "S2NW34": {
 "isin": "BRS2NWBDR008",
@@ -8073,7 +8073,7 @@
 "tipo": "DRN",
 "ultimo_preco": 43.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 38461919
+"volume": 38461918
 },
 "S2RE34": {
 "isin": "BRS2REBDR007",
@@ -8083,7 +8083,7 @@
 "tipo": "DRN",
 "ultimo_preco": 69.06,
 "ultimo_pregao": "2026-12-30",
-"volume": 5850
+"volume": 5851
 },
 "S2TA34": {
 "isin": "BRS2TABDR001",
@@ -8123,7 +8123,7 @@
 "tipo": "DRN",
 "ultimo_preco": 84.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 516109
+"volume": 516110
 },
 "SBUB34": {
 "isin": "BRSBUBBDR005",
@@ -8153,7 +8153,7 @@
 "tipo": "DRN",
 "ultimo_preco": 66.78,
 "ultimo_pregao": "2026-12-30",
-"volume": 1413241
+"volume": 1413243
 },
 "SHLD39": {
 "isin": "BRSHLDBDR007",
@@ -8163,7 +8163,7 @@
 "tipo": "DRE",
 "ultimo_preco": 53.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 262013
+"volume": 262012
 },
 "SIMN34": {
 "isin": "BRSIMNBDR002",
@@ -8173,7 +8173,7 @@
 "tipo": "DRN",
 "ultimo_preco": 79.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 169445
+"volume": 169444
 },
 "SIVR39": {
 "isin": "BRSIVRBDR004",
@@ -8193,7 +8193,7 @@
 "tipo": "DRN",
 "ultimo_preco": 48.22,
 "ultimo_pregao": "2026-12-30",
-"volume": 309960
+"volume": 309963
 },
 "SKHY34": {
 "isin": "BRSKHYBDR005",
@@ -8233,7 +8233,7 @@
 "tipo": "DRE",
 "ultimo_preco": 49.25,
 "ultimo_pregao": "2026-12-30",
-"volume": 1481
+"volume": 1482
 },
 "SNEC34": {
 "isin": "BRSNECBDR002",
@@ -8243,7 +8243,7 @@
 "tipo": "DRN",
 "ultimo_preco": 151.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 1094858
+"volume": 1094857
 },
 "SOLN39": {
 "isin": "BRSOLNBDR002",
@@ -8253,7 +8253,7 @@
 "tipo": "DRE",
 "ultimo_preco": 23.19,
 "ultimo_pregao": "2026-12-21",
-"volume": 733
+"volume": 734
 },
 "SPCX34": {
 "isin": "BRSPCXBDR007",
@@ -8263,7 +8263,7 @@
 "tipo": "DRN",
 "ultimo_preco": 57.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 791281746
+"volume": 791281745
 },
 "SPGI34": {
 "isin": "BRSPGIBDR009",
@@ -8273,7 +8273,7 @@
 "tipo": "DRN",
 "ultimo_preco": 74.97,
 "ultimo_pregao": "2026-12-30",
-"volume": 4054856
+"volume": 4054855
 },
 "SSFO34": {
 "isin": "BRSSFOBDR003",
@@ -8283,7 +8283,7 @@
 "tipo": "DRN",
 "ultimo_preco": 39.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 9598480
+"volume": 9598481
 },
 "STMN34": {
 "isin": "BRSTMNBDR009",
@@ -8293,7 +8293,7 @@
 "tipo": "DRN",
 "ultimo_preco": 255.75,
 "ultimo_pregao": "2026-12-28",
-"volume": 193114
+"volume": 193112
 },
 "STOC34": {
 "isin": "BRSTOCBDR024",
@@ -8313,7 +8313,7 @@
 "tipo": "DRN",
 "ultimo_preco": 61.02,
 "ultimo_pregao": "2026-12-30",
-"volume": 2335629
+"volume": 2335628
 },
 "T1AL34": {
 "isin": "BRT1ALBDR009",
@@ -8323,7 +8323,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.62,
 "ultimo_pregao": "2026-12-30",
-"volume": 480375
+"volume": 480376
 },
 "T1AM34": {
 "isin": "BRT1AMBDR007",
@@ -8353,7 +8353,7 @@
 "tipo": "DRN",
 "ultimo_preco": 148.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 3034438
+"volume": 3034440
 },
 "T1EC34": {
 "isin": "BRT1ECBDR000",
@@ -8383,7 +8383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 114.01,
 "ultimo_pregao": "2026-12-28",
-"volume": 92049
+"volume": 92048
 },
 "T1LK34": {
 "isin": "BRT1LKBDR008",
@@ -8393,7 +8393,7 @@
 "tipo": "DRN",
 "ultimo_preco": 31.19,
 "ultimo_pregao": "2026-12-14",
-"volume": 1307
+"volume": 1308
 },
 "T1MU34": {
 "isin": "BRT1MUBDR005",
@@ -8413,7 +8413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 46.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 458517
+"volume": 458518
 },
 "T1RI34": {
 "isin": "BRT1RIBDR009",
@@ -8423,7 +8423,7 @@
 "tipo": "DRN",
 "ultimo_preco": 40.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 50860
+"volume": 50859
 },
 "T1RO34": {
 "isin": "BRT1ROBDR007",
@@ -8503,7 +8503,7 @@
 "tipo": "DRN",
 "ultimo_preco": 51.1,
 "ultimo_pregao": "2026-12-22",
-"volume": 140796
+"volume": 140793
 },
 "T2ER34": {
 "isin": "BRT2ERBDR006",
@@ -8523,7 +8523,7 @@
 "tipo": "DRN",
 "ultimo_preco": 6.35,
 "ultimo_pregao": "2026-12-29",
-"volume": 80849
+"volume": 80848
 },
 "T2TD34": {
 "isin": "BRT2TDBDR004",
@@ -8533,7 +8533,7 @@
 "tipo": "DRN",
 "ultimo_preco": 100.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 1961405
+"volume": 1961407
 },
 "T2YL34": {
 "isin": "BRT2YLBDR007",
@@ -8553,7 +8553,7 @@
 "tipo": "DRN",
 "ultimo_preco": 122.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 3677
+"volume": 3678
 },
 "TBIL39": {
 "isin": "BRTBILBDR007",
@@ -8563,7 +8563,7 @@
 "tipo": "DRE",
 "ultimo_preco": 58.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 8246134
+"volume": 8246132
 },
 "TEXA34": {
 "isin": "BRTEXABDR003",
@@ -8583,7 +8583,7 @@
 "tipo": "DRN",
 "ultimo_preco": 908.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 332232
+"volume": 332233
 },
 "THGI34": {
 "isin": "BRTHGIBDR004",
@@ -8593,7 +8593,7 @@
 "tipo": "DRN",
 "ultimo_preco": 649.65,
 "ultimo_pregao": "2026-12-29",
-"volume": 1319
+"volume": 1318
 },
 "TJXC34": {
 "isin": "BRTJXCBDR008",
@@ -8603,7 +8603,7 @@
 "tipo": "DRN",
 "ultimo_preco": 53.8,
 "ultimo_pregao": "2026-12-29",
-"volume": 391246
+"volume": 391247
 },
 "TMCO34": {
 "isin": "BRTMCOBDR001",
@@ -8613,7 +8613,7 @@
 "tipo": "DRN",
 "ultimo_preco": 79.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 705294
+"volume": 705295
 },
 "TMOS34": {
 "isin": "BRTMOSBDR007",
@@ -8663,7 +8663,7 @@
 "tipo": "DRN",
 "ultimo_preco": 67.7,
 "ultimo_pregao": "2026-12-23",
-"volume": 14368
+"volume": 14369
 },
 "TSLA34": {
 "isin": "BRTSLABDR008",
@@ -8673,7 +8673,7 @@
 "tipo": "DRN",
 "ultimo_preco": 69.49,
 "ultimo_pregao": "2026-12-30",
-"volume": 891543522
+"volume": 891543523
 },
 "TSMC34": {
 "isin": "BRTSMCBDR002",
@@ -8683,7 +8683,7 @@
 "tipo": "DRN",
 "ultimo_preco": 245.31,
 "ultimo_pregao": "2026-12-30",
-"volume": 1002253182
+"volume": 1002253183
 },
 "TSNF34": {
 "isin": "BRTSNFBDR003",
@@ -8693,7 +8693,7 @@
 "tipo": "DRN",
 "ultimo_preco": 73.22,
 "ultimo_pregao": "2026-12-29",
-"volume": 1958
+"volume": 1957
 },
 "TURK39": {
 "isin": "BRTURKBDR000",
@@ -8733,7 +8733,7 @@
 "tipo": "DRN",
 "ultimo_preco": 304.2,
 "ultimo_pregao": "2026-12-18",
-"volume": 148663
+"volume": 148662
 },
 "U1BE34": {
 "isin": "BRU1BEBDR009",
@@ -8743,7 +8743,7 @@
 "tipo": "DRN",
 "ultimo_preco": 83.29,
 "ultimo_pregao": "2026-12-30",
-"volume": 48876777
+"volume": 48876778
 },
 "U1HS34": {
 "isin": "BRU1HSBDR006",
@@ -8763,7 +8763,7 @@
 "tipo": "DRN",
 "ultimo_preco": 169.66,
 "ultimo_pregao": "2026-12-30",
-"volume": 26719
+"volume": 26717
 },
 "U1NM34": {
 "isin": "BRU1NMBDR007",
@@ -8803,7 +8803,7 @@
 "tipo": "DRN",
 "ultimo_preco": 5.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 248171
+"volume": 248169
 },
 "U2PW34": {
 "isin": "BRU2PWBDR009",
@@ -8843,7 +8843,7 @@
 "tipo": "DRN",
 "ultimo_preco": 63.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 1052688
+"volume": 1052687
 },
 "ULEV34": {
 "isin": "BRULEVBDR002",
@@ -8873,7 +8873,7 @@
 "tipo": "DRN",
 "ultimo_preco": 69.53,
 "ultimo_pregao": "2026-12-30",
-"volume": 1061061
+"volume": 1061060
 },
 "UPSS34": {
 "isin": "BRUPSSBDR009",
@@ -8893,7 +8893,7 @@
 "tipo": "DRN",
 "ultimo_preco": 73.23,
 "ultimo_pregao": "2026-12-30",
-"volume": 250083
+"volume": 250081
 },
 "USIG39": {
 "isin": "BRUSIGBDR009",
@@ -8913,7 +8913,7 @@
 "tipo": "DRN",
 "ultimo_preco": 32.97,
 "ultimo_pregao": "2026-12-28",
-"volume": 592318
+"volume": 592317
 },
 "V1MC34": {
 "isin": "BRV1MCBDR009",
@@ -8933,7 +8933,7 @@
 "tipo": "DRN",
 "ultimo_preco": 45.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 182606
+"volume": 182607
 },
 "V1RS34": {
 "isin": "BRV1RSBDR004",
@@ -8953,7 +8953,7 @@
 "tipo": "DRN",
 "ultimo_preco": 103.32,
 "ultimo_pregao": "2026-12-30",
-"volume": 9189241
+"volume": 9189240
 },
 "V1ST34": {
 "isin": "BRV1STBDR000",
@@ -8963,7 +8963,7 @@
 "tipo": "DRN",
 "ultimo_preco": 58.11,
 "ultimo_pregao": "2026-12-30",
-"volume": 8128805
+"volume": 8128804
 },
 "V1TA34": {
 "isin": "BRV1TABDR008",
@@ -8973,7 +8973,7 @@
 "tipo": "DRN",
 "ultimo_preco": 257.75,
 "ultimo_pregao": "2026-12-22",
-"volume": 26924
+"volume": 26923
 },
 "V2EE34": {
 "isin": "BRV2EEBDR000",
@@ -9003,7 +9003,7 @@
 "tipo": "DRN",
 "ultimo_preco": 17.26,
 "ultimo_pregao": "2026-12-29",
-"volume": 1626282
+"volume": 1626283
 },
 "VERZ34": {
 "isin": "BRVERZBDR008",
@@ -9013,7 +9013,7 @@
 "tipo": "DRN",
 "ultimo_preco": 49.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 1849907
+"volume": 1849906
 },
 "VISA34": {
 "isin": "BRVISABDR000",
@@ -9023,7 +9023,7 @@
 "tipo": "DRN",
 "ultimo_preco": 128.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 40467600
+"volume": 40467598
 },
 "VLOE34": {
 "isin": "BRVLOEBDR005",
@@ -9073,7 +9073,7 @@
 "tipo": "DRN",
 "ultimo_preco": 92.25,
 "ultimo_pregao": "2026-12-30",
-"volume": 6394934
+"volume": 6394933
 },
 "VSOL39": {
 "isin": "BRVSOLBDR005",
@@ -9083,7 +9083,7 @@
 "tipo": "DRE",
 "ultimo_preco": 2.85,
 "ultimo_pregao": "2026-12-22",
-"volume": 13320
+"volume": 13321
 },
 "W1AB34": {
 "isin": "BRW1ABBDR005",
@@ -9093,7 +9093,7 @@
 "tipo": "DRN",
 "ultimo_preco": 817.86,
 "ultimo_pregao": "2026-12-30",
-"volume": 2244640
+"volume": 2244641
 },
 "W1BO34": {
 "isin": "BRW1BOBDR006",
@@ -9113,7 +9113,7 @@
 "tipo": "DRN",
 "ultimo_preco": 60.48,
 "ultimo_pregao": "2026-12-30",
-"volume": 106696
+"volume": 106697
 },
 "W1DC34": {
 "isin": "BRW1DCBDR007",
@@ -9123,7 +9123,7 @@
 "tipo": "DRN",
 "ultimo_preco": 2009.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 57416678
+"volume": 57416677
 },
 "W1EC34": {
 "isin": "BRW1ECBDR005",
@@ -9143,7 +9143,7 @@
 "tipo": "DRN",
 "ultimo_preco": 93.33,
 "ultimo_pregao": "2026-12-30",
-"volume": 48357
+"volume": 48355
 },
 "W1HR34": {
 "isin": "BRW1HRBDR006",
@@ -9163,7 +9163,7 @@
 "tipo": "DRN",
 "ultimo_preco": 10.91,
 "ultimo_pregao": "2026-12-30",
-"volume": 150465
+"volume": 150464
 },
 "W1MB34": {
 "isin": "BRW1MBBDR000",
@@ -9173,7 +9173,7 @@
 "tipo": "DRN",
 "ultimo_preco": 422.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 47118
+"volume": 47119
 },
 "W1MC34": {
 "isin": "BRW1MCBDR008",
@@ -9183,7 +9183,7 @@
 "tipo": "DRN",
 "ultimo_preco": 86.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 56311
+"volume": 56312
 },
 "W1MG34": {
 "isin": "BRW1MGBDR009",
@@ -9213,7 +9213,7 @@
 "tipo": "DRN",
 "ultimo_preco": 41.46,
 "ultimo_pregao": "2026-12-22",
-"volume": 592
+"volume": 593
 },
 "W1SO34": {
 "isin": "BRW1SOBDR000",
@@ -9273,7 +9273,7 @@
 "tipo": "DRN",
 "ultimo_preco": 44.3,
 "ultimo_pregao": "2026-12-30",
-"volume": 21063407
+"volume": 21063408
 },
 "WFCO34": {
 "isin": "BRWFCOBDR009",
@@ -9293,7 +9293,7 @@
 "tipo": "DRN",
 "ultimo_preco": 33.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 819356
+"volume": 819355
 },
 "X1EL34": {
 "isin": "BRX1ELBDR005",
@@ -9343,7 +9343,7 @@
 "tipo": "DRN",
 "ultimo_preco": 7.76,
 "ultimo_pregao": "2026-12-30",
-"volume": 2177351
+"volume": 2177348
 },
 "Y2PF34": {
 "isin": "BRY2PFBDR000",
@@ -9353,7 +9353,7 @@
 "tipo": "DRN",
 "ultimo_preco": 216.48,
 "ultimo_pregao": "2026-12-29",
-"volume": 208767
+"volume": 208766
 },
 "YUMR34": {
 "isin": "BRYUMRBDR006",
@@ -9373,7 +9373,7 @@
 "tipo": "DRN",
 "ultimo_preco": 147.0,
 "ultimo_pregao": "2026-12-28",
-"volume": 3256
+"volume": 3257
 },
 "Z1OM34": {
 "isin": "BRZ1OMBDR000",
@@ -9383,7 +9383,7 @@
 "tipo": "DRN",
 "ultimo_preco": 20.1,
 "ultimo_pregao": "2026-12-29",
-"volume": 172767
+"volume": 172768
 },
 "Z1TA34": {
 "isin": "BRZ1TABDR004",
@@ -9393,7 +9393,7 @@
 "tipo": "DRN",
 "ultimo_preco": 105.05,
 "ultimo_pregao": "2026-12-28",
-"volume": 252288
+"volume": 252287
 },
 "Z1TO34": {
 "isin": "BRZ1TOBDR005",
@@ -9413,7 +9413,7 @@
 "tipo": "DRN",
 "ultimo_preco": 29.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 472108
+"volume": 472109
 },
 "Z2DV34": {
 "isin": "BRZ2DVBDR002",
@@ -9433,7 +9433,7 @@
 "tipo": "DRN",
 "ultimo_preco": 1.78,
 "ultimo_pregao": "2026-12-30",
-"volume": 115442
+"volume": 115441
 },
 "Z2LL34": {
 "isin": "BRZ2LLBDR006",

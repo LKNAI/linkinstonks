@@ -5,7 +5,7 @@
       "contagem": 565
     },
     "acoes_liquidez": {
-      "atualizado_em": "2026-12-31",
+      "atualizado_em": "2027-01-01",
       "contagem": 319
     },
     "bdrs": {
@@ -13,25 +13,25 @@
       "contagem": 1155
     },
     "pregoes": {
-      "atualizado_em": "2026-12-31",
+      "atualizado_em": "2027-01-01",
       "contagem": 1502
     }
   },
   "fontes": {
     "b3_bdr_api": {
-      "contagem": 322,
-      "status": "ok",
+      "mensagem": "Client error '403 Forbidden' for url 'https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetCompaniesBDR/eyJsYW5ndWFnZSI6ICJwdC1iciIsICJwYWdlTnVtYmVyIjogMSwgInBhZ2VTaXplIjogMTIw",
+      "status": "erro",
       "ultimo_sucesso": "2026-12-31"
     },
     "b3_cotahist": {
       "status": "ok",
       "ultimo_pregao": "2026-12-30",
-      "ultimo_sucesso": "2026-12-31"
+      "ultimo_sucesso": "2027-01-01"
     },
     "b3_cotahist_acoes": {
       "status": "ok",
       "ultimo_pregao": "2026-12-30",
-      "ultimo_sucesso": "2026-12-31"
+      "ultimo_sucesso": "2027-01-01"
     },
     "b3_finservices": {
       "contagem": 1072,
@@ -39,8 +39,8 @@
       "ultimo_sucesso": "2026-12-27"
     },
     "b3_listed": {
-      "contagem": 3601,
-      "status": "ok",
+      "mensagem": "Client error '403 Forbidden' for url 'https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetInitialCompanies/eyJsYW5ndWFnZSI6ICJwdC1iciIsICJwYWdlTnVtYmVyIjogMSwgInBhZ2VTaXplIjog",
+      "status": "erro",
       "ultimo_sucesso": "2026-12-29"
     },
     "cvm_cad": {

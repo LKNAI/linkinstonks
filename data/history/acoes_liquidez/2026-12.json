@@ -1,5 +1,9 @@
 {
-"fonte": "diario",
+"conferencia": {
+"acoes_filtro_ticker": 395651003929,
+"total_vista_fracionario": 495144718649
+},
+"fonte": "mensal",
 "mes": "2026-12",
 "pregoes": [
 "2026-12-01",
@@ -36,8 +40,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.47,
 "ultimo_pregao": "2026-12-30",
-"volume": 1225429,
-"volume_fracionario": 10840
+"volume": 1225428,
+"volume_fracionario": 10839
 },
 "ABCB4": {
 "dias_com_negocio": 20,
@@ -64,7 +68,7 @@
 "tipo": "ON",
 "ultimo_preco": 15.03,
 "ultimo_pregao": "2026-12-30",
-"volume": 11376611163,
+"volume": 11376611164,
 "volume_fracionario": 7606576
 },
 "AERI3": {
@@ -78,8 +82,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 1671842,
-"volume_fracionario": 48354
+"volume": 1671845,
+"volume_fracionario": 48357
 },
 "AFLT3": {
 "dias_com_negocio": 20,
@@ -120,8 +124,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.11,
 "ultimo_pregao": "2026-12-30",
-"volume": 103095,
-"volume_fracionario": 3153
+"volume": 103094,
+"volume_fracionario": 3152
 },
 "AHEB3": {
 "dias_com_negocio": 5,
@@ -134,8 +138,8 @@
 "tipo": "ON",
 "ultimo_preco": 20.06,
 "ultimo_pregao": "2026-12-29",
-"volume": 2392,
-"volume_fracionario": 2392
+"volume": 2393,
+"volume_fracionario": 2393
 },
 "ALLD3": {
 "dias_com_negocio": 20,
@@ -148,8 +152,8 @@
 "tipo": "ON",
 "ultimo_preco": 7.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 164803020,
-"volume_fracionario": 1037043
+"volume": 164803018,
+"volume_fracionario": 1037041
 },
 "ALOS3": {
 "dias_com_negocio": 20,
@@ -176,8 +180,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.44,
 "ultimo_pregao": "2026-12-30",
-"volume": 1173786,
-"volume_fracionario": 51263
+"volume": 1173787,
+"volume_fracionario": 51264
 },
 "ALPA4": {
 "dias_com_negocio": 20,
@@ -204,8 +208,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 12541884,
-"volume_fracionario": 2329758
+"volume": 12541885,
+"volume_fracionario": 2329759
 },
 "ALUP11": {
 "dias_com_negocio": 20,
@@ -246,8 +250,8 @@
 "tipo": "PN",
 "ultimo_preco": 10.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 26756615,
-"volume_fracionario": 23752664
+"volume": 26756616,
+"volume_fracionario": 23752666
 },
 "AMAR3": {
 "dias_com_negocio": 20,
@@ -260,8 +264,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 1692792,
-"volume_fracionario": 15903
+"volume": 1692790,
+"volume_fracionario": 15901
 },
 "AMER3": {
 "dias_com_negocio": 20,
@@ -275,7 +279,7 @@
 "ultimo_preco": 3.29,
 "ultimo_pregao": "2026-12-30",
 "volume": 100865632,
-"volume_fracionario": 478686
+"volume_fracionario": 478687
 },
 "AMOB3": {
 "dias_com_negocio": 20,
@@ -288,8 +292,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 7448360,
-"volume_fracionario": 1847376
+"volume": 7448359,
+"volume_fracionario": 1847375
 },
 "ANIM3": {
 "dias_com_negocio": 20,
@@ -302,8 +306,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.87,
 "ultimo_pregao": "2026-12-30",
-"volume": 215598188,
-"volume_fracionario": 172105
+"volume": 215598189,
+"volume_fracionario": 172106
 },
 "ARML3": {
 "dias_com_negocio": 20,
@@ -330,8 +334,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.37,
 "ultimo_pregao": "2026-12-30",
-"volume": 3043420012,
-"volume_fracionario": 2909913
+"volume": 3043420013,
+"volume_fracionario": 2909914
 },
 "ATED3": {
 "dias_com_negocio": 20,
@@ -344,8 +348,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.65,
 "ultimo_pregao": "2026-12-30",
-"volume": 351788,
-"volume_fracionario": 2712
+"volume": 351789,
+"volume_fracionario": 2713
 },
 "AUAU3": {
 "dias_com_negocio": 20,
@@ -358,8 +362,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 391280358,
-"volume_fracionario": 346094
+"volume": 391280359,
+"volume_fracionario": 346095
 },
 "AURE3": {
 "dias_com_negocio": 20,
@@ -372,8 +376,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.93,
 "ultimo_pregao": "2026-12-30",
-"volume": 597012501,
-"volume_fracionario": 4161567
+"volume": 597012500,
+"volume_fracionario": 4161566
 },
 "AVLL3": {
 "dias_com_negocio": 20,
@@ -386,8 +390,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.39,
 "ultimo_pregao": "2026-12-30",
-"volume": 25922,
-"volume_fracionario": 5264
+"volume": 25920,
+"volume_fracionario": 5262
 },
 "AXIA3": {
 "dias_com_negocio": 20,
@@ -400,8 +404,8 @@
 "tipo": "ON",
 "ultimo_preco": 49.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 11478147922,
-"volume_fracionario": 40144626
+"volume": 11478147923,
+"volume_fracionario": 40144627
 },
 "AXIA7": {
 "dias_com_negocio": 18,
@@ -414,8 +418,8 @@
 "tipo": "PNC",
 "ultimo_preco": 49.91,
 "ultimo_pregao": "2026-12-28",
-"volume": 1094975736,
-"volume_fracionario": 4743198
+"volume": 1094975735,
+"volume_fracionario": 4743197
 },
 "AZEV3": {
 "dias_com_negocio": 20,
@@ -456,8 +460,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.58,
 "ultimo_pregao": "2026-12-30",
-"volume": 7242412,
-"volume_fracionario": 32037
+"volume": 7242413,
+"volume_fracionario": 32038
 },
 "AZUL3": {
 "dias_com_negocio": 20,
@@ -470,8 +474,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.65,
 "ultimo_pregao": "2026-12-30",
-"volume": 32072847,
-"volume_fracionario": 553597
+"volume": 32072849,
+"volume_fracionario": 553599
 },
 "AZUL97": {
 "dias_com_negocio": 20,
@@ -498,7 +502,7 @@
 "tipo": "UNT",
 "ultimo_preco": 4.34,
 "ultimo_pregao": "2026-12-28",
-"volume": 68,
+"volume": 69,
 "volume_fracionario": 0
 },
 "AZUL99": {
@@ -526,8 +530,8 @@
 "tipo": "ON",
 "ultimo_preco": 14.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 820629683,
-"volume_fracionario": 5097537
+"volume": 820629682,
+"volume_fracionario": 5097536
 },
 "B1003": {
 "dias_com_negocio": 5,
@@ -554,8 +558,8 @@
 "tipo": "ON",
 "ultimo_preco": 15.45,
 "ultimo_pregao": "2026-12-30",
-"volume": 9931713449,
-"volume_fracionario": 12916159
+"volume": 9931713451,
+"volume_fracionario": 12916160
 },
 "BALM3": {
 "dias_com_negocio": 16,
@@ -568,8 +572,8 @@
 "tipo": "ON",
 "ultimo_preco": 20.11,
 "ultimo_pregao": "2026-12-29",
-"volume": 9031,
-"volume_fracionario": 6916
+"volume": 9032,
+"volume_fracionario": 6917
 },
 "BALM4": {
 "dias_com_negocio": 20,
@@ -582,8 +586,8 @@
 "tipo": "PN",
 "ultimo_preco": 15.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 1219002,
-"volume_fracionario": 71045
+"volume": 1219000,
+"volume_fracionario": 71044
 },
 "BAUH4": {
 "dias_com_negocio": 2,
@@ -610,7 +614,7 @@
 "tipo": "ON",
 "ultimo_preco": 61.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 3430618,
+"volume": 3430617,
 "volume_fracionario": 662540
 },
 "BBAS3": {
@@ -624,22 +628,22 @@
 "tipo": "ON",
 "ultimo_preco": 14.82,
 "ultimo_pregao": "2026-12-30",
-"volume": 11950902247,
-"volume_fracionario": 83702871
+"volume": 11950902249,
+"volume_fracionario": 83702872
 },
 "BBDC3": {
 "dias_com_negocio": 20,
 "isin": "BRBBDCACNOR1",
-"negocios": 370900,
-"negocios_fracionario": 142172,
+"negocios": 370901,
+"negocios_fracionario": 142173,
 "nome": "BRADESCO",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 268479644,
+"quantidade": 268479645,
 "tipo": "ON",
 "ultimo_preco": 12.96,
 "ultimo_pregao": "2026-12-30",
-"volume": 3483890520,
-"volume_fracionario": 29422774
+"volume": 3483890534,
+"volume_fracionario": 29422788
 },
 "BBDC4": {
 "dias_com_negocio": 20,
@@ -680,8 +684,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.09,
 "ultimo_pregao": "2026-12-29",
-"volume": 5834,
-"volume_fracionario": 778
+"volume": 5833,
+"volume_fracionario": 777
 },
 "BDLL4": {
 "dias_com_negocio": 15,
@@ -708,7 +712,7 @@
 "tipo": "ON",
 "ultimo_preco": 3.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 753619730,
+"volume": 753619731,
 "volume_fracionario": 984461
 },
 "BEES3": {
@@ -722,8 +726,8 @@
 "tipo": "ON",
 "ultimo_preco": 9.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 1776930,
-"volume_fracionario": 502729
+"volume": 1776927,
+"volume_fracionario": 502726
 },
 "BEES4": {
 "dias_com_negocio": 20,
@@ -764,8 +768,8 @@
 "tipo": "PN",
 "ultimo_preco": 33.45,
 "ultimo_pregao": "2026-12-30",
-"volume": 326792,
-"volume_fracionario": 76646
+"volume": 326793,
+"volume_fracionario": 76647
 },
 "BHIA3": {
 "dias_com_negocio": 20,
@@ -792,8 +796,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.24,
 "ultimo_pregao": "2026-12-30",
-"volume": 351174,
-"volume_fracionario": 8216
+"volume": 351175,
+"volume_fracionario": 8218
 },
 "BIOM3": {
 "dias_com_negocio": 20,
@@ -806,8 +810,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.87,
 "ultimo_pregao": "2026-12-30",
-"volume": 9473975,
-"volume_fracionario": 37878
+"volume": 9473976,
+"volume_fracionario": 37879
 },
 "BLAU3": {
 "dias_com_negocio": 20,
@@ -820,8 +824,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.08,
 "ultimo_pregao": "2026-12-30",
-"volume": 51904948,
-"volume_fracionario": 396586
+"volume": 51904947,
+"volume_fracionario": 396585
 },
 "BMEB3": {
 "dias_com_negocio": 20,
@@ -834,8 +838,8 @@
 "tipo": "ON",
 "ultimo_preco": 42.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 4892055,
-"volume_fracionario": 264571
+"volume": 4892054,
+"volume_fracionario": 264570
 },
 "BMEB4": {
 "dias_com_negocio": 20,
@@ -848,8 +852,8 @@
 "tipo": "PN",
 "ultimo_preco": 52.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 21418278,
-"volume_fracionario": 1434412
+"volume": 21418277,
+"volume_fracionario": 1434411
 },
 "BMGB4": {
 "dias_com_negocio": 20,
@@ -890,8 +894,8 @@
 "tipo": "PN",
 "ultimo_preco": 18.31,
 "ultimo_pregao": "2026-12-30",
-"volume": 61220,
-"volume_fracionario": 11971
+"volume": 61221,
+"volume_fracionario": 11972
 },
 "BMKS3": {
 "dias_com_negocio": 20,
@@ -904,7 +908,7 @@
 "tipo": "ON",
 "ultimo_preco": 340.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 338327,
+"volume": 338329,
 "volume_fracionario": 0
 },
 "BMOB3": {
@@ -918,8 +922,8 @@
 "tipo": "ON",
 "ultimo_preco": 26.12,
 "ultimo_pregao": "2026-12-30",
-"volume": 264027269,
-"volume_fracionario": 1625611
+"volume": 264027266,
+"volume_fracionario": 1625608
 },
 "BNBR3": {
 "dias_com_negocio": 20,
@@ -946,8 +950,8 @@
 "tipo": "PN",
 "ultimo_preco": 1.31,
 "ultimo_pregao": "2026-12-30",
-"volume": 59394,
-"volume_fracionario": 4248
+"volume": 59395,
+"volume_fracionario": 4249
 },
 "BPAC11": {
 "dias_com_negocio": 20,
@@ -960,8 +964,8 @@
 "tipo": "UNT",
 "ultimo_preco": 54.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 10988867538,
-"volume_fracionario": 29295176
+"volume": 10988867537,
+"volume_fracionario": 29295175
 },
 "BPAC3": {
 "dias_com_negocio": 20,
@@ -974,8 +978,8 @@
 "tipo": "ON",
 "ultimo_preco": 19.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 12837991,
-"volume_fracionario": 5557662
+"volume": 12837990,
+"volume_fracionario": 5557661
 },
 "BPAC5": {
 "dias_com_negocio": 20,
@@ -988,8 +992,8 @@
 "tipo": "PNA",
 "ultimo_preco": 17.81,
 "ultimo_pregao": "2026-12-30",
-"volume": 1215270,
-"volume_fracionario": 155170
+"volume": 1215269,
+"volume_fracionario": 155169
 },
 "BPAR3": {
 "dias_com_negocio": 4,
@@ -1016,8 +1020,8 @@
 "tipo": "ON",
 "ultimo_preco": 13.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 18188117,
-"volume_fracionario": 1125052
+"volume": 18188116,
+"volume_fracionario": 1125051
 },
 "BRAP4": {
 "dias_com_negocio": 20,
@@ -1030,8 +1034,8 @@
 "tipo": "PN",
 "ultimo_preco": 14.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 970529436,
-"volume_fracionario": 8628491
+"volume": 970529435,
+"volume_fracionario": 8628490
 },
 "BRAV3": {
 "dias_com_negocio": 20,
@@ -1044,8 +1048,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.75,
 "ultimo_pregao": "2026-12-30",
-"volume": 877800580,
-"volume_fracionario": 4012986
+"volume": 877800579,
+"volume_fracionario": 4012985
 },
 "BRBI11": {
 "dias_com_negocio": 20,
@@ -1058,7 +1062,7 @@
 "tipo": "UNT",
 "ultimo_preco": 9.68,
 "ultimo_pregao": "2026-12-30",
-"volume": 87108157,
+"volume": 87108156,
 "volume_fracionario": 3140567
 },
 "BRKM3": {
@@ -1072,8 +1076,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 1314223,
-"volume_fracionario": 59107
+"volume": 1314225,
+"volume_fracionario": 59109
 },
 "BRKM5": {
 "dias_com_negocio": 20,
@@ -1086,8 +1090,8 @@
 "tipo": "PNA",
 "ultimo_preco": 1.62,
 "ultimo_pregao": "2026-12-30",
-"volume": 174354967,
-"volume_fracionario": 745246
+"volume": 174354965,
+"volume_fracionario": 745244
 },
 "BRKM6": {
 "dias_com_negocio": 18,
@@ -1100,8 +1104,8 @@
 "tipo": "PNB",
 "ultimo_preco": 3.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 8376,
-"volume_fracionario": 1695
+"volume": 8375,
+"volume_fracionario": 1694
 },
 "BRSR3": {
 "dias_com_negocio": 20,
@@ -1114,8 +1118,8 @@
 "tipo": "ON",
 "ultimo_preco": 16.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 1403807,
-"volume_fracionario": 352534
+"volume": 1403808,
+"volume_fracionario": 352535
 },
 "BRSR5": {
 "dias_com_negocio": 19,
@@ -1170,8 +1174,8 @@
 "tipo": "ON",
 "ultimo_preco": 26.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 99432,
-"volume_fracionario": 6100
+"volume": 99433,
+"volume_fracionario": 6101
 },
 "CAMB3": {
 "dias_com_negocio": 20,
@@ -1212,8 +1216,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 105574386,
-"volume_fracionario": 375965
+"volume": 105574385,
+"volume_fracionario": 375964
 },
 "CASN3": {
 "dias_com_negocio": 5,
@@ -1254,8 +1258,8 @@
 "tipo": "ON",
 "ultimo_preco": 7.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 16038,
-"volume_fracionario": 3559
+"volume": 16036,
+"volume_fracionario": 3557
 },
 "CCTY3": {
 "dias_com_negocio": 20,
@@ -1268,8 +1272,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.76,
 "ultimo_pregao": "2026-12-30",
-"volume": 4761,
-"volume_fracionario": 3232
+"volume": 4762,
+"volume_fracionario": 3233
 },
 "CEAB3": {
 "dias_com_negocio": 20,
@@ -1296,8 +1300,8 @@
 "tipo": "ON",
 "ultimo_preco": 23.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 1666754,
-"volume_fracionario": 258527
+"volume": 1666753,
+"volume_fracionario": 258526
 },
 "CEBR5": {
 "dias_com_negocio": 20,
@@ -1311,7 +1315,7 @@
 "ultimo_preco": 23.18,
 "ultimo_pregao": "2026-12-30",
 "volume": 2391348,
-"volume_fracionario": 186074
+"volume_fracionario": 186075
 },
 "CEBR6": {
 "dias_com_negocio": 20,
@@ -1324,8 +1328,8 @@
 "tipo": "PNB",
 "ultimo_preco": 25.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 1384646,
-"volume_fracionario": 197374
+"volume": 1384643,
+"volume_fracionario": 197371
 },
 "CEDO3": {
 "dias_com_negocio": 10,
@@ -1352,8 +1356,8 @@
 "tipo": "PN",
 "ultimo_preco": 4.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 38915,
-"volume_fracionario": 2355
+"volume": 38916,
+"volume_fracionario": 2356
 },
 "CEEB3": {
 "dias_com_negocio": 20,
@@ -1366,8 +1370,8 @@
 "tipo": "ON",
 "ultimo_preco": 45.12,
 "ultimo_pregao": "2026-12-30",
-"volume": 781869,
-"volume_fracionario": 86933
+"volume": 781868,
+"volume_fracionario": 86932
 },
 "CEEB5": {
 "dias_com_negocio": 13,
@@ -1380,8 +1384,8 @@
 "tipo": "PNA",
 "ultimo_preco": 35.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 35394,
-"volume_fracionario": 13394
+"volume": 35393,
+"volume_fracionario": 13393
 },
 "CEED3": {
 "dias_com_negocio": 9,
@@ -1436,8 +1440,8 @@
 "tipo": "PNA",
 "ultimo_preco": 110.51,
 "ultimo_pregao": "2026-12-30",
-"volume": 1891357,
-"volume_fracionario": 660357
+"volume": 1891359,
+"volume_fracionario": 660359
 },
 "CGRA3": {
 "dias_com_negocio": 20,
@@ -1450,8 +1454,8 @@
 "tipo": "ON",
 "ultimo_preco": 19.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 1059553,
-"volume_fracionario": 71370
+"volume": 1059554,
+"volume_fracionario": 71372
 },
 "CGRA4": {
 "dias_com_negocio": 20,
@@ -1478,8 +1482,8 @@
 "tipo": "ON",
 "ultimo_preco": 152.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 712303,
-"volume_fracionario": 223985
+"volume": 712302,
+"volume_fracionario": 223984
 },
 "CLSC4": {
 "dias_com_negocio": 20,
@@ -1506,8 +1510,8 @@
 "tipo": "ON",
 "ultimo_preco": 17.17,
 "ultimo_pregao": "2026-12-30",
-"volume": 36500861,
-"volume_fracionario": 2096298
+"volume": 36500862,
+"volume_fracionario": 2096299
 },
 "CMIG4": {
 "dias_com_negocio": 20,
@@ -1520,8 +1524,8 @@
 "tipo": "PN",
 "ultimo_preco": 10.91,
 "ultimo_pregao": "2026-12-30",
-"volume": 3788473001,
-"volume_fracionario": 18913046
+"volume": 3788473000,
+"volume_fracionario": 18913045
 },
 "CMIN3": {
 "dias_com_negocio": 20,
@@ -1548,8 +1552,8 @@
 "tipo": "ON",
 "ultimo_preco": 34.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 69503,
-"volume_fracionario": 2151
+"volume": 69504,
+"volume_fracionario": 2152
 },
 "COCE5": {
 "dias_com_negocio": 20,
@@ -1590,8 +1594,8 @@
 "tipo": "ON",
 "ultimo_preco": 42.76,
 "ultimo_pregao": "2026-12-30",
-"volume": 1351386144,
-"volume_fracionario": 40685353
+"volume": 1351386145,
+"volume_fracionario": 40685354
 },
 "CPLE3": {
 "dias_com_negocio": 20,
@@ -1604,8 +1608,8 @@
 "tipo": "ON",
 "ultimo_preco": 15.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 4819829644,
-"volume_fracionario": 11135475
+"volume": 4819829645,
+"volume_fracionario": 11135476
 },
 "CRPG3": {
 "dias_com_negocio": 1,
@@ -1632,8 +1636,8 @@
 "tipo": "PNA",
 "ultimo_preco": 6.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 511679,
-"volume_fracionario": 28033
+"volume": 511678,
+"volume_fracionario": 28032
 },
 "CRPG6": {
 "dias_com_negocio": 10,
@@ -1661,7 +1665,7 @@
 "ultimo_preco": 3.24,
 "ultimo_pregao": "2026-12-30",
 "volume": 2160024492,
-"volume_fracionario": 2436830
+"volume_fracionario": 2436831
 },
 "CSED3": {
 "dias_com_negocio": 20,
@@ -1674,8 +1678,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.25,
 "ultimo_pregao": "2026-12-30",
-"volume": 30763645,
-"volume_fracionario": 124453
+"volume": 30763646,
+"volume_fracionario": 124454
 },
 "CSMG3": {
 "dias_com_negocio": 20,
@@ -1688,8 +1692,8 @@
 "tipo": "ON",
 "ultimo_preco": 56.81,
 "ultimo_pregao": "2026-12-30",
-"volume": 5849923956,
-"volume_fracionario": 24735502
+"volume": 5849923958,
+"volume_fracionario": 24735503
 },
 "CSNA3": {
 "dias_com_negocio": 20,
@@ -1702,8 +1706,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.19,
 "ultimo_pregao": "2026-12-30",
-"volume": 1325602396,
-"volume_fracionario": 2844743
+"volume": 1325602397,
+"volume_fracionario": 2844744
 },
 "CSUD3": {
 "dias_com_negocio": 20,
@@ -1716,8 +1720,8 @@
 "tipo": "ON",
 "ultimo_preco": 14.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 10335078,
-"volume_fracionario": 1020278
+"volume": 10335076,
+"volume_fracionario": 1020276
 },
 "CTAX3": {
 "dias_com_negocio": 20,
@@ -1730,8 +1734,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.11,
 "ultimo_pregao": "2026-12-30",
-"volume": 63677,
-"volume_fracionario": 975
+"volume": 63678,
+"volume_fracionario": 976
 },
 "CTKA3": {
 "dias_com_negocio": 3,
@@ -1758,8 +1762,8 @@
 "tipo": "PN",
 "ultimo_preco": 29.47,
 "ultimo_pregao": "2026-12-29",
-"volume": 145007,
-"volume_fracionario": 5113
+"volume": 145006,
+"volume_fracionario": 5112
 },
 "CURY3": {
 "dias_com_negocio": 20,
@@ -1773,7 +1777,7 @@
 "ultimo_preco": 26.76,
 "ultimo_pregao": "2026-12-30",
 "volume": 1943914716,
-"volume_fracionario": 12090121
+"volume_fracionario": 12090123
 },
 "CVCB3": {
 "dias_com_negocio": 20,
@@ -1814,8 +1818,8 @@
 "tipo": "ON",
 "ultimo_preco": 20.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 1833959201,
-"volume_fracionario": 8034504
+"volume": 1833959203,
+"volume_fracionario": 8034506
 },
 "CYRE4": {
 "dias_com_negocio": 20,
@@ -1842,8 +1846,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.84,
 "ultimo_pregao": "2026-12-30",
-"volume": 61814225,
-"volume_fracionario": 125096
+"volume": 61814227,
+"volume_fracionario": 125098
 },
 "DESK3": {
 "dias_com_negocio": 20,
@@ -1856,8 +1860,8 @@
 "tipo": "ON",
 "ultimo_preco": 20.67,
 "ultimo_pregao": "2026-12-30",
-"volume": 140496552,
-"volume_fracionario": 371346
+"volume": 140496550,
+"volume_fracionario": 371344
 },
 "DEXP3": {
 "dias_com_negocio": 20,
@@ -1898,8 +1902,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 2103781079,
-"volume_fracionario": 5405413
+"volume": 2103781081,
+"volume_fracionario": 5405415
 },
 "DMVF3": {
 "dias_com_negocio": 20,
@@ -1940,8 +1944,8 @@
 "tipo": "PN",
 "ultimo_preco": 3.59,
 "ultimo_pregao": "2026-12-30",
-"volume": 150977,
-"volume_fracionario": 1656
+"volume": 150975,
+"volume_fracionario": 1655
 },
 "DOTZ3": {
 "dias_com_negocio": 20,
@@ -1954,8 +1958,8 @@
 "tipo": "ON",
 "ultimo_preco": 6.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 1664807,
-"volume_fracionario": 29485
+"volume": 1664809,
+"volume_fracionario": 29487
 },
 "DTCY3": {
 "dias_com_negocio": 9,
@@ -1982,8 +1986,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 280601091,
-"volume_fracionario": 222603
+"volume": 280601090,
+"volume_fracionario": 222602
 },
 "EALT3": {
 "dias_com_negocio": 20,
@@ -2010,8 +2014,8 @@
 "tipo": "PN",
 "ultimo_preco": 10.93,
 "ultimo_pregao": "2026-12-30",
-"volume": 1933131,
-"volume_fracionario": 87824
+"volume": 1933130,
+"volume_fracionario": 87823
 },
 "ECOM3": {
 "dias_com_negocio": 20,
@@ -2024,22 +2028,22 @@
 "tipo": "ON",
 "ultimo_preco": 0.82,
 "ultimo_pregao": "2026-12-30",
-"volume": 217845,
-"volume_fracionario": 2823
+"volume": 217847,
+"volume_fracionario": 2824
 },
 "ECOR3": {
 "dias_com_negocio": 20,
 "isin": "BRECORACNOR8",
-"negocios": 228853,
+"negocios": 228863,
 "negocios_fracionario": 9981,
 "nome": "ECORODOVIAS",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 157132050,
+"quantidade": 157169050,
 "tipo": "ON",
 "ultimo_preco": 6.99,
 "ultimo_pregao": "2026-12-30",
-"volume": 1098046512,
-"volume_fracionario": 1588673
+"volume": 1098291823,
+"volume_fracionario": 1588674
 },
 "EGIE3": {
 "dias_com_negocio": 20,
@@ -2066,8 +2070,8 @@
 "tipo": "ON",
 "ultimo_preco": 51.72,
 "ultimo_pregao": "2026-12-28",
-"volume": 1625,
-"volume_fracionario": 1625
+"volume": 1627,
+"volume_fracionario": 1627
 },
 "EKTR4": {
 "dias_com_negocio": 20,
@@ -2081,7 +2085,7 @@
 "ultimo_preco": 34.45,
 "ultimo_pregao": "2026-12-30",
 "volume": 146020,
-"volume_fracionario": 46229
+"volume_fracionario": 46228
 },
 "EMBJ3": {
 "dias_com_negocio": 20,
@@ -2094,8 +2098,8 @@
 "tipo": "ON",
 "ultimo_preco": 114.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 10564897781,
-"volume_fracionario": 62919047
+"volume": 10564897780,
+"volume_fracionario": 62919046
 },
 "ENEV3": {
 "dias_com_negocio": 20,
@@ -2108,8 +2112,8 @@
 "tipo": "ON",
 "ultimo_preco": 27.04,
 "ultimo_pregao": "2026-12-30",
-"volume": 4136299562,
-"volume_fracionario": 5898420
+"volume": 4136299563,
+"volume_fracionario": 5898421
 },
 "ENGI11": {
 "dias_com_negocio": 20,
@@ -2122,8 +2126,8 @@
 "tipo": "UNT",
 "ultimo_preco": 49.44,
 "ultimo_pregao": "2026-12-30",
-"volume": 3871710218,
-"volume_fracionario": 8601158
+"volume": 3871710217,
+"volume_fracionario": 8601157
 },
 "ENGI3": {
 "dias_com_negocio": 20,
@@ -2165,7 +2169,7 @@
 "ultimo_preco": 6.65,
 "ultimo_pregao": "2026-12-30",
 "volume": 11415250,
-"volume_fracionario": 67078
+"volume_fracionario": 67077
 },
 "ENMT3": {
 "dias_com_negocio": 20,
@@ -2178,8 +2182,8 @@
 "tipo": "ON",
 "ultimo_preco": 25.67,
 "ultimo_pregao": "2026-12-30",
-"volume": 490618,
-"volume_fracionario": 33309
+"volume": 490617,
+"volume_fracionario": 33308
 },
 "ENMT4": {
 "dias_com_negocio": 20,
@@ -2192,8 +2196,8 @@
 "tipo": "PN",
 "ultimo_preco": 25.49,
 "ultimo_pregao": "2026-12-30",
-"volume": 194266,
-"volume_fracionario": 29030
+"volume": 194267,
+"volume_fracionario": 29031
 },
 "EPAR3": {
 "dias_com_negocio": 20,
@@ -2206,8 +2210,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.03,
 "ultimo_pregao": "2026-12-30",
-"volume": 114075,
-"volume_fracionario": 4857
+"volume": 114073,
+"volume_fracionario": 4855
 },
 "EQMA3B": {
 "dias_com_negocio": 19,
@@ -2234,8 +2238,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.57,
 "ultimo_pregao": "2026-12-30",
-"volume": 1738182,
-"volume_fracionario": 132114
+"volume": 1738183,
+"volume_fracionario": 132115
 },
 "EQPA5": {
 "dias_com_negocio": 4,
@@ -2248,8 +2252,8 @@
 "tipo": "PNA",
 "ultimo_preco": 6.85,
 "ultimo_pregao": "2026-12-23",
-"volume": 384,
-"volume_fracionario": 384
+"volume": 383,
+"volume_fracionario": 383
 },
 "EQTL3": {
 "dias_com_negocio": 20,
@@ -2262,8 +2266,8 @@
 "tipo": "ON",
 "ultimo_preco": 34.72,
 "ultimo_pregao": "2026-12-30",
-"volume": 6357275784,
-"volume_fracionario": 14150966
+"volume": 6357275782,
+"volume_fracionario": 14150964
 },
 "ESPA3": {
 "dias_com_negocio": 20,
@@ -2277,7 +2281,7 @@
 "ultimo_preco": 5.87,
 "ultimo_pregao": "2026-12-30",
 "volume": 7403067,
-"volume_fracionario": 78421
+"volume_fracionario": 78422
 },
 "ESTR4": {
 "dias_com_negocio": 15,
@@ -2290,7 +2294,7 @@
 "tipo": "PN",
 "ultimo_preco": 1.8,
 "ultimo_pregao": "2026-12-29",
-"volume": 3527,
+"volume": 3528,
 "volume_fracionario": 198
 },
 "ETER3": {
@@ -2304,8 +2308,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 10599831,
-"volume_fracionario": 92668
+"volume": 10599832,
+"volume_fracionario": 92669
 },
 "EUCA3": {
 "dias_com_negocio": 19,
@@ -2318,8 +2322,8 @@
 "tipo": "ON",
 "ultimo_preco": 18.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 132476,
-"volume_fracionario": 38342
+"volume": 132474,
+"volume_fracionario": 38340
 },
 "EUCA4": {
 "dias_com_negocio": 20,
@@ -2332,8 +2336,8 @@
 "tipo": "PN",
 "ultimo_preco": 18.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 17957600,
-"volume_fracionario": 500363
+"volume": 17957599,
+"volume_fracionario": 500362
 },
 "EVEN3": {
 "dias_com_negocio": 20,
@@ -2346,8 +2350,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 68748378,
-"volume_fracionario": 195464
+"volume": 68748377,
+"volume_fracionario": 195463
 },
 "EZTC3": {
 "dias_com_negocio": 20,
@@ -2388,8 +2392,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.17,
 "ultimo_pregao": "2026-12-30",
-"volume": 114700,
-"volume_fracionario": 30784
+"volume": 114701,
+"volume_fracionario": 30785
 },
 "FESA4": {
 "dias_com_negocio": 20,
@@ -2402,8 +2406,8 @@
 "tipo": "PN",
 "ultimo_preco": 4.47,
 "ultimo_pregao": "2026-12-30",
-"volume": 99279457,
-"volume_fracionario": 1065838
+"volume": 99279456,
+"volume_fracionario": 1065837
 },
 "FHER3": {
 "dias_com_negocio": 20,
@@ -2430,8 +2434,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.09,
 "ultimo_pregao": "2026-12-29",
-"volume": 2613,
-"volume_fracionario": 68
+"volume": 2614,
+"volume_fracionario": 69
 },
 "FIGE3": {
 "dias_com_negocio": 3,
@@ -2472,8 +2476,8 @@
 "tipo": "ON",
 "ultimo_preco": 7.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 177580732,
-"volume_fracionario": 1028867
+"volume": 177580730,
+"volume_fracionario": 1028865
 },
 "FLRY3": {
 "dias_com_negocio": 20,
@@ -2486,8 +2490,8 @@
 "tipo": "ON",
 "ultimo_preco": 21.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 1861580792,
-"volume_fracionario": 8094363
+"volume": 1861580793,
+"volume_fracionario": 8094364
 },
 "FRAS3": {
 "dias_com_negocio": 20,
@@ -2500,8 +2504,8 @@
 "tipo": "ON",
 "ultimo_preco": 19.95,
 "ultimo_pregao": "2026-12-30",
-"volume": 131296895,
-"volume_fracionario": 614308
+"volume": 131296894,
+"volume_fracionario": 614307
 },
 "FRIO3": {
 "dias_com_negocio": 3,
@@ -2528,8 +2532,8 @@
 "tipo": "ON",
 "ultimo_preco": 31.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 43317,
-"volume_fracionario": 10556
+"volume": 43318,
+"volume_fracionario": 10557
 },
 "GEPA4": {
 "dias_com_negocio": 20,
@@ -2542,8 +2546,8 @@
 "tipo": "PN",
 "ultimo_preco": 32.51,
 "ultimo_pregao": "2026-12-30",
-"volume": 161061,
-"volume_fracionario": 39039
+"volume": 161060,
+"volume_fracionario": 39038
 },
 "GFSA3": {
 "dias_com_negocio": 20,
@@ -2598,8 +2602,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.47,
 "ultimo_pregao": "2026-12-30",
-"volume": 754546224,
-"volume_fracionario": 816638
+"volume": 754546226,
+"volume_fracionario": 816640
 },
 "GMAT3": {
 "dias_com_negocio": 20,
@@ -2612,8 +2616,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.28,
 "ultimo_pregao": "2026-12-30",
-"volume": 342744436,
-"volume_fracionario": 886178
+"volume": 342744437,
+"volume_fracionario": 886179
 },
 "GOAU3": {
 "dias_com_negocio": 20,
@@ -2626,8 +2630,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.16,
 "ultimo_pregao": "2026-12-30",
-"volume": 7443326,
-"volume_fracionario": 396693
+"volume": 7443325,
+"volume_fracionario": 396692
 },
 "GOAU4": {
 "dias_com_negocio": 20,
@@ -2640,8 +2644,8 @@
 "tipo": "PN",
 "ultimo_preco": 11.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 2003076319,
-"volume_fracionario": 5252759
+"volume": 2003076318,
+"volume_fracionario": 5252758
 },
 "GPAR3": {
 "dias_com_negocio": 13,
@@ -2654,8 +2658,8 @@
 "tipo": "ON",
 "ultimo_preco": 17.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 1863,
-"volume_fracionario": 1863
+"volume": 1864,
+"volume_fracionario": 1864
 },
 "GRND3": {
 "dias_com_negocio": 20,
@@ -2668,8 +2672,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 171957294,
-"volume_fracionario": 1620870
+"volume": 171957295,
+"volume_fracionario": 1620871
 },
 "GSHP3": {
 "dias_com_negocio": 15,
@@ -2682,8 +2686,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 21528,
-"volume_fracionario": 1195
+"volume": 21527,
+"volume_fracionario": 1194
 },
 "HAGA3": {
 "dias_com_negocio": 16,
@@ -2696,8 +2700,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.41,
 "ultimo_pregao": "2026-12-30",
-"volume": 34893,
-"volume_fracionario": 647
+"volume": 34894,
+"volume_fracionario": 648
 },
 "HAGA4": {
 "dias_com_negocio": 20,
@@ -2710,8 +2714,8 @@
 "tipo": "PN",
 "ultimo_preco": 1.66,
 "ultimo_pregao": "2026-12-30",
-"volume": 260342,
-"volume_fracionario": 1302
+"volume": 260340,
+"volume_fracionario": 1300
 },
 "HAPV3": {
 "dias_com_negocio": 20,
@@ -2724,8 +2728,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.14,
 "ultimo_pregao": "2026-12-30",
-"volume": 1394395874,
-"volume_fracionario": 2551885
+"volume": 1394395872,
+"volume_fracionario": 2551883
 },
 "HBOR3": {
 "dias_com_negocio": 20,
@@ -2738,8 +2742,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.19,
 "ultimo_pregao": "2026-12-30",
-"volume": 7528875,
-"volume_fracionario": 37574
+"volume": 7528872,
+"volume_fracionario": 37571
 },
 "HBRE3": {
 "dias_com_negocio": 20,
@@ -2780,8 +2784,8 @@
 "tipo": "PNA",
 "ultimo_preco": 32.52,
 "ultimo_pregao": "2026-12-30",
-"volume": 31278,
-"volume_fracionario": 8513
+"volume": 31277,
+"volume_fracionario": 8512
 },
 "HETA4": {
 "dias_com_negocio": 12,
@@ -2794,8 +2798,8 @@
 "tipo": "PN",
 "ultimo_preco": 5.99,
 "ultimo_pregao": "2026-12-21",
-"volume": 14892,
-"volume_fracionario": 1332
+"volume": 14893,
+"volume_fracionario": 1334
 },
 "HOOT4": {
 "dias_com_negocio": 19,
@@ -2808,8 +2812,8 @@
 "tipo": "PN",
 "ultimo_preco": 7.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 295014,
-"volume_fracionario": 3172
+"volume": 295010,
+"volume_fracionario": 3170
 },
 "HYPE3": {
 "dias_com_negocio": 20,
@@ -2822,8 +2826,8 @@
 "tipo": "ON",
 "ultimo_preco": 22.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 1117795370,
-"volume_fracionario": 3516892
+"volume": 1117795371,
+"volume_fracionario": 3516893
 },
 "IFCM3": {
 "dias_com_negocio": 20,
@@ -2837,7 +2841,7 @@
 "ultimo_preco": 0.67,
 "ultimo_pregao": "2026-12-30",
 "volume": 1369532,
-"volume_fracionario": 12797
+"volume_fracionario": 12796
 },
 "IGTI11": {
 "dias_com_negocio": 20,
@@ -2851,7 +2855,7 @@
 "ultimo_preco": 22.86,
 "ultimo_pregao": "2026-12-30",
 "volume": 1147238808,
-"volume_fracionario": 3408669
+"volume_fracionario": 3408668
 },
 "IGTI3": {
 "dias_com_negocio": 20,
@@ -2864,8 +2868,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.2,
 "ultimo_pregao": "2026-12-30",
-"volume": 5432355,
-"volume_fracionario": 35380
+"volume": 5432356,
+"volume_fracionario": 35381
 },
 "IGTI4": {
 "dias_com_negocio": 20,
@@ -2878,8 +2882,8 @@
 "tipo": "PN",
 "ultimo_preco": 9.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 253386,
-"volume_fracionario": 11463
+"volume": 253383,
+"volume_fracionario": 11460
 },
 "INEP3": {
 "dias_com_negocio": 20,
@@ -2926,16 +2930,16 @@
 "IRBR3": {
 "dias_com_negocio": 20,
 "isin": "BRIRBRACNOR4",
-"negocios": 113863,
+"negocios": 113867,
 "negocios_fracionario": 15415,
 "nome": "IRBBRASIL RE",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 15023849,
+"quantidade": 15024449,
 "tipo": "ON",
 "ultimo_preco": 58.95,
 "ultimo_pregao": "2026-12-30",
-"volume": 915711318,
-"volume_fracionario": 18653953
+"volume": 915749165,
+"volume_fracionario": 18653952
 },
 "ISAE3": {
 "dias_com_negocio": 20,
@@ -2948,8 +2952,8 @@
 "tipo": "ON",
 "ultimo_preco": 35.27,
 "ultimo_pregao": "2026-12-30",
-"volume": 1783390,
-"volume_fracionario": 507944
+"volume": 1783388,
+"volume_fracionario": 507943
 },
 "ISAE4": {
 "dias_com_negocio": 20,
@@ -2976,8 +2980,8 @@
 "tipo": "ON",
 "ultimo_preco": 13.29,
 "ultimo_pregao": "2026-12-30",
-"volume": 38841233,
-"volume_fracionario": 3346488
+"volume": 38841234,
+"volume_fracionario": 3346490
 },
 "ITSA4": {
 "dias_com_negocio": 20,
@@ -2990,8 +2994,8 @@
 "tipo": "PN",
 "ultimo_preco": 12.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 5554746369,
-"volume_fracionario": 38642297
+"volume": 5554746368,
+"volume_fracionario": 38642296
 },
 "ITUB3": {
 "dias_com_negocio": 20,
@@ -3004,8 +3008,8 @@
 "tipo": "ON",
 "ultimo_preco": 44.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 1482633737,
-"volume_fracionario": 13473119
+"volume": 1482633738,
+"volume_fracionario": 13473120
 },
 "ITUB4": {
 "dias_com_negocio": 20,
@@ -3046,8 +3050,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.74,
 "ultimo_pregao": "2026-12-30",
-"volume": 642300,
-"volume_fracionario": 21314
+"volume": 642299,
+"volume_fracionario": 21313
 },
 "JHSF3": {
 "dias_com_negocio": 20,
@@ -3060,8 +3064,8 @@
 "tipo": "ON",
 "ultimo_preco": 9.74,
 "ultimo_pregao": "2026-12-30",
-"volume": 612057184,
-"volume_fracionario": 6667056
+"volume": 612057182,
+"volume_fracionario": 6667054
 },
 "JOPA3": {
 "dias_com_negocio": 7,
@@ -3102,8 +3106,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 102367843,
-"volume_fracionario": 451344
+"volume": 102367841,
+"volume_fracionario": 451342
 },
 "KEPL3": {
 "dias_com_negocio": 20,
@@ -3116,8 +3120,8 @@
 "tipo": "ON",
 "ultimo_preco": 7.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 258793017,
-"volume_fracionario": 2730737
+"volume": 258793019,
+"volume_fracionario": 2730739
 },
 "KLBN11": {
 "dias_com_negocio": 20,
@@ -3130,8 +3134,8 @@
 "tipo": "UNT",
 "ultimo_preco": 14.06,
 "ultimo_pregao": "2026-12-30",
-"volume": 1945374466,
-"volume_fracionario": 13497354
+"volume": 1945374467,
+"volume_fracionario": 13497355
 },
 "KLBN3": {
 "dias_com_negocio": 20,
@@ -3144,8 +3148,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.83,
 "ultimo_pregao": "2026-12-30",
-"volume": 106194683,
-"volume_fracionario": 2120228
+"volume": 106194682,
+"volume_fracionario": 2120227
 },
 "KLBN4": {
 "dias_com_negocio": 20,
@@ -3172,8 +3176,8 @@
 "tipo": "ON",
 "ultimo_preco": 9.4,
 "ultimo_pregao": "2026-12-30",
-"volume": 7416219,
-"volume_fracionario": 35473
+"volume": 7416218,
+"volume_fracionario": 35472
 },
 "LAVV3": {
 "dias_com_negocio": 20,
@@ -3186,22 +3190,22 @@
 "tipo": "ON",
 "ultimo_preco": 8.45,
 "ultimo_pregao": "2026-12-30",
-"volume": 171255838,
-"volume_fracionario": 701582
+"volume": 171255837,
+"volume_fracionario": 701581
 },
 "LEVE3": {
 "dias_com_negocio": 20,
 "isin": "BRLEVEACNOR2",
-"negocios": 56718,
-"negocios_fracionario": 20740,
+"negocios": 56719,
+"negocios_fracionario": 20741,
 "nome": "METAL LEVE",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 8579659,
+"quantidade": 8579662,
 "tipo": "ON",
 "ultimo_preco": 32.02,
 "ultimo_pregao": "2026-12-30",
-"volume": 272338192,
-"volume_fracionario": 7615004
+"volume": 272338285,
+"volume_fracionario": 7615098
 },
 "LIGT3": {
 "dias_com_negocio": 20,
@@ -3228,8 +3232,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.04,
 "ultimo_pregao": "2026-12-30",
-"volume": 104761013,
-"volume_fracionario": 74484
+"volume": 104761014,
+"volume_fracionario": 74485
 },
 "LOGG3": {
 "dias_com_negocio": 20,
@@ -3242,8 +3246,8 @@
 "tipo": "ON",
 "ultimo_preco": 19.28,
 "ultimo_pregao": "2026-12-30",
-"volume": 186981241,
-"volume_fracionario": 3967663
+"volume": 186981240,
+"volume_fracionario": 3967662
 },
 "LOGN3": {
 "dias_com_negocio": 20,
@@ -3256,8 +3260,8 @@
 "tipo": "ON",
 "ultimo_preco": 25.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 12196155,
-"volume_fracionario": 114543
+"volume": 12196154,
+"volume_fracionario": 114542
 },
 "LPSB3": {
 "dias_com_negocio": 20,
@@ -3270,8 +3274,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.97,
 "ultimo_pregao": "2026-12-30",
-"volume": 2167426,
-"volume_fracionario": 27334
+"volume": 2167427,
+"volume_fracionario": 27335
 },
 "LREN3": {
 "dias_com_negocio": 20,
@@ -3284,8 +3288,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.58,
 "ultimo_pregao": "2026-12-30",
-"volume": 3673569157,
-"volume_fracionario": 6938145
+"volume": 3673569155,
+"volume_fracionario": 6938143
 },
 "LUPA3": {
 "dias_com_negocio": 20,
@@ -3298,8 +3302,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 301172,
-"volume_fracionario": 13168
+"volume": 301173,
+"volume_fracionario": 13169
 },
 "LUXM4": {
 "dias_com_negocio": 20,
@@ -3312,7 +3316,7 @@
 "tipo": "PN",
 "ultimo_preco": 2.86,
 "ultimo_pregao": "2026-12-30",
-"volume": 103515,
+"volume": 103516,
 "volume_fracionario": 3564
 },
 "LWSA3": {
@@ -3326,8 +3330,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.07,
 "ultimo_pregao": "2026-12-30",
-"volume": 232014560,
-"volume_fracionario": 331322
+"volume": 232014559,
+"volume_fracionario": 331321
 },
 "MAPT3": {
 "dias_com_negocio": 4,
@@ -3354,8 +3358,8 @@
 "tipo": "PN",
 "ultimo_preco": 2.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 7305,
-"volume_fracionario": 1067
+"volume": 7304,
+"volume_fracionario": 1066
 },
 "MATD3": {
 "dias_com_negocio": 20,
@@ -3368,8 +3372,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 26860139,
-"volume_fracionario": 41450
+"volume": 26860138,
+"volume_fracionario": 41449
 },
 "MBRF3": {
 "dias_com_negocio": 20,
@@ -3396,8 +3400,8 @@
 "tipo": "ON",
 "ultimo_preco": 15.38,
 "ultimo_pregao": "2026-12-30",
-"volume": 263006406,
-"volume_fracionario": 2173536
+"volume": 263006407,
+"volume_fracionario": 2173537
 },
 "MDNE3": {
 "dias_com_negocio": 20,
@@ -3424,7 +3428,7 @@
 "tipo": "ON",
 "ultimo_preco": 0.77,
 "ultimo_pregao": "2026-12-30",
-"volume": 6351636,
+"volume": 6351634,
 "volume_fracionario": 12725
 },
 "MELK3": {
@@ -3438,8 +3442,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.19,
 "ultimo_pregao": "2026-12-30",
-"volume": 18872259,
-"volume_fracionario": 219995
+"volume": 18872258,
+"volume_fracionario": 219994
 },
 "MGEL4": {
 "dias_com_negocio": 12,
@@ -3452,22 +3456,22 @@
 "tipo": "PN",
 "ultimo_preco": 4.98,
 "ultimo_pregao": "2026-12-30",
-"volume": 150245,
-"volume_fracionario": 971
+"volume": 150244,
+"volume_fracionario": 970
 },
 "MGLU3": {
 "dias_com_negocio": 20,
 "isin": "BRMGLUACNOR2",
-"negocios": 826043,
+"negocios": 826099,
 "negocios_fracionario": 93648,
 "nome": "MAGAZ LUIZA",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 883727829,
+"quantidade": 883838929,
 "tipo": "ON",
 "ultimo_preco": 8.29,
 "ultimo_pregao": "2026-12-30",
-"volume": 8320885923,
-"volume_fracionario": 20013465
+"volume": 8321858046,
+"volume_fracionario": 20013463
 },
 "MILS3": {
 "dias_com_negocio": 20,
@@ -3480,8 +3484,8 @@
 "tipo": "ON",
 "ultimo_preco": 16.75,
 "ultimo_pregao": "2026-12-30",
-"volume": 364207230,
-"volume_fracionario": 583821
+"volume": 364207229,
+"volume_fracionario": 583820
 },
 "MLAS3": {
 "dias_com_negocio": 20,
@@ -3495,7 +3499,7 @@
 "ultimo_preco": 2.18,
 "ultimo_pregao": "2026-12-30",
 "volume": 81409414,
-"volume_fracionario": 69183
+"volume_fracionario": 69182
 },
 "MNDL3": {
 "dias_com_negocio": 15,
@@ -3508,8 +3512,8 @@
 "tipo": "ON",
 "ultimo_preco": 16.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 131815,
-"volume_fracionario": 15736
+"volume": 131816,
+"volume_fracionario": 15737
 },
 "MNPR3": {
 "dias_com_negocio": 20,
@@ -3522,8 +3526,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.89,
 "ultimo_pregao": "2026-12-30",
-"volume": 924086,
-"volume_fracionario": 10020
+"volume": 924088,
+"volume_fracionario": 10022
 },
 "MOTV3": {
 "dias_com_negocio": 20,
@@ -3536,8 +3540,8 @@
 "tipo": "ON",
 "ultimo_preco": 15.92,
 "ultimo_pregao": "2026-12-30",
-"volume": 5468218000,
-"volume_fracionario": 2425572
+"volume": 5468217999,
+"volume_fracionario": 2425571
 },
 "MOVI3": {
 "dias_com_negocio": 20,
@@ -3550,8 +3554,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.57,
 "ultimo_pregao": "2026-12-30",
-"volume": 1764452392,
-"volume_fracionario": 3389107
+"volume": 1764452391,
+"volume_fracionario": 3389106
 },
 "MRSA3B": {
 "dias_com_negocio": 13,
@@ -3564,8 +3568,8 @@
 "tipo": "ON",
 "ultimo_preco": 72.75,
 "ultimo_pregao": "2026-12-30",
-"volume": 31796,
-"volume_fracionario": 13790
+"volume": 31797,
+"volume_fracionario": 13791
 },
 "MRSA5B": {
 "dias_com_negocio": 6,
@@ -3578,8 +3582,8 @@
 "tipo": "PNA",
 "ultimo_preco": 55.0,
 "ultimo_pregao": "2026-12-29",
-"volume": 18355,
-"volume_fracionario": 7876
+"volume": 18354,
+"volume_fracionario": 7875
 },
 "MRSA6B": {
 "dias_com_negocio": 4,
@@ -3592,8 +3596,8 @@
 "tipo": "PNB",
 "ultimo_preco": 51.0,
 "ultimo_pregao": "2026-12-29",
-"volume": 13406,
-"volume_fracionario": 3706
+"volume": 13407,
+"volume_fracionario": 3707
 },
 "MRVE3": {
 "dias_com_negocio": 20,
@@ -3634,8 +3638,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.18,
 "ultimo_pregao": "2026-12-30",
-"volume": 41895006,
-"volume_fracionario": 516348
+"volume": 41895004,
+"volume_fracionario": 516346
 },
 "MTSA3": {
 "dias_com_negocio": 7,
@@ -3662,8 +3666,8 @@
 "tipo": "PN",
 "ultimo_preco": 40.97,
 "ultimo_pregao": "2026-12-30",
-"volume": 311159,
-"volume_fracionario": 66790
+"volume": 311160,
+"volume_fracionario": 66791
 },
 "MULT3": {
 "dias_com_negocio": 20,
@@ -3676,8 +3680,8 @@
 "tipo": "ON",
 "ultimo_preco": 27.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 2214420837,
-"volume_fracionario": 5106111
+"volume": 2214420834,
+"volume_fracionario": 5106108
 },
 "MWET3": {
 "dias_com_negocio": 3,
@@ -3690,8 +3694,8 @@
 "tipo": "ON",
 "ultimo_preco": 24.5,
 "ultimo_pregao": "2026-12-28",
-"volume": 1028,
-"volume_fracionario": 1028
+"volume": 1029,
+"volume_fracionario": 1029
 },
 "MWET4": {
 "dias_com_negocio": 9,
@@ -3718,8 +3722,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.27,
 "ultimo_pregao": "2026-12-30",
-"volume": 275434859,
-"volume_fracionario": 677146
+"volume": 275434860,
+"volume_fracionario": 677147
 },
 "NATU3": {
 "dias_com_negocio": 20,
@@ -3732,8 +3736,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 1033793913,
-"volume_fracionario": 1350620
+"volume": 1033793912,
+"volume_fracionario": 1350619
 },
 "NEXP3": {
 "dias_com_negocio": 20,
@@ -3746,8 +3750,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.33,
 "ultimo_pregao": "2026-12-30",
-"volume": 145602,
-"volume_fracionario": 4541
+"volume": 145604,
+"volume_fracionario": 4543
 },
 "NORD3": {
 "dias_com_negocio": 16,
@@ -3760,8 +3764,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.06,
 "ultimo_pregao": "2026-12-30",
-"volume": 57148,
-"volume_fracionario": 1956
+"volume": 57149,
+"volume_fracionario": 1957
 },
 "NUTR3": {
 "dias_com_negocio": 20,
@@ -3774,8 +3778,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.71,
 "ultimo_pregao": "2026-12-30",
-"volume": 467477,
-"volume_fracionario": 9145
+"volume": 467478,
+"volume_fracionario": 9147
 },
 "OBTC3": {
 "dias_com_negocio": 20,
@@ -3789,7 +3793,7 @@
 "ultimo_preco": 3.79,
 "ultimo_pregao": "2026-12-30",
 "volume": 118219522,
-"volume_fracionario": 758649
+"volume_fracionario": 758648
 },
 "OFSA3": {
 "dias_com_negocio": 20,
@@ -3816,8 +3820,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.51,
 "ultimo_pregao": "2026-12-30",
-"volume": 92216919,
-"volume_fracionario": 35501
+"volume": 92216920,
+"volume_fracionario": 35502
 },
 "OPCT3": {
 "dias_com_negocio": 20,
@@ -3830,8 +3834,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.42,
 "ultimo_pregao": "2026-12-30",
-"volume": 191093935,
-"volume_fracionario": 331496
+"volume": 191093937,
+"volume_fracionario": 331498
 },
 "ORVR3": {
 "dias_com_negocio": 20,
@@ -3858,8 +3862,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.19,
 "ultimo_pregao": "2026-12-28",
-"volume": 36588,
-"volume_fracionario": 1216
+"volume": 36587,
+"volume_fracionario": 1215
 },
 "PASS3": {
 "dias_com_negocio": 20,
@@ -3872,8 +3876,8 @@
 "tipo": "ON",
 "ultimo_preco": 21.47,
 "ultimo_pregao": "2026-12-30",
-"volume": 1053502230,
-"volume_fracionario": 1851815
+"volume": 1053502231,
+"volume_fracionario": 1851816
 },
 "PATI3": {
 "dias_com_negocio": 15,
@@ -3914,8 +3918,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.15,
 "ultimo_pregao": "2026-12-30",
-"volume": 795566299,
-"volume_fracionario": 789996
+"volume": 795566301,
+"volume_fracionario": 789998
 },
 "PDGR3": {
 "dias_com_negocio": 20,
@@ -3928,8 +3932,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.12,
 "ultimo_pregao": "2026-12-30",
-"volume": 754339,
-"volume_fracionario": 3941
+"volume": 754338,
+"volume_fracionario": 3942
 },
 "PDTC3": {
 "dias_com_negocio": 20,
@@ -3970,22 +3974,22 @@
 "tipo": "PN",
 "ultimo_preco": 34.0,
 "ultimo_pregao": "2026-12-29",
-"volume": 614993,
-"volume_fracionario": 15828
+"volume": 614994,
+"volume_fracionario": 15829
 },
 "PETR3": {
 "dias_com_negocio": 20,
 "isin": "BRPETRACNOR9",
-"negocios": 362891,
-"negocios_fracionario": 35890,
+"negocios": 362905,
+"negocios_fracionario": 35904,
 "nome": "PETROBRAS",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 171042690,
+"quantidade": 171043076,
 "tipo": "ON",
 "ultimo_preco": 47.13,
 "ultimo_pregao": "2026-12-30",
-"volume": 7860492634,
-"volume_fracionario": 15865611
+"volume": 7860510466,
+"volume_fracionario": 15883443
 },
 "PETR4": {
 "dias_com_negocio": 20,
@@ -3998,8 +4002,8 @@
 "tipo": "PN",
 "ultimo_preco": 41.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 41365138976,
-"volume_fracionario": 145387544
+"volume": 41365138977,
+"volume_fracionario": 145387545
 },
 "PFRM3": {
 "dias_com_negocio": 20,
@@ -4012,8 +4016,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.15,
 "ultimo_pregao": "2026-12-30",
-"volume": 35657187,
-"volume_fracionario": 374407
+"volume": 35657186,
+"volume_fracionario": 374406
 },
 "PGMN3": {
 "dias_com_negocio": 20,
@@ -4040,8 +4044,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 406108,
-"volume_fracionario": 55954
+"volume": 406109,
+"volume_fracionario": 55956
 },
 "PINE4": {
 "dias_com_negocio": 20,
@@ -4068,8 +4072,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.87,
 "ultimo_pregao": "2026-12-30",
-"volume": 12577,
-"volume_fracionario": 2333
+"volume": 12578,
+"volume_fracionario": 2334
 },
 "PLPL3": {
 "dias_com_negocio": 20,
@@ -4096,7 +4100,7 @@
 "tipo": "ON",
 "ultimo_preco": 0.11,
 "ultimo_pregao": "2026-12-30",
-"volume": 34443005,
+"volume": 34443004,
 "volume_fracionario": 64655
 },
 "PNVL3": {
@@ -4110,8 +4114,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.34,
 "ultimo_pregao": "2026-12-30",
-"volume": 153972579,
-"volume_fracionario": 674981
+"volume": 153972576,
+"volume_fracionario": 674978
 },
 "POMO3": {
 "dias_com_negocio": 20,
@@ -4124,7 +4128,7 @@
 "tipo": "ON",
 "ultimo_preco": 2.92,
 "ultimo_pregao": "2026-12-30",
-"volume": 125255469,
+"volume": 125255470,
 "volume_fracionario": 1731460
 },
 "POMO4": {
@@ -4138,8 +4142,8 @@
 "tipo": "PN",
 "ultimo_preco": 3.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 1091995478,
-"volume_fracionario": 5315595
+"volume": 1091995477,
+"volume_fracionario": 5315594
 },
 "POSI3": {
 "dias_com_negocio": 20,
@@ -4152,8 +4156,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.32,
 "ultimo_pregao": "2026-12-30",
-"volume": 43377905,
-"volume_fracionario": 177627
+"volume": 43377904,
+"volume_fracionario": 177626
 },
 "PPLA11": {
 "dias_com_negocio": 9,
@@ -4166,7 +4170,7 @@
 "tipo": "UNT",
 "ultimo_preco": 39.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 4602,
+"volume": 4601,
 "volume_fracionario": 0
 },
 "PRIO3": {
@@ -4180,8 +4184,8 @@
 "tipo": "ON",
 "ultimo_preco": 59.91,
 "ultimo_pregao": "2026-12-30",
-"volume": 9099389895,
-"volume_fracionario": 35507528
+"volume": 9099389894,
+"volume_fracionario": 35507527
 },
 "PRNR3": {
 "dias_com_negocio": 20,
@@ -4194,8 +4198,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.45,
 "ultimo_pregao": "2026-12-30",
-"volume": 127660221,
-"volume_fracionario": 495836
+"volume": 127660222,
+"volume_fracionario": 495837
 },
 "PSSA3": {
 "dias_com_negocio": 20,
@@ -4222,22 +4226,22 @@
 "tipo": "ON",
 "ultimo_preco": 1.23,
 "ultimo_pregao": "2026-12-30",
-"volume": 6203668,
-"volume_fracionario": 40070
+"volume": 6203667,
+"volume_fracionario": 40069
 },
 "QUAL3": {
 "dias_com_negocio": 20,
 "isin": "BRQUALACNOR6",
-"negocios": 69200,
+"negocios": 69201,
 "negocios_fracionario": 4205,
 "nome": "QUALICORP",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 54200306,
+"quantidade": 54202306,
 "tipo": "ON",
 "ultimo_preco": 1.64,
 "ultimo_pregao": "2026-12-30",
-"volume": 96746652,
-"volume_fracionario": 128537
+"volume": 96750094,
+"volume_fracionario": 128539
 },
 "RADL3": {
 "dias_com_negocio": 20,
@@ -4293,7 +4297,7 @@
 "ultimo_preco": 10.7,
 "ultimo_pregao": "2026-12-30",
 "volume": 178481,
-"volume_fracionario": 212
+"volume_fracionario": 211
 },
 "RAIZ55": {
 "dias_com_negocio": 20,
@@ -4306,8 +4310,8 @@
 "tipo": "PNA",
 "ultimo_preco": 10.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 54265840,
-"volume_fracionario": 149082
+"volume": 54265841,
+"volume_fracionario": 149081
 },
 "RANI3": {
 "dias_com_negocio": 20,
@@ -4334,8 +4338,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 2252710,
-"volume_fracionario": 35912
+"volume": 2252711,
+"volume_fracionario": 35913
 },
 "RAPT4": {
 "dias_com_negocio": 20,
@@ -4362,8 +4366,8 @@
 "tipo": "ON",
 "ultimo_preco": 1.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 1501687,
-"volume_fracionario": 9547
+"volume": 1501685,
+"volume_fracionario": 9545
 },
 "RCSL4": {
 "dias_com_negocio": 20,
@@ -4376,8 +4380,8 @@
 "tipo": "PN",
 "ultimo_preco": 0.44,
 "ultimo_pregao": "2026-12-30",
-"volume": 6772909,
-"volume_fracionario": 11135
+"volume": 6772911,
+"volume_fracionario": 11137
 },
 "RDOR3": {
 "dias_com_negocio": 20,
@@ -4404,8 +4408,8 @@
 "tipo": "ON",
 "ultimo_preco": 10.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 313576594,
-"volume_fracionario": 5013604
+"volume": 313576595,
+"volume_fracionario": 5013605
 },
 "REDE3": {
 "dias_com_negocio": 20,
@@ -4418,8 +4422,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.01,
 "ultimo_pregao": "2026-12-30",
-"volume": 119621,
-"volume_fracionario": 29569
+"volume": 119618,
+"volume_fracionario": 29566
 },
 "RENT3": {
 "dias_com_negocio": 20,
@@ -4446,8 +4450,8 @@
 "tipo": "PN",
 "ultimo_preco": 27.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 105205154,
-"volume_fracionario": 665826
+"volume": 105205155,
+"volume_fracionario": 665827
 },
 "RIAA3": {
 "dias_com_negocio": 20,
@@ -4475,7 +4479,7 @@
 "ultimo_preco": 0.64,
 "ultimo_pregao": "2026-12-30",
 "volume": 732770,
-"volume_fracionario": 8445
+"volume_fracionario": 8446
 },
 "RNEW4": {
 "dias_com_negocio": 20,
@@ -4488,8 +4492,8 @@
 "tipo": "PN",
 "ultimo_preco": 0.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 583409,
-"volume_fracionario": 5722
+"volume": 583407,
+"volume_fracionario": 5720
 },
 "ROMI3": {
 "dias_com_negocio": 20,
@@ -4502,8 +4506,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 16658084,
-"volume_fracionario": 407364
+"volume": 16658085,
+"volume_fracionario": 407365
 },
 "RPAD3": {
 "dias_com_negocio": 7,
@@ -4516,8 +4520,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 9194,
-"volume_fracionario": 1552
+"volume": 9193,
+"volume_fracionario": 1551
 },
 "RPAD5": {
 "dias_com_negocio": 8,
@@ -4530,8 +4534,8 @@
 "tipo": "PNA",
 "ultimo_preco": 8.83,
 "ultimo_pregao": "2026-12-30",
-"volume": 34545,
-"volume_fracionario": 920
+"volume": 34544,
+"volume_fracionario": 919
 },
 "RSID3": {
 "dias_com_negocio": 20,
@@ -4558,7 +4562,7 @@
 "tipo": "PN",
 "ultimo_preco": 42.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 1756386,
+"volume": 1756385,
 "volume_fracionario": 64805
 },
 "RVEE3": {
@@ -4572,8 +4576,8 @@
 "tipo": "ON",
 "ultimo_preco": 0.46,
 "ultimo_pregao": "2026-12-30",
-"volume": 30283,
-"volume_fracionario": 494
+"volume": 30282,
+"volume_fracionario": 493
 },
 "SANB11": {
 "dias_com_negocio": 20,
@@ -4600,8 +4604,8 @@
 "tipo": "ON",
 "ultimo_preco": 13.7,
 "ultimo_pregao": "2026-12-30",
-"volume": 32847570,
-"volume_fracionario": 1147464
+"volume": 32847569,
+"volume_fracionario": 1147463
 },
 "SANB4": {
 "dias_com_negocio": 20,
@@ -4614,8 +4618,8 @@
 "tipo": "PN",
 "ultimo_preco": 13.49,
 "ultimo_pregao": "2026-12-30",
-"volume": 42420135,
-"volume_fracionario": 1530259
+"volume": 42420134,
+"volume_fracionario": 1530258
 },
 "SAPR11": {
 "dias_com_negocio": 20,
@@ -4628,8 +4632,8 @@
 "tipo": "UNT",
 "ultimo_preco": 34.09,
 "ultimo_pregao": "2026-12-30",
-"volume": 1118090751,
-"volume_fracionario": 11623221
+"volume": 1118090750,
+"volume_fracionario": 11623220
 },
 "SAPR3": {
 "dias_com_negocio": 20,
@@ -4656,8 +4660,8 @@
 "tipo": "PN",
 "ultimo_preco": 6.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 173885179,
-"volume_fracionario": 8288786
+"volume": 173885178,
+"volume_fracionario": 8288785
 },
 "SAUD3": {
 "dias_com_negocio": 20,
@@ -4670,8 +4674,8 @@
 "tipo": "ON",
 "ultimo_preco": 14.22,
 "ultimo_pregao": "2026-12-30",
-"volume": 1355445554,
-"volume_fracionario": 5510053
+"volume": 1355445553,
+"volume_fracionario": 5510052
 },
 "SBFG3": {
 "dias_com_negocio": 20,
@@ -4726,8 +4730,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.72,
 "ultimo_pregao": "2026-12-30",
-"volume": 134467496,
-"volume_fracionario": 934053
+"volume": 134467498,
+"volume_fracionario": 934055
 },
 "SEQL3": {
 "dias_com_negocio": 20,
@@ -4740,8 +4744,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 975633,
-"volume_fracionario": 75210
+"volume": 975631,
+"volume_fracionario": 75208
 },
 "SHUL4": {
 "dias_com_negocio": 20,
@@ -4754,8 +4758,8 @@
 "tipo": "PN",
 "ultimo_preco": 3.79,
 "ultimo_pregao": "2026-12-30",
-"volume": 51992690,
-"volume_fracionario": 620313
+"volume": 51992689,
+"volume_fracionario": 620312
 },
 "SIMH3": {
 "dias_com_negocio": 20,
@@ -4768,8 +4772,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.54,
 "ultimo_pregao": "2026-12-30",
-"volume": 620356100,
-"volume_fracionario": 1171521
+"volume": 620356098,
+"volume_fracionario": 1171519
 },
 "SLCE3": {
 "dias_com_negocio": 20,
@@ -4782,21 +4786,21 @@
 "tipo": "ON",
 "ultimo_preco": 17.26,
 "ultimo_pregao": "2026-12-30",
-"volume": 583442256,
-"volume_fracionario": 5815661
+"volume": 583442253,
+"volume_fracionario": 5815658
 },
 "SMFT3": {
 "dias_com_negocio": 20,
 "isin": "BRSMFTACNOR1",
-"negocios": 427712,
+"negocios": 427721,
 "negocios_fracionario": 18851,
 "nome": "SMART FIT",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 145112466,
+"quantidade": 145174566,
 "tipo": "ON",
 "ultimo_preco": 20.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 2864470005,
+"volume": 2865668535,
 "volume_fracionario": 5679222
 },
 "SMTO3": {
@@ -4810,8 +4814,8 @@
 "tipo": "ON",
 "ultimo_preco": 16.8,
 "ultimo_pregao": "2026-12-30",
-"volume": 342347973,
-"volume_fracionario": 2791633
+"volume": 342347976,
+"volume_fracionario": 2791636
 },
 "SNSY5": {
 "dias_com_negocio": 15,
@@ -4838,8 +4842,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.08,
 "ultimo_pregao": "2026-12-30",
-"volume": 103073409,
-"volume_fracionario": 891051
+"volume": 103073408,
+"volume_fracionario": 891050
 },
 "SOND5": {
 "dias_com_negocio": 5,
@@ -4866,8 +4870,8 @@
 "tipo": "PNB",
 "ultimo_preco": 66.01,
 "ultimo_pregao": "2026-12-29",
-"volume": 79005,
-"volume_fracionario": 11074
+"volume": 79006,
+"volume_fracionario": 11075
 },
 "SUZB3": {
 "dias_com_negocio": 20,
@@ -4880,8 +4884,8 @@
 "tipo": "ON",
 "ultimo_preco": 48.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 5038997575,
-"volume_fracionario": 18628082
+"volume": 5038997576,
+"volume_fracionario": 18628083
 },
 "SYNE3": {
 "dias_com_negocio": 20,
@@ -4894,8 +4898,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.64,
 "ultimo_pregao": "2026-12-30",
-"volume": 36073476,
-"volume_fracionario": 232925
+"volume": 36073477,
+"volume_fracionario": 232926
 },
 "TAEE11": {
 "dias_com_negocio": 20,
@@ -4922,8 +4926,8 @@
 "tipo": "ON",
 "ultimo_preco": 13.05,
 "ultimo_pregao": "2026-12-30",
-"volume": 29355809,
-"volume_fracionario": 3691386
+"volume": 29355807,
+"volume_fracionario": 3691384
 },
 "TAEE4": {
 "dias_com_negocio": 20,
@@ -4936,8 +4940,8 @@
 "tipo": "PN",
 "ultimo_preco": 13.13,
 "ultimo_pregao": "2026-12-30",
-"volume": 61781130,
-"volume_fracionario": 7284661
+"volume": 61781128,
+"volume_fracionario": 7284659
 },
 "TASA3": {
 "dias_com_negocio": 20,
@@ -4950,8 +4954,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.77,
 "ultimo_pregao": "2026-12-30",
-"volume": 4131029,
-"volume_fracionario": 1001823
+"volume": 4131030,
+"volume_fracionario": 1001824
 },
 "TASA4": {
 "dias_com_negocio": 20,
@@ -4964,8 +4968,8 @@
 "tipo": "PN",
 "ultimo_preco": 4.33,
 "ultimo_pregao": "2026-12-30",
-"volume": 36351411,
-"volume_fracionario": 632823
+"volume": 36351409,
+"volume_fracionario": 632821
 },
 "TCSA3": {
 "dias_com_negocio": 20,
@@ -4978,8 +4982,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.84,
 "ultimo_pregao": "2026-12-30",
-"volume": 5586858,
-"volume_fracionario": 2373408
+"volume": 5586859,
+"volume_fracionario": 2373409
 },
 "TECN3": {
 "dias_com_negocio": 20,
@@ -4992,8 +4996,8 @@
 "tipo": "ON",
 "ultimo_preco": 8.6,
 "ultimo_pregao": "2026-12-30",
-"volume": 5123925,
-"volume_fracionario": 104937
+"volume": 5123927,
+"volume_fracionario": 104939
 },
 "TELB3": {
 "dias_com_negocio": 20,
@@ -5006,8 +5010,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 159888,
-"volume_fracionario": 10157
+"volume": 159887,
+"volume_fracionario": 10156
 },
 "TELB4": {
 "dias_com_negocio": 20,
@@ -5062,8 +5066,8 @@
 "tipo": "ON",
 "ultimo_preco": 31.61,
 "ultimo_pregao": "2026-12-30",
-"volume": 231523361,
-"volume_fracionario": 2100352
+"volume": 231523359,
+"volume_fracionario": 2100350
 },
 "TIMS3": {
 "dias_com_negocio": 20,
@@ -5076,8 +5080,8 @@
 "tipo": "ON",
 "ultimo_preco": 21.88,
 "ultimo_pregao": "2026-12-30",
-"volume": 2056705690,
-"volume_fracionario": 7490546
+"volume": 2056705691,
+"volume_fracionario": 7490547
 },
 "TOKY3": {
 "dias_com_negocio": 20,
@@ -5090,8 +5094,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.83,
 "ultimo_pregao": "2026-12-30",
-"volume": 1747814,
-"volume_fracionario": 70428
+"volume": 1747815,
+"volume_fracionario": 70429
 },
 "TOTS3": {
 "dias_com_negocio": 20,
@@ -5104,8 +5108,8 @@
 "tipo": "ON",
 "ultimo_preco": 31.63,
 "ultimo_pregao": "2026-12-30",
-"volume": 1930385020,
-"volume_fracionario": 8345346
+"volume": 1930385022,
+"volume_fracionario": 8345348
 },
 "TPIS3": {
 "dias_com_negocio": 20,
@@ -5118,8 +5122,8 @@
 "tipo": "ON",
 "ultimo_preco": 17.0,
 "ultimo_pregao": "2026-12-30",
-"volume": 60785569,
-"volume_fracionario": 321432
+"volume": 60785570,
+"volume_fracionario": 321433
 },
 "TRIS3": {
 "dias_com_negocio": 20,
@@ -5132,8 +5136,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.73,
 "ultimo_pregao": "2026-12-30",
-"volume": 24784847,
-"volume_fracionario": 176228
+"volume": 24784849,
+"volume_fracionario": 176230
 },
 "TTEN3": {
 "dias_com_negocio": 20,
@@ -5146,8 +5150,8 @@
 "tipo": "ON",
 "ultimo_preco": 11.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 311353405,
-"volume_fracionario": 2442596
+"volume": 311353404,
+"volume_fracionario": 2442595
 },
 "TUPY3": {
 "dias_com_negocio": 20,
@@ -5160,8 +5164,8 @@
 "tipo": "ON",
 "ultimo_preco": 20.9,
 "ultimo_pregao": "2026-12-30",
-"volume": 419851230,
-"volume_fracionario": 6685542
+"volume": 419851231,
+"volume_fracionario": 6685543
 },
 "TXRX3": {
 "dias_com_negocio": 4,
@@ -5174,8 +5178,8 @@
 "tipo": "ON",
 "ultimo_preco": 6.5,
 "ultimo_pregao": "2026-12-21",
-"volume": 1026,
-"volume_fracionario": 376
+"volume": 1027,
+"volume_fracionario": 377
 },
 "TXRX4": {
 "dias_com_negocio": 15,
@@ -5188,8 +5192,8 @@
 "tipo": "PN",
 "ultimo_preco": 1.69,
 "ultimo_pregao": "2026-12-29",
-"volume": 768,
-"volume_fracionario": 244
+"volume": 770,
+"volume_fracionario": 246
 },
 "UCAS3": {
 "dias_com_negocio": 20,
@@ -5216,8 +5220,8 @@
 "tipo": "ON",
 "ultimo_preco": 33.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 4063654763,
-"volume_fracionario": 8035044
+"volume": 4063654764,
+"volume_fracionario": 8035045
 },
 "UNIP3": {
 "dias_com_negocio": 20,
@@ -5230,8 +5234,8 @@
 "tipo": "ON",
 "ultimo_preco": 41.42,
 "ultimo_pregao": "2026-12-30",
-"volume": 6607792,
-"volume_fracionario": 1262589
+"volume": 6607791,
+"volume_fracionario": 1262588
 },
 "UNIP5": {
 "dias_com_negocio": 20,
@@ -5244,8 +5248,8 @@
 "tipo": "PNA",
 "ultimo_preco": 40.56,
 "ultimo_pregao": "2026-12-30",
-"volume": 681104,
-"volume_fracionario": 70198
+"volume": 681105,
+"volume_fracionario": 70199
 },
 "UNIP6": {
 "dias_com_negocio": 20,
@@ -5272,8 +5276,8 @@
 "tipo": "ON",
 "ultimo_preco": 4.5,
 "ultimo_pregao": "2026-12-30",
-"volume": 48399405,
-"volume_fracionario": 191175
+"volume": 48399406,
+"volume_fracionario": 191176
 },
 "USIM5": {
 "dias_com_negocio": 20,
@@ -5300,8 +5304,8 @@
 "tipo": "PNB",
 "ultimo_preco": 4.7,
 "ultimo_pregao": "2026-12-28",
-"volume": 552,
-"volume_fracionario": 552
+"volume": 551,
+"volume_fracionario": 551
 },
 "VALE3": {
 "dias_com_negocio": 20,
@@ -5314,8 +5318,8 @@
 "tipo": "ON",
 "ultimo_preco": 54.06,
 "ultimo_pregao": "2026-12-30",
-"volume": 19473066737,
-"volume_fracionario": 123988281
+"volume": 19473066736,
+"volume_fracionario": 123988280
 },
 "VAMO3": {
 "dias_com_negocio": 20,
@@ -5342,8 +5346,8 @@
 "tipo": "ON",
 "ultimo_preco": 33.55,
 "ultimo_pregao": "2026-12-30",
-"volume": 7595600814,
-"volume_fracionario": 10636945
+"volume": 7595600815,
+"volume_fracionario": 10636946
 },
 "VITT3": {
 "dias_com_negocio": 20,
@@ -5398,8 +5402,8 @@
 "tipo": "ON",
 "ultimo_preco": 35.67,
 "ultimo_pregao": "2026-12-30",
-"volume": 2805417653,
-"volume_fracionario": 15079245
+"volume": 2805417654,
+"volume_fracionario": 15079246
 },
 "VLID3": {
 "dias_com_negocio": 20,
@@ -5440,8 +5444,8 @@
 "tipo": "ON",
 "ultimo_preco": 13.94,
 "ultimo_pregao": "2026-12-30",
-"volume": 217431490,
-"volume_fracionario": 907692
+"volume": 217431489,
+"volume_fracionario": 907691
 },
 "VULC3": {
 "dias_com_negocio": 20,
@@ -5482,21 +5486,21 @@
 "tipo": "ON",
 "ultimo_preco": 2.22,
 "ultimo_pregao": "2026-12-30",
-"volume": 33480302,
-"volume_fracionario": 4973
+"volume": 33480304,
+"volume_fracionario": 4975
 },
 "WEGE3": {
 "dias_com_negocio": 20,
 "isin": "BRWEGEACNOR0",
-"negocios": 412433,
+"negocios": 412519,
 "negocios_fracionario": 76185,
 "nome": "WEG",
 "primeiro_pregao": "2026-12-01",
-"quantidade": 148577236,
+"quantidade": 148812036,
 "tipo": "ON",
 "ultimo_preco": 47.27,
 "ultimo_pregao": "2026-12-30",
-"volume": 7130821029,
+"volume": 7142380233,
 "volume_fracionario": 33505963
 },
 "WEST3": {
@@ -5510,8 +5514,8 @@
 "tipo": "ON",
 "ultimo_preco": 3.22,
 "ultimo_pregao": "2026-12-30",
-"volume": 572447,
-"volume_fracionario": 11011
+"volume": 572446,
+"volume_fracionario": 11010
 },
 "WHRL3": {
 "dias_com_negocio": 20,
@@ -5524,8 +5528,8 @@
 "tipo": "ON",
 "ultimo_preco": 2.39,
 "ultimo_pregao": "2026-12-30",
-"volume": 387998,
-"volume_fracionario": 17495
+"volume": 387999,
+"volume_fracionario": 17497
 },
 "WHRL4": {
 "dias_com_negocio": 20,
@@ -5538,8 +5542,8 @@
 "tipo": "PN",
 "ultimo_preco": 2.69,
 "ultimo_pregao": "2026-12-30",
-"volume": 597806,
-"volume_fracionario": 26560
+"volume": 597807,
+"volume_fracionario": 26561
 },
 "WIZC3": {
 "dias_com_negocio": 20,
@@ -5552,8 +5556,8 @@
 "tipo": "ON",
 "ultimo_preco": 5.85,
 "ultimo_pregao": "2026-12-30",
-"volume": 174380518,
-"volume_fracionario": 2074083
+"volume": 174380519,
+"volume_fracionario": 2074084
 },
 "WLMM3": {
 "dias_com_negocio": 7,
@@ -5566,8 +5570,8 @@
 "tipo": "ON",
 "ultimo_preco": 16.26,
 "ultimo_pregao": "2026-12-29",
-"volume": 5334,
-"volume_fracionario": 462
+"volume": 5333,
+"volume_fracionario": 461
 },
 "WLMM4": {
 "dias_com_negocio": 20,
@@ -5580,8 +5584,8 @@
 "tipo": "PN",
 "ultimo_preco": 16.1,
 "ultimo_pregao": "2026-12-30",
-"volume": 895381,
-"volume_fracionario": 17329
+"volume": 895383,
+"volume_fracionario": 17331
 },
 "XBIT22": {
 "dias_com_negocio": 1,
@@ -5608,8 +5612,8 @@
 "tipo": "ON",
 "ultimo_preco": 9.95,
 "ultimo_pregao": "2026-12-30",
-"volume": 775339779,
-"volume_fracionario": 1787829
+"volume": 775339778,
+"volume_fracionario": 1787828
 }
 }
 }
